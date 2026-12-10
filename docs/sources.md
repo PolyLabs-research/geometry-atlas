@@ -13,10 +13,10 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 192 items: 143 confirmed, 33 partly, 16 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 210 items: 157 confirmed, 36 partly, 17 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M).
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N).
 Six imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -322,6 +322,29 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 190 | A database schema is a category and a database is a functor from it to sets (Spivak) | Olog (local Wikipedia): Spivak and Kent 2012; objects and arrows with values in the category of sets | CONFIRMED |
 | 191 | Euler characteristic of a finite category: the sum of the entries of the inverse of the matrix of arrow counts; 1 when there is a terminal object (Leinster) | Euler characteristic (local Wikipedia) cites Leinster 2008. Web search: arXiv 1903.03818, 1007.3868 | CONFIRMED (web search). Not a prediction: the value 1 was read from the data |
 | 192 | The Weyl group of the two affine Cartan matrices on 2 nodes is the infinite dihedral group (the reason C8 failed) | Infinite dihedral group (local Wikipedia): listed in the family of affine symmetric groups. The twisted case was not found | PARTLY |
+
+## N. Stop 12 (manifolds and cell complexes), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 193 | The rotations of the 3-sphere are x -> a x b^-1 for unit quaternions a, b, with (a, b) and (-a, -b) the same rotation; so the 600-cell has 120 x 120 / 2 = 7,200 rotations | 600-cell (local Wikipedia): symmetry group of order 14,400. Web search: the map from pairs of quaternions has kernel +-(1, 1) | CONFIRMED (7,200 as half of 14,400 is my arithmetic) |
+| 194 | Such a rotation has a fixed point exactly when a and b are conjugate, that is, have the same real part | web search: arXiv math/0504114 (fixed point iff conjugate) and math/0010077 (conjugate iff same real part) | CONFIRMED (web search) |
+| 195 | The groups that can act freely on the 3-sphere: cyclic groups, and products of a cyclic group with a binary dihedral, tetrahedral, octahedral or icosahedral group or one of two twisted families, of coprime orders | Spherical 3-manifold (local Wikipedia): the same families | CONFIRMED. Which of them sit inside the 600-cell (23 kinds) was my own working; the computation found the same 23 |
+| 196 | Lens spaces L(p, q) and L(p, q') are homeomorphic iff q' = +-q^(+-1), homotopy equivalent iff q q' = +-n^2 (mod p) | Lens space (local Wikipedia): both statements | CONFIRMED |
+| 197 | The quotient by a rotation with angles u and v, both of exact order n, is L(n, v/u) | Lens space (local Wikipedia): the definition by weights. Reading the weights off the two quaternions is my step | PARTLY. Consistent: all 12 linking classes came out as this q predicts |
+| 198 | The linking form of L(p, q) is q/p on a generator; it gives the homotopy classification | Lens space (local Wikipedia): "the torsion linking form" gives the homotopy classification. Web search: arXiv 1708.03754 (q/p; another source has -q/p) | CONFIRMED |
+| 199 | The linking form can be computed as a cup product with a Bockstein | web search: defined so in arXiv 1708.03754; no source found that works it out for a lens space | PARTLY. Computed: it separates L(5,1) from L(5,2) and L(10,1) from L(10,3) as predicted |
+| 200 | L(p, q) equals its mirror image exactly when q^2 = -1 (mod p) | web search: arXiv 1003.2517 (an exercise from Reidemeister's classification) | CONFIRMED (web search) |
+| 201 | The fundamental group from cells: edge paths, a spanning tree, one relation per triangle | Fundamental group (local Wikipedia): edge-path group, spanning tree | CONFIRMED |
+| 202 | Todd and Coxeter's coset enumeration finds the order of a finite group from a presentation | Todd-Coxeter algorithm (local Wikipedia) | CONFIRMED. The routine was written from memory; validated: all 42 orders came out right |
+| 203 | Closed surfaces are fixed by orientability and Euler characteristic (2 - 2g, or 2 - k for k crosscaps); H1 = Z^(2g), or Z^(k-1) + Z2 | Genus (mathematics), Surface (topology) (local Wikipedia): both kinds of genus by Euler characteristic. The H1 formulas were not read | PARTLY. Computed on 11 surfaces |
+| 204 | The surface of PSL(2, p) is the modular curve X(p), of genus 1 + (p - 6)(p^2 - 1)/24; X(5) is the icosahedron (12 cusps), X(7) Klein's quartic (genus 3, 24 cusps, 168 symmetries) | Modular curve (local Wikipedia): genus (p + 2)(p - 3)(p - 5)/24, which is the same polynomial; X(5) and X(7) as stated. Klein quartic: genus 3, order 168 | CONFIRMED |
+| 205 | The 7-point torus: the complete graph on 7 points drawn on a torus; its 14 triangles are the lines of two Fano planes | Csaszar polyhedron (local Wikipedia): K7 on a torus, Moebius. Web search: arXiv 2110.12314 (one family of 7 triangles is a Fano plane) | CONFIRMED. That the other family is the negative of the difference set is my step, checked by computation |
+| 206 | Kuenneth: the Betti numbers of a product | Kunneth theorem (local Wikipedia) | CONFIRMED |
+| 207 | The cup product on ordered simplices: front face times back face | Cup product (local Wikipedia) | CONFIRMED |
+| 208 | The simplices of the barycentric subdivision are the flags | Barycentric subdivision (local Wikipedia) | CONFIRMED |
+| 209 | The intersection form of S2 x S2 is [[0, 1], [1, 0]] | web search: arXiv 1910.07372 and others ("the standard hyperbolic form") | CONFIRMED (web search) |
+| 210 | A product of two simplices is cut into simplices along staircase paths | not looked up | NOT FOUND. Validated: the 7 products have the right homology |
 
 ## My imprecisions
 

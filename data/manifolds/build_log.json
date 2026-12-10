@@ -1,0 +1,72 @@
+{
+ "census": {
+  "rotations": 7200,
+  "rotations_without_fixed_points": 6061,
+  "classes_of_such_rotations": 36,
+  "subgroups_examined": 958,
+  "classes_under_rotations": 42,
+  "kinds_up_to_mirror": 23,
+  "self_mirror": 4
+ },
+ "stop10_join": {
+  "one_sided_classes": 12,
+  "orders": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   10,
+   12,
+   20,
+   24,
+   120
+  ],
+  "h1_equal": true
+ },
+ "psl2": {
+  "3": {
+   "cells": [
+    4,
+    6,
+    4
+   ],
+   "group_order": 12
+  },
+  "5": {
+   "cells": [
+    12,
+    30,
+    20
+   ],
+   "group_order": 60
+  },
+  "7": {
+   "cells": [
+    24,
+    84,
+    56
+   ],
+   "group_order": 168
+  },
+  "11": {
+   "cells": [
+    60,
+    330,
+    220
+   ],
+   "group_order": 660
+  },
+  "13": {
+   "cells": [
+    84,
+    546,
+    364
+   ],
+   "group_order": 1092
+  }
+ },
+ "seconds": 2.7
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "M1",
+  "held": true,
+  "rows_checked": 42,
+  "detail": "42 spaces: the group presented by the cells has the subgroup's order and maps onto it (failures []); generators from cells 3162 in all; the two mirror copies of the space with H1 = 0 have a fundamental group of order [120, 120]"
+ },
+ {
+  "prediction": "M2",
+  "held": true,
+  "rows_checked": 42,
+  "detail": "42 classes under the 7,200 rotations, 23 kinds up to mirror image, 4 equal to their mirror [(1, '3-sphere'), (2, 'real projective 3-space'), (5, 'L(5,2)'), (10, 'L(10,3)')]; non-cyclic kinds as predicted: True; H0 = Z, H2 = 0, H3 = Z and H1 = group made abelian everywhere (failures [])"
+ },
+ {
+  "prediction": "M3",
+  "held": true,
+  "rows_checked": 13,
+  "detail": "cyclic kinds are the lens spaces ['L(1,1)', 'L(2,1)', 'L(3,1)', 'L(4,1)', 'L(5,1)', 'L(5,2)', 'L(6,1)', 'L(10,1)', 'L(10,3)', 'L(12,5)', 'L(15,4)', 'L(20,9)', 'L(30,11)'] (H1 failures [])"
+ },
+ {
+  "prediction": "M4",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "linking classes {'10,1': 1, '10,3': 3, '12,5': 5, '15,4': 1, '2,1': 1, '20,9': 1, '3,1': 1, '30,11': 1, '4,1': 1, '5,1': 1, '5,2': 2, '6,1': 1} (mismatches {}); L(5,1) vs L(5,2): 1 vs 2; L(10,1) vs L(10,3): 1 vs 3"
+ },
+ {
+  "prediction": "M5",
+  "held": true,
+  "rows_checked": 11,
+  "detail": "PSL(2,p) surfaces of genus [0, 0, 3, 26, 50] (mismatches []); 7-point torus [7, 21, 14], genus 1: True; joins to stops 1 and 5: True; all 11 surfaces fit the classification (exceptions [])"
+ },
+ {
+  "prediction": "M6",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "7 products with Kuenneth's Betti numbers, no torsion (mismatches []); intersection form of S2 x S2: [[0, 1], [1, 0]]"
+ }
+]
