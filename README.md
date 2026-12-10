@@ -18,6 +18,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 12 (manifolds: a census of the 600-cell's free quotients, fundamental groups from cells, linking numbers, surfaces, products of spheres): docs/stop-12-report.md, data/manifolds/.
 - Stop 13 (algebraic geometry: curves over finite fields, singularities and McKay graphs, the 27 lines, blow-up lattices, reflexive polygons): docs/stop-13-report.md, data/algebraic/.
 - Stop 14 (commutative algebra: invariant rings, face rings and the Lefschetz property, functions on orbits, Groebner bases, Betti numbers by Hochster's formula): docs/stop-14-report.md, data/rings/.
+- Stop 15 (associative rings and algebras: group algebras and their blocks, icosians and Hurwitz's quaternions, Clifford algebras, Hecke algebras and Kazhdan-Lusztig polynomials, quaternion algebras over Q): docs/stop-15-report.md, data/noncommutative/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 243 items: 175 confirmed, 46 partly, 22 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 259 items: 184 confirmed, 51 partly, 24 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P).
-Six imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q).
+Eight imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -389,6 +389,27 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 242 | The face ring of a sphere is Gorenstein, so its Betti numbers read the same backwards | Gorenstein ring (local Wikipedia): the criterion by a symmetric Hilbert series; arXiv 1503.06243 for the cycle. Not read for spheres in general | PARTLY. Computed on 19 complexes |
 | 243 | The orthoplex's face ring is cut out by the d products of opposite vertices, so its Betti numbers are binomial coefficients | my own reasoning; not looked up | NOT FOUND. Computed for d = 2 to 6 |
 
+## Q. Stop 15 (associative rings and algebras), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 244 | The complex group algebra is a product of matrix rings, cut out by the idempotents e = chi(1)/order x sum of chi(g^-1) g | Group ring (local Wikipedia) | CONFIRMED |
+| 245 | The Frobenius-Schur indicator, the mean of chi(g^2), is 1, 0 or -1 for a real, complex or quaternionic representation | Frobenius-Schur indicator (local Wikipedia) | CONFIRMED |
+| 246 | The indicators times the degrees add up to the number of elements of square 1 | not on the lines read | NOT FOUND. Computed for 12 groups |
+| 247 | Over the real numbers the blocks are matrices over R, over C (one block for a conjugate pair) or over H at half the size | Frobenius-Schur indicator (local Wikipedia): the three kinds of representation; the block sizes were not read | PARTLY. Checked by hand for the group of order 8: the block multiplies like the quaternions |
+| 248 | The real group algebra of the quaternion group is four copies of R and one of H | Quaternion group (local Wikipedia): "the decomposition of the real group algebra" | CONFIRMED |
+| 249 | The only finite-dimensional associative division algebras over the real numbers are R, C and H (used to name the commuting algebras of N3) | Frobenius theorem (real division algebras) (local Wikipedia) | CONFIRMED |
+| 250 | The icosians are the sums of the 120; counting a norm u + v sqrt 5 as u + v makes the lattice E8 | Icosian (local Wikipedia) | CONFIRMED |
+| 251 | The 240 shortest vectors are the 120 and their multiples by (1 - sqrt 5)/2 | not on the lines read (the page cites Conway and Sloane) | NOT FOUND. Computed |
+| 252 | The icosians are a maximal order in a quaternion algebra that splits at every prime; so the trace form has determinant 5^4 | web search: maximal order, ramified only at the infinite places (arXiv 1704.02106 and others). The determinant formula was not found | PARTLY. Computed: 625 |
+| 253 | Hurwitz's quaternions: 24 elements of norm 1 (the binary tetrahedral group); the lattice D4; trace form of determinant -4 | Hurwitz quaternion (local Wikipedia): 24 units, the binary tetrahedral group; it names the lattice by F4's root lattice. Web search: Hamilton's quaternions fail to split at 2 and infinity | PARTLY. The Cartan matrix D4 and the determinant are computed |
+| 254 | Real Clifford algebras: R, C, H, H + H, M2(H), M4(C), M8(R), M8(R) + M8(R), then with period 8; with generators squaring to +1: R + R, M2(R), M2(C), M2(H), M2(H) + M2(H), M4(H), M8(C), M16(R) | Classification of Clifford algebras (local Wikipedia): the lines read gave only the periodicity. Web search: nLab, period 8; the full table was not in the results | PARTLY. Computed for 22 algebras |
+| 255 | Hecke algebra: (T - q)(T + 1) = 0, the braid relations, and T_y T_w = T_yw when lengths add | Iwahori-Hecke algebra (local Wikipedia): multiplicativity when lengths add; the quadratic relation in Lusztig's normalisation | CONFIRMED |
+| 256 | Kazhdan-Lusztig polynomials: in A3 the value 1 + q occurs; all coefficients are non-negative | Kazhdan-Lusztig polynomial (local Wikipedia): the examples P(b, bacb) = 1 + q and P(ac, acbca) = 1 + q, and non-negativity | CONFIRMED. The count of 6 pairs and the recursion were from memory; the computation contains the page's two examples |
+| 257 | The elements w with P(e, w) = 1 are the permutations avoiding 3412 and 4231; they number 6, 22, 88 | OEIS A032351 ("smooth permutations": 1, 1, 2, 6, 22, 88, 366; its name gives the mirror-image patterns 2143 and 1324) | CONFIRMED |
+| 258 | The formula for the Hilbert symbol at an odd prime and at 2 | Hilbert symbol (local Wikipedia): the same formula for odd primes; the formula at 2 was not read | PARTLY. Checked: the parity rule and the conic test hold on all 153 pairs |
+| 259 | (a, b) fails to split at an even number of places; Hamilton's quaternions at 2 and infinity; it splits exactly when a x^2 + b y^2 = z^2 has a rational point | web search: Voight's book and others (even number; (-1, -1) at 2 and infinity). Quaternion algebra (local Wikipedia): the conic has a point in the split case | CONFIRMED. (-1, -3) at 3 and infinity: computed |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -406,6 +427,13 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    data/lie/cartan the column coxeter_group is empty for 2 of 89 rows: the two affine matrices on 2 nodes,
    whose reflection group is the infinite dihedral group, which stop 1's table (finite labels only) does not
    hold. Stop 2's report says so (87 of 89 matrices map to a stop-1 group); I forgot it when writing C8.
+7. Before stop 15 I told Michael that the icosians are a ring "whose invertible elements are exactly the
+   600-cell's 120 vertices". Wrong: the golden ratio and its inverse are in the ring. The 120 are the
+   elements of norm 1; the invertible elements are those times powers of the golden ratio. Corrected in
+   the stop 15 predictions before any code.
+8. Stop 15, first build: for Hurwitz's quaternions the build applied the trace of Q(sqrt 5) on top of the
+   reduced trace, which doubles every entry, and returned -64 where -4 was predicted. The form was
+   corrected to the reduced trace over the rationals (-4). The prediction was not changed.
 
 ## What this check does not do
 

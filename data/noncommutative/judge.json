@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "N1",
+  "held": true,
+  "rows_checked": 41,
+  "detail": "12 group algebras: idempotents orthogonal and summing to 1, blocks of dimension d^2, real/complex/quaternionic counts as predicted, indicator sum = elements of square 1 (failures []); order 120: quaternionic degrees [2, 2, 4, 6], algebra H + H + R + M2(H) + M3(H) + M3(R) + M3(R) + M4(R) + M5(R); order 8: the block is the quaternions: True; 29 reflection groups all real (failures [])"
+ },
+ {
+  "prediction": "N2",
+  "held": true,
+  "rows_checked": 242,
+  "detail": "icosians: rank 8, closed True, 120 of norm 1, golden ratio and inverse inside True, trace form 625, lattice det 1, shells 240, 2160, Cartan = stop 2's E8 True: True; Hurwitz: rank 4, 24 of norm 1, trace form -4, lattice det 4, D4 True: True"
+ },
+ {
+  "prediction": "N3",
+  "held": true,
+  "rows_checked": 22,
+  "detail": "22 Clifford algebras: commuting algebra [1, 2, 4, 4, 4, 2, 1, 1, 1, 2, 4] (squares -1), [1, 1, 1, 2, 4, 4, 4, 2, 1, 1, 1] (squares +1); span = 2^n or 2^(n-1) as predicted; checked by a direct nullspace on 12 (failures [])"
+ },
+ {
+  "prediction": "N4",
+  "held": true,
+  "rows_checked": 18,
+  "detail": "Hecke relations in 10 regular representations at q = 2, 3, 5, 7 and group permutations at q = 1 (failures []); dihedral groups all 1: True; S4: 6 pairs [('1234', '3412'), ('1234', '4231'), ('2134', '4231'), ('1324', '3412'), ('1243', '4231'), ('2143', '4231')] all 1 + q: True; P(e, w) = 1 for [6, 22, 88] elements = pattern avoiders: True; non-negative everywhere (failures [])"
+ },
+ {
+  "prediction": "N5",
+  "held": true,
+  "rows_checked": 153,
+  "detail": "153 pairs: always an even number of places (exceptions []); (-1,-1): ['infinity', '2'], (-1,-3): ['infinity', '3']; a solution exists exactly when nothing is ramified: 34 split, 119 not (mismatches [])"
+ }
+]
