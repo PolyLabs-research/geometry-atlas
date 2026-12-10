@@ -1,12 +1,96 @@
 {
-  "written": "2026-12-10, before any stop-10 code existed",
-  "cell_600_faces": [120, 720, 1200, 600],
-  "subgroup_class_orders": [1, 2, 3, 4, 5, 6, 8, 10, 12, 20, 24, 120],
-  "first_homology_by_order": {"1": [], "2": [2], "3": [3], "4": [4], "5": [5], "6": [6], "8": [2, 2], "10": [10],
-                              "12": [4], "20": [4], "24": [3], "120": []},
-  "other_homology": {"H0": "Z", "H2": "0", "H3": "Z"},
-  "projective_plane_from_icosahedron": {"cells": [6, 15, 10], "H0": "Z", "H1": [2], "H2": "0"},
-  "polytope_boundary_mod2": "1, 0, ..., 0, 1",
-  "antipodal_quotient_mod2": "1, 1, ..., 1",
-  "lie_groups": {"b1": 0, "b2": 0, "b3": 1, "total": "2^rank", "top_degree": "dimension"}
+ "written": "2026-12-10, before any stop-10 code existed",
+ "cell_600_faces": [
+  120,
+  720,
+  1200,
+  600
+ ],
+ "subgroup_class_orders": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  10,
+  12,
+  20,
+  24,
+  120
+ ],
+ "first_homology_by_order": {
+  "1": [],
+  "2": [
+   2
+  ],
+  "3": [
+   3
+  ],
+  "4": [
+   4
+  ],
+  "5": [
+   5
+  ],
+  "6": [
+   6
+  ],
+  "8": [
+   2,
+   2
+  ],
+  "10": [
+   10
+  ],
+  "12": [
+   4
+  ],
+  "20": [
+   4
+  ],
+  "24": [
+   3
+  ],
+  "120": []
+ },
+ "other_homology": {
+  "H0": "Z",
+  "H2": "0",
+  "H3": "Z"
+ },
+ "projective_plane_from_icosahedron": {
+  "cells": [
+   6,
+   15,
+   10
+  ],
+  "H0": "Z",
+  "H1": [
+   2
+  ],
+  "H2": "0"
+ },
+ "polytope_boundary_mod2": "1, 0, ..., 0, 1",
+ "antipodal_quotient_mod2": "1, 1, ..., 1",
+ "lie_groups": {
+  "b1": 0,
+  "b2": 0,
+  "b3": 1,
+  "total": "2^rank",
+  "top_degree": "dimension"
+ },
+ "amendment_1": {
+  "written": "2026-12-10, before the build; T1-T3 numbers had been seen in a self-test of the tools",
+  "projective_space_homology": "H0 = Z; Z2 in odd degrees below m; 0 in even degrees above 0; degree m: Z if m odd, 0 if m even",
+  "flags_in_real_3_space_mod2": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "orthoplex_quotient_mod2": "coefficients of the Gaussian binomial (n, 1): all ones",
+  "universal_coefficients": "b_k(p) = b_k + t_k(p) + t_(k-1)(p) for p = 2, 3, 5"
+ }
 }

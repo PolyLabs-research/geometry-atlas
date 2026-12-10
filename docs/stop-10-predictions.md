@@ -44,3 +44,22 @@ The identifications of T7 and of the names (lens space, projective space, Poinca
 ## What would count as a failure
 
 Any entry of the JSON not reproduced. A check on no rows fails.
+
+## Amendment 1 (2026-12-10, before the build; after a self-test of the tools)
+
+State of knowledge when this was written: the tools in atlas/topology.py had been self-tested on the 600-cell,
+so the numbers of T1 to T3 had been seen (and matched). Nothing else had been run. The items below are new.
+
+- T4b. For every centrally symmetric shape of stop 1 whose faces are all simplices (octahedron, icosahedron,
+  16-cell, 600-cell, the orthoplexes up to 8 dimensions), the surface with opposite points identified has
+  the whole-number homology of real projective space of dimension m = (dimension of the shape) - 1:
+  H0 = Z; Z2 in every odd degree below m; nothing in even degrees above 0; in degree m, Z when m is odd and
+  nothing when m is even. From memory. Blind.
+- T8. Three joins on numbers computed directly by elimination mod p (not read off the whole-number result):
+  (a) mod-2 Betti numbers of the quotient by the subgroup of order 8 are 1, 2, 2, 1, the count of elements of
+  the group A2 by length in stop 5 (that quotient is the space of flags in real 3-space). Not blind: the
+  whole-number homology Z, Z2 + Z2, 0, Z was seen in the self-test and fixes these numbers.
+  (b) mod-2 Betti numbers of the orthoplex quotients in dimension n are the coefficients of stop 6's Gaussian
+  binomial (n, 1) (the space of lines in n-space). Blind.
+  (c) for the 12 quotients of the 3-sphere, Betti numbers mod 2, 3 and 5 equal what the whole-number homology
+  implies: b_k + (factors of H_k divisible by p) + (factors of H_(k-1) divisible by p). Consistency check.
