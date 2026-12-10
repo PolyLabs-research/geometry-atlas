@@ -62,3 +62,14 @@ von Mangoldt's explicit formula; Riemann and Hurwitz's formula for the genus; th
 Any entry of the JSON not reproduced. A check on no rows fails. All checks here are numerical in double
 precision; each carries the tolerance stated above, and no check evaluates a polynomial of degree above 10
 in floating point.
+
+## Amendment 1 (2026-12-10, before any stop-19 code existed)
+
+W2 (a) is ill-posed for three of the 19 polynomials: the cyclotomic ones have all their zeros on the unit
+circle, so the image of the circle passes through 0 and has no winding number. I noticed this while
+planning the code; nothing had been computed. W2 (a) stays as written and will count as failed for
+those three.
+
+- W2b. For the other 16 polynomials the winding number along the unit circle equals the number of zeros
+  inside it. For the three cyclotomic ones the winding number is 0 along the circle of radius 0.99 and
+  equals the degree along the circle of radius 1.01.
