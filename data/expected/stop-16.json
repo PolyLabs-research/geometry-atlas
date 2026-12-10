@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-10, before any stop-16 code existed",
+ "classical": {
+  "count": 26,
+  "killing_multiple_of_trace": {
+   "A": "2n for sl_n",
+   "B": "N - 2 for so_N",
+   "D": "N - 2 for so_N",
+   "C": "2n + 2 for sp_2n"
+  },
+  "in_dual_coxeter_numbers": {
+   "A": 2,
+   "B": 1,
+   "D": 1,
+   "C": 2
+  }
+ },
+ "exceptional_lattice": {
+  "E6": {
+   "dimension": 78,
+   "killing_factor": 24
+  },
+  "E7": {
+   "dimension": 133,
+   "killing_factor": 36
+  },
+  "E8": {
+   "dimension": 248,
+   "killing_factor": 60
+  }
+ },
+ "octonions": {
+  "lines": 7,
+  "nonassociative_ordered_triples": 168,
+  "derivations": 14,
+  "rank": 2,
+  "type": "G2",
+  "killing": "negative definite"
+ },
+ "integral_octonions": {
+  "lattices": 30,
+  "closed": 7,
+  "kirmse_closed": false,
+  "units": 240,
+  "type": "E8"
+ },
+ "jordan": {
+  "dimensions": [
+   6,
+   9,
+   15,
+   27
+  ],
+  "derivations": [
+   3,
+   8,
+   21,
+   52
+  ],
+  "derivation_ranks": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "with_multiplications": [
+   8,
+   16,
+   35,
+   78
+  ],
+  "with_multiplications_ranks": [
+   2,
+   4,
+   5,
+   6
+  ],
+  "types": {
+   "52": "F4",
+   "78": "E6",
+   "21": "C3"
+  }
+ }
+}
