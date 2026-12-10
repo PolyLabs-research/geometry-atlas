@@ -21,7 +21,7 @@ Most of the numbers were seen in a self-test of the tools after the predictions 
 
 ## What was built (data/rings/)
 
-- invariant_rings (12) and invariants_by_degree (372 rows): for each group and degree, the number of
+- invariant_rings (12) and invariants_by_degree (290 rows): for each group and degree, the number of
   invariants, of products of generators, their rank, new generators, relations.
 - face_rings (24): for each shape the h-vector, the quotient's dimensions, the Lefschetz ranks.
 - orbit_functions (11): independent functions of degree at most n on an orbit.
