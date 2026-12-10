@@ -1,0 +1,44 @@
+[
+ {
+  "prediction": "S0",
+  "held": true,
+  "rows_checked": 28,
+  "detail": "harmonic dimensions equal stop 3's on spheres [2, 4, 5, 6]; mismatches []"
+ },
+ {
+  "prediction": "S1",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "partial sums, fitted exponent vs (n-1)/2: circle: doubling adds [0.2794, 0.2801, 0.2805]; 2: 0.511 vs 0.5; 3: 0.991 vs 1.0; 4: 1.480 vs 1.5; 5: 1.968 vs 2.0; 6: 2.452 vs 2.5; outside tolerance []"
+ },
+ {
+  "prediction": "S2",
+  "held": false,
+  "rows_checked": 30,
+  "detail": "Cesaro norms: exponent max((n-1)/2 - delta, 0) (largest miss 0.048); logarithmic at the critical index; outside tolerance (sphere, delta, fitted, predicted) [(6, 2.5, 0.121, 0.0)]"
+ },
+ {
+  "prediction": "S3",
+  "held": true,
+  "rows_checked": 186,
+  "detail": "order n: non-negative for every N (violations []); order n-1 takes negative values: {1: True, 2: True, 3: True, 4: True, 5: True, 6: True}"
+ },
+ {
+  "prediction": "S4",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "largest partial-sum value near the jump at N = 512 (limit 1.08949): 1: 1.08967; 2: 1.08967; outside tolerance []"
+ },
+ {
+  "prediction": "S5",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "error at the centre of the cap, fitted exponent vs (n-3)/2: 1: -0.988 vs -1.0; 2: -0.490 vs -0.5; 3: -0.000 vs +0.0; 4: +0.496 vs +0.5; 5: +0.986 vs +1.0; 6: +1.503 vs +1.5; outside tolerance []"
+ },
+ {
+  "prediction": "S6",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "heat kernel non-negative with mass 1; violations []"
+ }
+]

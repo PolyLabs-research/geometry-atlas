@@ -47,3 +47,19 @@ Pinsky's phenomenon.
 ## What would count as a failure
 
 A fitted number outside its stated tolerance. Tolerances are fixed here. A check on no rows fails.
+
+## Amendment 1 (2026-12-10, written after the first judge run, before the new run)
+
+What happened: S2 failed on one row of 30. On the 6-sphere at the critical index (delta = 2.5) the
+norm was to grow like a logarithm, which I tested as "each doubling of N adds the same amount, within
+25%". From N = 64 to 512 the three doublings added 0.101, 0.118, 0.130: a ratio of 1.29. The 5-sphere
+passed at 1.18. S2 stays failed as registered.
+
+Diagnosis (a reading after the fact, not a result): the amounts are still climbing towards a constant,
+more slowly in higher dimension, so N = 512 is too early there.
+
+New prediction S2b, for all six spheres at their critical index, extending N to 1024 and 2048:
+- the two new doublings (512 to 1024, 1024 to 2048) add amounts within 10% of each other;
+- the amount added keeps rising, but by less at each step, over the last three steps.
+
+If S2b fails, the logarithm claim for the higher spheres is not supported by this data.
