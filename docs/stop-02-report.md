@@ -65,6 +65,9 @@ Borrowed from the literature (from memory), tested only through the numbers abov
 - Cohomology of a compact group is generated in degrees 2d - 1 (Hopf). Only the sum is tested.
 - Group and diagram names are labels.
 
+Checked against sources on 2026-12-10: see docs/sources.md (rows 28 to 45). The real-forms table now
+matches Wikipedia's classification table row by row, which answers limit 2 below.
+
 ## Limits
 
 1. Note on S1. The first judge run reported 17 of 17, but S1 had run on 0 rows: the columns for the

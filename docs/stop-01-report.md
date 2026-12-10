@@ -48,6 +48,8 @@ Taken from the literature (from memory), then tested on the cases that could be 
 - The coset rule for face counts. Tested by geometry on 434 constructions; Euler's relation on all 2,000.
 - Names of groups and shapes are labels only.
 
+Checked against sources on 2026-12-10: see docs/sources.md (rows 15 to 27).
+
 ## Limits
 
 1. Note on W4. The prediction said B4 and F4 share 3 shapes, every D4 shape is a B4 shape, and no other
