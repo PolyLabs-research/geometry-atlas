@@ -1,0 +1,68 @@
+{
+ "tested_per_rank": {
+  "1": 0,
+  "2": 5,
+  "3": 175,
+  "4": 645,
+  "5": 6475,
+  "6": 23325,
+  "7": 186620,
+  "8": 1119740,
+  "9": 6718460
+ },
+ "raw_hits_per_rank": {
+  "1": {},
+  "2": {
+   "finite": 5,
+   "affine": 0,
+   "lanner": 0
+  },
+  "3": {
+   "finite": 10,
+   "affine": 7,
+   "lanner": 158
+  },
+  "4": {
+   "finite": 10,
+   "affine": 4,
+   "lanner": 16
+  },
+  "5": {
+   "finite": 10,
+   "affine": 10,
+   "lanner": 14
+  },
+  "6": {
+   "finite": 11,
+   "affine": 5,
+   "lanner": 0
+  },
+  "7": {
+   "finite": 14,
+   "affine": 6,
+   "lanner": 0
+  },
+  "8": {
+   "finite": 13,
+   "affine": 7,
+   "lanner": 0
+  },
+  "9": {
+   "finite": 8,
+   "affine": 10,
+   "lanner": 0
+  }
+ },
+ "classify_seconds": 4.5,
+ "group_seconds": 1.2,
+ "circumradius_min_gap_between_clusters": 0.00014430382524466268,
+ "wythoff_seconds": 0.5,
+ "vertex_rows": 444695,
+ "vertex_seconds": 0.8,
+ "counts": {
+  "group_rows": 125,
+  "constructions": 2000,
+  "shapes": 1355
+ },
+ "total_seconds": 7.0
+}

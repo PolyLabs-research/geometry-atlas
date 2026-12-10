@@ -1,0 +1,67 @@
+[
+ {
+  "prediction": "G1",
+  "held": true,
+  "detail": "finite per rank {1: 1, 2: 5, 3: 3, 4: 5, 5: 3, 6: 4, 7: 4, 8: 4, 9: 3}; all rank>=3 are trees with labels <= 5: True"
+ },
+ {
+  "prediction": "G2",
+  "held": true,
+  "detail": "flat per rank {3: 3, 4: 3, 5: 5, 6: 4, 7: 5, 8: 5, 9: 5}"
+ },
+ {
+  "prediction": "G3",
+  "held": true,
+  "detail": "compact hyperbolic per rank {3: 44, 4: 9, 5: 5}"
+ },
+ {
+  "prediction": "G4",
+  "held": true,
+  "detail": "37 finite groups: route 1 = route 2 = formula for all; direct count agrees for the 29 done; mismatches []"
+ },
+ {
+  "prediction": "G5",
+  "held": true,
+  "detail": "degrees and reflection counts: mismatches []"
+ },
+ {
+  "prediction": "W1",
+  "held": true,
+  "detail": "1969 constructions for rank 3 to 8"
+ },
+ {
+  "prediction": "W2",
+  "held": true,
+  "detail": "shapes per group, 23 groups: mismatches {}"
+ },
+ {
+  "prediction": "W3",
+  "held": true,
+  "detail": "shapes per dimension {1: 1, 2: 16, 3: 16, 4: 45, 5: 58, 6: 153, 7: 357, 8: 709}"
+ },
+ {
+  "prediction": "W4",
+  "held": true,
+  "detail": "shapes made by more than one group: {('A3', 'B3'): 3, ('B4', 'D4'): 4, ('B4', 'D4', 'F4'): 3, ('B5', 'D5'): 15, ('B6', 'D6'): 31, ('B7', 'D7'): 63, ('B8', 'D8'): 127}; every D4 shape is a B4 shape: True; B4 and F4 share 3"
+ },
+ {
+  "prediction": "W5",
+  "held": true,
+  "detail": "regular per dimension {1: 1, 2: 16, 3: 5, 4: 6, 5: 3, 6: 3, 7: 3, 8: 3}"
+ },
+ {
+  "prediction": "W6",
+  "held": true,
+  "detail": "11 f-vectors and the E8 vertex count: mismatches []"
+ },
+ {
+  "prediction": "W7",
+  "held": true,
+  "detail": "Euler's relation on 2000 constructions"
+ },
+ {
+  "prediction": "W8",
+  "held": true,
+  "detail": "362 constructions checked by geometry (per dim {1: 1, 2: 30, 3: 21, 4: 75, 5: 92, 6: 81, 7: 35, 8: 27}), 348 with every face counted; failures {}; distance fingerprint gives the same 207 classes as the facet fingerprint: True"
+ }
+]
