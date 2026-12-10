@@ -97,3 +97,11 @@ Bonnet; the Hopf fibration; Fenchel, Fary and Milnor on total curvature; Calugar
 Any entry of the JSON not reproduced. A check on no rows fails. Tolerances: 1e-8 for curvatures computed
 from structure constants unless stated; 1e-6 for extremes found by numerical optimisation; the others as
 stated.
+
+## Amendment 1 (2026-12-10, before any stop-21 code existed)
+
+Two counts in V2 are wrong additions of mine. The list named in V2 and in the JSON has 24 symmetric
+spaces, not 26: 6 spheres (n = 2, 4, 5, 6, 7, 8; the 3-sphere is left out because the rotation algebra of
+4-space is not simple and stop 2 has no row for it), 4 complex and 3 quaternionic projective spaces, the
+octonionic plane, and 10 of higher rank. Of these 14 have rank 1, not 16. Nothing had been computed.
+V2 stays as written and will be judged against the list (24 and 14); the slip goes on the record.

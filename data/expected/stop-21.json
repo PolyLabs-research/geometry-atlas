@@ -217,5 +217,10 @@
   "3-sphere / binary dihedral of order 20 x Z3": "1/15",
   "3-sphere / binary dihedral of order 12 x Z5": "1/15",
   "3-sphere / binary tetrahedral x Z5": "1/15"
+ },
+ "amendment_1": {
+  "symmetric_spaces": 24,
+  "rank_one": 14,
+  "note": "V2 said 26 and 16: wrong additions; the list is unchanged"
  }
 }
