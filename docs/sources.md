@@ -90,11 +90,11 @@ It also allowed a bulk check that the web did not: every table row of face count
 "Uniform 5-polytope" to "Uniform 8-polytope" against my shapes table (scripts/check_fvectors_wikipedia.py,
 result in data/sources/fvector_check.json).
 
-| Dimension | Rows of face counts on the page | Agree with one of my shapes | Disagree |
+| Dimension | Data rows of face counts on the page | Rows that agree with one of my shapes | Other rows |
 |---|---|---|---|
-| 6 | 55 (53 distinct) | 53 | 1 misprint (below) |
-| 7 | 29 (28 distinct) | 28 | 1 misprint (below) |
-| 8 | 19 (18 distinct) | 18 | 1 misprint (below) |
+| 6 | 56 | 54 (53 distinct shapes) | 1 misprint (below); 1 wrong row for a product shape |
+| 7 | 30 | 28 (28 distinct shapes) | 1 misprint (below); 1 row with the same numbers in another column order |
+| 8 | 19 | 18 (18 distinct shapes) | 1 misprint (below) |
 
 (Header rows left out. One 7D row, rectified 3_21, lists the same numbers in a different column
 order. The 5D page mixes prisms in and uses another layout for two families; 32 of my 58 shapes
