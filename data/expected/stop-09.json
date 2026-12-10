@@ -1,0 +1,10 @@
+{
+  "written": "2026-12-10, before any stop-9 code existed",
+  "witt_groups": {"3": "Z4", "5": "Z2xZ2", "7": "Z4", "9": "Z2xZ2", "11": "Z4", "13": "Z2xZ2"},
+  "k2_of_finite_fields": "trivial for all 53 fields of stop 7",
+  "real_bott": ["Z2", "Z2", "0", "Z", "0", "0", "0", "Z", "Z2", "Z2"],
+  "complex_bott": ["0", "Z", "0", "Z", "0", "Z", "0", "Z", "0", "Z"],
+  "class_groups": {"23": [3], "47": [5], "71": [7], "84": [2, 2], "120": [2, 2], "195": [2, 2], "420": [2, 2, 2]},
+  "first_non_cyclic_class_group": 84,
+  "two_rank": "number of primes dividing D, minus 1"
+}
