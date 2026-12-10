@@ -1,0 +1,87 @@
+[
+ {
+  "prediction": "C1",
+  "held": true,
+  "detail": "finite types per rank {1: 1, 2: 3, 3: 3, 4: 5, 5: 4, 6: 5, 7: 5, 8: 5, 9: 4}"
+ },
+ {
+  "prediction": "C2",
+  "held": true,
+  "detail": "affine types per number of nodes {2: 2, 3: 6, 4: 6, 5: 9, 6: 7, 7: 8, 8: 8, 9: 8}; unnamed []; 54 built from root systems, all found by the search"
+ },
+ {
+  "prediction": "C3",
+  "held": true,
+  "detail": "87 matrices matched to 58 stop-1 groups; stop-1 groups with labels in {3,4,6}: 58; unmatched []; not reached []; extra []"
+ },
+ {
+  "prediction": "R1",
+  "held": true,
+  "detail": "31 types, 1862 roots in all; root and short-root counts, and roots = 2 x stop-1 reflections: mismatches []"
+ },
+ {
+  "prediction": "R2",
+  "held": true,
+  "detail": "dimensions: mismatches []"
+ },
+ {
+  "prediction": "R3",
+  "held": true,
+  "detail": "Coxeter and dual Coxeter numbers: mismatches []"
+ },
+ {
+  "prediction": "R4",
+  "held": true,
+  "detail": "exponents from root heights = stop-1 exponents: mismatches []"
+ },
+ {
+  "prediction": "R5",
+  "held": true,
+  "detail": "stop-1 group order = rank! x product of marks x det: mismatches []"
+ },
+ {
+  "prediction": "R6",
+  "held": true,
+  "detail": "centres: mismatches []"
+ },
+ {
+  "prediction": "F1",
+  "held": true,
+  "detail": "161 fundamental dimensions and 31 adjoint checks: mismatches []"
+ },
+ {
+  "prediction": "F2",
+  "held": true,
+  "detail": "dimension = stop-1 vertex count for 67 pairs, the expected ones: True; dimension below vertex count: []"
+ },
+ {
+  "prediction": "K1",
+  "held": true,
+  "detail": "72 compact groups; per-type mismatches {}"
+ },
+ {
+  "prediction": "S1",
+  "held": true,
+  "detail": "23 twisted diagrams (of 23): dimension count and comark sum both agree; mismatches []"
+ },
+ {
+  "prediction": "S2",
+  "held": true,
+  "detail": "132 real forms; per-type mismatches {}"
+ },
+ {
+  "prediction": "S3",
+  "held": true,
+  "detail": "12 exceptional symmetric spaces (fixed subalgebra, dimension): mismatches {}"
+ },
+ {
+  "prediction": "S4",
+  "held": true,
+  "detail": "sphere / hyperbolic space rows in dimensions [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]"
+ },
+ {
+  "prediction": "S5",
+  "held": true,
+  "detail": "smallest fixed subalgebra = number of positive roots, attained once, in every type: mismatches []"
+ }
+]

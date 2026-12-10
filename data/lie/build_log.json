@@ -1,0 +1,80 @@
+{
+ "search": {
+  "2": {
+   "candidates": 8,
+   "rejected_by_2x2_minor": 0,
+   "sieved": 8,
+   "survivors": 8,
+   "raw_finite": 5,
+   "raw_affine": 3
+  },
+  "3": {
+   "candidates": 240,
+   "rejected_by_2x2_minor": 135,
+   "sieved": 105,
+   "survivors": 19,
+   "raw_finite": 8,
+   "raw_affine": 11
+  },
+  "4": {
+   "candidates": 2184,
+   "rejected_by_2x2_minor": 1539,
+   "sieved": 645,
+   "survivors": 20,
+   "raw_finite": 11,
+   "raw_affine": 9
+  },
+  "5": {
+   "candidates": 32800,
+   "rejected_by_2x2_minor": 26325,
+   "sieved": 6475,
+   "survivors": 31,
+   "raw_finite": 13,
+   "raw_affine": 18
+  },
+  "6": {
+   "candidates": 236192,
+   "rejected_by_2x2_minor": 205092,
+   "sieved": 31100,
+   "survivors": 24,
+   "raw_finite": 14,
+   "raw_affine": 10
+  },
+  "7": {
+   "candidates": 2657200,
+   "rejected_by_2x2_minor": 2423925,
+   "sieved": 233275,
+   "survivors": 28,
+   "raw_finite": 17,
+   "raw_affine": 11
+  },
+  "8": {
+   "candidates": 23914840,
+   "rejected_by_2x2_minor": 22515165,
+   "sieved": 1399675,
+   "survivors": 28,
+   "raw_finite": 16,
+   "raw_affine": 12
+  },
+  "9": {
+   "candidates": 215233600,
+   "rejected_by_2x2_minor": 206835525,
+   "sieved": 8398075,
+   "survivors": 26,
+   "raw_finite": 11,
+   "raw_affine": 15
+  }
+ },
+ "search_seconds": 1.2,
+ "affine_refs_built": 54,
+ "affine_refs_not_found_by_search": [],
+ "counts": {
+  "cartan_rows": 89,
+  "algebras": 31,
+  "roots": 1862,
+  "fundamental_reps": 161,
+  "compact_groups": 72,
+  "real_forms": 132
+ },
+ "total_seconds": 1.3
+}

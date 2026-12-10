@@ -5,5 +5,6 @@ builds its tables, checks them a second way, and is judged against the predictio
 
 - docs/route.md: a route through the 63 MSC2020 areas, built from the classification's own cross-references.
 - Stop 1 (group theory, entered through reflection groups): docs/stop-01-report.md, data/coxeter/.
+- Stop 2 (Lie groups, entered through root systems): docs/stop-02-report.md, data/lie/.
 
 Run with `uv sync`, then the commands in each report. One process at a time.
