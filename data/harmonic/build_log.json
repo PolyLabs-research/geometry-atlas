@@ -1,0 +1,21 @@
+{
+ "finite": {
+  "groups": 29,
+  "classes": 500,
+  "character_values": 15612
+ },
+ "finite_seconds": 7.0,
+ "lie": {
+  "algebras": 31,
+  "irreps": 2338,
+  "with_weights": 921,
+  "weight_rows": 4622
+ },
+ "lie_seconds": 1.8,
+ "spheres": {
+  "rows": 82,
+  "spheres": 14
+ },
+ "sphere_seconds": 0.2,
+ "total_seconds": 9.0
+}

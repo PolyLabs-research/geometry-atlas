@@ -1,0 +1,92 @@
+[
+ {
+  "prediction": "H1",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "classes per group; mismatches {}; missing []"
+ },
+ {
+  "prediction": "H2",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "characters = classes, squared degrees sum to the order, every class its own inverse; mismatches []"
+ },
+ {
+  "prediction": "H3",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "degrees: 4 lists and 25 by rule; mismatches []"
+ },
+ {
+  "prediction": "H4",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "all indicators +1; whole-number tables for the 20 groups with labels in {3,4,6} (the prediction said 19: my miscount, the claim itself holds); a + b*phi for ['H3', 'H4', 'I2(10)', 'I2(5)']"
+ },
+ {
+  "prediction": "H5",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "Solomon's formula; mismatches []"
+ },
+ {
+  "prediction": "H6",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "reflection count, Coxeter element order h, class size |W|/h; mismatches []"
+ },
+ {
+  "prediction": "H7",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "exterior powers are rank+1 different characters, from trivial to sign; mismatches []"
+ },
+ {
+  "prediction": "L1",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "2338 representations; Casimir of the adjoint = 2 x dual Coxeter number; mismatches []"
+ },
+ {
+  "prediction": "L2",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "rho squared = dual Coxeter number x dimension / 12; mismatches []"
+ },
+ {
+  "prediction": "L3",
+  "held": true,
+  "rows_checked": 921,
+  "detail": "weights by Freudenthal sum to Weyl's dimension (4622 weight rows); mismatches []"
+ },
+ {
+  "prediction": "L4",
+  "held": true,
+  "rows_checked": 45,
+  "detail": "which representations live on which of the 72 groups; mismatches []"
+ },
+ {
+  "prediction": "L5",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "all self-dual exactly when the Weyl group contains -1; types with a non-self-dual one: ['A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'D5', 'D7', 'E6']"
+ },
+ {
+  "prediction": "P1",
+  "held": true,
+  "rows_checked": 82,
+  "detail": "harmonic polynomials by rank = formula = Weyl dimension on spheres of dimension [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]; mismatches []"
+ },
+ {
+  "prediction": "P2",
+  "held": true,
+  "rows_checked": 82,
+  "detail": "Casimir ratio = k(k+n-1)/n; mismatches []"
+ },
+ {
+  "prediction": "P3",
+  "held": true,
+  "rows_checked": 54,
+  "detail": "the Laplacian is onto; mismatches []"
+ }
+]

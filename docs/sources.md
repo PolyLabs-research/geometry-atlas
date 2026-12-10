@@ -11,9 +11,10 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 ## Outcome
 
-No number or claim taken from memory was found to be wrong. Of 45 items: 40 confirmed,
-4 partly, 1 not found (after the second pass with the local Wikipedia, section D).
-Three imprecisions of mine are listed at the end.
+No number or claim taken from memory was found to be wrong. Of 69 items: 58 confirmed,
+7 partly, 4 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E).
+Four imprecisions of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -119,6 +120,37 @@ OpenAlex (the other local copy) has not been used. It would give the original pa
 Wikipedia pages (year, journal, DOI). Finding a paper by title means scanning the works table, a long
 read on a drive another job is using, so it waits for his word.
 
+## E. Stop 3 (harmonic analysis), checked the same day it was built
+
+Local Wikipedia first (the 2026-08 copy), then one web search per gap, then OEIS for one sequence.
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 46 | Classes of the symmetric groups = partitions (the A_n counts) | Symmetric group; Representation theory of the symmetric group (local Wikipedia) | CONFIRMED |
+| 47 | Classes of the hyperoctahedral groups = pairs of partitions (the B_n counts) | Hyperoctahedral group (local Wikipedia) | CONFIRMED |
+| 48 | Classes of type D: 13, 18, 37, 55, and the formula by parity | OEIS A234254 (fetched 2026-12-10; it cites Carter): same four values, same formula | CONFIRMED |
+| 49 | 25 classes for E6 and for F4 | web search: arXiv 0804.1983 | CONFIRMED (web search) |
+| 50 | 10 classes for H3 | Icosahedral symmetry (local Wikipedia): the group is A5 x Z2. That A5 has 5 classes was not found quoted | PARTLY |
+| 51 | 34 classes for H4 | none found | NOT FOUND. Computed and certified exactly here |
+| 52 | Class counts of the polygon groups | Dihedral group (local Wikipedia): reflections form one class for odd n, two for even n. The totals are my own count | PARTLY |
+| 53 | Degrees for the symmetric groups by the hook length formula | Representation theory of the symmetric group; Hook length formula (local Wikipedia) | CONFIRMED |
+| 54 | Degree rules for types B and D | none found | NOT FOUND. The rules agree with the certified tables for all 5 B groups and 4 D groups |
+| 55 | Degree lists for E6, F4 and H4 | none found | NOT FOUND. Computed and certified exactly here |
+| 56 | Number of characters = number of classes; squared degrees sum to the group order | Character theory (local Wikipedia) | CONFIRMED |
+| 57 | Characters are the joint eigenvectors of the class-multiplication matrices | web search: Szabo, arXiv 2505.14790; Cambridge CATAM project notes | CONFIRMED (web search) |
+| 58 | The indicator formula; every representation of a finite Coxeter group is real | Frobenius-Schur indicator (local Wikipedia); web search: Vinroot | CONFIRMED (second half by web search) |
+| 59 | Whole-number character values for Weyl groups; a + b*phi for H3 and H4 | web search: found only for the reflection representation, and only as "consistent" for H3, H4 | PARTLY. Computed here for all 24 groups concerned |
+| 60 | Solomon's formula | web search: Arreche and Williams, arXiv 2006.06575 (Shephard and Todd 1954, Solomon 1963) | CONFIRMED (web search) |
+| 61 | The centraliser of a Coxeter element is cyclic of order h | web search: Lusztig, arXiv 2411.18495; arXiv 2012.04519 | CONFIRMED (web search) |
+| 62 | Exterior powers of the reflection representation are irreducible and all different (Steinberg) | web search: Hu, arXiv 2306.16946 (Steinberg 1968) | CONFIRMED (web search) |
+| 63 | Casimir value of the adjoint = 2 x dual Coxeter number | web search: arXiv 1311.3170, 0903.0398 | CONFIRMED (web search) |
+| 64 | The strange formula with 1/12 | web search: arXiv 1311.3170 gives dim/24 x dual Coxeter number x c for roots of squared length c; c = 2 gives 1/12. One other result printed 1/24 for c = 2 | CONFIRMED (web search); one source disagrees on the constant, and my computed values fit 1/12 for all 31 types |
+| 65 | Freudenthal's multiplicity formula | Weyl character formula (local Wikipedia) | CONFIRMED |
+| 66 | Peter-Weyl | Peter-Weyl theorem (local Wikipedia) | CONFIRMED |
+| 67 | Spin representations do not live on SO | Spin representation (local Wikipedia) | CONFIRMED |
+| 68 | Every representation is self-dual exactly when -1 is in the Weyl group | Dual representation (local Wikipedia) | CONFIRMED |
+| 69 | Harmonics on spheres: dimension and Laplacian eigenvalue | Spherical harmonics (local Wikipedia): eigenvalue l(l + n - 2) on the (n-1)-sphere; web search for the dimension formula | CONFIRMED (dimension by web search) |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -128,6 +160,8 @@ read on a drive another job is using, so it waits for his word.
    subtraction of the shapes that ringing cannot make (two snubs; the snub 24-cell and the grand antiprism).
 3. I called the reflexive-polytope and knot figures "from memory, to verify" and then did not verify
    them until now.
+4. Stop 3, prediction H4: I wrote "the 19 groups with labels in {3, 4, 6}". There are 20 (I left out one
+   when adding). The claim itself held for all 20.
 
 ## What this check does not do
 
