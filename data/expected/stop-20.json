@@ -1,0 +1,332 @@
+{
+ "written": "2026-12-10, before any stop-20 code",
+ "betti": {
+  "three_manifolds": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "surfaces": {
+   "X(3)": [
+    1,
+    0,
+    1
+   ],
+   "X(5)": [
+    1,
+    0,
+    1
+   ],
+   "X(7)": [
+    1,
+    6,
+    1
+   ],
+   "X(11)": [
+    1,
+    52,
+    1
+   ],
+   "X(13)": [
+    1,
+    100,
+    1
+   ],
+   "7-point torus": [
+    1,
+    2,
+    1
+   ],
+   "octahedron / opposite points": [
+    1,
+    0,
+    0
+   ],
+   "icosahedron / opposite points": [
+    1,
+    0,
+    0
+   ],
+   "tetrahedron surface": [
+    1,
+    0,
+    1
+   ],
+   "octahedron surface": [
+    1,
+    0,
+    1
+   ],
+   "icosahedron surface": [
+    1,
+    0,
+    1
+   ]
+  },
+  "products": "as in data/manifolds/products.parquet"
+ },
+ "supertrace_times": [
+  0.1,
+  1,
+  10
+ ],
+ "graph_spectra": {
+  "simplex_n": "n+1 with multiplicity n",
+  "cube_n": "2j with multiplicity C(n,j)",
+  "orthoplex_n": "2n-2 (n), 2n (n-1)",
+  "icosahedron": [
+   [
+    0,
+    1
+   ],
+   [
+    2.76393202250021,
+    3
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7.23606797749979,
+    3
+   ]
+  ],
+  "dodecahedron": [
+   [
+    0,
+    1
+   ],
+   [
+    0.7639320225002102,
+    3
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    5.23606797749979,
+    3
+   ]
+  ],
+  "24-cell": [
+   [
+    0,
+    1
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10,
+    8
+   ],
+   [
+    12,
+    2
+   ]
+  ],
+  "600-cell": [
+   [
+    0,
+    1
+   ],
+   [
+    2.2917960675006306,
+    4
+   ],
+   [
+    5.52786404500042,
+    9
+   ],
+   [
+    9,
+    16
+   ],
+   [
+    12,
+    25
+   ],
+   [
+    14,
+    36
+   ],
+   [
+    14.47213595499958,
+    9
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15.70820393249937,
+    4
+   ]
+  ]
+ },
+ "first_eigenvalue_k_and_multiplicity": {
+  "3-sphere": [
+   1,
+   4
+  ],
+  "real projective 3-space": [
+   2,
+   9
+  ],
+  "L(3,1)": [
+   2,
+   3
+  ],
+  "L(4,1)": [
+   2,
+   3
+  ],
+  "L(5,1)": [
+   2,
+   3
+  ],
+  "L(6,1)": [
+   2,
+   3
+  ],
+  "L(10,1)": [
+   2,
+   3
+  ],
+  "L(5,2)": [
+   2,
+   1
+  ],
+  "L(10,3)": [
+   2,
+   1
+  ],
+  "L(12,5)": [
+   2,
+   1
+  ],
+  "L(15,4)": [
+   2,
+   1
+  ],
+  "L(20,9)": [
+   2,
+   1
+  ],
+  "L(30,11)": [
+   2,
+   1
+  ],
+  "3-sphere / quaternion group": [
+   4,
+   10
+  ],
+  "3-sphere / binary dihedral of order 12": [
+   4,
+   5
+  ],
+  "3-sphere / binary dihedral of order 20": [
+   4,
+   5
+  ],
+  "3-sphere / binary tetrahedral": [
+   6,
+   7
+  ],
+  "3-sphere / binary icosahedral": [
+   12,
+   13
+  ],
+  "3-sphere / quaternion group x Z3": [
+   4,
+   2
+  ],
+  "3-sphere / quaternion group x Z5": [
+   4,
+   2
+  ],
+  "3-sphere / binary dihedral of order 20 x Z3": [
+   4,
+   1
+  ],
+  "3-sphere / binary dihedral of order 12 x Z5": [
+   4,
+   1
+  ],
+  "3-sphere / binary tetrahedral x Z5": [
+   6,
+   1
+  ]
+ },
+ "different_spectra": 23,
+ "heat_trace": {
+  "t": 0.0005,
+  "top_k": 1000,
+  "tolerance": 1e-08
+ },
+ "weyl": {
+  "top_k": 1000,
+  "tolerance": 0.003
+ },
+ "geodesics": {
+  "segments": 60,
+  "lengths_over_pi": [
+   0.3,
+   1.7,
+   2.3,
+   3.7,
+   4.3,
+   0.8,
+   1.2,
+   2.8
+  ],
+  "sphere_dims": [
+   2,
+   3,
+   4
+  ],
+  "index": "(n-1) floor(L/pi)"
+ },
+ "lefschetz_600_cell": {
+  "zero": 7200,
+  "two": 7200,
+  "without_fixed_point": 6061
+ },
+ "hessian_sign_sums": {
+  "A1": 1,
+  "A2": 0,
+  "A3": 1,
+  "A4": 0,
+  "A5": 1,
+  "A6": 0,
+  "A7": 1,
+  "A8": 0,
+  "D4": 0,
+  "D5": -1,
+  "D6": 0,
+  "D7": -1,
+  "D8": 0,
+  "E6": 0,
+  "E7": -1,
+  "E8": 0,
+  "x^2 y - y^3": -2
+ },
+ "milnor_number_of_x2y_minus_y3": 4,
+ "angle_defect_total": 12.566370614359172
+}
