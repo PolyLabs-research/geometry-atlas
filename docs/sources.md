@@ -11,11 +11,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 ## Outcome
 
-No number or claim taken from memory was found to be wrong. Of 96 items: 76 confirmed,
-12 partly, 8 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+No number or claim taken from memory was found to be wrong. Of 107 items: 84 confirmed,
+14 partly, 9 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
-rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G).
-Four imprecisions of mine are listed at the end.
+rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
+rows 97 to 107 cover stop 6 (8, 2, 1; section H). Four imprecisions of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -191,6 +191,22 @@ recalled, and one search each did not surface a statement of them. Each of those
 | 94 | The h-vector of the fully ringed polytope counts group elements by descents | web search: the W-Eulerian polynomial is the h-polynomial of the Coxeter complex (arXiv 0709.4291, 1401.6273) | CONFIRMED (web search). That the polytope is the dual of that complex was not quoted |
 | 95 | Eulerian numbers of types A and B | OEIS A008292 and A060187 (fetched 2026-12-10) | CONFIRMED |
 | 96 | Elements by length = product of (1 + q + ... + q^(d-1)); one longest element, of length = number of mirrors | web search: Reiner's notes on Poincare series; Longest element of a Coxeter group (local Wikipedia) | CONFIRMED |
+
+## H. Stop 6 (special functions), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 97 | The Gaussian binomial coefficient counts subspaces over a finite field | Gaussian binomial coefficient (local Wikipedia) | CONFIRMED |
+| 98 | Its coefficients count partitions inside a box; they are symmetric | same page (inversions as area under a path; partitions; centre-symmetric) | CONFIRMED |
+| 99 | The coefficients are unimodal (Sylvester) | web search: Pak and Panova (Cayley's conjecture 1856, Sylvester's proof 1878) | CONFIRMED (web search) |
+| 100 | The q-factorial counts permutations by length | the page's inversion description was read for words, not for the factorial | PARTLY. Computed: equal to stop 5's counts for n = 2 to 9 |
+| 101 | The q-binomial theorem and the q-Vandermonde identity | pages of those names exist in the local Wikipedia; their formulas were not compared term by term | PARTLY. Computed: 353 polynomial identities hold |
+| 102 | Cyclic sieving | Cyclic sieving (local Wikipedia): a polynomial at roots of unity counts rotational symmetries | CONFIRMED for the phenomenon; this instance was computed on 299 cases |
+| 103 | The number of invertible matrices over a finite field | General linear group (local Wikipedia): GL(3, 2) has order (8-1)(8-2)(8-4) = 168 | CONFIRMED |
+| 104 | Gegenbauer polynomials: hypergeometric series, differential equation, orthogonality | Gegenbauer polynomials (local Wikipedia) | CONFIRMED |
+| 105 | The square of the scaled polynomial integrates to 1 / (number of harmonics) | none found | NOT FOUND. Computed exactly on 78 rows |
+| 106 | Chebyshev polynomials as cos(n theta); the second kind; Rodrigues' formula for Legendre | Chebyshev polynomials; Rodrigues' formula (local Wikipedia) | CONFIRMED |
+| 107 | The unit ball's volume peaks in dimension 5; the unit sphere's area peaks in 7-dimensional space (16 pi^3 / 15) | Volume of an n-ball (local Wikipedia) for the first; web search for the second | CONFIRMED (second by web search) |
 
 ## My imprecisions
 

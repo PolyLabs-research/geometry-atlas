@@ -1,0 +1,68 @@
+[
+ {
+  "prediction": "Q1",
+  "held": true,
+  "rows_checked": 72,
+  "detail": "subspaces counted by brute force = Gaussian binomial at q (56 cases); stop 5's point and line counts agree; mismatches [] []"
+ },
+ {
+  "prediction": "Q2",
+  "held": true,
+  "rows_checked": 91,
+  "detail": "coefficients = partitions in a box; symmetric, unimodal; value at q = 1 is the binomial; mismatches []"
+ },
+ {
+  "prediction": "Q3",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "q-factorial of n = stop 5's permutations by length, n = 2..9; mismatches []"
+ },
+ {
+  "prediction": "Q4",
+  "held": true,
+  "rows_checked": 353,
+  "detail": "q-binomial theorem and q-Vandermonde identity; failures []"
+ },
+ {
+  "prediction": "Q5",
+  "held": true,
+  "rows_checked": 299,
+  "detail": "cyclic sieving: value at a root of unity = subsets fixed by the rotation; failures []"
+ },
+ {
+  "prediction": "Q6",
+  "held": true,
+  "rows_checked": 44,
+  "detail": "matrix group sizes from the q-factorial = product formula = direct count (16 counted); stop 5's 16 symmetry sizes reproduced; mismatches [] []"
+ },
+ {
+  "prediction": "P1",
+  "held": true,
+  "rows_checked": 78,
+  "detail": "recurrence = hypergeometric series, exactly; mismatches []"
+ },
+ {
+  "prediction": "P2",
+  "held": true,
+  "rows_checked": 78,
+  "detail": "differential equation with eigenvalue k(k+n-1), exactly; mismatches []"
+ },
+ {
+  "prediction": "P3",
+  "held": true,
+  "rows_checked": 78,
+  "detail": "orthogonal; square integrates to 1 / harmonics (joined to stop 3 on 28 rows, stop 4 on 42); mismatches []"
+ },
+ {
+  "prediction": "P4",
+  "held": true,
+  "rows_checked": 39,
+  "detail": "Chebyshev on the circle, Rodrigues on the 2-sphere, U_k/(k+1) on the 3-sphere; mismatches []"
+ },
+ {
+  "prediction": "C1",
+  "held": true,
+  "rows_checked": 21,
+  "detail": "areas 2pi, 4pi, 2pi^2, 16pi^3/15: True; ratio = stop 4's constant: True; ball volume peaks in dimension 5; sphere area peaks in 7-dimensional space"
+ }
+]

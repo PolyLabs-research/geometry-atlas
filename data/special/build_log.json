@@ -1,0 +1,7 @@
+{
+ "gaussian": 91,
+ "subspace_rows": 56,
+ "identity_rows": 353,
+ "sieving_rows": 299,
+ "gegenbauer": 78
+}
