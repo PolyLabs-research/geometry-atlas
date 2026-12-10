@@ -61,3 +61,21 @@ invariance of J (Z2); Jacobi, Hecke and the theory of complex multiplication (Z3
 Any entry of the JSON not reproduced. A check on no rows fails. Following stop 17's lesson, pass or fail
 never rests on a floating-point evaluation of a high-degree polynomial; Z2 and Z5 are numerical by nature
 and carry stated tolerances (relative 1e-8 for the kernels, 1e-6 for J, 0.01 for the boundaries).
+
+## Amendment 1 (2026-12-10, before the build; after a self-test of the tools)
+
+State of knowledge when this was written. The self-test of atlas/analytic.py had shown: the Milnor and
+Tjurina numbers of five of the simple singularities and of the two non-homogeneous curves (as predicted);
+the kernels and J of the ball and the bidisc (as predicted); j at five points; two Hilbert functions; and,
+on the egg, J = 43.8649 at the origin, 43.8649 at (0.5, 0) and 44.1675 at (0, 0.5).
+
+So the last clause of Z2 will fail as written, and it stays failed: J is the same at (0.5, 0) as at the
+origin, and at (0, 0.5) it differs by 0.7%, not by more than 1%. I had not thought about the egg's own
+symmetries: it can be moved onto itself so that the origin goes to any point of the disc w = 0.
+
+New prediction, made knowing the three numbers above:
+
+- Z2b. On the egg, J at (r, 0) equals J at the origin for r = 0.3, 0.5, 0.8 (relative difference below
+  1e-6). Along (0, s) it increases strictly over s = 0, 0.25, 0.5, 0.7, 0.85, 0.95 and at s = 0.95 is
+  within 0.3% of the ball's value 9 pi^2 / 2: near a boundary point where the egg is strictly curved, its
+  Bergman geometry approaches the ball's.
