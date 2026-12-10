@@ -68,7 +68,7 @@ lattice for the plane blown up at 6 points; degree 4 gives (1, 20), the K3 surfa
 
 - Counted over the whole plane and not only at the origin, x^4 + y^5 + x^2 y^3 has 14 critical points with
   multiplicity and x^5 + y^5 + x^2 y^2 has 16: the extra ones lie away from the origin.
-- The class numbers of the 62 discriminants go up to 13; the largest coefficient computed has 150 digits or so,
+- The class numbers of the 62 discriminants go up to 13; the largest coefficient computed has 80 digits,
   and every coefficient is within 1e-199 of a whole number.
 - e^(pi sqrt 163) = 262537412640768743.99999999999925007...
 
