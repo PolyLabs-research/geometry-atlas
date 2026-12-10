@@ -13,10 +13,10 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 230 items: 169 confirmed, 41 partly, 20 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 243 items: 175 confirmed, 46 partly, 22 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O).
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P).
 Six imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -370,6 +370,24 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 228 | Exactly 5 of them are smooth: the toric del Pezzo surfaces of degrees 9, 8, 8, 7, 6 | Toric variety (local Wikipedia): the smoothness rule. Del Pezzo surface: degrees 9 to 6 as the plane blown up in at most 3 points, and the product of two lines. That these are the toric ones was not read | PARTLY. Computed: 5 polygons with 3, 4, 4, 5, 6 vertices |
 | 229 | The toric variety of a simple polytope has Betti numbers h_k and sum of h_k q^k points | H-vector (local Wikipedia): mentions toric varieties; read only in part | PARTLY. Computed: the identity holds on 20 polytopes |
 | 230 | Over a prime field every whole number in Hasse's range occurs (Deuring) | web search: arXiv 1108.3539 and others | CONFIRMED (web search). Not a prediction: read from the data for 34 primes |
+
+## P. Stop 14 (commutative algebra), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 231 | The one relation among the three generating invariants sits in degree a + b + c - 2 | my own deduction from the shape of Molien's series; row 219's sources give 60 = 12 + 20 + 30 - 2 for the largest group | PARTLY. Computed for all 11 groups |
+| 232 | Over a field whose characteristic does not divide the group's order, the number of invariants in each degree is the same as over the complex numbers | Molien's formula (local Wikipedia), footnote: the formula holds in characteristic not dividing the order | CONFIRMED |
+| 233 | The face ring (Stanley-Reisner ring) of a simplicial complex | Stanley-Reisner ring (local Wikipedia) | CONFIRMED |
+| 234 | Its Hilbert series is h(t) / (1 - t)^d | H-vector (local Wikipedia) | CONFIRMED |
+| 235 | For the surface of a simplicial polytope, the quotient by the coordinate functions has dimension h_j in degree j, and multiplication by a suitable element of degree 1 is an isomorphism between complementary degrees (Stanley; McMullen where coordinates are not rational) | web search: Stanley 1980 and arXiv 1906.05859 (a ring with Hilbert function h satisfying hard Lefschetz). H-vector (local Wikipedia): the g-theorem, Karu for non-rational polytopes. That the coordinate functions and the plain sum of the variables do the job was not found stated | PARTLY. Computed on 24 shapes (quotient) and 23 (Lefschetz) |
+| 236 | The functions on a free orbit of a reflection group, graded by degree, form the coinvariant algebra, whose Hilbert series counts group elements by length; it is also the cohomology of the flag manifold (Borel) | web search: the coinvariant algebra and its Hilbert series as a product over the degrees were found; the statement about orbits was not | PARTLY. Computed on 11 groups |
+| 237 | Buchberger's algorithm; the reduced Groebner basis is unique; the quotient's dimension is the number of zeros; elimination by a lexicographic order | Groebner basis (local Wikipedia): Buchberger, the number of zeros. Uniqueness and elimination were not on the lines read | PARTLY. Computed: the same basis from two generating sets in 3 cases |
+| 238 | The ideal of the elementary symmetric polynomials has leading terms x_i^i, and the monomials x^a with a_i < i are a basis of the quotient (Artin) | web search: arXiv 2105.05292 (the reduced basis consists of complete homogeneous polynomials; Mora and Sala), arXiv 1910.00207 (Artin's basis) | CONFIRMED (web search) |
+| 239 | Hochster's formula: Betti numbers of a face ring from the homology of the parts of the complex on each set of vertices | web search: arXiv 1503.06243 | CONFIRMED (web search) |
+| 240 | Betti numbers of the n-gon's face ring: i (n - i - 2) / (n - 1) x C(n, i + 1) | web search: not found (arXiv 1503.06243 gives only that the ring is Gorenstein with a resolution of length n - 2) | NOT FOUND. Computed: holds for n = 4 to 12 |
+| 241 | The resolution has length (vertices - dimension) for these rings (Auslander-Buchsbaum) | Auslander-Buchsbaum formula (local Wikipedia); arXiv 1503.06243 for the cycle | CONFIRMED |
+| 242 | The face ring of a sphere is Gorenstein, so its Betti numbers read the same backwards | Gorenstein ring (local Wikipedia): the criterion by a symmetric Hilbert series; arXiv 1503.06243 for the cycle. Not read for spheres in general | PARTLY. Computed on 19 complexes |
+| 243 | The orthoplex's face ring is cut out by the d products of opposite vertices, so its Betti numbers are binomial coefficients | my own reasoning; not looked up | NOT FOUND. Computed for d = 2 to 6 |
 
 ## My imprecisions
 

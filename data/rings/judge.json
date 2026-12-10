@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "R1",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "generators [(1, [1, 1]), (2, [2, 2, 2]), (3, [2, 3, 3]), (4, [2, 4, 4]), (5, [2, 5, 5]), (6, [2, 6, 6]), (8, [4, 4, 6]), (10, [2, 10, 10]), (12, [4, 6, 8]), (20, [4, 10, 12]), (24, [6, 8, 12]), (120, [12, 20, 30])]; first relation in degree [None, 4, 6, 8, 10, 12, 12, 20, 16, 24, 24, 60], exactly one there, all others its multiples; invariants per degree = Molien's count; two primes agree (failures [])"
+ },
+ {
+  "prediction": "R2",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "24 shapes (dimensions [2, 3, 4, 5]): quotient dimensions = h-vector (failures []); equal to stop 5's on 24 shapes (failures []); Lefschetz maps of full rank on 23 shapes (failures []); singular values: smallest kept 5.1e-04, largest dropped 5.3e-16"
+ },
+ {
+  "prediction": "R3",
+  "held": true,
+  "rows_checked": 11,
+  "detail": "11 groups up to 1,152 points: new functions per degree = stop 5's elements by length = stop 10's Betti numbers of the flag manifold (failures [])"
+ },
+ {
+  "prediction": "R4",
+  "held": true,
+  "rows_checked": 39,
+  "detail": "(a) leading terms x1, x2^2, .., xn^n and standard monomials = stop 5's counts for n = [2, 3, 4, 5]; power sums give the same basis for n = 2, 3, 4 (failures []); (b) 30 point counts = stop 13 (failures []); (c) X^n - YZ for n = [2, 3, 4, 5, 6] (failures [])"
+ },
+ {
+  "prediction": "R5",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "19 complexes: simplex surfaces 1, 1; orthoplexes binomial; polygons by the formula (True); icosahedron [1, 36, 160, 327, 412, 412, 327, 160, 36, 1]; alternating sums = Hilbert series, length = vertices - dimension, symmetric (failures [])"
+ }
+]
