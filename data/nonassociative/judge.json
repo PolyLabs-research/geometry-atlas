@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "L1",
+  "held": true,
+  "rows_checked": 26,
+  "detail": "26 classical algebras (dimensions 3 to 136): dimension, roots and Cartan matrix are stop 2's; Killing form = 2n, N - 2, 2n + 2 times the trace form = 2, 1, 2 dual Coxeter numbers (failures []); Jacobi on all triples for the 15 algebras of dimension at most 60"
+ },
+ {
+  "prediction": "L2",
+  "held": true,
+  "rows_checked": 3,
+  "detail": "E6, E7, E8: dimensions [78, 133, 248]; Jacobi on [76076, 383306, 2511496] triples (all unordered triples: [True, True, True]); Killing form on the diagonal part = [24, 36, 60] times stop 2's Cartan matrix; values between a root vector and its opposite [[-24], [-36], [-60]] (failures [])"
+ },
+ {
+  "prediction": "L3",
+  "held": true,
+  "rows_checked": 1,
+  "detail": "norm multiplicative and alternative on 300 samples; lines [[1, 2, 3], [1, 4, 5], [1, 6, 7], [2, 4, 6], [2, 5, 7], [3, 4, 7], [3, 5, 6]] = stop 5's Fano plane: True; 168 non-associative triples, the ones off a line: True; derivations 14, rank 2, Killing form negative on all 14: ['G2']"
+ },
+ {
+  "prediction": "L4",
+  "held": true,
+  "rows_checked": 30,
+  "detail": "30 lattices, 7 closed under multiplication (numbers [2, 3, 6, 7, 14, 23, 30]); Kirmse's closed: False; each closed one has 240 units with the Cartan matrix of E8: True"
+ },
+ {
+  "prediction": "L5",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "dimensions [6, 9, 15, 27]; Jordan identity, commutative, identity, not associative: True; derivations [3, 8, 21, 52] of ranks [1, 2, 3, 4]; with multiplications [8, 16, 35, 78] of ranks [2, 4, 5, 6]; 52: ['F4']; 78: ['B6', 'C6', 'E6'] -> with a 27: ['E6']; 21: ['B3', 'C3'] -> with a 14: ['C3']"
+ }
+]

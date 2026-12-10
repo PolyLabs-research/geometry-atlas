@@ -13,10 +13,10 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 259 items: 184 confirmed, 51 partly, 24 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 271 items: 190 confirmed, 54 partly, 27 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q).
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R).
 Eight imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -409,6 +409,23 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 257 | The elements w with P(e, w) = 1 are the permutations avoiding 3412 and 4231; they number 6, 22, 88 | OEIS A032351 ("smooth permutations": 1, 1, 2, 6, 22, 88, 366; its name gives the mirror-image patterns 2143 and 1324) | CONFIRMED |
 | 258 | The formula for the Hilbert symbol at an odd prime and at 2 | Hilbert symbol (local Wikipedia): the same formula for odd primes; the formula at 2 was not read | PARTLY. Checked: the parity rule and the conic test hold on all 153 pairs |
 | 259 | (a, b) fails to split at an even number of places; Hamilton's quaternions at 2 and infinity; it splits exactly when a x^2 + b y^2 = z^2 has a rational point | web search: Voight's book and others (even number; (-1, -1) at 2 and infinity). Quaternion algebra (local Wikipedia): the conic has a point in the split case | CONFIRMED. (-1, -3) at 3 and infinity: computed |
+
+## R. Stop 16 (nonassociative rings and algebras), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 260 | The Killing form is 2n tr(XY) on n by n matrices of trace 0, (n - 2) tr(XY) on the orthogonal algebra, (2n + 2) tr(XY) on the symplectic algebra of 2n by 2n matrices | Killing form (local Wikipedia): the first two; the symplectic value was not on the lines read | PARTLY. Computed for all 26 |
+| 261 | The Killing form is twice the dual Coxeter number times the form in which long roots have squared length 2 (hence 24, 36, 60 for E6, E7, E8) | web search: several papers state it in exactly this form | CONFIRMED (web search) |
+| 262 | The orthogonal and symplectic algebras written with an anti-diagonal form, so that diagonal matrices lie in them | not looked up | NOT FOUND. Validated: the brackets close exactly and the Cartan matrices equal stop 2's |
+| 263 | Frenkel and Kac: on a root lattice with single bonds, [e_a, e_b] = (a sign bilinear in a and b) e_(a+b) and [e_a, e_-a] = -a define the Lie algebra | web search: the construction and the bracket with a two-valued cocycle were found (arXiv 2602.19632 and others); the sign conventions were not | PARTLY. Validated: the Jacobi identity on all 2,970,878 unordered triples of basis elements |
+| 264 | Doubling (Cayley and Dickson): (a, b)(c, d) = (ac - d*b, da + bc*) | Cayley-Dickson construction (local Wikipedia): the same formula | CONFIRMED |
+| 265 | The octonions: multiplicative norm, alternative, not associative; the imaginary units multiply along the lines of the Fano plane | Octonion (local Wikipedia) | CONFIRMED |
+| 266 | Exactly 168 ordered triples of distinct imaginary units fail associativity, those not on a line | my own count; not looked up | NOT FOUND. Computed |
+| 267 | The derivations of the octonions form G2: dimension 14, rank 2, compact | G2 (mathematics) (local Wikipedia) | CONFIRMED |
+| 268 | Exactly seven maximal orders contain the whole-number octonions; Kirmse's lattice is not one of them; each is the E8 lattice scaled and has 240 units | Octonion (local Wikipedia): "exactly seven maximal orders containing it", the Kirmse integers, 240 elements of norm 1 | CONFIRMED |
+| 269 | The candidates are the whole-number octonions plus halves of a Hamming code, in 30 placements | my own reasoning; not looked up | NOT FOUND. Computed: 30 codes |
+| 270 | Jordan algebras; Hermitian 3 by 3 matrices over R, C, H and the octonions; the 27-dimensional one is the exceptional (Albert) algebra | Jordan algebra, Albert algebra (local Wikipedia) | CONFIRMED |
+| 271 | Their derivations are of types A1, A2, C3, F4 (dimensions 3, 8, 21, 52), and with the trace-free multiplications A2, twice A2, A5, E6 (8, 16, 35, 78) | Freudenthal magic square (local Wikipedia): A1, A2, C3, F4 were read; Albert algebra: automorphisms of type F4, a related group of type E6. The second row was not read in full | PARTLY. Computed |
 
 ## My imprecisions
 

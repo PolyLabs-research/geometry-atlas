@@ -19,6 +19,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 13 (algebraic geometry: curves over finite fields, singularities and McKay graphs, the 27 lines, blow-up lattices, reflexive polygons): docs/stop-13-report.md, data/algebraic/.
 - Stop 14 (commutative algebra: invariant rings, face rings and the Lefschetz property, functions on orbits, Groebner bases, Betti numbers by Hochster's formula): docs/stop-14-report.md, data/rings/.
 - Stop 15 (associative rings and algebras: group algebras and their blocks, icosians and Hurwitz's quaternions, Clifford algebras, Hecke algebras and Kazhdan-Lusztig polynomials, quaternion algebras over Q): docs/stop-15-report.md, data/noncommutative/.
+- Stop 16 (nonassociative algebras: all 31 simple Lie algebras as multiplication tables, octonions and their integral forms, Jordan algebras, G2, F4 and E6 from derivations): docs/stop-16-report.md, data/nonassociative/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.
