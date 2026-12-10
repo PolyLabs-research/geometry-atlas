@@ -1,0 +1,44 @@
+[
+ {
+  "prediction": "V1",
+  "held": true,
+  "rows_checked": 39,
+  "detail": "(a) 31 of 31 groups: Ricci = metric/4 (largest error 2.8e-15), dimensions and ranks of stop 2; (b) root planes at 1/(4h) and its half or third with stop 2's counts, torus planes flat, random planes within the range (failures []); (c) Ricci of the scaled metrics and the second Einstein value [('SU(3)/SO(3)', '1/11'), ('SU(4)/SO(4)', '1/7'), ('SU(5)/SO(5)', '3/17'), ('SO(5)/SO(4)', '1/2'), ('SO(6)/SO(5)', '3/5'), ('SO(7)/SO(6)', '2/3'), ('SU(4)/Sp(2)', '3/5')] (failures [])"
+ },
+ {
+  "prediction": "V2",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "24 spaces, 14 of rank 1 (the text's 26 and 16 were mis-added: amendment 1): (a) one row of stop 2 each, brackets as they should; (b) Ricci = metric/2 (largest error 3.3e-16); (c) ranks, and rank = algebra's rank exactly where stop 2 says split; (d) curvature ranges; (e) closed geodesics of length 2 pi / sqrt(K); (f) complex structures on the 9 hermitian rows (failures {})"
+ },
+ {
+  "prediction": "V3",
+  "held": true,
+  "rows_checked": 99,
+  "detail": "(a) total curvature 4 pi on 3 ellipsoids, 0 and 8 pi on the torus (largest error 3.4e-13); (b) turn = angle sum - pi on 40 random triangles (failures []); (c) 50 groups of rank 3 (3 finite, 3 flat, 44 hyperbolic) (failures []); (d) surfaces X(p): [('X(3)', 2.0), ('X(5)', 2.0), ('X(7)', -4.0), ('X(11)', -50.0), ('X(13)', -98.0)] (failures [])"
+ },
+ {
+  "prediction": "V4",
+  "held": true,
+  "rows_checked": 15,
+  "detail": "(a) onto the unit sphere, fibre direction killed, horizontal vectors doubled (errors below 7e-16); (b) linking numbers of 10 pairs of fibres all -1: True; (c) images [('600-cell', 5, 'icosahedron', 12, 10), ('600-cell', 3, 'dodecahedron', 20, 6), ('600-cell', 2, 'icosidodecahedron', 30, 4), ('24-cell', 3, 'tetrahedron', 4, 6), ('24-cell', 2, 'octahedron', 6, 4)] (failures []); (d) 72 great decagons, 12 for each of 6 axes: True"
+ },
+ {
+  "prediction": "V5",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "8 curves: (a) total curvature / pi [5.673, 5.946, 9.413, 7.703, 9.374, 13.426, 7.727, 9.958] above 2 min(p, q); (b) linking numbers [-6, -6, -10, -12, -15, -14, -4, -5]; (c) writhe + twist differs from them by at most 4.6e-06 (failures [])"
+ },
+ {
+  "prediction": "V6",
+  "held": true,
+  "rows_checked": 221,
+  "detail": "(a) 212 statistics for n = 1 to 4, largest deviation 2.93 standard errors; (b) pi^n/n! = stop 6's area / 2 pi for n = 1 to 9 (largest relative difference 0.0e+00)"
+ },
+ {
+  "prediction": "V7",
+  "held": true,
+  "rows_checked": 41,
+  "detail": "41 classes: shortest closed geodesic = 2 pi / largest element order = the predicted value for each label (failures []); values / pi: [0.0667, 0.1, 0.1333, 0.1667, 0.2, 0.3333, 0.4, 0.5, 0.6667, 1.0]"
+ }
+]

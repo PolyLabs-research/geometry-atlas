@@ -24,6 +24,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 18 (several complex variables: Milnor and Tjurina numbers, Bergman kernels of the ball, bidisc and an egg, theta series and the j-function, Hodge numbers from Jacobian rings, domains of convergence): docs/stop-18-report.md, data/analytic/.
 - Stop 19 (functions of a complex variable: conformal maps onto regular polygons, zeros of polynomials and Mahler measures, the zeta function and its 649 zeros up to height 1,000, the explicit formula against the table of primes, Riemann surfaces of 14 algebraic functions): docs/stop-19-report.md, data/complex/.
 - Stop 20 (global analysis: Laplace operators and harmonic chains on 60 complexes, spectra of regular polytope graphs and of the 42 quotients of the 3-sphere, Morse counts on simple polytopes and geodesics on spheres, Lefschetz numbers, perturbed singularities, angle defects): docs/stop-20-report.md, data/globalanalysis/.
+- Stop 21 (differential geometry: curvature of the 31 compact simple groups and of 24 symmetric spaces from brackets, second Einstein metrics, Gauss-Bonnet and parallel transport round triangles, the Hopf map on the 600-cell, torus knots, the moment map, shortest closed geodesics of the 42 quotients): docs/stop-21-report.md, data/diffgeo/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

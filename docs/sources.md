@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 358 items: 249 confirmed, 70 partly, 39 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 390 items: 267 confirmed, 79 partly, 44 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V).
-Thirteen imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W).
+Fifteen imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -534,6 +534,43 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 357 | Descartes: the angle defects of a convex polyhedron add up to 4 pi | Angular defect (local Wikipedia): 4 pi (720 degrees) | CONFIRMED |
 | 358 | The dual of a convex polyhedron by polar reciprocation has one vertex for each face | Dual polyhedron (local Wikipedia) | CONFIRMED |
 
+## W. Stop 21 (differential geometry), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 359 | Koszul's formula gives the connection of a metric from inner products and brackets | Levi-Civita connection (local Wikipedia): the Koszul formula | CONFIRMED |
+| 360 | A compact Lie algebra has negative definite Killing form, so minus the Killing form is a metric invariant on both sides | Killing form, Compact Lie algebra (local Wikipedia) | CONFIRMED |
+| 361 | For such a metric the sectional curvature is (length of [X, Y])^2 / 4 on orthonormal X, Y, the Ricci tensor is minus a quarter of the Killing form, the scalar curvature dimension/4 | web search: lecture notes giving all three | CONFIRMED (web search) |
+| 362 | Long roots have squared length 1/h in the form the Killing form induces (h the dual Coxeter number), so long-root planes have curvature 1/(4h), and no plane has more | web search: the Killing form is 2h times the form in which long roots have squared length 2. Coxeter element (local Wikipedia): the dual Coxeter number. That no plane has more curvature was not looked up | PARTLY. Computed: root planes exactly at 1/(4h) and its half or third; none of 6,200 random planes above |
+| 363 | The Ricci tensor of a left-invariant metric on a unimodular group in terms of brackets (the formula V1 (c) was derived from) | not looked up | NOT FOUND. Computed: the Ricci tensor from the connection equals the derived values for 8 pairs at three scalings |
+| 364 | Berger's spheres: Ricci t/4 along the circle and 1/2 - t/4 across, in the Killing scale | Berger's sphere (local Wikipedia): curvature operator with eigenvalues t, t, 4 - 3t; bi-invariant only for t = 1. Sums of pairs give 2t, 4 - 2t, 4 - 2t; the Killing scale divides by 8 | CONFIRMED |
+| 365 | Scaling the Killing metric on a subgroup gives a second Einstein metric (Jensen; D'Atri and Ziller): t = 1/11 for SU(3) with SO(3), and so on; none on SU(2) | web search: every compact simple group except SU(2) and SO(3) has at least one more Einstein metric; the D'Atri-Ziller examples rescale the bi-invariant metric along a subgroup; Jensen's metric on SU(3). The values 1/11, 1/7, 3/17, 1/2, 3/5, 2/3 were not found | PARTLY. Computed: the seven values to 1e-14, and no second value for SU(2) |
+| 366 | Irreducible symmetric spaces are Einstein; with the metric minus Killing the constant is 1/2 | Einstein manifold (local Wikipedia): irreducible symmetric spaces are Einstein, the compact ones with positive constant. The value 1/2 was not found | PARTLY. Computed for 24 spaces |
+| 367 | O'Neill's formula: the curvature of the base of a submersion is that of the total space plus 3/4 of the squared vertical part of the bracket | Riemannian submersion (local Wikipedia) | CONFIRMED |
+| 368 | Ranks: n - 1 for SU(n)/SO(n); min(p, q) for Grassmannians; 3 for Sp(3)/U(3); 2 for G2/SO(4) and E6/F4; 1 for spheres and the projective spaces including the octonionic plane | web search: a table with N - 1 and min(M, N) for the first two; rank 2 for E6/F4; 'compact rank one symmetric space' for the projective spaces. G2/SO(4), Sp(3)/U(3) and the real Grassmannians were not found | PARTLY. Computed |
+| 369 | The rank of the space equals the rank of the algebra exactly for the split forms | not looked up | NOT FOUND. Computed: agrees with stop 2's column for 24 of 24 |
+| 370 | On the complex and quaternionic projective spaces and the octonionic plane the curvature runs from a quarter of its largest value to that value | Complex projective space (local Wikipedia): 'sectional curvature ranging from 1/4 to 1'. Web search: between 1 and 4 for both families; for the octonionic plane the values 1 (8 directions) and 4 (7 directions) | CONFIRMED |
+| 371 | In the Killing scale the largest curvature is 1/(n + 1), 1/(2(n + 2)), 1/18 (from Ricci constants 2n + 2, 4n + 8, 36 when the curvature runs from 1 to 4) | web search: scalar curvature 16n(n + 2) for the quaternionic spaces and 576 for the octonionic plane, which give 4n + 8 and 36. The complex case was not on the lines read; the Killing-scale values are my arithmetic | PARTLY. Computed |
+| 372 | The octonionic projective plane is F4/Spin(9) | Cayley plane (local Wikipedia) | CONFIRMED |
+| 373 | On these rank-one spaces every geodesic closes after the same length 2 pi / sqrt(largest curvature) | web search: not found. Wiedersehen pair (local Wikipedia): the sphere's case only | PARTLY. Computed for 14 spaces |
+| 374 | A hermitian symmetric space is one whose subgroup K has a circle as centre; the circle gives the complex structure | Hermitian symmetric space (local Wikipedia): 'center isomorphic to the circle group'; a map J with J^2 = -I | CONFIRMED |
+| 375 | Gauss and Bonnet: the integral of the curvature of a closed surface is 2 pi times its Euler characteristic | Gauss-Bonnet theorem (local Wikipedia) | CONFIRMED |
+| 376 | The absolute curvature of a torus of revolution integrates to 8 pi | not found ('Tight immersion' is not in the local copy; Total curvature covers curves only) | NOT FOUND. Computed: +4 pi on the outer band and -4 pi on the inner band |
+| 377 | Parallel transport round a triangle turns a vector by the angle sum minus pi, on the sphere and (negative) on the hyperbolic plane | Parallel transport (local Wikipedia): 'the angle by which it twists is proportional to the area inside the loop'. Hyperbolic triangle (local Wikipedia): the angle sum is below 180 degrees and fixes the area | CONFIRMED |
+| 378 | The sides of a triangle from its angles (second laws of cosines) on the sphere and the hyperbolic plane | Spherical law of cosines, Hyperbolic law of cosines (local Wikipedia) | CONFIRMED |
+| 379 | (Not predicted) The triangle (2, 3, 7) is the smallest of its kind in the hyperbolic plane | (2,3,7) triangle group (local Wikipedia): 'the smallest hyperbolic Schwarz triangle' | CONFIRMED |
+| 380 | The Hopf map: fibres are great circles, any two linked once; the base is a sphere of radius 1/2 | Hopf fibration (local Wikipedia): each point of the 2-sphere comes from a great circle; each circle is linked through every other. The radius 1/2 was not on the lines read | PARTLY. Computed: horizontal vectors are doubled; linking number -1 for 10 pairs |
+| 381 | The 600-cell has 72 great decagons, 12 disjoint ones for each of 6 fibrations | 600-cell (local Wikipedia): '12 decagons x 6'; 'the 12 Clifford parallel great decagons of one of the 6 decagonal fibrations' | CONFIRMED |
+| 382 | The Hopf images of the 600-cell's vertices are an icosahedron, a dodecahedron, an icosidodecahedron; of the 24-cell's a tetrahedron and an octahedron | 24-cell (local Wikipedia): 'a discrete Hopf fibration of 4 non-intersecting great circles which visit all 24 vertices just once'. The others were not looked up | PARTLY. Computed against stop 1's coordinates |
+| 383 | Fenchel: total curvature of a closed curve is at least 2 pi; Fary and Milnor: above 4 pi for a knot; Milnor: above 2 pi times the bridge number | Fenchel's theorem, Fary-Milnor theorem, Bridge number (local Wikipedia). Web search: 'the total curvature of a knot is greater than 2 pi times its bridge number' | CONFIRMED |
+| 384 | The bridge number of the torus knot (p, q) is min(p, q) (Schubert) | web search: not found | NOT FOUND. The inequality tested with it holds for all eight curves |
+| 385 | Linking number of a ribbon = writhe + twist (Calugareanu, White) | Writhe (local Wikipedia): Calugareanu's theorem | CONFIRMED |
+| 386 | A torus knot (p, q) and its copy pushed off the torus have linking number pq in size | web search: a change of framing by pq for (p, q) torus links, which supports it without stating it | PARTLY. Computed: -pq for the eight curves |
+| 387 | The uniform distribution on a simplex is the flat Dirichlet distribution (whose moments were used) | Dirichlet distribution (local Wikipedia): 'equivalent to a uniform distribution over the open standard simplex' | CONFIRMED |
+| 388 | The moment map of complex projective space has a simplex as image and carries the volume to a flat measure (Archimedes; Duistermaat and Heckman) | web search: the image is a simplex; 'the volume measure on complex projective space is the product of the flat measure on the simplex and the flat measure on the torus'. Duistermaat-Heckman formula (local Wikipedia) | CONFIRMED |
+| 389 | The volume of CP^n (curvature from 1 to 4) is pi^n / n!, the area of the unit (2n+1)-sphere over 2 pi | web search: both statements | CONFIRMED (web search) |
+| 390 | The shortest closed geodesic of a quotient of the 3-sphere has length 2 pi / (largest order of an element) | not looked up (hand reasoning) | NOT FOUND. Computed for 41 classes |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -579,6 +616,12 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 13. Stop 20, prediction G3 (b): I wrote 'the 12 classes acting on one side'. 22 of the 42 classes act on one side:
    12 with the group on the right, and the mirror images of 10 of them with it on the left. The relation
    predicted holds for all 22.
+14. Stop 21, prediction V2: I wrote '26 symmetric spaces' and 'the 16 spaces of rank 1'. The list I had given has 24
+   and 14: wrong additions. Noticed and registered as amendment 1 before any code.
+15. Stop 21, first run of the judge: V3 was marked failed. The integral of the absolute curvature of the torus came
+   out as 8 pi (1 - 2e-5): I had used the rule for smooth periodic functions on a function with kinks (where the
+   curvature changes sign). The error is exactly that rule's error on |cos|. Replaced by Gauss-Legendre nodes on the
+   two bands; then 8 pi to 1e-13. The prediction was not changed.
 
 ## What this check does not do
 

@@ -1,0 +1,33 @@
+{
+ "torus_bands": {
+  "outer_band": 12.566370614359247,
+  "inner_band": -12.566370614359247,
+  "sum": 0.0
+ },
+ "hopf": {
+  "map_onto_unit_sphere_error": 4.440892098500626e-16,
+  "vertical_derivative": 1.948940787667664e-16,
+  "horizontal_stretch_minus_2": 6.661338147750939e-16,
+  "linking_numbers": [
+   -1.0000000000000002,
+   -1.0,
+   -1.0000000000000002,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0000000000000002,
+   -1.0000000000000002,
+   -1.0000000000000002,
+   -1.0
+  ],
+  "great_decagons": 72,
+  "axes": 6,
+  "decagons_per_axis": [
+   12
+  ],
+  "each_family_covers_all_vertices_once": true,
+  "each_decagon_in_a_plane": true,
+  "vertices_of_24_cell": 24
+ },
+ "seconds": 38.6
+}
