@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 286 items: 201 confirmed, 56 partly, 29 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 302 items: 208 confirmed, 61 partly, 33 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S).
-Nine imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T).
+Ten imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -447,6 +447,27 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 285 | 2 cos(2 pi / n) has degree phi(n)/2 | Minimal polynomial of 2cos(2pi/n) (local Wikipedia) | CONFIRMED |
 | 286 | An equation can be solved by radicals exactly when its group is solvable | Galois theory (local Wikipedia) | CONFIRMED |
 
+## T. Stop 18 (several complex variables and analytic spaces), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 287 | The Milnor number is the dimension of functions modulo the partial derivatives; the Tjurina number adds the function itself; the two are equal exactly for quasi-homogeneous singularities (Saito) | Milnor number (local Wikipedia): the definition. Web search: Tjurina's number and Saito's theorem | CONFIRMED |
+| 288 | For the simple singularities both numbers equal the number of nodes of the diagram | not looked up separately (the equations are row 217's) | NOT FOUND. Computed for 16 |
+| 289 | The weighted degrees of a basis of the Milnor algebra, times the Coxeter number, are the exponents minus 1 | web search: Givental and Milanov (arXiv math/0307176): exponents m = 1 + h x degree; Milanov and Zha: top degree 1 - 2/h | CONFIRMED (web search) |
+| 290 | x^4 + y^5 + x^2 y^3 has Milnor and Tjurina numbers 12 and 11; x^5 + y^5 + x^2 y^2 has 11 and 10 | web search: not found | NOT FOUND. Computed at the origin: (12, 11) and (11, 10), unchanged when the cut-off is raised |
+| 291 | x^3 + y^3 + z^3 has Milnor number 8; x^4 + y^4 + z^2 has 9 | not looked up | NOT FOUND. Computed |
+| 292 | The Bergman kernel of the ball is n!/pi^n times (1 - <z, w>)^-(n+1); of the disc 1/(pi (1 - z w-bar)^2), with products for polydiscs | Bergman kernel (local Wikipedia): the disc. The ball's formula was not on the lines read | PARTLY. Computed: the summed series equals both closed forms to 1e-15; the norms agree with numerical integration |
+| 293 | J = det(metric)/kernel does not change under holomorphic changes of coordinates and is constant on the ball; the ball and the bidisc are not equivalent (Poincare) | Function of several complex variables (local Wikipedia): balls and polydiscs are not biholomorphically equivalent, Poincare 1907. Web search: the Bergman invariant function, constant on the ball | CONFIRMED. The constants 9 pi^2/2 and 4 pi^2 are my calculation, reproduced numerically |
+| 294 | Near a strictly curved boundary point the Bergman geometry approaches the ball's (the reason for Z2b) | web search: localisation of the Bergman invariant; results of Klembeck's type for curvature | CONFIRMED (web search) |
+| 295 | The egg can be moved onto itself carrying the origin to any point of the disc w = 0 (my explanation of the failed clause) | not looked up | NOT FOUND. Computed: J is the same along that disc to 1e-15 |
+| 296 | The theta series of E8 has coefficients 240 x (sum of cubes of divisors); of D4, 24 x (sum of odd divisors) | E8 lattice (local Wikipedia): has a theta function section; the formula was not on the lines read | PARTLY. Computed against 12 shells of stop 7 |
+| 297 | The nine Heegner numbers, and the values of j there: 0, 1728, -3375, 8000, -32768, -884736, -884736000, -147197952000, -262537412640768000 | Heegner number (local Wikipedia): 1, 2, 3, 7, 11, 19, 43, 67, 163. J-invariant: the values 0 and 1728; values at quadratic points are algebraic integers. The other seven were not read | PARTLY. Computed to 200 digits |
+| 298 | The polynomial whose roots are the values of j at the forms of one discriminant has whole-number coefficients | J-invariant (local Wikipedia): singular moduli are algebraic integers | CONFIRMED. Computed for 62 discriminants |
+| 299 | e^(pi sqrt 163) is within 10^-12 of 262537412640768744 | Heegner number (local Wikipedia): an "almost integer" | CONFIRMED. Computed: 7.5e-13 below |
+| 300 | A smooth plane curve of degree d has genus (d - 1)(d - 2)/2 | Genus-degree formula (local Wikipedia) | CONFIRMED |
+| 301 | Griffiths: Hodge numbers of a smooth hypersurface are dimensions of pieces of the Jacobian ring; surfaces of degree 3, 4, 5, 6 have (h20, h11) = (0, 7), (1, 20), (4, 45), (10, 86) | web search: the indexing by (q + 1)d - n - 1 (arXiv math/0702105). The numbers were not found stated | PARTLY. Computed |
+| 302 | A power series in several variables converges on a domain whose shape in logarithmic coordinates is convex, read off the growth of the coefficients | Function of several complex variables (local Wikipedia): power series; the convexity statement was not on the lines read | PARTLY. Computed for four series |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -475,6 +496,10 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    written evaluated a polynomial of degree up to 48, with coefficients up to 10^9, at 2 cos(2 pi / n)
    in floating point, and the result was rounding noise. The degrees were right for every n. The check
    was replaced by an exact identity between polynomials, which holds for all 98. The prediction was not changed.
+10. Stop 18, prediction Z2, last clause: I predicted that on the egg |z|^2 + |w|^4 < 1 the invariant J differs by
+   more than 1% between the origin and each of (0.5, 0) and (0, 0.5). It is identical at (0.5, 0) (the egg
+   has symmetries along the disc w = 0, which I had not considered) and differs by 0.69% at (0, 0.5).
+   Recorded as failed; a follow-up (Z2b) was registered before the build and held.
 
 ## What this check does not do
 

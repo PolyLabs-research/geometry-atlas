@@ -21,6 +21,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 15 (associative rings and algebras: group algebras and their blocks, icosians and Hurwitz's quaternions, Clifford algebras, Hecke algebras and Kazhdan-Lusztig polynomials, quaternion algebras over Q): docs/stop-15-report.md, data/noncommutative/.
 - Stop 16 (nonassociative algebras: all 31 simple Lie algebras as multiplication tables, octonions and their integral forms, Jordan algebras, G2, F4 and E6 from derivations): docs/stop-16-report.md, data/nonassociative/.
 - Stop 17 (field theory and polynomials: Galois groups from factor degrees modulo primes, period and cyclotomic polynomials, subfields of finite fields, constructible polygons, solvability): docs/stop-17-report.md, data/fields/.
+- Stop 18 (several complex variables: Milnor and Tjurina numbers, Bergman kernels of the ball, bidisc and an egg, theta series and the j-function, Hodge numbers from Jacobian rings, domains of convergence): docs/stop-18-report.md, data/analytic/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

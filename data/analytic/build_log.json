@@ -1,0 +1,12 @@
+{
+ "J": {
+  "ball_predicted": 44.41321980490211,
+  "bidisc_predicted": 39.47841760435743
+ },
+ "ramanujan": {
+  "value": "262537412640768743.99999999999925007259719818568887935385633",
+  "distance_from_whole_number": "7.499E-13",
+  "nearest_whole_number": "262537412640768744"
+ },
+ "seconds": 20.9
+}

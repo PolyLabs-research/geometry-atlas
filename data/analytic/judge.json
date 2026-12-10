@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "Z1",
+  "held": true,
+  "rows_checked": 20,
+  "detail": "16 simple singularities: Milnor = Tjurina = nodes of the diagram, weighted degrees times h = stop 1's exponents minus 1 (failures []); others {'x^3 + y^3 + z^3': [8, 8], 'x^4 + y^4 + z^2': [9, 9], 'x^4 + y^5 + x^2 y^3': [12, 11], 'x^5 + y^5 + x^2 y^2': [11, 10]}"
+ },
+ {
+  "prediction": "Z2",
+  "held": false,
+  "rows_checked": 33,
+  "detail": "kernels equal the closed forms on 22 points (failures []); J = 9 pi^2/2 on the ball and 4 pi^2 on the bidisc (failures []); norms agree with quadrature (failures []); egg: J changes by 0.00% to (0.5, 0) and 0.69% to (0, 0.5), predicted more than 1% for both"
+ },
+ {
+  "prediction": "Z2b",
+  "held": true,
+  "rows_checked": 11,
+  "detail": "(amendment) egg: J along w = 0 differs from the origin by at most 6.7e-16; along z = 0 it runs [43.8649, 43.9524, 44.1675, 44.3375, 44.4034, 44.413], ending 4.7e-06 from the ball's 44.4132"
+ },
+ {
+  "prediction": "Z3",
+  "held": true,
+  "rows_checked": 74,
+  "detail": "(a) 12 shells of E8 and D4 equal the divisor sums (failures []); (b) class number 1 at [3, 4, 7, 8, 11, 19, 43, 67, 163] with j = [0, 1728, -3375, 8000, -32768, -884736, -884736000, -147197952000, -262537412640768000]; (c) 62 class polynomials with whole-number coefficients (failures []; largest class number 13); (d) e^(pi sqrt 163) is 7.499E-13 from 262537412640768744"
+ },
+ {
+  "prediction": "Z4",
+  "held": true,
+  "rows_checked": 14,
+  "detail": "genus of plane curves [0, 0, 1, 3, 6, 10, 15, 21]; surfaces (h20, h11, Euler) [[0, 1, 3], [0, 2, 4], [0, 7, 9], [1, 20, 24], [4, 45, 55], [10, 86, 108]]; the same Hilbert function for ['x^3 y + y^3 z + z^3 x', 'x^2 y + y^2 z + z^2 w + w^2 x', 'x^4 + y^4 + z^4 + w^4 + xyzw'] (failures [])"
+ },
+ {
+  "prediction": "Z5",
+  "held": true,
+  "rows_checked": 36,
+  "detail": "4 series, 36 radii: largest error of the boundary estimated at degree 400 is 0.0081 (allowed 0.01)"
+ }
+]
