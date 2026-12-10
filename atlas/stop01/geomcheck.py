@@ -24,7 +24,7 @@ from scipy.spatial import ConvexHull, cKDTree
 from atlas.coxeter import coords
 
 OUT = Path("data/coxeter")
-LIMIT_V = {1: 10, 2: 100, 3: 10**6, 4: 15_000, 5: 2_000, 6: 800, 7: 300, 8: 260}
+LIMIT_V = {1: 10, 2: 100, 3: 10**6, 4: 15_000, 5: 4_000, 6: 2_000, 7: 700, 8: 400}
 LATTICE_FACES, LATTICE_WORK, DIST_V = 60_000, 2e7, 3_000
 
 

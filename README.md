@@ -1,0 +1,9 @@
+# geometry-atlas
+
+Datasets for the fields of mathematics, grounded in geometry. Each stop writes its predictions first,
+builds its tables, checks them a second way, and is judged against the predictions.
+
+- docs/route.md: a route through the 63 MSC2020 areas, built from the classification's own cross-references.
+- Stop 1 (group theory, entered through reflection groups): docs/stop-01-report.md, data/coxeter/.
+
+Run with `uv sync`, then the commands in each report. One process at a time.
