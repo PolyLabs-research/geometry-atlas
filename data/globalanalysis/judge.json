@@ -1,0 +1,44 @@
+[
+ {
+  "prediction": "G1",
+  "held": true,
+  "rows_checked": 60,
+  "detail": "(a) zero eigenvalues = Betti numbers for 60 of 60 complexes {'stop 12 census': 42, 'stop 12 surfaces': 11, 'stop 12 products': 7} (failures []); smallest positive eigenvalue 0.1459; (b) heat traces = Euler characteristic to 1.4e-12"
+ },
+ {
+  "prediction": "G2",
+  "held": true,
+  "rows_checked": 65,
+  "detail": "(a) 22 regular polytopes, spectra as predicted (failures []); (b) the 600-cell's spectrum from the characters: True; quotient graphs = character formula for 42 of 42; (c) six smallest multiplicities = the smooth ones for 42"
+ },
+ {
+  "prediction": "G3",
+  "held": true,
+  "rows_checked": 42,
+  "detail": "(a) characters = averaging on polynomials, k up to 12, for 42 of 42; (b) Molien join holds for the 12 one-sided classes and their mirrors (failures []); (c) first eigenvalues as predicted (failures []); the Poincare sphere's is 168 with multiplicity 13; (d) 23 different spectra, same spectrum exactly when same kind: True; (e) heat trace gives the order to 2.9e-12; (f) Weyl ratio within 0.00151"
+ },
+ {
+  "prediction": "G4",
+  "held": true,
+  "rows_checked": 123,
+  "detail": "(a) vertices by descending edges = h-vector for 99 of 99 simple shapes, 5 directions each (dimensions [2, 3, 4, 5, 6, 7, 8], up to 4320 vertices); (b) 24 of 24 geodesics have (n - 1) floor(L/pi) negative directions and no zero direction (failures [])"
+ },
+ {
+  "prediction": "G5",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "24 polytopes, 49846 symmetries (19 groups in full): face count = 1 +- det = Euler characteristic of the fixed sphere (failures []); group orders (failures []); fixed-space counts = stop 3 for 19 groups (failures []); 600-cell: 7200 with 0, 7200 with 2, 6061 without fixed point, all rotations: True"
+ },
+ {
+  "prediction": "G6",
+  "held": true,
+  "rows_checked": 17,
+  "detail": "17 functions x 20 perturbations: (a) complex critical points = nodes of the diagram, all non-degenerate; (b) sums of Hessian signs [1, 0, 1, 0, 1, 0, 1, 0, 0, -1, 0, -1, 0, 0, -1, 0, -2] (failures []); largest residual 2.9e-12"
+ },
+ {
+  "prediction": "G7",
+  "held": true,
+  "rows_checked": 16,
+  "detail": "16 shapes: every vertex falls short by 4 pi / vertices; the 16 duals have stop 1's face counts as vertices and total 4 pi (largest error 1.8e-14; failures [])"
+ }
+]

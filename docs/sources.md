@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 329 items: 231 confirmed, 65 partly, 33 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 358 items: 249 confirmed, 70 partly, 39 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U).
-Twelve imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V).
+Thirteen imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -500,6 +500,40 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 328 | zeta can be computed in the whole plane by Euler and Maclaurin's summation with Bernoulli numbers | Euler-Maclaurin formula (local Wikipedia): the formula. Riemann hypothesis (local Wikipedia): Gram used it for the first zeros | CONFIRMED |
 | 329 | The number of zeros up to height T is about (T/2 pi) log(T/2 pi) - T/2 pi (used as a cross-check, not predicted) | Riemann-von Mangoldt formula (local Wikipedia): the same, with an error of order log T. With the usual 7/8 added it gives 29.0 and 648.6 at T = 100 and 1,000 | CONFIRMED |
 
+## V. Stop 20 (global analysis, analysis on manifolds), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 330 | Hodge's theorem in its finite form (Eckmann): the kernel of the Laplace operator on k-chains of a finite complex is the k-th homology with real coefficients | web search: 'simplicial Hodge theorem: ker Delta_n is isomorphic to H_n(K; R)', credited to Eckmann (1944/45). Hodge theory (local Wikipedia): harmonic forms represent the classes | CONFIRMED (web search) |
+| 331 | McKean and Singer: the alternating sum of the heat traces equals the Euler characteristic for every t | web search: stated for manifolds and for graphs and complexes (str exp(-tL) = Euler characteristic for all t). Atiyah-Singer index theorem (local Wikipedia): only that a heat-equation proof exists | CONFIRMED (web search) |
+| 332 | The n-cube's graph has Laplace eigenvalues 2k with multiplicity C(n, k) | Hypercube graph (local Wikipedia): adjacency eigenvalues n - 2k with multiplicity C(n, k), and the Laplace ones | CONFIRMED |
+| 333 | The n-simplex's graph has n + 1 (n times); the n-orthoplex's has 2n - 2 (n times) and 2n (n - 1 times) | Turan graph (local Wikipedia): the orthoplex's graph is the cocktail party graph (name only). Adjacency matrix, Spectral graph theory, Complete graph (local Wikipedia): the spectra were not on the lines read | NOT FOUND. Computed for n = 3 to 8 |
+| 334 | Icosahedron: 5 - sqrt 5 (3), 6 (5), 5 + sqrt 5 (3). Dodecahedron: 3 - sqrt 5 (3), 2 (5), 3 (4), 5 (4), 3 + sqrt 5 (3) | web search: adjacency spectra -sqrt 5 (3), -1 (5), sqrt 5 (3), 5 (1) and -sqrt 5 (3), -2 (4), 0 (4), 1 (5), sqrt 5 (3), 3 (1); the Laplace values are 5 and 3 minus these | CONFIRMED (web search) |
+| 335 | 24-cell: 4 (4), 8 (9), 10 (8), 12 (2) | web search: not found (a paper on spectra of regular polytopes leaves the 24-cell, 120-cell and 600-cell out of its theorem) | NOT FOUND. Computed |
+| 336 | 600-cell: 9 - 3 sqrt 5 (4), 10 - 2 sqrt 5 (9), 9 (16), 12 (25), 14 (36), 10 + 2 sqrt 5 (9), 15 (16), 9 + 3 sqrt 5 (4) | web search: not found. It follows from the next row with stop 13's character table | NOT FOUND. Computed, and equal to the character formula |
+| 337 | A Cayley graph whose connecting set is closed under conjugation has eigenvalues (sum of chi over the set)/chi(1) with multiplicity chi(1)^2 | web search: stated as a theorem in two sources (after Diaconis and Shahshahani, Zieschang). Cayley graph (local Wikipedia): the abelian case by characters | CONFIRMED (web search) |
+| 338 | The 600-cell's vertices are the binary icosahedral group and the 12 neighbours of 1 are one conjugacy class | 600-cell (local Wikipedia): the vertices are the unit icosians (also row 152). The class statement was not looked up | PARTLY. Computed: the neighbours fall in one class of size 12 of stop 13's table |
+| 339 | Functions on a finite group hold each irreducible representation as many times as its dimension | Regular representation (local Wikipedia): 'the multiplicity of each irreducible representation is its dimension' | CONFIRMED |
+| 340 | The unit 3-sphere has Laplace eigenvalues k(k + 2) with multiplicity (k + 1)^2 | Spherical harmonics (local Wikipedia): on the (n-1)-sphere the eigenvalue is -l(l + n - 2); n = 4 gives l(l + 2). The multiplicity was not on the lines read | PARTLY. Computed: (k + 1)^2 for k up to 12 by counting polynomials |
+| 341 | On a quotient of the sphere the multiplicity is the number of invariant harmonic polynomials; spectra are compared through generating functions (Ikeda) | web search: Ikeda's generating function; two spherical orbifolds have the same spectrum exactly when their generating functions coincide | CONFIRMED (web search) |
+| 342 | For rotations x -> a x b^-1 the multiplicity is the average of U_k(Re a) U_k(Re b) | not looked up (harmonic polynomials of degree k as a product of two representations of the unit quaternions) | NOT FOUND. Computed: equal to the direct average on polynomials for all 42 classes, k up to 12 |
+| 343 | Ikeda: three-dimensional spherical space forms with the same spectrum are isometric | web search: a survey: 'he also proved that there are no isospectral non-isometric spherical space forms in dimension 3'. Isospectral (local Wikipedia): Milnor's 16-dimensional tori were the first isospectral pair | CONFIRMED (web search). Computed: 23 kinds, 23 spectra |
+| 344 | The first eigenvalue of the Poincare sphere is 168 with multiplicity 13 | web search: not found | NOT FOUND. Computed three ways; it is Klein's invariant of degree 12 (row 219) times 13 |
+| 345 | The first eigenvalues of the other 22 kinds | not looked up (my calculation from invariants of degree 2, 4, 6) | NOT FOUND. Computed |
+| 346 | Weyl's law: the number of eigenvalues below L grows as (volume of the unit ball) (volume) L^(d/2) / (2 pi)^d | Weyl law (local Wikipedia): the same; for the unit 3-sphere it gives K^3/3 eigenvalues up to k = K | CONFIRMED |
+| 347 | The heat trace of a 3-manifold begins with volume/(4 pi t)^(3/2); for the unit 3-sphere it is sqrt(pi) e^t / (4 t^(3/2)) up to exponentially small terms | Heat kernel (local Wikipedia): short-time asymptotics are mentioned; the formula was not on the lines read. The exact form for the sphere is my calculation | PARTLY. Computed: the order of the group is recovered to 3e-12 |
+| 348 | On a simple polytope with a generic linear function, the number of vertices with k edges going down is h_k; reversing the function gives the Dehn-Sommerville symmetry | web search: h_i = number of vertices of out-degree i when edges are directed upwards; changing the sign gives h_k = h_(n-k) (Toric Topology, chapter 1). Dehn-Sommerville equations (local Wikipedia): they hold for simple polytopes by duality | CONFIRMED (web search) |
+| 349 | Morse's index theorem: the index of a geodesic is the number of conjugate points along it, with multiplicity; on the n-sphere the antipode is conjugate with multiplicity n - 1 | web search: both statements. Conjugate points (local Wikipedia): on the sphere antipodal points are conjugate | CONFIRMED |
+| 350 | Between two points of the n-sphere there is one geodesic of each index 0, n - 1, 2(n - 1), ... (Bott) | web search: Bott's account lists the indices 0, n - 1, 2(n - 1), 3(n - 1), ...; the cells of the loop space were not confirmed separately. Morse theory (local Wikipedia): Morse applied the theory to geodesics | CONFIRMED (web search) |
+| 351 | Lefschetz: the alternating sum of traces on homology is 0 for a map without fixed points; the traces can be taken on chains (Hopf) | Lefschetz fixed-point theorem (local Wikipedia): the statement, and in the proof 'the diagonal values of the matrices of the linear maps induced on the simplicial chain complex' | CONFIRMED |
+| 352 | For an isometry of a sphere the Lefschetz number is the Euler characteristic of the fixed sphere; an orientation-reversing isometry of the 3-sphere always has a fixed point | not looked up (from the eigenvalues of an orthogonal matrix). Spherical 3-manifold (local Wikipedia): the groups act 'freely by rotations' | PARTLY. Computed for 49,846 symmetries |
+| 353 | The Milnor number is the number of non-degenerate critical points a singular point splits into when the function is perturbed | Milnor number (local Wikipedia): 'will split up into other isolated singularities which are non-degenerate' | CONFIRMED |
+| 354 | Arnold: the index of the gradient at an isolated critical point of a function of two variables is 1 - (number of real branches of the curve through it) | web search: ind(grad g) = 1 - r, quoted from Arnold in two papers | CONFIRMED (web search) |
+| 355 | The sum of the signs of the Hessian over the real critical points of a perturbation equals that index | web search: not found stated (it is the degree of the gradient map counted at a regular value: hand reasoning) | PARTLY. Computed: the same for 20 perturbations of each of 17 functions, and equal to 1 - r |
+| 356 | Thom's seven elementary catastrophes are A2, A3, A4, A5, D4-, D4+, D5; x^2 y - y^3 (three real lines) is D4-, the elliptic umbilic (used in the report, not a prediction) | Catastrophe theory (local Wikipedia): seven; fold, cusp, swallowtail, butterfly; D4- elliptic umbilic, D4+ hyperbolic umbilic, D5 parabolic umbilic. Which real form has three lines was not on the lines read | CONFIRMED |
+| 357 | Descartes: the angle defects of a convex polyhedron add up to 4 pi | Angular defect (local Wikipedia): 4 pi (720 degrees) | CONFIRMED |
+| 358 | The dual of a convex polyhedron by polar reciprocation has one vertex for each face | Dual polyhedron (local Wikipedia) | CONFIRMED |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -542,6 +576,9 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    real part is below -2 (terms up to 200^3 cancel down to a small value): over 200 further points the
    worst was 8.6e-6 there and 4.1e-11 when both real parts were above -1. The tolerance did not allow for
    that. W3 is recorded as failed on this clause; the prediction was not changed.
+13. Stop 20, prediction G3 (b): I wrote 'the 12 classes acting on one side'. 22 of the 42 classes act on one side:
+   12 with the group on the right, and the mirror images of 10 of them with it on the left. The relation
+   predicted holds for all 22.
 
 ## What this check does not do
 
