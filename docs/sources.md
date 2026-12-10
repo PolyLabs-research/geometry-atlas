@@ -11,11 +11,13 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 ## Outcome
 
-No number or claim taken from memory was found to be wrong. Of 107 items: 84 confirmed,
-14 partly, 9 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
+imprecision 5); no other number or claim was found to be wrong. Of 126 items: 96 confirmed,
+18 partly, 12 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H). Four imprecisions of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I).
+Five imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -208,6 +210,33 @@ recalled, and one search each did not surface a statement of them. Each of those
 | 106 | Chebyshev polynomials as cos(n theta); the second kind; Rodrigues' formula for Legendre | Chebyshev polynomials; Rodrigues' formula (local Wikipedia) | CONFIRMED |
 | 107 | The unit ball's volume peaks in dimension 5; the unit sphere's area peaks in 7-dimensional space (16 pi^3 / 15) | Volume of an n-ball (local Wikipedia) for the first; web search for the second | CONFIRMED (second by web search) |
 
+## I. Stop 7 (number theory), checked the same day it was built
+
+Two of the checks here are bulk comparisons with OEIS: all 1,001 partition numbers, and the complete
+lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 108 | Densest lattice packings are known in dimensions 1 to 8; E8 is optimal among all packings (Viazovska); pi/(3 sqrt 2) in 3D | Sphere packing (local Wikipedia) | CONFIRMED |
+| 109 | The densities and lattice names in dimensions 4 to 8 | not in the lines read | NOT FOUND. Computed values equal the predicted ones to 6 decimals |
+| 110 | Kissing numbers 2, 6, 12, 24, 40, 72, 126, 240 | Kissing number (local Wikipedia): 240 in dimension 8; lattice values known for 1 to 9 | PARTLY. Only the 240 was read |
+| 111 | E8 has 240 shortest vectors and 240 x (sum of cubes of divisors of n) vectors of squared length 2n | E8 lattice (local Wikipedia) | CONFIRMED |
+| 112 | Jacobi's formulas for sums of four and eight squares | Jacobi's four-square theorem; Sum of squares function (local Wikipedia) | CONFIRMED. The two-square formula was not read |
+| 113 | Counts for D4 (24 x sum of odd divisors) and the hexagonal lattice | none found | NOT FOUND. Computed, equal to the formulas up to squared length 12 |
+| 114 | Shortest vectors of the dual lattices (54 for E6, 56 for E7, 2(n+1) for A_n, 2n for D_n) | none found | NOT FOUND. Computed; my formula for A_n is wrong at n = 1 (2 vectors, not 4) |
+| 115 | Class number 1 for exactly nine discriminants | Heegner number (local Wikipedia); OEIS A014602 | CONFIRMED |
+| 116 | Class numbers 2, 2, 3, 5, 7 for 15, 20, 23, 47, 71 | OEIS A014603, A006203, A046002, A046004 (fetched 2026-12-10): their lists up to 1000 equal mine exactly | CONFIRMED |
+| 117 | The non-zero residues mod p form a cyclic group with phi(p-1) generators | Primitive root modulo n (local Wikipedia) | CONFIRMED |
+| 118 | The necklace formula counts irreducible polynomials | Necklace polynomial (local Wikipedia) | CONFIRMED |
+| 119 | Quadratic reciprocity and its supplements | Quadratic reciprocity (local Wikipedia) | CONFIRMED |
+| 120 | Paley's and Singer's difference sets | Difference set (local Wikipedia): the squares construction, the link to projective planes, both names | PARTLY. The count (p-3)/4 and the cubic-field construction were not read |
+| 121 | p(100), p(200), p(1000) | OEIS A000041 b-file (fetched 2026-12-10): all 1,001 values n = 0 to 1000 equal mine | CONFIRMED |
+| 122 | Ramanujan's congruences | a page of that name is in the local Wikipedia; my searches did not match its lines | PARTLY. Computed on 376 values |
+| 123 | Rogers-Ramanujan identities; Euler's odd = distinct | Rogers-Ramanujan identities (local Wikipedia) | CONFIRMED for Rogers-Ramanujan; Euler's identity was not read |
+| 124 | Hardy-Ramanujan asymptotic formula | Partition function (number theory) (local Wikipedia) | CONFIRMED |
+| 125 | Which primes six quadratic forms represent | Fermat's theorem on sums of two squares (local Wikipedia): the 1 mod 4 case, and 20k+3, 20k+7 for the second form of discriminant -20 | PARTLY. The other conditions were not read; computed on 78,498 primes with no disagreement |
+| 126 | Chebyshev's bias | Chebyshev's bias (local Wikipedia): 3 mod 4 ahead until 26,861; 2 mod 3 ahead until 608,981,813,029 | CONFIRMED |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -219,6 +248,8 @@ recalled, and one search each did not surface a statement of them. Each of those
    them until now.
 4. Stop 3, prediction H4: I wrote "the 19 groups with labels in {3, 4, 6}". There are 20 (I left out one
    when adding). The claim itself held for all 20.
+5. Stop 7, prediction L4: I wrote that the dual of A_n has 2(n+1) shortest vectors. True for n >= 2; for
+   n = 1 there are 2. The two families of n+1 vectors I was counting are one and the same when n = 1.
 
 ## What this check does not do
 

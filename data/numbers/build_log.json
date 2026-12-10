@@ -1,0 +1,22 @@
+{
+ "primes": {
+  "primes_below_1e6": 78498,
+  "total": 455052511,
+  "seconds": 3.0
+ },
+ "lattices": {
+  "rows": 62,
+  "shell_rows": 411,
+  "discriminants": 305,
+  "seconds": 1.2
+ },
+ "fields": {
+  "generator_rows": 53,
+  "reciprocity_rows": 1035,
+  "seconds": 0.8
+ },
+ "partitions": {
+  "seconds": 0.0
+ },
+ "total_seconds": 5.0
+}

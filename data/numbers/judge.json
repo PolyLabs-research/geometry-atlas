@@ -1,0 +1,98 @@
+[
+ {
+  "prediction": "L1",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "shortest vectors of every root lattice = stop 2's (short) roots; mismatches []"
+ },
+ {
+  "prediction": "L2",
+  "held": true,
+  "rows_checked": 62,
+  "detail": "densest root lattice or dual per dimension: 1: A1 1.0000000; 2: A2 0.9068997; 3: A3 0.7404805; 4: D4 0.6168503; 5: D5 0.4652576; 6: E6 0.3729475; 7: E7 0.2952979; 8: E8 0.2536695; mismatches []"
+ },
+ {
+  "prediction": "L3",
+  "held": true,
+  "rows_checked": 36,
+  "detail": "points by distance for E8, D4, A2 and the square, 4-cube, 8-cube grids = predicted = divisor-sum formulas; mismatches []"
+ },
+ {
+  "prediction": "L4",
+  "held": false,
+  "rows_checked": 17,
+  "detail": "shortest vectors of the dual lattices; E8 equal to its dual: True; mismatches ['A1*']"
+ },
+ {
+  "prediction": "L5",
+  "held": true,
+  "rows_checked": 305,
+  "detail": "class number 1 for [3, 4, 7, 8, 11, 19, 43, 67, 163]; other mismatches {}"
+ },
+ {
+  "prediction": "F1",
+  "held": true,
+  "rows_checked": 53,
+  "detail": "generators = phi(q - 1) in 53 fields; mismatches []"
+ },
+ {
+  "prediction": "F2",
+  "held": true,
+  "rows_checked": 34,
+  "detail": "irreducible polynomials counted = necklace formula; mismatches []"
+ },
+ {
+  "prediction": "F3",
+  "held": true,
+  "rows_checked": 1035,
+  "detail": "quadratic reciprocity (990 pairs) and supplements (45 primes); failures []"
+ },
+ {
+  "prediction": "F4",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "squares mod p form a difference set for 24 primes p = 3 mod 4; failures []"
+ },
+ {
+  "prediction": "F5",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "Singer difference sets for q = [2, 3, 4, 5, 7, 8, 9]: perfect, shifts form a plane with stop 5's symmetry count; failures []"
+ },
+ {
+  "prediction": "P1",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "p(100), p(200), p(1000); joined to stop 3 on 8 values and stop 6 on 6; mismatches [] []"
+ },
+ {
+  "prediction": "P2",
+  "held": true,
+  "rows_checked": 376,
+  "detail": "Ramanujan's congruences on 376 values of n; failures []"
+ },
+ {
+  "prediction": "P3",
+  "held": true,
+  "rows_checked": 101,
+  "detail": "Euler and both Rogers-Ramanujan identities, n up to 100; failures []"
+ },
+ {
+  "prediction": "P4",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "p(n) over the Hardy-Ramanujan formula: 0.9563 at 100, 0.9860 at 1000"
+ },
+ {
+  "prediction": "N1",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "six quadratic forms, each tested on all 78,498 primes below one million; disagreements []"
+ },
+ {
+  "prediction": "N2",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "3 mod 4 and 2 mod 3 ahead at every power of ten to 10^10 (leads at 10^10: 5,960 and 6,264; relative 2.62e-05, 2.75e-05); behind at []"
+ }
+]
