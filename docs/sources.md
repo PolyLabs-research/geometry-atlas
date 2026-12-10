@@ -11,8 +11,9 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 ## Outcome
 
-No number or claim taken from memory was found to be wrong. Of 45 items: 39 confirmed,
-5 partly, 1 not found. Three imprecisions of mine are listed at the end.
+No number or claim taken from memory was found to be wrong. Of 45 items: 40 confirmed,
+4 partly, 1 not found (after the second pass with the local Wikipedia, section D).
+Three imprecisions of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -60,7 +61,7 @@ No number or claim taken from memory was found to be wrong. Of 45 items: 39 conf
 | 30 | Root counts, short-root counts, determinants, Weyl group orders | Root system @1384879780 | CONFIRMED |
 | 31 | Dimensions 78, 133, 248, 52, 14 | Coxeter element @1371246117 (dimension = 2 x reflections + rank); G2 (mathematics) @1236441574 | CONFIRMED |
 | 32 | Coxeter and dual Coxeter numbers | Coxeter element @1371246117 | CONFIRMED |
-| 33 | Centres | Root system @1384879780 (orders); Simple Lie group @1385910214 (cyclic or not, order 4, for type D) | PARTLY. Orders confirmed; type D's split by parity is seen in the table but was not matched row by row |
+| 33 | Centres | Root system @1384879780 (orders); Simple Lie group @1385910214 (cyclic or not, order 4, for type D) | CONFIRMED. Orders from Root system; the split by parity from Spin group (local Wikipedia 2026-08 and @1388725016): Z2 for n odd, Z4 for n = 4k+2, Z2 + Z2 for n = 4k |
 | 34 | Fundamental representation dimensions of E6, E7, E8, F4, G2 | E6 (mathematics) @1387667459; E7 @1317585657; E8 @1385610773; F4 @1384212564; G2 @1236441574 | CONFIRMED (E8 and F4 in the same node order as mine) |
 | 35 | The minuscule list | Minuscule representation @1279359831 | CONFIRMED |
 | 36 | Weyl's dimension formula; Serre's theorem | Weyl character formula @1363413194; Serre's theorem on a semisimple Lie algebra @1360423591 | CONFIRMED |
@@ -71,8 +72,52 @@ No number or claim taken from memory was found to be wrong. Of 45 items: 39 conf
 | 41 | Kac's rule: two labellings give the same automorphism exactly when a diagram symmetry relates them | same paper | PARTLY. Stated there as a convention, not as a theorem |
 | 42 | The real-forms table (132 rows) | Symmetric space @1387190282: its 7 family formulas and 12 exceptional rows give 132 triples (algebra, dimension of the fixed part, dimension of the space) for rank up to 8, identical to my 132 rows (compared by script) | CONFIRMED, row by row |
 | 43 | The 12 exceptional symmetric spaces | same table | CONFIRMED |
-| 44 | Cohomology of a compact group sits in degrees 2d - 1 | web search (E8: degrees 2, 8, ..., 30 give 3, 15, ..., 59) | PARTLY. The search result called the general statement standard but did not quote it |
+| 44 | Cohomology of a compact group sits in degrees 2d - 1 | web search (E8: degrees 2, 8, ..., 30 give 3, 15, ..., 59) | PARTLY. Hopf's theorem (a free exterior algebra on generators of odd degree) is in Hopf algebra (local Wikipedia 2026-08); that the degrees are 2d - 1 is only from the web search |
 | 45 | E6 has four non-compact real forms | E6 (mathematics) @1387667459 ("five real forms", one compact) | CONFIRMED |
+
+## D. Second pass with the local Wikipedia (same day)
+
+Michael pointed out the local copies on the external drive. The Wikipedia copy is a Kiwix file
+(wikipedia_en_all_maxi_2026-08.zim, 21.7 million articles, with a full-text index). scripts/zim.py
+reads a page by title or searches the full text; no rate limit, and the copy does not change.
+
+What it changed:
+- Row 33 (centres of type D) is now confirmed.
+- Row 44: the general theorem is confirmed; the exact degrees are still web-search level.
+- Rows 23, 26, 39, 41: nothing more found. Wikipedia has no page on semi-spin groups.
+
+It also allowed a bulk check that the web did not: every table row of face counts in the pages
+"Uniform 5-polytope" to "Uniform 8-polytope" against my shapes table (scripts/check_fvectors_wikipedia.py,
+result in data/sources/fvector_check.json).
+
+| Dimension | Rows of face counts on the page | Agree with one of my shapes | Disagree |
+|---|---|---|---|
+| 6 | 55 (53 distinct) | 53 | 1 misprint (below) |
+| 7 | 29 (28 distinct) | 28 | 1 misprint (below) |
+| 8 | 19 (18 distinct) | 18 | 1 misprint (below) |
+
+(Header rows left out. One 7D row, rectified 3_21, lists the same numbers in a different column
+order. The 5D page mixes prisms in and uses another layout for two families; 32 of my 58 shapes
+were matched there and all 58 are already checked by geometry. The 6D page also has a wrong row
+for a product shape that is not in my tables: 99 faces for the triple triangle prism, where the
+product formula gives 108.)
+
+The pages tabulate only part of the shapes, so this confirms 99 shapes, 28 of them ones my
+geometry check had not reached. It does not cover the rest.
+
+Three misprints in Wikipedia's tables, found because the rows break Euler's relation. In each, my
+value satisfies the relation and was counted face by face in the geometry check. All three are
+still in the online pages (revisions 1385625266, 1357274317, 1356714445):
+
+| Page | Shape | Wikipedia | Mine |
+|---|---|---|---|
+| Uniform 6-polytope | A6 ringed at nodes 1 and 4 (140 vertices) | 1,330 cells | 1,295 |
+| Uniform 7-polytope | truncated 7-orthoplex (168 vertices) | 4,760 three-dimensional faces | 3,920 |
+| Uniform 8-polytope | rectified 8-simplex (36 vertices) | 576 cells | 756 |
+
+OpenAlex (the other local copy) has not been used. It would give the original papers behind these
+Wikipedia pages (year, journal, DOI). Finding a paper by title means scanning the works table, a long
+read on a drive another job is using, so it waits for his word.
 
 ## My imprecisions
 
@@ -87,6 +132,6 @@ No number or claim taken from memory was found to be wrong. Of 45 items: 39 conf
 ## What this check does not do
 
 - It does not check Wikipedia against the original papers.
-- Rows 23, 26, 33, 39, 41 and 44 are still not fully sourced. Rows 23 and 26 are covered by computation;
+- Rows 23, 26, 39, 41 and 44 are still not fully sourced. Rows 23 and 26 are covered by computation;
   row 41 is covered by row 42 (the output of the rule matches the published table exactly).
 - Web-search rows are one search each, read from a summary.
