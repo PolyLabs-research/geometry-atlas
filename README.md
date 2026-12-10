@@ -7,6 +7,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 1 (group theory, entered through reflection groups): docs/stop-01-report.md, data/coxeter/.
 - Stop 2 (Lie groups, entered through root systems): docs/stop-02-report.md, data/lie/.
 - Stop 3 (harmonic analysis on groups): docs/stop-03-report.md, data/harmonic/.
+- Stop 4 (series and summability, kept small): docs/stop-04-report.md, data/summability/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

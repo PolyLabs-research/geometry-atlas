@@ -11,10 +11,10 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 ## Outcome
 
-No number or claim taken from memory was found to be wrong. Of 69 items: 58 confirmed,
-7 partly, 4 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
-pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E).
-Four imprecisions of mine are listed at the end.
+No number or claim taken from memory was found to be wrong. Of 80 items: 63 confirmed,
+9 partly, 8 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
+rows 70 to 80 cover stop 4 (5, 2, 4; section F). Four imprecisions of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -150,6 +150,25 @@ Local Wikipedia first (the 2026-08 copy), then one web search per gap, then OEIS
 | 67 | Spin representations do not live on SO | Spin representation (local Wikipedia) | CONFIRMED |
 | 68 | Every representation is self-dual exactly when -1 is in the Weyl group | Dual representation (local Wikipedia) | CONFIRMED |
 | 69 | Harmonics on spheres: dimension and Laplacian eigenvalue | Spherical harmonics (local Wikipedia): eigenvalue l(l + n - 2) on the (n-1)-sphere; web search for the dimension formula | CONFIRMED (dimension by web search) |
+
+## F. Stop 4 (series and summability), checked the same day it was built
+
+More of this stop is unsourced than of the others: several of the items are rates of growth that I
+recalled, and one search each did not surface a statement of them. Each of those held in computation.
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 70 | Partial sums of Fourier series: the kernel's norm grows like (4/pi^2) ln N | Dirichlet kernel (local Wikipedia): the norm grows like log n. The constant was not found there | PARTLY. Computed: doubling N adds 0.2808, against (4/pi^2) ln 2 = 0.2809 |
+| 71 | The Fejer kernel is non-negative | Fejer kernel (local Wikipedia) | CONFIRMED |
+| 72 | The Gibbs overshoot is 0.0894899 of the jump | Gibbs phenomenon (local Wikipedia): 0.089489872236 | CONFIRMED |
+| 73 | The same overshoot on the 2-sphere (Weyl) | web search: Weyl first described the phenomenon for spherical harmonics (Gelb 1997). The same constant was not found | PARTLY. Computed: 1.0897 at N = 512 on all six spheres |
+| 74 | The critical index for Cesaro means on the n-sphere is (n-1)/2 | web search: arXiv 0706.0756, 1806.03727 (Bonami and Clerc) | CONFIRMED (web search) |
+| 75 | Kernel norms grow like N^((n-1)/2 - delta) below the critical index and like a logarithm at it | none found | NOT FOUND. Computed (S1, S2, S2b) |
+| 76 | The Cesaro kernel of order n is non-negative (Kogbetliantz) | web search: Askey 1973; Reimer 1996 | CONFIRMED (web search) |
+| 77 | At order n-1 the kernel takes negative values | none found | NOT FOUND. Computed on all six spheres |
+| 78 | Pinsky: partial sums of a ball's indicator fail to converge at its centre from dimension 3 | Pinsky phenomenon (local Wikipedia); web search (Pinsky 1993; Taylor 2001 for compact manifolds) | CONFIRMED |
+| 79 | The size of that error is N^((n-3)/2) | none found | NOT FOUND. Computed: within 0.014 of it on all six spheres |
+| 80 | Heat summation has a non-negative kernel of mass 1 | not stated on the Heat kernel page | NOT FOUND. Computed |
 
 ## My imprecisions
 
