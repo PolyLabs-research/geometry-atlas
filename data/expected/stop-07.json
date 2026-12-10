@@ -1,0 +1,21 @@
+{
+  "written": "2026-12-10, before any stop-7 code existed",
+  "scope": {"lattice_norm_bound": 12, "partitions_to": 1000, "identities_to": 100, "small_primes_below": 200,
+            "forms_primes_below": 1000000, "class_numbers_to": 1000},
+  "densest_by_dimension": {"1": ["A1", 1.0], "2": ["A2", 0.9068997], "3": ["A3", 0.7404805], "4": ["D4", 0.6168503],
+                           "5": ["D5", 0.4652576], "6": ["E6", 0.3729475], "7": ["E7", 0.2952979], "8": ["E8", 0.2536695]},
+  "kissing_of_densest": {"1": 2, "2": 6, "3": 12, "4": 24, "5": 40, "6": 72, "7": 126, "8": 240},
+  "vectors_of_norm_2m": {"E8": [240, 2160, 6720, 17520, 30240, 60480], "D4": [24, 24, 96, 24, 144, 96], "A2": [6, 0, 6, 6, 0, 0],
+                         "B2": [4, 4, 0, 4, 8, 0], "B4": [8, 24, 32, 24, 48, 96], "B8": [16, 112, 448, 1136, 2016, 3136]},
+  "dual_lattices": {"E6": {"minimal_norm": "4/3", "minimal_vectors": 54}, "E7": {"minimal_norm": "3/2", "minimal_vectors": 56},
+                    "E8": {"minimal_norm": "2", "minimal_vectors": 240}, "D4": {"minimal_norm": "1", "minimal_vectors": 24},
+                    "A_n": "norm n/(n+1), 2(n+1) vectors", "D_n (n>=5)": "norm 1, 2n vectors"},
+  "class_number_one": [3, 4, 7, 8, 11, 19, 43, 67, 163],
+  "class_numbers": {"15": 2, "20": 2, "23": 3, "47": 5, "71": 7},
+  "partitions": {"100": "190569292", "200": "3972999029388", "1000": "24061467864032622473692149727991"},
+  "hardy_ramanujan_ratio": {"100": [0.95, 1.0], "1000": [0.98, 1.0]},
+  "prime_forms": {"x^2+y^2": "p = 2 or p = 1 mod 4", "x^2+2y^2": "p = 2 or p = 1, 3 mod 8", "x^2+3y^2": "p = 3 or p = 1 mod 3",
+                  "x^2+xy+y^2": "p = 3 or p = 1 mod 3", "x^2+5y^2": "p = 5 or p = 1, 9 mod 20", "2x^2+2xy+3y^2": "p = 2 or p = 3, 7 mod 20"},
+  "prime_races": {"mod 4": "3 ahead of 1 at every power of ten up to 10^10", "mod 3": "2 ahead of 1 at every power of ten up to 10^10",
+                  "balance_at_1e10": 0.0001}
+}
