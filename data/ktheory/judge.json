@@ -1,0 +1,50 @@
+[
+ {
+  "prediction": "W1",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "Witt groups [(3, 'Z4'), (5, 'Z2xZ2'), (7, 'Z4'), (9, 'Z2xZ2'), (11, 'Z4'), (13, 'Z2xZ2')]; mismatches []"
+ },
+ {
+  "prediction": "W2",
+  "held": true,
+  "rows_checked": 53,
+  "detail": "K1 cyclic of order q - 1 and K2 trivial for 53 finite fields; mismatches []"
+ },
+ {
+  "prediction": "R1",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "24 representation rings (145,430 non-zero products; largest multiplicity 28); failures []"
+ },
+ {
+  "prediction": "R2",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "chi(g^2) is a whole-number combination in all 24 rings (most negative coefficient -6); reflection representation identity on 23 groups; failures []"
+ },
+ {
+  "prediction": "B1",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "real modules of dimensions [1, 2, 4, 4, 8, 8, 8, 8, 16, 32, 64] satisfy the relations: True; cokernels ['Z2', 'Z2', '0', 'Z', '0', '0', '0', 'Z', 'Z2', 'Z2']"
+ },
+ {
+  "prediction": "B2",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "complex cokernels ['0', 'Z', '0', 'Z', '0', 'Z', '0', 'Z', '0', 'Z']"
+ },
+ {
+  "prediction": "C1",
+  "held": true,
+  "rows_checked": 305,
+  "detail": "group axioms for 305 discriminants (failures []); 2-rank = primes - 1 (failures [])"
+ },
+ {
+  "prediction": "C2",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "named class groups (mismatches {}); first non-cyclic at 84; 66 of 305 are not cyclic"
+ }
+]

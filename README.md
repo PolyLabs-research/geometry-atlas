@@ -12,6 +12,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 6 (special functions, kept small): docs/stop-06-report.md, data/special/.
 - Stop 7 (number theory: lattices, finite fields, partitions, primes): docs/stop-07-report.md, data/numbers/.
 - Stop 8 (linear algebra, kept small): docs/stop-08-report.md, data/linear/.
+- Stop 9 (K-theory: Witt groups, representation rings, Bott periodicity, class groups): docs/stop-09-report.md, data/ktheory/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

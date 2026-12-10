@@ -12,11 +12,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 ## Outcome
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
-imprecision 5); no other number or claim was found to be wrong. Of 138 items: 105 confirmed,
-19 partly, 14 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+imprecision 5); no other number or claim was found to be wrong. Of 151 items: 112 confirmed,
+24 partly, 15 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J).
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K).
 Five imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -253,6 +253,24 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 136 | Complex spinors have dimension 2^k for n = 2k or 2k+1 | Spinor (local Wikipedia) | CONFIRMED |
 | 137 | Radon-Hurwitz numbers; Adams: no more vector fields exist | Vector fields on spheres (local Wikipedia) | CONFIRMED |
 | 138 | Every maximal family of commuting sign-changes has the same size | none found | NOT FOUND. Computed: 61 greedy runs per algebra all agree, and an exhaustive search agrees for n up to 6 |
+
+## K. Stop 9 (K-theory), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 139 | Witt ring of a finite field: Z/4 for q = 3 mod 4, a group ring of Z/2 for q = 1 mod 4 | Witt group (local Wikipedia) | CONFIRMED |
+| 140 | Every form in 3 variables over a finite field has a non-trivial zero (Chevalley-Warning) | Chevalley-Warning theorem (local Wikipedia): found, read only in part | PARTLY. Computed on 48 forms |
+| 141 | K1 of a field is its group of units | Algebraic K-theory (local Wikipedia) | CONFIRMED |
+| 142 | K2 of a finite field is trivial | same page ("K2 is zero for any finite field"); web search for Quillen's computation | CONFIRMED |
+| 143 | K2 of a field is presented by symbols with the Steinberg relation (Matsumoto) | named on the same page; the presentation was not read | PARTLY |
+| 144 | The representation ring is the Grothendieck ring with tensor product | Representation ring (local Wikipedia) | CONFIRMED |
+| 145 | Adams operations; on characters, evaluate at the k-th power | Adams operation (local Wikipedia): ring homomorphisms. The character formula was not read | PARTLY. Computed on 24 rings |
+| 146 | Bott periodicity: Z2, Z2, 0, Z, 0, 0, 0, Z with period 8; complex 0, Z with period 2 | Bott periodicity theorem (local Wikipedia): the homotopy groups of O and U | CONFIRMED |
+| 147 | Clifford modules give those groups (Atiyah, Bott, Shapiro) | Clifford module (local Wikipedia) cites the paper; the cokernel statement was not read | PARTLY. Computed: the cokernels equal row 146's list |
+| 148 | The 2-rank of the class group is the number of primes dividing the discriminant, minus 1 | web search: arXiv 1508.06552; a survey of Gauss's genus theory | CONFIRMED (web search) |
+| 149 | Class groups of -84, -420, -23, -47, -71; 84 is the first that is not cyclic | OEIS A013658 (class number 4, contains 84) and A046005 (class number 8, contains 420), both equal to my lists up to 1000 | PARTLY. Class numbers confirmed; the structures follow from row 148 and were not found stated |
+| 150 | K0 of a ring of integers is Z plus the class group | Algebraic K-theory (local Wikipedia): K0 generalises the class group | CONFIRMED |
+| 151 | The composition algorithm for forms (Cohen, Algorithm 5.4.7) | none checked: written from memory | NOT FOUND. Validated: closure, identity, inverses, associativity and commutativity hold on all 305 groups |
 
 ## My imprecisions
 
