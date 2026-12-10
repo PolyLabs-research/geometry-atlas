@@ -1,0 +1,44 @@
+[
+ {
+  "prediction": "G1",
+  "held": true,
+  "rows_checked": 1078,
+  "detail": "34 primes from 5 to 151, 236,652 curves, 4,940 classes: Hasse (failures []); classes by trace = Kronecker class number on 1,078 (p, t) pairs (failures []); totals 2p + 6/2/4/0 (failures []); counts over p^2 on 328 curves (failures []); stop 7 agrees on 113 fundamental discriminants"
+ },
+ {
+  "prediction": "G2",
+  "held": true,
+  "rows_checked": 80,
+  "detail": "68 curves of genus 2 over 3, 5, 7: Weil's bound and the third count from the zeta function (failures []); Klein's quartic: 3 points over 2, 24 over 8; bound holds on 11 fields (failures [])"
+ },
+ {
+  "prediction": "G3",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "McKay graphs [(1, 'one node'), (2, 'A1^(1)'), (3, 'A2^(1)'), (4, 'A3^(1)'), (5, 'A4^(1)'), (6, 'A5^(1)'), (8, 'D4^(1)'), (10, 'A9^(1)'), (12, 'D5^(1)'), (20, 'D7^(1)'), (24, 'E6^(1)'), (120, 'E8^(1)')]; equal to stop 2's affine matrix and marks for 10 groups; Smith form of the finite part = stop 10's H1 for all 12 (failures [])"
+ },
+ {
+  "prediction": "G4",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "Molien series to degree 80 equal the predicted quotients for all 12 groups (failures []); degrees 12, 20, 30 and 6, 8, 12 are the icosahedron's and octahedron's vertices, faces, edges: True"
+ },
+ {
+  "prediction": "G5",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "lines [(4, 27), (5, 3), (7, 27), (8, 3), (11, 3), (13, 27), (16, 27)], points [(4, 45), (5, 31), (7, 99), (8, 73), (11, 133), (13, 261), (16, 369)] (mismatches []); the configurations of 27: 10 met, 45 triangles, 72 sixes, 51,840 symmetries = stop 1's E6 (51,840), all isomorphic (failures [])"
+ },
+ {
+  "prediction": "G6",
+  "held": true,
+  "rows_checked": 35,
+  "detail": "exceptional classes [1, 3, 6, 10, 16, 27, 56, 240], roots [0, 2, 8, 20, 40, 72, 126, 240]; Cartan matrix and root count of stop 2's A4, D5, E6, E7, E8 (failures []); the 27 classes = the 27 lines over 4 elements: True; = the 27 weights of E6 (node 1, dimension 27): True"
+ },
+ {
+  "prediction": "G7",
+  "held": true,
+  "rows_checked": 36,
+  "detail": "16 reflexive polygons, by boundary points [(3, 1), (4, 3), (5, 2), (6, 4), (7, 2), (8, 3), (9, 1)]; sum with dual = 12 for all (failures []); smooth ones have [3, 4, 4, 5, 6] vertices; h-vector join (failures []); point-count identity for 20 fully ringed polytopes (failures [])"
+ }
+]
