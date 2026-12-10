@@ -1,0 +1,221 @@
+{
+ "written": "2026-12-10, before any stop-21 code",
+ "groups": {
+  "count": 31,
+  "ricci_over_metric": 0.25,
+  "long_root_plane_curvature": "1/(4 h_dual)",
+  "short_divisor": {
+   "B": 2,
+   "C": 2,
+   "F4": 2,
+   "G2": 3
+  }
+ },
+ "second_einstein": {
+  "SU(3)/SO(3)": [
+   1,
+   6,
+   "1/11"
+  ],
+  "SU(4)/SO(4)": [
+   1,
+   4,
+   "1/7"
+  ],
+  "SU(5)/SO(5)": [
+   3,
+   10,
+   "3/17"
+  ],
+  "SO(5)/SO(4)": [
+   2,
+   3,
+   "1/2"
+  ],
+  "SO(6)/SO(5)": [
+   3,
+   4,
+   "3/5"
+  ],
+  "SO(7)/SO(6)": [
+   4,
+   5,
+   "2/3"
+  ],
+  "SU(4)/Sp(2)": [
+   3,
+   4,
+   "3/5"
+  ]
+ },
+ "second_einstein_note": "[numerator of c, denominator of c, t = c/(2-c)]; Ricci (c + t^2 (1-c))/(4t) on k, 1/2 - t/4 on p",
+ "berger": "t/4 once, 1/2 - t/4 twice",
+ "symmetric_spaces": {
+  "spheres_n": [
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "sphere_curvature": "1/(2(n-1))",
+  "CP_n": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "CP_max": "1/(n+1)",
+  "HP_n": [
+   1,
+   2,
+   3
+  ],
+  "HP_max": "1/(2(n+2))",
+  "OP2_max": "1/18",
+  "pinching": 4,
+  "ranks": {
+   "SU(3)/SO(3)": 2,
+   "SU(4)/SO(4)": 3,
+   "SU(5)/SO(5)": 4,
+   "SU(4)/S(U(2)xU(2))": 2,
+   "SU(5)/S(U(2)xU(3))": 2,
+   "SO(5)/SO(2)xSO(3)": 2,
+   "SO(7)/SO(3)xSO(4)": 3,
+   "Sp(3)/U(3)": 3,
+   "G2/SO(4)": 2,
+   "E6/F4": 2
+  },
+  "ricci_over_metric": 0.5,
+  "geodesic_length": "2 pi / sqrt(K_max)",
+  "count": 26
+ },
+ "gauss_bonnet": {
+  "ellipsoids": [
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    1,
+    1,
+    3
+   ],
+   [
+    2,
+    3,
+    3
+   ]
+  ],
+  "ellipsoid_total": 12.566370614359172,
+  "torus": [
+   3,
+   1
+  ],
+  "torus_total": 0.0,
+  "torus_absolute": 25.132741228718345
+ },
+ "hopf": {
+  "600-cell": {
+   "5": [
+    "icosahedron",
+    12,
+    10
+   ],
+   "3": [
+    "dodecahedron",
+    20,
+    6
+   ],
+   "2": [
+    "icosidodecahedron",
+    30,
+    4
+   ]
+  },
+  "24-cell": {
+   "3": [
+    "tetrahedron",
+    4,
+    6
+   ],
+   "2": [
+    "octahedron",
+    6,
+    4
+   ]
+  },
+  "great_decagons": 72,
+  "linking": 1
+ },
+ "torus_curves": [
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   5,
+   1
+  ]
+ ],
+ "moment_map": {
+  "samples": 400000,
+  "standard_errors": 4,
+  "n": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "systole_over_pi": {
+  "real projective 3-space": "1",
+  "L(3,1)": "2/3",
+  "L(4,1)": "1/2",
+  "L(5,1)": "2/5",
+  "L(5,2)": "2/5",
+  "L(6,1)": "1/3",
+  "L(10,1)": "1/5",
+  "L(10,3)": "1/5",
+  "L(12,5)": "1/6",
+  "L(15,4)": "2/15",
+  "L(20,9)": "1/10",
+  "L(30,11)": "1/15",
+  "3-sphere / quaternion group": "1/2",
+  "3-sphere / binary dihedral of order 12": "1/3",
+  "3-sphere / binary dihedral of order 20": "1/5",
+  "3-sphere / binary tetrahedral": "1/3",
+  "3-sphere / binary icosahedral": "1/5",
+  "3-sphere / quaternion group x Z3": "1/6",
+  "3-sphere / quaternion group x Z5": "1/10",
+  "3-sphere / binary dihedral of order 20 x Z3": "1/15",
+  "3-sphere / binary dihedral of order 12 x Z5": "1/15",
+  "3-sphere / binary tetrahedral x Z5": "1/15"
+ }
+}
