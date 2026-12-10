@@ -1,0 +1,12 @@
+{
+  "written": "2026-12-10, before any stop-4 code existed",
+  "scope": {"spheres": [1, 2, 3, 4, 5, 6], "cap_radius": "pi/3", "N_for_norms": [16, 32, 64, 128, 256, 512],
+            "N_for_fits": [64, 128, 256, 512], "N_for_centre": 1024},
+  "critical_index": "(n-1)/2",
+  "norm_growth_exponent": "max((n-1)/2 - delta, 0), within 0.07; at delta = (n-1)/2 the growth is logarithmic",
+  "circle_partial_sums": {"L_2N_minus_L_N": 0.2809, "tolerance": 0.005, "formula": "(4/pi^2) ln 2"},
+  "kernel_sign": {"non_negative_at_delta": "n", "takes_negative_values_at_delta": "n-1"},
+  "gibbs": {"limit_of_maximum": 1.0894899, "spheres": [1, 2], "tolerance_at_N_512": {"1": 0.002, "2": 0.01}},
+  "centre_exponent": {"formula": "(n-3)/2", "tolerance": 0.15},
+  "heat_kernel": "non-negative, total mass 1"
+}
