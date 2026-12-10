@@ -1,0 +1,90 @@
+{
+ "quaternions": {
+  "count": 120,
+  "closed": true,
+  "associative_sample": true,
+  "hull_faces": [
+   120,
+   720,
+   1200,
+   600
+  ],
+  "stop1_600_cell": "4d-0020",
+  "stop1_f_vector": [
+   120,
+   720,
+   1200,
+   600
+  ],
+  "same_mutual_angles_as_stop1_vertices": true,
+  "element_orders": {
+   "1": 1,
+   "2": 1,
+   "3": 20,
+   "4": 30,
+   "5": 24,
+   "6": 20,
+   "10": 24
+  }
+ },
+ "subgroups": {
+  "generated_by_at_most_two_elements": 76,
+  "classes": 12
+ },
+ "surfaces": {
+  "shapes": 217,
+  "by_dimension": {
+   "2": 16,
+   "3": 16,
+   "4": 38,
+   "5": 57,
+   "6": 53,
+   "7": 24,
+   "8": 13
+  },
+  "centrally_symmetric": 134,
+  "simplicial_and_symmetric": 19,
+  "face_cap": 20000,
+  "largest_face_count": 19680
+ },
+ "a1_join": {
+  "betti_from_degrees": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "computed_3_sphere": [
+   "Z",
+   "0",
+   "0",
+   "Z"
+  ],
+  "h1_of_quotient_by_order_2": "Z2",
+  "stop2_group": "PSU(2)",
+  "stop2_fundamental_group": "Z2"
+ },
+ "real_flags_join": {
+  "computed_mod_2": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "stop5_A2_length_counts": [
+   1,
+   2,
+   2,
+   1
+  ]
+ },
+ "orthoplex_dimensions_joined": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "seconds": 64.8
+}

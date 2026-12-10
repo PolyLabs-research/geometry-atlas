@@ -1,0 +1,56 @@
+[
+ {
+  "prediction": "T1",
+  "held": true,
+  "rows_checked": 120,
+  "detail": "120 quaternions closed under multiplication: True; hull faces [120, 720, 1200, 600], stop 1's 600-cell [120, 720, 1200, 600]; same mutual angles as stop 1's vertices: True"
+ },
+ {
+  "prediction": "T2",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "12 kinds of subgroup, orders [1, 2, 3, 4, 5, 6, 8, 10, 12, 20, 24, 120] (76 subgroups in all)"
+ },
+ {
+  "prediction": "T3",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "H1 of the 12 quotients ['0', 'Z2', 'Z3', 'Z4', 'Z5', 'Z6', 'Z2 + Z2', 'Z10', 'Z4', 'Z4', 'Z3', '0'] = subgroup made abelian; H0 = Z, H2 = 0, H3 = Z throughout (mismatches []); homology of the 3-sphere for orders [1, 120]"
+ },
+ {
+  "prediction": "T4",
+  "held": true,
+  "rows_checked": 1,
+  "detail": "icosahedron with opposite points identified: cells [6, 15, 10], homology ['Z', 'Z2', '0']"
+ },
+ {
+  "prediction": "T4b",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "19 simplicial centrally symmetric shapes (dimensions [2, 3, 4, 5, 6, 7, 8]) give the homology of projective space; mismatches []; named shapes missing []; e.g. 8-orthoplex ['Z', 'Z2', '0', 'Z2', '0', 'Z2', '0', 'Z']"
+ },
+ {
+  "prediction": "T5",
+  "held": true,
+  "rows_checked": 217,
+  "detail": "217 surfaces (dimensions 2 to 8, up to 19,680 faces) have mod-2 Betti numbers 1, 0, ..., 0, 1 and stop 1's face counts (mismatches []); 134 antipodal quotients all ones (mismatches [])"
+ },
+ {
+  "prediction": "T6",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "31 Lie types: total 2^rank, symmetric, top degree = dimension, b1 = b2 = 0, b3 = 1 (failures []); A1 = computed 3-sphere and H1 of the quotient by order 2 = fundamental group of PSU(2) (Z2): True"
+ },
+ {
+  "prediction": "T7",
+  "held": true,
+  "rows_checked": 122,
+  "detail": "31 flag manifolds (24 checked against stop 5's direct count by length; failures []); 91 Grassmannians (failures []); odd degrees vanish by the cell structure (borrowed)"
+ },
+ {
+  "prediction": "T8",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "(a) quotient by order 8 mod 2: [1, 2, 2, 1] = stop 5's A2 by length [1, 2, 2, 1]; (b) orthoplex quotients in dimensions [3, 4, 5, 6, 7, 8] = stop 6's Gaussian binomial (n, 1) (mismatches []); (c) Betti numbers mod 2, 3, 5 of the 12 quotients as implied (mismatches [])"
+ }
+]

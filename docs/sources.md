@@ -12,11 +12,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 ## Outcome
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
-imprecision 5); no other number or claim was found to be wrong. Of 151 items: 112 confirmed,
-24 partly, 15 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+imprecision 5); no other number or claim was found to be wrong. Of 175 items: 133 confirmed,
+27 partly, 15 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K).
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L).
 Five imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -271,6 +271,35 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 149 | Class groups of -84, -420, -23, -47, -71; 84 is the first that is not cyclic | OEIS A013658 (class number 4, contains 84) and A046005 (class number 8, contains 420), both equal to my lists up to 1000 | PARTLY. Class numbers confirmed; the structures follow from row 148 and were not found stated |
 | 150 | K0 of a ring of integers is Z plus the class group | Algebraic K-theory (local Wikipedia): K0 generalises the class group | CONFIRMED |
 | 151 | The composition algorithm for forms (Cohen, Algorithm 5.4.7) | none checked: written from memory | NOT FOUND. Validated: closure, identity, inverses, associativity and commutativity hold on all 305 groups |
+
+## L. Stop 10 (algebraic topology), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 152 | The 120 unit icosians form the binary icosahedral group and are the vertices of the 600-cell | Binary icosahedral group (local Wikipedia) | CONFIRMED |
+| 153 | Its subgroups up to conjugacy: cyclic of orders 1, 2, 3, 4, 5, 6, 10; binary dihedral of orders 8, 12, 20; binary tetrahedral; the whole group (12 kinds) | same page: the same list | CONFIRMED |
+| 154 | The binary icosahedral group is perfect (equal to its commutator subgroup) | same page | CONFIRMED |
+| 155 | The 3-sphere divided by it is Poincare's homology sphere | Homology sphere (local Wikipedia) | CONFIRMED |
+| 156 | H1 is the fundamental group made abelian | Hurewicz theorem (local Wikipedia) | CONFIRMED |
+| 157 | The quaternion group made abelian is Z2 x Z2 | Quaternion group (local Wikipedia): the commutator subgroup is the centre; the quotient is the Klein four-group | CONFIRMED |
+| 158 | The binary dihedral groups of orders 12 and 20 made abelian are Z4 | Spherical 3-manifold (local Wikipedia): abelianisation of order 4. Web search: arXiv 2604.18876 (C4 for odd n, C2 x C2 for even n) | CONFIRMED (structure from the web search) |
+| 159 | The binary tetrahedral group made abelian is Z3 | Binary tetrahedral group (local Wikipedia): quaternion group extended by C3. Web search: groupprops, SL(2,3), abelianisation Z3 | CONFIRMED (web search) |
+| 160 | A 3-dimensional lens space has homology Z, Z/p, 0, Z | Lens space (local Wikipedia): the general formula | CONFIRMED |
+| 161 | The quotient by a cyclic group of unit quaternions multiplying on one side is the lens space L(n,1) | Lens space (local Wikipedia): the definition by weights. That one-sided multiplication has weights (1, 1) is my own step | PARTLY (a label) |
+| 162 | Quotients by binary dihedral groups are prism spaces; the binary tetrahedral group gives the tetrahedral case | Spherical 3-manifold (local Wikipedia) | CONFIRMED (labels) |
+| 163 | Real projective n-space: Z in degree 0; Z2 in odd degrees below n; Z in degree n if n is odd; nothing else | Real projective space (local Wikipedia): the same formula | CONFIRMED |
+| 164 | Real projective n-space mod 2: one Z2 in every degree up to n | same page: stated for infinite projective space; for finite n it follows from rows 163 and 174 | PARTLY. Computed on 134 quotients |
+| 165 | The icosahedron with opposite points identified is the projective plane with 6 vertices, 15 edges, 10 triangles | Hemi-icosahedron (local Wikipedia) | CONFIRMED |
+| 166 | The rotation group SO(3) is real projective 3-space; fundamental group Z2 | 3D rotation group (local Wikipedia) | CONFIRMED |
+| 167 | Hopf: the cohomology of a compact Lie group is an exterior algebra on generators of odd degree | Hopf algebra (local Wikipedia) | CONFIRMED |
+| 168 | Those degrees are 2d - 1 for the degrees d of stop 2 (so b1 = b2 = 0, b3 = 1, total 2^rank) | Betti number (local Wikipedia): the Poincare polynomials of all compact simple Lie groups. All 31 types of my table equal that list | CONFIRMED |
+| 169 | Flag manifold: one cell for each Weyl group element, of dimension given by its length | Bruhat decomposition (local Wikipedia) | CONFIRMED |
+| 170 | Grassmannian: cells are the partitions in a k by (n - k) box; the count by size is the Gaussian binomial; Euler characteristic the binomial | Grassmannian, Schubert calculus, Gaussian binomial coefficient (local Wikipedia) | CONFIRMED |
+| 171 | Real Grassmannian mod 2: the same cells give the Betti numbers, one degree per box | web search: C. He, arXiv 1709.05623, crediting Ehresmann 1937 | CONFIRMED (web search) |
+| 172 | The space of flags in real 3-space is the 3-sphere divided by the quaternion group | web search: arXiv 2006.14417 | CONFIRMED (web search) |
+| 173 | Real flag manifolds mod 2: the cells give the Betti numbers (elements of the Weyl group by length) | web search: Rabelo and San Martin, arXiv 1810.00934 (boundary coefficients 0 or +-2); arXiv 2306.01127 (type A) | CONFIRMED (web search) |
+| 174 | Universal coefficients: homology with coefficients A is H_i tensor A plus Tor(H_(i-1), A) | Universal coefficient theorem (local Wikipedia) | CONFIRMED |
+| 175 | The homology of a quotient by a free action comes from the chain complex of orbits; the quotient of the 3-sphere has the group as fundamental group | Spherical 3-manifold (local Wikipedia): the fundamental group. The orbit complex was not looked up | PARTLY. Checked two ways on the 600-cell (rows of spherical_spaces and polytope_surfaces agree) |
 
 ## My imprecisions
 
