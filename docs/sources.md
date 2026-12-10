@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 271 items: 190 confirmed, 54 partly, 27 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 286 items: 201 confirmed, 56 partly, 29 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R).
-Eight imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S).
+Nine imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -427,6 +427,26 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 270 | Jordan algebras; Hermitian 3 by 3 matrices over R, C, H and the octonions; the 27-dimensional one is the exceptional (Albert) algebra | Jordan algebra, Albert algebra (local Wikipedia) | CONFIRMED |
 | 271 | Their derivations are of types A1, A2, C3, F4 (dimensions 3, 8, 21, 52), and with the trace-free multiplications A2, twice A2, A5, E6 (8, 16, 35, 78) | Freudenthal magic square (local Wikipedia): A1, A2, C3, F4 were read; Albert algebra: automorphisms of type F4, a related group of type E6. The second row was not read in full | PARTLY. Computed |
 
+## S. Stop 17 (field theory and polynomials), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 272 | Dedekind: modulo a prime not dividing the discriminant, the degrees of the factors are the cycle lengths of an element of the Galois group | web search: a lecture handout states it in these terms | CONFIRMED (web search) |
+| 273 | Frobenius and Chebotarev: each type occurs for a share of the primes equal to its share of the group | Chebotarev density theorem (local Wikipedia); web search for the form with cycle types | CONFIRMED |
+| 274 | x^4 + 8x + 12 has group A4; x^5 - 5x + 12 the dihedral group of order 10; x^5 - 2 the affine group of order 20 | web search: arXiv 2508.18595 (A4, discriminant 576^2); an Axiom worked example (dihedral, order 10); the general result for x^p - a | CONFIRMED (web search) |
+| 275 | x^5 + 20x + 16 has group A5 | web search: lecture notes, and an exercise that derives this polynomial | CONFIRMED (web search) |
+| 276 | x^7 - 7x + 3 has the simple group of order 168 (Trinks) | web search: Elkies's page on trinomials | CONFIRMED (web search) |
+| 277 | x^5 - x - 1 cannot be solved by radicals | Abel-Ruffini theorem (local Wikipedia): this equation is its example | CONFIRMED |
+| 278 | The groups of the other 12 polynomials (x^3 - 2, x^3 - 3x + 1, x^4 - x - 1, x^4 - 2, x^4 + 1, the cyclotomic ones, x^6 - x - 1, x^6 - 2, x^7 - x - 1, x^7 - 2, the two period polynomials) | not looked up one by one | NOT FOUND. Computed: for each, every factor type and its frequency agree with the stated group |
+| 279 | The discriminant is a perfect square exactly when the group has only even permutations | Discriminant (local Wikipedia): the discriminant as the square of a product of differences; the statement itself was not on the lines read | PARTLY. Computed on 19 polynomials |
+| 280 | Gauss's periods generate the subfields of the field of p-th roots of unity; their polynomial has whole-number coefficients | Gaussian period (local Wikipedia) | CONFIRMED |
+| 281 | Modulo another prime l the period polynomial splits into factors of one degree, the order of l modulo the subgroup | my statement of the law; not looked up | NOT FOUND. Computed: 17,778 factorisations, no exception |
+| 282 | The n-th cyclotomic polynomial modulo p has all factors of degree the order of p modulo n; the 105th is the first with a coefficient other than -1, 0, 1 | Cyclotomic polynomial (local Wikipedia): both | CONFIRMED |
+| 283 | A field with p^n elements has one subfield for each divisor of n; x -> x^p generates its symmetries; the elements of degree d number d times the irreducible polynomials of degree d | Finite field (local Wikipedia): the subfields; the count was not on the lines read | PARTLY. Computed on 14 fields |
+| 284 | Gauss and Wantzel: the n-gon can be drawn exactly when n is a power of 2 times distinct Fermat primes; the formula for cos(2 pi / 17) | Constructible polygon, Heptadecagon (local Wikipedia): the theorem and the same formula | CONFIRMED |
+| 285 | 2 cos(2 pi / n) has degree phi(n)/2 | Minimal polynomial of 2cos(2pi/n) (local Wikipedia) | CONFIRMED |
+| 286 | An equation can be solved by radicals exactly when its group is solvable | Galois theory (local Wikipedia) | CONFIRMED |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -451,6 +471,10 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 8. Stop 15, first build: for Hurwitz's quaternions the build applied the trace of Q(sqrt 5) on top of the
    reduced trace, which doubles every entry, and returned -64 where -4 was predicted. The form was
    corrected to the reduced trace over the rationals (-4). The prediction was not changed.
+9. Stop 17, first run of the judge: F4 was marked failed for 15 values of n from 59 up. The check I had
+   written evaluated a polynomial of degree up to 48, with coefficients up to 10^9, at 2 cos(2 pi / n)
+   in floating point, and the result was rounding noise. The degrees were right for every n. The check
+   was replaced by an exact identity between polynomials, which holds for all 98. The prediction was not changed.
 
 ## What this check does not do
 

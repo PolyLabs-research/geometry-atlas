@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "F1",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "19 polynomials, 2,260 primes each: every factor type is a cycle type of the stated group, every common type is seen, largest frequency deviation 0.013 (allowed 0.04); discriminant square exactly for ['C3', 'A4', 'V4', 'A5', 'D5', 'C5', 'PSL(2,7)', 'C7'] (failures []); irreducibility shown by the degrees alone for 18"
+ },
+ {
+  "prediction": "F2",
+  "held": true,
+  "rows_checked": 179,
+  "detail": "(a) 59 period polynomials (p up to 43), 17,778 factorisations: all of one degree as predicted (failures []); (b) cyclotomic polynomials to n = 60 at primes below 200 (failures []); (c) coefficients -1, 0, 1 below 105 (exceptions []), the 105th reaches -2"
+ },
+ {
+  "prediction": "F3",
+  "held": true,
+  "rows_checked": 52,
+  "detail": "14 fields up to 729 elements: fixed sets of size p^gcd(d, n), all subfields; one subfield per divisor; Frobenius of order n; elements by degree = d times the number of irreducible polynomials (failures [] [])"
+ },
+ {
+  "prediction": "F4",
+  "held": true,
+  "rows_checked": 98,
+  "detail": "degree of the polynomial of 2 cos(2 pi / n) = phi(n)/2 and exact identity with the cyclotomic polynomial for n = 3 to 100 (failures []); constructible: 24 values, as listed: True; 17-gon formula off by 0.0e+00; stop 1's 10 polygon groups crystallographic exactly when the degree is 1 (failures []); irreducibility shown by factor degrees for 84 of 98"
+ },
+ {
+  "prediction": "F5",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "orders [6, 3, 24, 12, 8, 4, 4, 120, 60, 20, 10, 5, 720, 6, 12, 5040, 168, 42, 7]; not solvable: ['A5', 'PSL(2,7)', 'S5', 'S6', 'S7']; A5 by order {'1': 1, '2': 15, '3': 20, '5': 24} = stop 10's quaternions with q and -q identified {'1': 1, '2': 15, '3': 20, '5': 24}"
+ }
+]
