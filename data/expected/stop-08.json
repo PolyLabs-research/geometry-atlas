@@ -1,0 +1,11 @@
+{
+  "written": "2026-12-10, before any stop-8 code existed",
+  "cartan_invariant_factors": {"A_n": "[n+1]", "B_n": "[2]", "C_n": "[2]", "D_n": "[4] for n odd, [2, 2] for n even",
+                               "E6": [3], "E7": [2], "E8": [], "F4": [], "G2": []},
+  "gram_invariant_factors": {"simply laced": "as the Cartan matrix", "B_n": "n twos", "C_n": "as D_n", "F4": [2, 2], "G2": [3]},
+  "plane_rank_mod_p": {"2": 4, "3": 7, "4": 10, "5": 16, "7": 29, "8": 28, "9": 37},
+  "plane_det_of_N_Nt": "(q+1)^2 q^(v-1)",
+  "clifford_module_dim_negative": [1, 2, 4, 4, 8, 8, 8, 8, 16, 32, 64],
+  "clifford_module_dim_positive": [1, 1, 2, 4, 8, 8, 16, 16, 16, 16, 32],
+  "vector_fields_on_spheres": {"2": 1, "4": 3, "6": 1, "8": 7, "12": 3, "16": 8, "24": 7, "32": 9, "odd": 0}
+}
