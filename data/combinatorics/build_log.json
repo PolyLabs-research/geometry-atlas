@@ -1,0 +1,21 @@
+{
+ "designs": {
+  "geometries": 16,
+  "incidences": 5068,
+  "seconds": 5.1
+ },
+ "arrangements": {
+  "groups": 29,
+  "built": 29,
+  "flats": 59313,
+  "seconds": 7.6
+ },
+ "faces": {
+  "shapes_with_h": 206,
+  "simple": 198,
+  "simplicial": 30,
+  "groups": 29,
+  "seconds": 4.7
+ },
+ "total_seconds": 17.5
+}

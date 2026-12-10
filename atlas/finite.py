@@ -100,6 +100,7 @@ class PermGroup:
     def _enumerate(self):
         ident = np.arange(self.R, dtype=np.uint8)[None, :]
         chunks, hs, parent, gen = [ident], [self.hsh(ident)], [np.array([-1])], [np.array([-1])]
+        depths, layer = [np.array([0])], 0
         seen = hs[0].copy()
         frontier, base, total = ident, 0, 1
         while len(frontier):
@@ -112,7 +113,9 @@ class PermGroup:
             sel = np.sort(first[seen[pos] != uh])
             base = total
             frontier = cand[sel]
+            layer += 1
             if len(sel):
+                depths.append(np.full(len(sel), layer))
                 chunks.append(frontier)
                 hs.append(hh[sel])
                 parent.append(cpar[sel])
@@ -123,6 +126,14 @@ class PermGroup:
         self.H = np.concatenate(hs)
         self.parent = np.concatenate(parent)
         self.gen = np.concatenate(gen)
+        self.depth = np.concatenate(depths)          # length of each element in the generators
+
+    def descents(self):
+        """Number of generators s with length(w*s) < length(w), for every element w."""
+        out = np.zeros(self.order, dtype=np.int64)
+        for s in self.perms:
+            out += self.depth[self.lookup(self.hsh(self.G[:, s]))] < self.depth
+        return out
 
     def word(self, i):
         out = []

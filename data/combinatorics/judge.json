@@ -1,0 +1,74 @@
+[
+ {
+  "prediction": "D1",
+  "held": true,
+  "rows_checked": 16,
+  "detail": "16 geometries are 2-designs with the predicted parameters; mismatches []"
+ },
+ {
+  "prediction": "D2",
+  "held": true,
+  "rows_checked": 16,
+  "detail": "symmetry group sizes by search = predicted = formula; mismatches {} []"
+ },
+ {
+  "prediction": "D3",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "triple systems: [(7, 30, 168), (9, 840, 432)] (points, labelled, symmetries); labelled = v!/symmetries; mismatches []"
+ },
+ {
+  "prediction": "D4",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "prime powers [2, 3, 4, 5, 7, 8, 9, 11, 13, 16, 17, 19, 23, 25, 27, 29]; ruled out by Bruck-Ryser [6, 14, 21, 22, 30]"
+ },
+ {
+  "prediction": "M1",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "29 of 29 arrangements built; characteristic polynomial = product of (t - exponent), regions = group order; mismatches []"
+ },
+ {
+  "prediction": "M2",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "sums of |Moebius| per rank = stop 3's fixed-space counts; mismatches []"
+ },
+ {
+  "prediction": "M3",
+  "held": true,
+  "rows_checked": 28,
+  "detail": "every pair of mirrors in exactly one rank-2 flat; mismatches []"
+ },
+ {
+  "prediction": "M4",
+  "held": true,
+  "rows_checked": 22,
+  "detail": "type A: Stirling and Bell numbers, Cayley's count of bases; type B totals; H3 and B3 by rank; mismatches []"
+ },
+ {
+  "prediction": "F1",
+  "held": true,
+  "rows_checked": 206,
+  "detail": "h-vector symmetric for 198 simple and 30 simplicial shapes; mismatches []"
+ },
+ {
+  "prediction": "F2",
+  "held": true,
+  "rows_checked": 206,
+  "detail": "g-theorem conditions; mismatches []"
+ },
+ {
+  "prediction": "F3",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "h-vector of the fully ringed polytope = descent counts for 29 groups; Eulerian numbers for 11 of them; mismatches []"
+ },
+ {
+  "prediction": "F4",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "length counts = product over degrees; one longest element, of length = number of mirrors; mismatches []"
+ }
+]

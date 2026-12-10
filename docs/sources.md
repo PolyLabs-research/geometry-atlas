@@ -11,10 +11,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 ## Outcome
 
-No number or claim taken from memory was found to be wrong. Of 80 items: 63 confirmed,
-9 partly, 8 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+No number or claim taken from memory was found to be wrong. Of 96 items: 76 confirmed,
+12 partly, 8 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
-rows 70 to 80 cover stop 4 (5, 2, 4; section F). Four imprecisions of mine are listed at the end.
+rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G).
+Four imprecisions of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -169,6 +170,27 @@ recalled, and one search each did not surface a statement of them. Each of those
 | 78 | Pinsky: partial sums of a ball's indicator fail to converge at its centre from dimension 3 | Pinsky phenomenon (local Wikipedia); web search (Pinsky 1993; Taylor 2001 for compact manifolds) | CONFIRMED |
 | 79 | The size of that error is N^((n-3)/2) | none found | NOT FOUND. Computed: within 0.014 of it on all six spheres |
 | 80 | Heat summation has a non-negative kernel of mass 1 | not stated on the Heat kernel page | NOT FOUND. Computed |
+
+## G. Stop 5 (combinatorics), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 81 | A projective plane of order N has N^2 + N + 1 points and lines; one exists for every prime power | Projective plane (local Wikipedia) | CONFIRMED |
+| 82 | The symmetries of a plane over a field are the semilinear maps, which gives the size formulas | Collineation; Fano plane (168); Hesse configuration (432); PG(3,2) (20,160) (local Wikipedia) | CONFIRMED. Three of the 16 sizes were found quoted; the other 13 are the formula, which the search reproduced |
+| 83 | Triple systems on 7 and 9 points are unique; 30 and 840 labelled ones | Steiner system (local Wikipedia): unique up to isomorphism | PARTLY. The labelled counts were not found quoted; computed, and equal to v! / symmetries |
+| 84 | Bruck-Ryser; order 10 ruled out by computer; other orders open | Bruck-Ryser-Chowla theorem; Projective plane (local Wikipedia): rules out 6 and 14, allows 10 and 12, 10 shown not to exist | CONFIRMED |
+| 85 | The characteristic polynomial of a reflection arrangement is the product of (t - exponent) | web search: Terao; Arnold and Saito (arXiv 0906.2208, 1512.00867) | CONFIRMED (web search) |
+| 86 | Number of regions = (-1)^n times the polynomial at -1 (Zaslavsky) | Arrangement of hyperplanes (local Wikipedia) | CONFIRMED |
+| 87 | Sums of |Moebius| per rank = counts of elements by fixed-space dimension (Orlik-Solomon) | web search mentions Orlik and Solomon's work, not this identity | PARTLY. It follows from rows 60 and 85; computed on 29 groups |
+| 88 | Flats of the type A arrangement = partitions of a set (Stirling and Bell numbers) | Partition of a set (local Wikipedia): the partition lattice is the lattice of flats of the complete graph's matroid | CONFIRMED |
+| 89 | Cayley's formula; bases of a graph's matroid are its spanning trees | Cayley's formula; Graphic matroid (local Wikipedia) | CONFIRMED |
+| 90 | Type B totals 6, 24, 116, 648, 4088 (Dowling numbers) | OEIS A007405 (fetched 2026-12-10): 1, 2, 6, 24, 116, 648, 4088 | CONFIRMED for the numbers; that they count these flats rests on the agreement with my five totals |
+| 91 | H3: 15 mirrors, with 6 fivefold, 10 threefold and 15 twofold axes | Icosahedral symmetry (local Wikipedia): 15 mirror planes, 6 axes of order 5, 10 of order 3 | PARTLY. The 15 twofold axes were not in the lines read |
+| 92 | Dehn-Sommerville equations | Dehn-Sommerville equations (local Wikipedia) | CONFIRMED |
+| 93 | The g-theorem | H-vector (local Wikipedia): McMullen's conjecture, proved by Billera and Lee, and Stanley | CONFIRMED |
+| 94 | The h-vector of the fully ringed polytope counts group elements by descents | web search: the W-Eulerian polynomial is the h-polynomial of the Coxeter complex (arXiv 0709.4291, 1401.6273) | CONFIRMED (web search). That the polytope is the dual of that complex was not quoted |
+| 95 | Eulerian numbers of types A and B | OEIS A008292 and A060187 (fetched 2026-12-10) | CONFIRMED |
+| 96 | Elements by length = product of (1 + q + ... + q^(d-1)); one longest element, of length = number of mirrors | web search: Reiner's notes on Poincare series; Longest element of a Coxeter group (local Wikipedia) | CONFIRMED |
 
 ## My imprecisions
 

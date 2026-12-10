@@ -8,6 +8,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 2 (Lie groups, entered through root systems): docs/stop-02-report.md, data/lie/.
 - Stop 3 (harmonic analysis on groups): docs/stop-03-report.md, data/harmonic/.
 - Stop 4 (series and summability, kept small): docs/stop-04-report.md, data/summability/.
+- Stop 5 (combinatorics: designs, mirror matroids, face counts): docs/stop-05-report.md, data/combinatorics/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.
