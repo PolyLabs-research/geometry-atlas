@@ -12,12 +12,12 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 ## Outcome
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
-imprecision 5); no other number or claim was found to be wrong. Of 175 items: 133 confirmed,
-27 partly, 15 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
+number or claim was found to be wrong. Of 192 items: 143 confirmed, 33 partly, 16 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L).
-Five imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M).
+Six imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -301,6 +301,28 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 174 | Universal coefficients: homology with coefficients A is H_i tensor A plus Tor(H_(i-1), A) | Universal coefficient theorem (local Wikipedia) | CONFIRMED |
 | 175 | The homology of a quotient by a free action comes from the chain complex of orbits; the quotient of the 3-sphere has the group as fundamental group | Spherical 3-manifold (local Wikipedia): the fundamental group. The orbit complex was not looked up | PARTLY. Checked two ways on the 600-cell (rows of spherical_spaces and polytope_surfaces agree) |
 
+## M. Stop 11 (category theory and homological algebra), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 176 | A map G/H -> G/K that respects the action is a point of G/K fixed by H; the counts are Burnside's table of marks, which is triangular | Burnside ring (local Wikipedia): marks are fixed points, the table is triangular. Web search: nLab, the mark is the set of maps from G/H | CONFIRMED |
+| 177 | The counting rule used by hand: marks = (order of the normaliser of H) / (order of K) x (conjugates of H inside K) | web search: the sources give the mirror form, (index of K in its normaliser) x (conjugates of K containing H). The two count the same set of group elements; my form was not found | PARTLY. The hand table equals the computed one in all 144 entries |
+| 178 | Normalisers in the icosahedral rotation group: S3 for Z3, the four-group for Z2, D5 for Z5, A4 for the four-group; A4, D5, S3 are their own normalisers | not looked up | NOT FOUND. Checked by data: the normaliser orders computed here agree |
+| 179 | The icosahedral rotation group moves 5 points and 6 points doubly transitively, and 10 points with orbits 1, 3, 6 for a point's stabiliser | Alternating group (local Wikipedia): A5 = PSL2(5). Petersen graph: S5 on 10 vertices. The transitivity statements were not read | PARTLY. The three named products came out as predicted |
+| 180 | The Burnside ring: G-sets with disjoint union and product; taking marks respects both | Burnside ring (local Wikipedia) | CONFIRMED |
+| 181 | G/H x G/K has one orbit for each double coset HgK, with stabiliser the intersection of H and gKg^-1 | web search: found for representations (Mackey's formula, nLab "double coset"); not found word for word for G-sets | PARTLY. Computed on 78 pairs (753 orbits) |
+| 182 | The mapping cone: a long exact sequence; no homology exactly when the map is an isomorphism on homology | Mapping cone (homological algebra) (local Wikipedia) | CONFIRMED |
+| 183 | A covering map of closed oriented manifolds has degree equal to its number of sheets | Degree of a continuous mapping, Covering space (local Wikipedia): the two definitions. The equality was not read | PARTLY. Computed on 553 arrows |
+| 184 | Hurewicz's map commutes with maps of spaces (it is natural) | Hurewicz theorem (local Wikipedia): the isomorphism. Naturality was not read | PARTLY. Computed on 553 arrows |
+| 185 | Group homology is Tor over the group ring; any projective resolution computes it | Group cohomology (local Wikipedia) | CONFIRMED |
+| 186 | The boundary formula of the bar resolution (written from memory) | Group cohomology (local Wikipedia): the coboundary formula, the same terms and signs | CONFIRMED |
+| 187 | A finite group acting freely on the 3-sphere has homology of period 4: the group made abelian, 0, Z/order, 0 | web search: arXiv math/9809055, Prop. 5.1, stated for cohomology (Z/order in degrees divisible by 4, the group made abelian in degrees 4k + 2); the homology form is that plus row 188 | CONFIRMED (web search) |
+| 188 | Cohomology from homology: the torsion moves up one degree (universal coefficients with Ext) | Universal coefficient theorem (local Wikipedia) | CONFIRMED |
+| 189 | The binary icosahedral group has H1 = H2 = 0 | Binary icosahedral group (local Wikipedia): "superperfect" | CONFIRMED |
+| 190 | A database schema is a category and a database is a functor from it to sets (Spivak) | Olog (local Wikipedia): Spivak and Kent 2012; objects and arrows with values in the category of sets | CONFIRMED |
+| 191 | Euler characteristic of a finite category: the sum of the entries of the inverse of the matrix of arrow counts; 1 when there is a terminal object (Leinster) | Euler characteristic (local Wikipedia) cites Leinster 2008. Web search: arXiv 1903.03818, 1007.3868 | CONFIRMED (web search). Not a prediction: the value 1 was read from the data |
+| 192 | The Weyl group of the two affine Cartan matrices on 2 nodes is the infinite dihedral group (the reason C8 failed) | Infinite dihedral group (local Wikipedia): listed in the family of affine symmetric groups. The twisted case was not found | PARTLY |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -314,6 +336,10 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    when adding). The claim itself held for all 20.
 5. Stop 7, prediction L4: I wrote that the dual of A_n has 2(n+1) shortest vectors. True for n >= 2; for
    n = 1 there are 2. The two families of n+1 vectors I was counting are one and the same when n = 1.
+6. Stop 11, prediction C8: I predicted that every join column in the atlas has a value in every row. In
+   data/lie/cartan the column coxeter_group is empty for 2 of 89 rows: the two affine matrices on 2 nodes,
+   whose reflection group is the infinite dihedral group, which stop 1's table (finite labels only) does not
+   hold. Stop 2's report says so (87 of 89 matrices map to a stop-1 group); I forgot it when writing C8.
 
 ## What this check does not do
 

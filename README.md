@@ -14,6 +14,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 8 (linear algebra, kept small): docs/stop-08-report.md, data/linear/.
 - Stop 9 (K-theory: Witt groups, representation rings, Bott periodicity, class groups): docs/stop-09-report.md, data/ktheory/.
 - Stop 10 (algebraic topology: quotients of the 3-sphere from the 600-cell, projective spaces, Betti numbers of Lie groups, flag manifolds, Grassmannians): docs/stop-10-report.md, data/topology/.
+- Stop 11 (category theory and homological algebra: the orbit category of the 600-cell's group, a functor to chain complexes, mapping cones, a natural transformation, group homology from two resolutions, the atlas's own joins): docs/stop-11-report.md, data/category/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

@@ -1,0 +1,50 @@
+[
+ {
+  "prediction": "C1",
+  "held": true,
+  "rows_checked": 144,
+  "detail": "table of marks equals the hand calculation (mismatches []); 553 arrows, 201 isomorphisms; composition well defined on 62,272 pairs, identities, associative on 20,000 sampled triples"
+ },
+ {
+  "prediction": "C2",
+  "held": true,
+  "rows_checked": 78,
+  "detail": "78 products split into 753 orbits, marks multiply (failures []); named cases [\"24x24 = {'6': 1, '24': 1}\", \"20x20 = {'4': 1, '20': 1}\", \"12x12 = {'2': 1, '4': 1, '12': 1}\"] (mismatches {})"
+ },
+ {
+  "prediction": "C3",
+  "held": true,
+  "rows_checked": 553,
+  "detail": "553 cell maps commute with the boundaries; composition respected on 62,272 pairs; identities to identities; degree in dimension 3 = |K|/|H| for every arrow (failures [])"
+ },
+ {
+  "prediction": "C4",
+  "held": true,
+  "rows_checked": 553,
+  "detail": "cone homology = 0, cokernel, kernel, Z/index, 0 for all 553 arrows (failures []); kernel and cokernel as listed for all 41 pairs of kinds (mismatches []); no homology exactly for the 201 isomorphisms (exceptions [])"
+ },
+ {
+  "prediction": "C5",
+  "held": true,
+  "rows_checked": 565,
+  "detail": "path rule: homomorphism onto H1 with kernel the commutator subgroup on 12 spaces (15,775 pairs; failures []); commutes with all 553 arrows (1,123 loops; failures [])"
+ },
+ {
+  "prediction": "C6",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "spliced resolution: Z, H made abelian, 0, Z/|H|, 0, ... for all 12 groups (failures []); bar resolution agrees in degrees 1 to 3 for orders [2, 3, 4, 5, 6, 8, 10, 12, 20, 24] (failures []); predicted for [2, 3, 4, 5, 6, 8]"
+ },
+ {
+  "prediction": "C7",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "cohomology of the 12 spaces: Z, 0, H made abelian, Z (failures [])"
+ },
+ {
+  "prediction": "C8",
+  "held": false,
+  "rows_checked": 34,
+  "detail": "79 tables, 34 declared join columns: 4 keys without repeats True; not total: ['lie/cartan.coxeter_group (2 missing, 0 dangling)']; 2 triangles on 465 rows, mismatches []"
+ }
+]

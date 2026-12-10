@@ -1,0 +1,45 @@
+{
+ "stop10_join": {
+  "cells_equal": true,
+  "abelianised_equal": true
+ },
+ "fundamental_cycle_projects_to_order_times_generator": true,
+ "category": {
+  "objects": 12,
+  "arrows": 553,
+  "isomorphisms": 201,
+  "composable_pairs": 62272,
+  "composition_well_defined": true,
+  "identities": true,
+  "associative_on_sampled_triples": true,
+  "triples_sampled": 20000
+ },
+ "extras": {
+  "subgroups": 76,
+  "moebius_trivial_to_whole_group": 0,
+  "euler_characteristic_of_the_category": "1"
+ },
+ "functor": {
+  "arrows": 553,
+  "all_chain_maps": true,
+  "identities_to_identities": true,
+  "composition_respected": true,
+  "pairs_checked": 62272
+ },
+ "schema": {
+  "tables": 79,
+  "rows_in_all_tables": 582815,
+  "arrows": 34,
+  "total": 33,
+  "keys_unique": {
+   "coxeter/constructions.construction": true,
+   "coxeter/groups.group": true,
+   "coxeter/shapes.shape": true,
+   "lie/algebras.algebra": true
+  },
+  "triangles": 2,
+  "triangle_rows": 465,
+  "triangle_mismatches": 0
+ },
+ "seconds": 342.5
+}
