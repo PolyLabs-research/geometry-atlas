@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 302 items: 208 confirmed, 61 partly, 33 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 329 items: 231 confirmed, 65 partly, 33 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T).
-Ten imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U).
+Twelve imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -468,6 +468,38 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 301 | Griffiths: Hodge numbers of a smooth hypersurface are dimensions of pieces of the Jacobian ring; surfaces of degree 3, 4, 5, 6 have (h20, h11) = (0, 7), (1, 20), (4, 45), (10, 86) | web search: the indexing by (q + 1)d - n - 1 (arXiv math/0702105). The numbers were not found stated | PARTLY. Computed |
 | 302 | A power series in several variables converges on a domain whose shape in logarithmic coordinates is convex, read off the growth of the coefficients | Function of several complex variables (local Wikipedia): power series; the convexity statement was not on the lines read | PARTLY. Computed for four series |
 
+## U. Stop 19 (functions of a complex variable), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 303 | The map of the disc onto a regular n-gon is the integral of (1 - w^n)^(-2/n) (Schwarz and Christoffel) | Schwarz-Christoffel mapping (local Wikipedia): disc or half-plane onto a polygon, the general formula. Lemniscate elliptic functions, Dixon elliptic functions (local Wikipedia): the maps of the disc onto a square and an equilateral triangle are such integrals. Web search: f_N(z) = c_N times the integral of (1 - w^N)^(-2/N), in a paper on regular polygons | CONFIRMED |
+| 304 | The corners lie at distance R = Gamma(1/n) Gamma(1 - 2/n) / (n Gamma(1 - 1/n)) | web search: a paper's constant Gamma(1 - 1/K) / (Gamma(1 + 1/K) Gamma(1 - 2/K)) for the map onto a regular K-gon with corners at distance 1; this is 1/R, since Gamma(1 + 1/n) = Gamma(1/n)/n. (My search query left out the n, and the summary pointed that out; the registered formula has it.) | CONFIRMED (web search). Computed by numerical integration for n = 3 to 12 |
+| 305 | R for the square is 1.3110287771, half the lemniscate constant | Lemniscate constant (local Wikipedia): 2.62205755, half of which is 1.311028775 | CONFIRMED |
+| 306 | R for the triangle is 1.76664 | OEIS A290570: 1.7666387502854... = (1/3) Gamma(1/3)^2 / Gamma(2/3) | CONFIRMED |
+| 307 | The argument principle: the winding number of the image of a closed curve is the number of zeros minus poles inside | Argument principle (local Wikipedia), which also requires the curve to avoid the zeros (see imprecision 11) | CONFIRMED |
+| 308 | Gauss and Lucas: the critical points of a polynomial lie in the convex hull of its zeros | Gauss-Lucas theorem (local Wikipedia) | CONFIRMED |
+| 309 | The Mahler measure is the product of the absolute values of the zeros outside the unit circle (times the leading coefficient); it is 1 exactly for products of cyclotomic polynomials (Kronecker) | Mahler measure (local Wikipedia): the definition; Kronecker's theorem | CONFIRMED |
+| 310 | Lehmer's polynomial x^10 + x^9 - x^7 - x^6 - x^5 - x^4 - x^3 + x + 1 has measure 1.1762808183 | Lehmer's conjecture (local Wikipedia): the same polynomial, 1.176280818. OEIS A073011: 1.17628081825991750654 | CONFIRMED |
+| 311 | The 16 non-cyclotomic polynomials of stop 17 have measure above 1.17628 | Lehmer's conjecture (local Wikipedia): Lehmer's value is the smallest known above 1; that nothing lies between is an open conjecture, proved by Smyth for polynomials that do not read the same backwards. No source for these 16 | PARTLY. Computed: the smallest of the 16 is 1.3709572 (x^6 - x - 1) |
+| 312 | zeta(2), zeta(4), zeta(6) = pi^2/6, pi^4/90, pi^6/945; zeta(0) = -1/2; zeta(-1) = -1/12 | Particular values of the Riemann zeta function (local Wikipedia): all five | CONFIRMED |
+| 313 | Riemann's functional equation relates zeta(s) and zeta(1 - s) in the whole plane | Riemann zeta function (local Wikipedia): Riemann's functional equation; the trivial zeros come from its sine factor | CONFIRMED |
+| 314 | The first ten zeros on the critical line: 14.134725, 21.022040, 25.010858, 30.424876, 32.935062, 37.586178, 40.918719, 43.327073, 48.005151, 49.773832 | Riemann zeta function (local Wikipedia): 14.135, 21.022, 25.011. OEIS A058303, A065453, A192492, A305741, A305742, A305743: zeros 1, 4, 5, 6, 7, 8 to 30 digits (14.134725141734693, 30.424876125859513, 32.935061587739189, 37.586178158825671, 40.918719012147495, 43.327073280914999). Web search: zeros 2, 3, 9, 10 (21.02203964, 25.01085758, 48.0051508812, 49.7738324777). OEIS A013629 and A002410: the whole parts and nearest whole numbers of all ten | CONFIRMED. The build's values agree with OEIS to 13 digits |
+| 315 | There are 29 zeros up to height 100 and 649 up to height 1,000 | OEIS A072080 (number of zeros with imaginary part below 10^n): 0, 29, 649, 10142 | CONFIRMED |
+| 316 | Z(t) is real for real t, so zeros on the critical line show as sign changes | Z function (local Wikipedia) | CONFIRMED |
+| 317 | Every zero up to height 1,000 is on the critical line and simple | Riemann hypothesis (local Wikipedia): Gram (1903), with Euler and Maclaurin's summation, showed the 10 zeros below height 50 are on the line; the table of verifications has a row with 1041 zeros next to Titchmarsh's entries of 1935 and 1936 (my reading of the table; 649 lie below 1,000). 'Simple' was not found stated for this range | PARTLY. Computed: 649 sign changes and 649 zeros by the argument principle, which together leave no room for a double zero or one off the line |
+| 318 | zeta'(0)/zeta(0) = log(2 pi) | Chebyshev function (local Wikipedia): 'the numerical value of zeta'(0)/zeta(0) is log(2 pi)' | CONFIRMED. Computed 1.837877066409, 13 digits |
+| 319 | Von Mangoldt's explicit formula: the Chebyshev function is x minus the sum of x^rho/rho over the zeros, minus log(2 pi), minus the trivial zeros' terms | Chebyshev function and Explicit formulae for L-functions (local Wikipedia): psi_0(x) = x - sum x^rho/rho - log(2 pi) - (1/2) log(1 - x^-2) | CONFIRMED |
+| 320 | The integrated form: x^2/2 - sum x^(rho+1)/(rho (rho+1)) - x log(2 pi) + (zeta'/zeta)(-1) - the trivial zeros' terms | web search: not found stated. It is the row above integrated term by term, except for the constant, which I took as the residue at s = -1 (hand reasoning) | PARTLY. Computed: at x = 100 the formula differs from the primes table by 0.018 while the constant is 1.985, so the data pins the constant to about 1% |
+| 321 | (zeta'/zeta)(-1) = 1.9850537244 (a number the build produced, not a prediction) | Glaisher-Kinkelin constant (local Wikipedia): zeta'(-1) = 1/12 - ln A with A = 1.28242712910062263687; so the ratio is 12 ln A - 1 = 1.985053724405 | CONFIRMED (the build's 1.985053724414 agrees to 11 digits) |
+| 322 | Riemann and Hurwitz: the Euler characteristic of a cover is the number of sheets times that of the base, minus the sum of (ramification index - 1) | Riemann-Hurwitz formula (local Wikipedia): the same formula | CONFIRMED |
+| 323 | y^2 = (a polynomial of degree 2g + 1 or 2g + 2 with distinct roots) has genus g: 1, 2, 2, 3 for x^3 - x, x^5 - x, x^6 - 1, x^7 - 1 | Hyperelliptic curve (local Wikipedia): 'a polynomial of degree 2g + 1 or 2g + 2 gives a curve of genus g' | CONFIRMED |
+| 324 | y^3 = x^4 - 1 has genus 3 | Superelliptic curve (local Wikipedia): g = (m(b - 2) - sum of gcd(m, r))/2 + 1 for b branch points; with m = 3 and b = 5 (four roots and infinity) of gcd 1 this gives 3 (my application). 'Picard curve' is not in the local copy | CONFIRMED |
+| 325 | The Fermat curves of degree 3, 4, 5 have genus 1, 3, 6; Klein's quartic has genus 3 | Fermat curve (local Wikipedia): genus (n - 1)(n - 2)/2. Klein quartic (local Wikipedia): genus 3. (Also rows 300 and section N.) | CONFIRMED |
+| 326 | Going round the branch points of T_n(y) = x permutes the roots by a dihedral group of order 2n | Chebyshev polynomials (local Wikipedia): only two finite critical values. Web search: for the critical values -1 and 1 the monodromy group is the dihedral group of order 2n | CONFIRMED (web search) |
+| 327 | For y^5 - y = x the group is the full symmetric group of order 120 | Monodromy (local Wikipedia): the group is the Galois group of the function field extension. Web search: no statement found for this polynomial; the usual argument (four simple critical points with four different critical values give four transpositions; a transitive group generated by transpositions is the symmetric group) is not from a source | PARTLY. Computed: four transpositions, order 120 |
+| 328 | zeta can be computed in the whole plane by Euler and Maclaurin's summation with Bernoulli numbers | Euler-Maclaurin formula (local Wikipedia): the formula. Riemann hypothesis (local Wikipedia): Gram used it for the first zeros | CONFIRMED |
+| 329 | The number of zeros up to height T is about (T/2 pi) log(T/2 pi) - T/2 pi (used as a cross-check, not predicted) | Riemann-von Mangoldt formula (local Wikipedia): the same, with an error of order log T. With the usual 7/8 added it gives 29.0 and 648.6 at T = 100 and 1,000 | CONFIRMED |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -500,6 +532,16 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    more than 1% between the origin and each of (0.5, 0) and (0, 0.5). It is identical at (0.5, 0) (the egg
    has symmetries along the disc w = 0, which I had not considered) and differs by 0.69% at (0, 0.5).
    Recorded as failed; a follow-up (Z2b) was registered before the build and held.
+11. Stop 19, prediction W2 (a): I predicted that for each of stop 17's 19 polynomials the winding number of the
+   image of the unit circle equals the number of zeros inside. For the three cyclotomic polynomials every
+   zero is on the circle, the image passes through 0 and there is no winding number: the argument principle
+   needs a curve that avoids the zeros. I noticed it before any code and registered W2b (amendment 1). W2 is
+   recorded as failed.
+12. Stop 19, prediction W3 (a): I predicted that the functional equation would hold to 1e-9 at 20 random
+   points with real part between -3 and 4. The worst of the 20 was 2.1e-7. My summation loses digits when a
+   real part is below -2 (terms up to 200^3 cancel down to a small value): over 200 further points the
+   worst was 8.6e-6 there and 4.1e-11 when both real parts were above -1. The tolerance did not allow for
+   that. W3 is recorded as failed on this clause; the prediction was not changed.
 
 ## What this check does not do
 

@@ -1,0 +1,30 @@
+[
+	{
+		"number": 305741,
+		"data": "3,7,5,8,6,1,7,8,1,5,8,8,2,5,6,7,1,2,5,7,2,1,7,7,6,3,4,8,0,7,0,5,3,3,2,8,2,1,4,0,5,5,9,7,3,5,0,8,3,0,7,9,3,2,1,8,3,3,3,0,0,1,1,1,3,6,2,2,1,4,9,0,8,9,6,1,8,5,3,7,2,6,4,7,3,0,3,2,9,1,0",
+		"name": "Decimal expansion of imaginary part of 6th nontrivial zero of Riemann zeta function.",
+		"link": [
+			"Andrew M. Odlyzko, \u003ca href=\"http://www.dtc.umn.edu/~odlyzko/zeta_tables/index.html\"\u003eTables of zeros of the Riemann zeta function\u003c/a\u003e"
+		],
+		"example": [
+			"The zero is at 1/2 + i * 37.58617815882567125721776348070533282140559735083..."
+		],
+		"mathematica": [
+			"RealDigits[Im[ZetaZero[6]], 10, 120][[1]] (* _Vaclav Kotesovec_, Jun 23 2018 *)"
+		],
+		"program": [
+			"(PARI) lfunzeros(1,[37,38])[1] \\\\ _M. F. Hasler_, Nov 23 2018"
+		],
+		"xref": [
+			"Imaginary part of k-th nontrivial zero of Riemann zeta function: A058303 (k=1), A065434 (k=2), A065452 (k=3), A065453 (k=4), A192492 (k=5), this sequence (k=6), A305742 (k=7), A305743 (k=8), A305744 (k=9), A306004 (k=10).",
+			"Cf. A002410 (rounded values: main entry), A013629 (floor), A092783 (ceiling)."
+		],
+		"keyword": "nonn,cons",
+		"offset": "2,1",
+		"author": "_Seiichi Manyama_, Jun 23 2018",
+		"references": 13,
+		"revision": 16,
+		"time": "2018-11-23T09:25:36-05:00",
+		"created": "2018-06-23T09:20:19-04:00"
+	}
+]

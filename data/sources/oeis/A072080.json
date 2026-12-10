@@ -1,0 +1,34 @@
+[
+	{
+		"number": 72080,
+		"data": "0,29,649,10142,138069,1747146,21136125,248008025,2846548032,32130158315,357948363084,3945951430271,43124192297102,467888702914983,5045354828589535,54118226280292478",
+		"name": "Number of (nontrivial) zeros of zeta(z) with 0 \u003c Im(z) \u003c 10^n.",
+		"comment": [
+			"a(n) ~ A259506(10^n). - _Arkadiusz Wesolowski_, Nov 08 2015"
+		],
+		"link": [
+			"LMFDB base, \u003ca href=\"https://www.lmfdb.org/zeros/zeta/\"\u003eZeros of zeta(s)\u003c/a\u003e (computed by David Platt).",
+			"Andrew Odlyzko, \u003ca href=\"https://www-users.cse.umn.edu/~odlyzko/zeta_tables/\"\u003eTables of zeros of the Riemann zeta function\u003c/a\u003e",
+			"Mathematics StackExchange user Rudolph, \u003ca href=\"https://math.stackexchange.com/questions/2969120/\"\u003eDoes this contour integral actually count the roots of zeta(s) with imaginary part \u003cT?\u003c/a\u003e, 2018. [Gives a(17)-a(20) as 577829042746896155, 6144758226908675407, 65112260263483892774, 687769382578810314775.]",
+			"Eric Weisstein's World of Mathematics, \u003ca href=\"https://mathworld.wolfram.com/RiemannZetaFunctionZeros.html\"\u003eRiemann Zeta Function Zeros\u003c/a\u003e",
+			"Eric Weisstein's World of Mathematics, \u003ca href=\"https://mathworld.wolfram.com/Xi-Function.html\"\u003eXi-Function\u003c/a\u003e",
+			"\u003ca href=\"/index/Z#zeta_function\"\u003eIndex entries for zeta function\u003c/a\u003e."
+		],
+		"program": [
+			"(PARI) a(n)=#lfunzeros(lzeta,10^n) \\\\ _Charles R Greathouse IV_, Mar 10 2016"
+		],
+		"keyword": "nonn,more",
+		"offset": "1,2",
+		"author": "_Eric W. Weisstein_, Jun 13 2002",
+		"ext": [
+			"More terms from Andrew Odlyzko, Jun 14 2002",
+			"a(7)-a(11) based on LMFDB data from _Artur Jasinski_, Jan 03 2020",
+			"a(11) corrected based on LMFDB data by _Charles R Greathouse IV_, Aug 23 2022",
+			"a(12)-a(16) added by _Fredrik Johansson_, May 01 2023"
+		],
+		"references": 3,
+		"revision": 38,
+		"time": "2025-02-16T08:32:46-05:00",
+		"created": "2003-05-16T03:00:00-04:00"
+	}
+]

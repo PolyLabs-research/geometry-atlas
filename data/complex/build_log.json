@@ -1,0 +1,28 @@
+{
+ "functional_equation_diagnostic": {
+  "points": 200,
+  "worst_overall": 8.62607532159207e-06,
+  "worst_when_both_real_parts_above_minus_1": 4.0667684115603545e-11,
+  "worst_when_a_real_part_below_minus_2": 8.62607532159207e-06
+ },
+ "zeta": {
+  "sign_changes": {
+   "100": 29,
+   "1000": 649
+  },
+  "zeros_by_argument_principle": {
+   "100": 29.0,
+   "1000": 648.9999999999999
+  },
+  "largest_imaginary_part_of_Z": 6.8528175368837925e-12,
+  "smallest_gap_between_zeros": 0.3104307045263113,
+  "grid_step": 0.02,
+  "functional_equation_worst_relative_error": 2.0903091100347758e-07
+ },
+ "constants": {
+  "zeta_log_derivative_at_0": 1.837877066409286,
+  "log_2_pi": 1.8378770664093453,
+  "zeta_log_derivative_at_minus_1": 1.9850537244142585
+ },
+ "seconds": 3.5
+}

@@ -1,0 +1,61 @@
+[
+	{
+		"number": 73011,
+		"data": "1,1,7,6,2,8,0,8,1,8,2,5,9,9,1,7,5,0,6,5,4,4,0,7,0,3,3,8,4,7,4,0,3,5,0,5,0,6,9,3,4,1,5,8,0,6,5,6,4,6,9,5,2,5,9,8,3,0,1,0,6,3,4,7,0,2,9,6,8,8,3,7,6,5,4,8,5,4,9,9,6,2,0,9,6,8,3,0,1,1,5,5,8,1,8,1,5,3,9,4,6,5,9,2,0",
+		"name": "Decimal expansion of Lehmer's constant (also known as the Salem constant).",
+		"comment": [
+			"This number is algebraic of degree 10.",
+			"The Salem constant given here is the smallest known value of Mahler's measure M(f)=abs(a_d)*Product_{k=1..d}max(1,abs(b_k)) of a polynomial f(x)=Sum_{k=0..d}(a_k*x^k)=a_d*Product_{k=1..d}(x-b_k). The minimum occurs for Lehmer's polynomial (coefficients A070178) L(x)=x^10+x^9-x^7-x^6-x^5-x^4-x^3+x+1 with M(L)=1.1762808... - _Hugo Pfoertner_, Mar 12 2006",
+			"The Salem numbers were named after the Greek mathematician Raphaël Salem (1898-1963). - _Amiram Eldar_, May 01 2021"
+		],
+		"reference": [
+			"Steven R. Finch, Mathematical Constants, Encyclopedia of Mathematics and its Applications, vol. 94, Cambridge University Press, 2003, Section 2.30, p. 193.",
+			"François Le Lionnais, Les Nombres Remarquables, Paris, Hermann, 1983, p. 35."
+		],
+		"link": [
+			"G. C. Greubel, \u003ca href=\"/A073011/b073011.txt\"\u003eTable of n, a(n) for n = 1..5000\u003c/a\u003e",
+			"David Boyd, \u003ca href=\"https://doi.org/10.1215/S0012-7094-77-04413-1\"\u003eSmall Salem numbers\u003c/a\u003e, Duke Math. J. 44(2) (1977), 315-328.",
+			"Henri Cohen, Leonard Lewin, and Don Zagier. \u003ca href=\"https://projecteuclid.org/euclid.em/1048709113\"\u003eA sixteenth-order polylogarithm ladder\u003c/a\u003e, Experiment. Math. 1(1) (1992), 25-34.",
+			"Eriko Hironaka, \u003ca href=\"https://www.math.fsu.edu/~aluffi/archive/paper355.pdf\"\u003eWhat is Lehmer's number?\u003c/a\u003e, Notices Amer. Math. Soc., 56(3) (2009), 374-375.",
+			"D. H. Lehmer, \u003ca href=\"https://www.jstor.org/stable/1968172\"\u003eFactorization of certain cyclotomic functions\u003c/a\u003e, Ann. Math. 34 (1933), 461-479.",
+			"Douglas Lind, \u003ca href=\"https://arxiv.org/abs/math/0303279\"\u003eLehmer's Problem for compact abelian groups\u003c/a\u003e, arXiv:math/0303279 [math.NT], 2003-2014.",
+			"Michael Mossinghoff, \u003ca href=\"https://web.archive.org/web/20131027202648/http://oldweb.cecm.sfu.ca/~mjm/Lehmer/\"\u003eLehmer's Problem Website\u003c/a\u003e.",
+			"Michael Mossinghoff, \u003ca href=\"https://web.archive.org/web/20210223153647/http://www.cecm.sfu.ca/~mjm/Lehmer/lists/SalemList.html\"\u003eSmall Salem Numbers\u003c/a\u003e.",
+			"Simon Plouffe, \u003ca href=\"https://worldwideschool.org/library/miscellaneous-mathematical-constants/salem\"\u003eSalem Constant\u003c/a\u003e.",
+			"Raphaël Salem, \u003ca href=\"https://doi.org/10.1215/S0012-7094-45-01213-0\"\u003ePower series with integral coefficients\u003c/a\u003e, Duke Math. J. 12(1) (1945), 153-172.",
+			"Víctor F. Sirvent, \u003ca href=\"https://doi.org/10.1051/ita/2026034\"\u003eRoot structure of the Littlewood polynomials x^k - x^(k-1) - .. - x^r + x^(r-1) + .. + x + 1: Cyclotomic factors and Salem property\u003c/a\u003e, RAIRO-Theor. Inf. Appl. 60 (2026), Art. 34. See p. 2.",
+			"Cameron L. Stewart, \u003ca href=\"https://www.numdam.org/item/?id=BSMF_1978__106__169_0\"\u003eAlgebraic integers whose conjugates lie near the unit circle\u003c/a\u003e, Bulletin de la Société Mathématique de France 106 (1978), 169-176.",
+			"Eric Weisstein's World of Mathematics, \u003ca href=\"https://mathworld.wolfram.com/SalemConstants.html\"\u003eSalem Constants\u003c/a\u003e.",
+			"Eric Weisstein's World of Mathematics, \u003ca href=\"https://mathworld.wolfram.com/Polylogarithm.html\"\u003ePolylogarithm\u003c/a\u003e.",
+			"\u003ca href=\"/index/Al#algebraic_10\"\u003eIndex entries for algebraic numbers, degree 10\u003c/a\u003e"
+		],
+		"formula": [
+			"This is the largest real root of the polynomial x^10+x^9-x^7-x^6-x^5-x^4-x^3+x+1."
+		],
+		"example": [
+			"1.17628081825991750654407033847403505069341580656469..."
+		],
+		"mathematica": [
+			"RealDigits[x/.FindRoot[x^10+x^9-Total[x^Range[3,7]]+x+1==0,{x,1,2}, WorkingPrecision-\u003e120]][[1]] (* _Harvey P. Dale_, Sep 08 2011 *)",
+			"(* Alternative: *)",
+			"Root[ x^10+x^9-x^7-x^6-x^5-x^4-x^3+x+1, 2] // RealDigits[#, 10, 105]\u0026 // First (* _Jean-François Alcover_, Mar 05 2013 *)"
+		],
+		"program": [
+			"(PARI) default(realprecision,250); L(x)=x^10+x^9-x^7-x^6-x^5-x^4-x^3+x+1; solve(x=1.1,1.2,L(x))",
+			"(PARI) polrootsreal(Pol([1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1]))[2] \\\\ _Charles R Greathouse IV_, Sep 03 2014"
+		],
+		"xref": [
+			"Cf. A070178 (Coefficients of Lehmer's polynomial)."
+		],
+		"keyword": "cons,nonn",
+		"offset": "1,3",
+		"author": "_Robert G. Wilson v_, Aug 03 2002",
+		"ext": [
+			"Edited by _N. J. A. Sloane_, May 01 2012"
+		],
+		"references": 23,
+		"revision": 58,
+		"time": "2026-09-10T12:08:44-04:00",
+		"created": "2003-05-16T03:00:00-04:00"
+	}
+]
