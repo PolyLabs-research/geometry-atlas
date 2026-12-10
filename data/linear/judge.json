@@ -1,0 +1,56 @@
+[
+ {
+  "prediction": "M1",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "Smith normal form of each Cartan matrix = stop 2's centre; mismatches []"
+ },
+ {
+  "prediction": "M2",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "Smith normal form of each root-lattice Gram matrix; mismatches []"
+ },
+ {
+  "prediction": "M3",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "planes: full rank, det(N N^T) = (q+1)^2 q^(v-1), rank mod p [4, 7, 10, 16, 29, 28, 37]; mismatches []"
+ },
+ {
+  "prediction": "M4",
+  "held": true,
+  "rows_checked": 20,
+  "detail": "det(character table)^2 = product of centraliser orders, 20 whole-number tables; mismatches []"
+ },
+ {
+  "prediction": "S1",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "Cartan eigenvalues = 2 - 2cos(pi m / h) from stop 1 (largest difference 6.2e-15); mismatches []"
+ },
+ {
+  "prediction": "S2",
+  "held": true,
+  "rows_checked": 125,
+  "detail": "signatures of 125 Gram matrices match their kind; adjacency eigenvalue below, at, above 2 for 32 diagrams with all labels 3; mismatches []"
+ },
+ {
+  "prediction": "K1",
+  "held": true,
+  "rows_checked": 22,
+  "detail": "negative squares [1, 2, 4, 4, 8, 8, 8, 8, 16, 32, 64]; positive squares [1, 1, 2, 4, 8, 8, 16, 16, 16, 16, 32]; every greedy run the same size: True; exhaustive search agrees for n <= 6: True; period 8: True"
+ },
+ {
+  "prediction": "K2",
+  "held": true,
+  "rows_checked": 13,
+  "detail": "complex spinor dimension = stop 2's spin representations for so(5) to so(17); mismatches []"
+ },
+ {
+  "prediction": "K3",
+  "held": true,
+  "rows_checked": 32,
+  "detail": "vector fields on spheres from the module sizes = Radon-Hurwitz, N = 1..32 (N = 2, 4, 8, 16, 32 give [1, 3, 7, 8, 9]); mismatches []"
+ }
+]

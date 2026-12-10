@@ -12,11 +12,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 ## Outcome
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
-imprecision 5); no other number or claim was found to be wrong. Of 126 items: 96 confirmed,
-18 partly, 12 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+imprecision 5); no other number or claim was found to be wrong. Of 138 items: 105 confirmed,
+19 partly, 14 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I).
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J).
 Five imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -236,6 +236,23 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 124 | Hardy-Ramanujan asymptotic formula | Partition function (number theory) (local Wikipedia) | CONFIRMED |
 | 125 | Which primes six quadratic forms represent | Fermat's theorem on sums of two squares (local Wikipedia): the 1 mod 4 case, and 20k+3, 20k+7 for the second form of discriminant -20 | PARTLY. The other conditions were not read; computed on 78,498 primes with no disagreement |
 | 126 | Chebyshev's bias | Chebyshev's bias (local Wikipedia): 3 mod 4 ahead until 26,861; 2 mod 3 ahead until 608,981,813,029 | CONFIRMED |
+
+## J. Stop 8 (linear algebra), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 127 | Smith normal form and its invariant factors | Smith normal form (local Wikipedia) | CONFIRMED |
+| 128 | Rank modulo p of a plane's incidence matrix: C(p+1, 2)^e + 1 | web search: Wu, "Some p-ranks related to a conic in PG(2,q)", Theorem 1.1 (arXiv 1002.1138); Hamada | CONFIRMED (web search) |
+| 129 | det(N N^T) = (q+1)^2 q^(v-1) for a plane | not in the lines read | NOT FOUND. Computed exactly on the 7 planes |
+| 130 | det(character table)^2 = product of centraliser orders | Character table (local Wikipedia) points to the orthogonality relations, of which this is a consequence | PARTLY. Computed exactly on 20 tables |
+| 131 | Eigenvalues of a Cartan matrix: 2 - 2 cos(pi m / h) | web search: arXiv 1509.05591 and others | CONFIRMED (web search). Two sources print 2 pi / h in place of pi / h, which already fails for A1; all 31 of my matrices fit pi / h |
+| 132 | Sylvester's law of inertia | Sylvester's law of inertia (local Wikipedia) | CONFIRMED |
+| 133 | The signs of the Gram matrix's eigenvalues decide finite, affine or indefinite | Coxeter-Dynkin diagram (local Wikipedia) | CONFIRMED |
+| 134 | Graphs with largest eigenvalue below 2, or equal to 2, are the simply laced Dynkin and affine diagrams | Smith graph (local Wikipedia) | CONFIRMED |
+| 135 | Real Clifford algebras repeat with period 8 | Classification of Clifford algebras (local Wikipedia) | CONFIRMED. The individual module sizes were not read; computed |
+| 136 | Complex spinors have dimension 2^k for n = 2k or 2k+1 | Spinor (local Wikipedia) | CONFIRMED |
+| 137 | Radon-Hurwitz numbers; Adams: no more vector fields exist | Vector fields on spheres (local Wikipedia) | CONFIRMED |
+| 138 | Every maximal family of commuting sign-changes has the same size | none found | NOT FOUND. Computed: 61 greedy runs per algebra all agree, and an exhaustive search agrees for n up to 6 |
 
 ## My imprecisions
 
