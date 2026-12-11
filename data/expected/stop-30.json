@@ -1,0 +1,232 @@
+{
+ "L1": {
+  "measure_of_stage_n": "(2/3)^n",
+  "integral_of_staircase": 0.5,
+  "integral_of_its_square": 0.3,
+  "cantor_mean": 0.5,
+  "cantor_second_moment": 0.375,
+  "moment_tolerance": 1e-08,
+  "integral_tolerance": 1e-05,
+  "arc_lengths": {
+   "0": 1.4142135623730951,
+   "1": 1.5351837584879964,
+   "5": 1.8769462535301353,
+   "20": 1.9996993165590409
+  },
+  "arc_limit": 2,
+  "fourier_product": -0.3714373567087654,
+  "fourier_tolerance": 1e-09,
+  "fourier_n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "thin_upper_sum_below_at_15": 0.01,
+  "fat_measure": 0.5,
+  "fat_upper_within_at_2_to_minus_20": 0.01,
+  "fat_ratio_between": [
+   0.5,
+   4
+  ]
+ },
+ "L2": {
+  "polygon_ratio": {
+   "3": 0.5,
+   "4": 0.5,
+   "5": 0.38196601125010515,
+   "6": 0.3333333333333333,
+   "7": 0.30797852836990414,
+   "8": 0.2928932188134524,
+   "9": 0.25777280103144085,
+   "10": 0.2360679774997897,
+   "11": 0.2215655466653482,
+   "12": 0.2113248654051871
+  },
+  "polygon_dimension": {
+   "3": 1.5849625007211563,
+   "4": 2.0,
+   "5": 1.6722759381845547,
+   "6": 1.6309297535714573,
+   "7": 1.6522616056918107,
+   "8": 1.6934291475411136,
+   "9": 1.6207585335597825,
+   "10": 1.5949906555938889,
+   "11": 1.591132515441666,
+   "12": 1.598670034685813
+  },
+  "solid_ratio": {
+   "tetrahedron": 0.5,
+   "octahedron": 0.5,
+   "cube": 0.5,
+   "icosahedron": 0.38196601125010515,
+   "dodecahedron": 0.276393202250021
+  },
+  "solid_dimension": {
+   "tetrahedron": 2.0,
+   "octahedron": 2.584962500721156,
+   "cube": 3.0,
+   "icosahedron": 2.581926004707196,
+   "dodecahedron": 2.329621716170345
+  },
+  "ratio_tolerance": 1e-09,
+  "correlation_sets": {
+   "Cantor set": 0.6309297535714574,
+   "Koch curve": 1.2618595071429148,
+   "Sierpinski triangle": 1.5849625007211563,
+   "pentagon flake": 1.6722759381845547,
+   "hexagon flake": 1.6309297535714573,
+   "Sierpinski carpet": 1.892789260714372,
+   "Sierpinski tetrahedron": 2.0,
+   "octahedron flake": 2.584962500721156,
+   "icosahedron flake": 2.581926004707196,
+   "dodecahedron flake": 2.329621716170345,
+   "Menger sponge": 2.7268330278608417
+  },
+  "correlation_relative_tolerance": 0.05,
+  "exact_counts": {
+   "Cantor set": 2,
+   "Sierpinski carpet": 8,
+   "Menger sponge": 20
+  }
+ },
+ "L3": {
+  "iterated": [
+   0.7853981633974483,
+   -0.7853981633974483
+  ],
+  "iterated_tolerance": 1e-08,
+  "absolute_integral": {
+   "0.1": 0.9311260711814734,
+   "0.01": 3.054373192566526,
+   "0.001": 5.338958951520574
+  },
+  "absolute_tolerance": 1e-07,
+  "double_series": [
+   1,
+   0
+  ],
+  "gaussian_dims": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "slices_dims": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "identity_tolerance": 1e-10,
+  "concentrating": {
+   "10": 0.5248774007497536,
+   "100": 0.5024998750249754,
+   "1000": 0.5002499998751908
+  },
+  "escaping_integral": 1
+ },
+ "L4": {
+  "variance": "1/d",
+  "dims": [
+   2,
+   3,
+   10,
+   100,
+   1000
+  ],
+  "band": {
+   "10": 0.9632125021202144,
+   "100": 0.9550652747873696,
+   "1000": 0.9545539774237287
+  },
+  "band_limit": 0.9544997361036416,
+  "band_tolerance": 1e-09,
+  "sample_tolerance_sigmas": 5,
+  "shell": {
+   "3": 0.7037037037037036,
+   "10": 0.6513215599,
+   "100": 0.6339676587267709,
+   "1000": 0.6323045752290363
+  },
+  "shell_limit": 0.6321205588285577,
+  "cube_ball_dims": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "cube_half_fraction_within_at_100": 0.02
+ },
+ "L5": {
+  "mean_angle": 2.207416099162478,
+  "quarter_turn_probability": 0.1816901138162093,
+  "samples": 1000000,
+  "spins": [
+   0,
+   0.5,
+   1,
+   1.5,
+   2
+  ],
+  "group_orders": {
+   "tetrahedron": 12,
+   "octahedron": 24,
+   "cube": 24,
+   "icosahedron": 60,
+   "dodecahedron": 60
+  },
+  "angles_degrees": {
+   "tetrahedron": {
+    "0": 1,
+    "120": 8,
+    "180": 3
+   },
+   "octahedron": {
+    "0": 1,
+    "90": 6,
+    "120": 8,
+    "180": 9
+   },
+   "cube": {
+    "0": 1,
+    "90": 6,
+    "120": 8,
+    "180": 9
+   },
+   "icosahedron": {
+    "0": 1,
+    "72": 12,
+    "120": 20,
+    "144": 12,
+    "180": 15
+   },
+   "dodecahedron": {
+    "0": 1,
+    "72": 12,
+    "120": 20,
+    "144": 12,
+    "180": 15
+   }
+  }
+ }
+}
