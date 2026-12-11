@@ -1,0 +1,31 @@
+{
+ "dirac_halves": [
+  [
+   0.0,
+   0.0,
+   0.75,
+   0.75
+  ],
+  [
+   0.0,
+   0.0,
+   0.75,
+   0.75
+  ]
+ ],
+ "wigner_angle_at_u_v_0_01": 5.0002488907440174e-05,
+ "icosahedron_distances_change_by_at_least": 0.17072914714404486,
+ "rays_near_the_critical_impact_parameter": {
+  "0.1% below": "falls in",
+  "0.1% above": "escapes"
+ },
+ "stop21_ricci_over_curvature_on_the_4_sphere": 2.9999999999999893,
+ "schwarzschild": {
+  "half_slope_of_f_at_the_horizon": 0.24999999997943334,
+  "temperature": 0.03978873576970055,
+  "one_over_8_pi": 0.039788735772973836,
+  "entropy_quarter_area": 12.566370614359172,
+  "four_pi": 12.566370614359172
+ },
+ "seconds": 9.7
+}

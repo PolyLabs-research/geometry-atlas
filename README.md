@@ -26,6 +26,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 20 (global analysis: Laplace operators and harmonic chains on 60 complexes, spectra of regular polytope graphs and of the 42 quotients of the 3-sphere, Morse counts on simple polytopes and geodesics on spheres, Lefschetz numbers, perturbed singularities, angle defects): docs/stop-20-report.md, data/globalanalysis/.
 - Stop 21 (differential geometry: curvature of the 31 compact simple groups and of 24 symmetric spaces from brackets, second Einstein metrics, Gauss-Bonnet and parallel transport round triangles, the Hopf map on the 600-cell, torus knots, the moment map, shortest closed geodesics of the 42 quotients): docs/stop-21-report.md, data/diffgeo/.
 - Stop 22 (quantum theory: spin and su(3), hidden symmetries of the hydrogen atom and the oscillator, Bell inequalities and the magic square, the finite geometry of Pauli operators, stabiliser codes on the Fano plane, qubit states as designs): docs/stop-22-report.md, data/quantum/.
+- Stop 23 (relativity and gravitation: the Lorentz group and the sky, orbits and light round a black hole, curvature of exact solutions from their metrics, Regge's deficit angles on the four-dimensional shapes, Kerr black holes): docs/stop-23-report.md, data/relativity/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

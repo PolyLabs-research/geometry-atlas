@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "E1",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "9 checks, largest error 3.4e-14 (failures []); 10 rotation angles to 3e-14, at u = v = 0.01 within 5e-05 of uv/2; cross-ratios kept while distances change by at least 0.171; the two halves are spin 1/2 and 0: True"
+ },
+ {
+  "prediction": "E2",
+  "held": true,
+  "rows_checked": 22,
+  "detail": "(a) 5 orbits: advance = elliptic formula to 8e-12, within 30/p^2 of the second-order formula; Mercury 42.981\" per century: True; (b) bending: 6 impact parameters within 20/b^2 of the series, ray integration agrees to 5e-11; Sun 1.7512\": True; (c) light circle 3.000000 (impact 5.196152), innermost stable orbit 6.000000, energy 0.942809, bound orbit 4.000000; rays fall in / escape: True; (d) Kepler's law on 4 circular orbits: True; (e) free fall 35.12407 and 3.14183: True"
+ },
+ {
+  "prediction": "E3",
+  "held": true,
+  "rows_checked": 16,
+  "detail": "10 metrics at 20 points each: (a) Ricci = 0 for 5, not for the wave with x^2 + y^2 (R_uu = -1.000 x half the Laplacian); (b) squared Riemann as predicted (largest error 2e-14); (c) de Sitter, anti-de Sitter, Schwarzschild-de Sitter are Einstein, the first two of constant curvature, ratio 3 as on stop 21's 4-sphere; (d) Reissner-Nordstrom; (e) pressure / density [-0.0, 0.333333, -1.0]; (f) ages [0.66667, 0.5, 0.9641] (failures [])"
+ },
+ {
+  "prediction": "E4",
+  "held": true,
+  "rows_checked": 38,
+  "detail": "38 shapes: every deficit positive (smallest 0.0257); regular ones [('5-cell', 1.4101), ('16-cell', 1.2052), ('tesseract', 1.147), ('24-cell', 1.0759), ('600-cell', 1.0202), ('120-cell', 1.0129)] (failures [])"
+ },
+ {
+  "prediction": "E5",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "6 holes: area = 8 pi r+, angular velocity a/(2 r+) at every latitude, first law by differences (largest error 1e-09), Smarr's formula; at a = 1 irreducible mass 0.707107, 29.29% extractable; Schwarzschild: k = 1/4, T = 1/(8 pi), S = 4 pi: True (failures [])"
+ }
+]

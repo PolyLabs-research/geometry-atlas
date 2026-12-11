@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 421 items: 287 confirmed, 85 partly, 49 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 447 items: 298 confirmed, 95 partly, 54 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X).
-Fifteen imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y).
+Sixteen imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -607,6 +607,37 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 420 | A set of states is a t-design exactly when the average of the 2t-th powers of the overlaps reaches its lower bound 1/C(d + t - 1, t) | Quantum t-design (local Wikipedia): the Welch bounds are mentioned; the statement was not on the lines read | PARTLY |
 | 421 | From one two-qubit stabiliser state the others lie at overlap 1/2 (12), 1/4 (32), 0 (15) | not looked up (derived from the design property) | NOT FOUND. Computed |
 
+## Y. Stop 23 (relativity and gravitational theory), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 422 | The 2 x 2 complex matrices of determinant 1 cover the Lorentz group twice | Lorentz group (local Wikipedia): the universal cover is isomorphic to SL(2, C); the fundamental group has order 2 | CONFIRMED |
+| 423 | Velocities along one line combine as (u + v)/(1 + uv); boosts in different directions give a rotation as well (Thomas, Wigner) | Velocity-addition formula, Wigner rotation (local Wikipedia) | CONFIRMED |
+| 424 | For boosts at right angles the rotation angle e has cos e = (g1 + g2)/(1 + g1 g2); for small velocities uv/2 | web search: derivations of the perpendicular case exist, but this closed form was not found in a source. Thomas precession (local Wikipedia): the 'Thomas half' | PARTLY. Computed to 3e-14 for 10 pairs of velocities |
+| 425 | Aberration: cos t' = (cos t + b)/(1 + b cos t) | Relativistic aberration (local Wikipedia): the same formula with the velocity counted in the opposite sense | CONFIRMED |
+| 426 | Lorentz transformations act on the sky as Moebius transformations: circles go to circles and cross-ratios are kept | Moebius transformation (local Wikipedia): 'the identity component of the Lorentz group acts on the celestial sphere in the same way that the Moebius group acts on the Riemann sphere'. Terrell rotation (local Wikipedia): Penrose and Terrell, 1959 | CONFIRMED |
+| 427 | A spinor psi gives the null vector psi* sigma psi, whose direction is the Bloch vector, and L(A) carries it to that of A psi | not looked up separately | NOT FOUND. Computed for 200 cases |
+| 428 | Dirac's matrices satisfy the Clifford relations; (J + iK)/2 and (J - iK)/2 are two commuting copies of su(2); the Dirac representation is (1/2, 0) + (0, 1/2) | Gamma matrices (local Wikipedia): the anticommutation relation. Representation theory of the Lorentz group (local Wikipedia): A = (J + iK)/2, B = (J - iK)/2 | CONFIRMED |
+| 429 | A rotation turns the polarisations of light by its angle and those of gravitational waves by twice its angle | Gravitational wave (local Wikipedia): polarisation is treated; the statement was not on the lines read | PARTLY. Computed |
+| 430 | Mercury's perihelion advances by 42.98 seconds of arc per century (first order 6 pi / p per orbit) | Tests of general relativity (local Wikipedia): '(42.980 +- 0.001) arcsec/cy' | CONFIRMED. Computed 42.981 with the constants stated |
+| 431 | The exact advance 4 K(m)/sqrt(1 - (6 - 2e)/p) - 2 pi and its expansion (6 pi / p)(1 + (18 + e^2)/(4p)) | web search (two searches): exact series exist (Walters); the second-order term was found in other forms, 2 pi (2 + e^2) M^2/l^2 with another definition of the orbit's size, and (15 pi / 2)(6 + e^2)(M/p)^2 for another space-time. Mine was not found stated | NOT FOUND. Computed: the integrated orbit gives the elliptic formula to 8e-12; its gap to my second-order formula is 23 to 25 times 1/p^2 from p = 23 to p = 1,010, which fixes the second-order term for p and e taken from the nearest and farthest distances |
+| 432 | Light is bent by 4/b + (15 pi / 4)/b^2; 1.75 seconds of arc at the Sun's edge | Tests of general relativity (local Wikipedia): 1.75 arcseconds. Web search: 4M/b + (15 pi / 4) M^2/b^2, in Schwarzschild's coordinates | CONFIRMED |
+| 433 | Light circles at r = 3 (impact parameter 3 sqrt 3); innermost stable orbit at r = 6 with energy sqrt(8/9) and angular momentum 2 sqrt 3; the bound circular orbit of energy 1 at r = 4 | Photon sphere (local Wikipedia): r = 3GM/c^2. Web search: r = 6M, L = 2 sqrt 3 M, energy sqrt(8/9). Innermost stable circular orbit (local Wikipedia): a marginally bound orbit is named. The value 3 sqrt 3 was not found | PARTLY. Computed |
+| 434 | On circular orbits Kepler's third law holds exactly in coordinate time; proper time runs at sqrt(1 - 3/r) | web search: the angular velocity in coordinate time is sqrt(M)/r^(3/2). The second statement was not found | PARTLY. Computed |
+| 435 | Free fall from rest at r0 takes proper time pi r0^(3/2)/(2 sqrt 2); Painleve and Gullstrand's coordinates are regular at the horizon | Gullstrand-Painleve coordinates (local Wikipedia): regular along the horizon. Schwarzschild metric (local Wikipedia): the horizon is crossed in finite proper time (Robertson 1939). The formula was not found | PARTLY. Computed |
+| 436 | Squared Riemann tensor: 48/r^6 for Schwarzschild; for Kerr 48 (r^6 - 15 a^2 r^4 c^2 + 15 a^4 r^2 c^4 - a^6 c^6)/(r^2 + a^2 c^2)^6 | Kretschmann scalar (local Wikipedia): 48 G^2 M^2/(c^4 r^6). Web search: Kerr in the factored form 48 M^2 (r^2 - a^2 c^2)(rho^4 - 16 a^2 r^2 c^2)/rho^12, which multiplies out to mine | CONFIRMED |
+| 437 | Reissner-Nordstrom: squared Riemann tensor 48/r^6 - 96 Q^2/r^7 + 56 Q^4/r^8; Einstein tensor diag(-1, -1, 1, 1) Q^2/r^4 | web search: not found | NOT FOUND. Computed to 1e-14 |
+| 438 | de Sitter and anti-de Sitter space have constant curvature +-1/l^2 and Ricci tensor +-(3/l^2) times the metric | De Sitter space, Anti-de Sitter space (local Wikipedia): maximally symmetric, of constant curvature; the constants were not on the lines read | CONFIRMED. Constants computed |
+| 439 | A plane wave is a vacuum solution exactly when its profile is harmonic in x and y | Pp-wave spacetime (local Wikipedia): 'The vacuum Einstein equations are very simple for pp waves, and in fact linear' | PARTLY. Computed: R_uu is minus half the Laplacian of the profile |
+| 440 | The empty expanding universe (scale factor t, curvature -1) is flat space-time | Milne model (local Wikipedia): 're-parameterizations of flat Minkowski space' | CONFIRMED |
+| 441 | Scale factors t^(2/3), t^(1/2), exp(Ht) belong to pressure over density 0, 1/3, -1 | Friedmann equations (local Wikipedia): equations of state; the powers were not on the lines read | PARTLY. Computed |
+| 442 | Ages in units of 1/H0: 2/3 (matter), 1/2 (radiation), 0.9641 (30% matter, 70% constant) | Age of the universe (local Wikipedia): H(a) as the square root of the weighted powers of a. Web search: the closed form was not found | PARTLY. Computed by quadrature |
+| 443 | Regge: curvature sits on hinges as deficit angles; the action is the sum of hinge size times deficit, the discrete form of half the integral of the scalar curvature | Regge calculus (local Wikipedia): deficit angles. Web search: the action as a sum over hinges of area times deficit; 'the 600-cell should approximate a 3-sphere having the same volume'. The factor one half was not found stated | PARTLY |
+| 444 | The ratios 1.4101, 1.2052, 1.1470, 1.0759, 1.0202, 1.0129 for the six regular shapes | my calculation from dihedral angles (Table of polyhedron dihedral angles, local Wikipedia: arccos(1/3) = 70.529 degrees for the tetrahedron) and the number of cells round an edge | NOT FOUND. Computed from stop 1's coordinates |
+| 445 | Kerr: surface gravity sqrt(1 - a^2)/(2 r+); dM = (k / 8 pi) dA + W dJ; M = k A/(4 pi) + 2 W J; area 8 pi r+ and angular velocity a/(2 r+) | Black hole thermodynamics (local Wikipedia): dE = (kappa / 8 pi) dA + Omega dJ + Phi dQ. Web search: the surface gravity; Smarr's formula. Area and angular velocity were not found and are computed from the metric | CONFIRMED |
+| 446 | At a = 1 the irreducible mass is 1/sqrt 2: 29% of the mass can be extracted | Penrose process (local Wikipedia): extraction of rotational energy; 20.7% for a single decay. The 29% was not on the lines read | NOT FOUND. Computed |
+| 447 | Schwarzschild: temperature 1/(8 pi), entropy a quarter of the area, 4 pi | Hawking radiation (local Wikipedia): temperature inversely proportional to the mass; the values were not on the lines read | PARTLY |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -658,6 +689,10 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    out as 8 pi (1 - 2e-5): I had used the rule for smooth periodic functions on a function with kinks (where the
    curvature changes sign). The error is exactly that rule's error on |cos|. Replaced by Gauss-Legendre nodes on the
    two bands; then 8 pi to 1e-13. The prediction was not changed.
+16. Stop 23, first build: my integrand for the bending of light by quadrature carried a factor sqrt 2 too many (a
+   slip in my substitution). The Sun's value came out as 268,412 seconds of arc. Seen in the build's output
+   before the judge was run, and corrected; the ray integration then agrees with it to 5e-11. The prediction
+   was not changed.
 
 ## What this check does not do
 
