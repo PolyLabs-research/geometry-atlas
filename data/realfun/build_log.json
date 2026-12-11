@@ -1,0 +1,48 @@
+{
+ "takagi": {
+  "T_at_one_third": 0.6666666666666665,
+  "largest_error_of_T_at_2_to_minus_m": 0.0,
+  "largest_value_on_the_grid_of_step_2_to_minus_16": 0.666656494140625
+ },
+ "weierstrass": {
+  "grid": 531441,
+  "mean_changes": [
+   0.4963978482467921,
+   0.2539446930692705,
+   0.1286034826623386,
+   0.06466351335578886,
+   0.03241075164015395,
+   0.016233434647505984,
+   0.008142411954076426
+  ],
+  "box_counts": [
+   407.76272101721486,
+   1797.3309037261688,
+   7975.657313777718,
+   35539.94814800872,
+   158870.402072224
+  ],
+  "largest_value": 2.0,
+  "value_at_0": 2.0
+ },
+ "inequalities": {
+  "largest_holder_ratio": 0.9901640147863594,
+  "holder_equality_error": 4.440892098500626e-16,
+  "largest_gap_over_upper_bound": 0.6572717498555445
+ },
+ "agm": {
+  "agm_1_sqrt_2": 1.1981402347355923,
+  "gauss_constant": 0.8346268416740731,
+  "stop25_capacity_of_the_square": 0.8346268415582218,
+  "relative_difference": -1.388061887652725e-10,
+  "pi_over_2_agm_1_sqrt_half": 1.8540746773013717,
+  "K_of_one_half": 1.8540746773013719,
+  "pi_over_agm": 3.7081493546027433,
+  "stop25_time_on_the_circle_from_90_degrees": 3.7081493546044846
+ },
+ "thomae_check": {
+  "cells_checked_by_search_at_N_100": 100,
+  "agree": true
+ },
+ "seconds": 3.3
+}

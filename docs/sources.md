@@ -13,11 +13,12 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 636 items: 402 confirmed, 139 partly, 95 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 673 items: 424 confirmed, 145 partly, 104 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF).
-Twenty-three imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
+rows 637 to 673 cover stop 31 (22, 6, 9; section AG).
+Twenty-four imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -862,6 +863,48 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 635 | Burnside: the number of orbits is the average number of fixed points | Burnside's lemma (local Wikipedia) | CONFIRMED |
 | 636 | The rotation groups of the solids have 12, 24, 60 elements, with 8 turns of 120 degrees in the first; 6 of 90, 8 of 120, 9 of 180 in the second; 12 of 72, 12 of 144, 20 of 120, 15 of 180 in the third | Tetrahedral symmetry, Octahedral symmetry, Icosahedral symmetry (local Wikipedia) | CONFIRMED |
 
+## AG. Stop 31 (real functions), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 637 | Takagi's function (1901) is continuous and has no derivative anywhere | Blancmange curve (local Wikipedia): 'the Takagi curve, after Teiji Takagi who described it in 1901' | PARTLY. Name and date are on the page; 'no derivative anywhere' was not on the lines read. Computed: the slopes over the 2^m dyadic intervals have variance exactly m |
+| 638 | Takagi's function has integral 1/2 | web search (summary of Wikipedia's Blancmange curve page; the local page's line was cut) | CONFIRMED. Computed: 1/2 minus the integral of the partial sum is 2^-(m+1) |
+| 639 | T(1/3) = 2/3 | web search: 'The Takagi function: a survey' (arXiv 1110.1691): Kahane 1959, the largest value is 2/3, reached where the binary digits pair up to 1 | CONFIRMED. Computed 0.6666666666666665 |
+| 640 | T(2^-m) = m 2^-m; the slope over a dyadic interval is the sum of the first m signs | not looked up (hand reasoning) | NOT FOUND. Computed exactly, all intervals for m = 4, 8, 12, 16 |
+| 641 | Weierstrass's function is continuous and has no derivative anywhere | Weierstrass function (local Wikipedia) | CONFIRMED |
+| 642 | Its change over a step h goes like h to the power -log a/log b (log 2/log 3 here) | Weierstrass function (local Wikipedia): 'is Holder continuous of exponent alpha' (the value was not on the lines read) | PARTLY. Computed 0.6245 against 0.6309 |
+| 643 | Its graph has dimension 2 + log a/log b = 1.3691 | Weierstrass function (local Wikipedia): D = 2 + log_b(a); Shen 2018 for the Hausdorff dimension | CONFIRMED. Computed box-counting slope 1.3576 |
+| 644 | Takagi's graph has dimension 1 | not on the lines read | NOT FOUND. Computed box-counting slope 1.0503 |
+| 645 | x sin(1/x) is not of bounded variation, x^2 sin(1/x) is | Bounded variation (local Wikipedia) | CONFIRMED |
+| 646 | The variation of x sin(1/x) on [e, 1] grows by (2/pi) log 10 per tenfold decrease of e | not looked up (hand calculation) | NOT FOUND. Computed 1.465675 and 1.465860 against 1.465871 |
+| 647 | Cantor's staircase is of bounded variation but not absolutely continuous | Absolute continuity (local Wikipedia) | CONFIRMED |
+| 648 | x + staircase sends Cantor's set to a set of length 1 | not on the lines read (Cantor function) | NOT FOUND. Computed: the images of the step-n intervals have total length 1 + (2/3)^n |
+| 649 | The question-mark function from the continued fraction: ?(x) = a0 + 2 sum of (-1)^(n+1) 2^-(a1 + ... + an) | Minkowski's question-mark function (local Wikipedia): Denjoy's expression | CONFIRMED. The values 2/3, 2/5, 1/4, 1/2 follow, computed with fractions |
+| 650 | The second moment of the question-mark measure is 0.290926 | Minkowski's question-mark function (local Wikipedia): 'm2 = 0.290926' | CONFIRMED. Computed between 0.29092637 and 0.29092660 |
+| 651 | Its derivative is infinite at (sqrt 5 - 1)/2 and zero at the number with all partial quotients 5 | Minkowski's question-mark function (local Wikipedia): the derivative 'can take on only two values, 0 (its value almost everywhere ...) and' (line cut); which points: not on the lines read | PARTLY. Computed slopes 40,346 at depth 40 and 0.00117 at depth 200 |
+| 652 | The Legendre transform of x^p/p is y^q/q, 1/p + 1/q = 1 | Convex conjugate (local Wikipedia) | CONFIRMED |
+| 653 | Transforming twice gives the convex envelope (Fenchel and Moreau) | Convex conjugate (local Wikipedia): the biconjugate is the closed convex hull | CONFIRMED |
+| 654 | The convex envelope of (x^2 - 1)^2 is 0 between -1 and 1 | not looked up (hand reasoning) | NOT FOUND. Computed |
+| 655 | The support function of a body is the gauge of its polar | no match on the lines read (Support function, Minkowski functional, Polar set, Dual norm; local Wikipedia) | NOT FOUND. Computed for 23 polytopes to 7e-15 |
+| 656 | Half the squared gauge and half the squared support function are Legendre transforms of each other | no match on the lines read (Convex conjugate; local Wikipedia) | NOT FOUND. Computed for the n-gons, n = 3 to 8, to 2e-15 |
+| 657 | Harmonic <= geometric <= arithmetic mean; power means increase with the exponent | Generalized mean (local Wikipedia) | CONFIRMED |
+| 658 | Cartwright and Field: variance/(2 largest) <= arithmetic - geometric mean <= variance/(2 smallest) | web search: restated in 'On a result of Cartwright and Field' (arXiv 1705.10066) and others; Proc. Amer. Math. Soc. 71 (1978) 36-38. The original paper was not read | CONFIRMED (from restatements) |
+| 659 | The logarithmic mean lies between the geometric and the arithmetic mean | Logarithmic mean (local Wikipedia) | CONFIRMED |
+| 660 | Holder's inequality, with equality for y = x^(p-1) (x positive) | Holder's inequality (local Wikipedia): the inequality; 'becomes an equality if and only if' (the condition was cut) | PARTLY. Computed: equality to 4e-16 |
+| 661 | The rearrangement inequality | Rearrangement inequality (local Wikipedia) | CONFIRMED |
+| 662 | The isoperimetric quotient of a regular n-gon is pi/(n tan(pi/n)) | Isoperimetric inequality (local Wikipedia) | CONFIRMED |
+| 663 | Isoperimetric quotients of the five solids: 0.3023, 0.5236, 0.6046, 0.7547, 0.8288 | web search: 0.302, 0.524, 0.755 (a paper on the roundness of grains, arXiv 1609.09711), 0.8288 (a blog); the octahedron's was not in the results | PARTLY. Computed from stop 1's coordinates |
+| 664 | The volume of A + tB is a polynomial in t whose coefficients are the mixed volumes | Mixed volume (local Wikipedia) | CONFIRMED |
+| 665 | Brunn and Minkowski's inequality | Brunn-Minkowski theorem (local Wikipedia) | CONFIRMED |
+| 666 | Minkowski's first inequality and the Alexandrov-Fenchel inequality | Mixed volume (local Wikipedia): Alexandrov-Fenchel, with Brunn-Minkowski and Minkowski's first inequality as special cases | CONFIRMED |
+| 667 | The reciprocal of agm(1, sqrt 2) is Gauss's constant 0.8346268 | Arithmetic-geometric mean (local Wikipedia) | CONFIRMED |
+| 668 | Gauss's constant is the logarithmic capacity of the square of circumradius 1 | not found as a statement (by hand from the capacity of a square, rows of stop 25) | NOT FOUND. Computed: stop 25's value differs by 1.4e-10 relative |
+| 669 | K = pi/(2 agm(1, sqrt(1 - k^2))); 1.8540746773 at k^2 = 1/2 | Arithmetic-geometric mean (local Wikipedia) | CONFIRMED |
+| 670 | The number of right digits of the mean doubles at each step | Arithmetic-geometric mean (local Wikipedia): 'approximately doubles with each iteration' | CONFIRMED |
+| 671 | The half-gaps c_n = (a_n - b_n)/2 obey c_(n+1) = c_n^2/(4 a_(n+1)) exactly | Arithmetic-geometric mean (local Wikipedia): c_j = (a_(j-1) - g_(j-1))/2, which goes with c_n^2 = a_n^2 - b_n^2 | PARTLY. WRONG as I wrote it: I put the half-gap on both sides. Failed in R5 (off by 7e-5 at the first step); see imprecision 24 |
+| 672 | Thomae's function is continuous at the irrationals and Riemann integrable with integral 0 | Thomae's function (local Wikipedia) | CONFIRMED |
+| 673 | Its upper sums over N cells fall like 1/sqrt N | not looked up (hand estimate) | NOT FOUND. Computed: times sqrt N they are 1.31, 1.18, 1.11, still drifting; the 15% clause of R6 failed |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -963,6 +1006,15 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    sponge; replaced by exact enumeration. (c) L2 (c) says cells that 'meet' the set; the counts 2^k, 8^k, 20^k
    are for cells whose inside meets it (in L1 (a) I count closed cells, which gives more). The first build
    also stopped in a progress print (a division by a zero standard error).
+24. Stop 31: one wrong identity and two faulty checks. (a) R5 says the half-gaps c_n = (a_n - b_n)/2 of the
+   arithmetic-geometric mean obey c_(n+1) = c_n^2/(4 a_(n+1)) exactly. That relation belongs to c_n with
+   c_n^2 = a_n^2 - b_n^2; for the half-gaps the exact one is c_(n+1) = c_n^2/(2 (a_(n+1) + b_(n+1))). I mixed
+   the two by hand. R5 is kept as failed. (b) My check of the staircase's total rise used stop 30's
+   floating-point tool, which loses 2.7e-5 over the million intervals of step 20 (tolerance 1e-9); replaced
+   by exact whole-number arithmetic. (c) My check of the Legendre pair on polygons squared the inner product
+   without cutting it at zero, which is wrong for polygons with an odd number of sides (off by 1.8 for the
+   triangle); corrected. (b) and (c) were seen in the first build's output, before the judge was run; the
+   first values are kept in the tables. R6 also failed, on a tolerance of mine (15%) for a hand estimate.
 
 ## What this check does not do
 
