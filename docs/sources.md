@@ -13,12 +13,13 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 673 items: 424 confirmed, 145 partly, 104 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 702 items: 441 confirmed, 151 partly, 110 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
-rows 637 to 673 cover stop 31 (22, 6, 9; section AG).
-Twenty-four imprecisions or errors of mine are listed at the end.
+rows 637 to 673 cover stop 31 (22, 6, 9; section AG);
+rows 674 to 702 cover stop 32 (17, 6, 6; section AH).
+Twenty-five imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -905,6 +906,40 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 672 | Thomae's function is continuous at the irrationals and Riemann integrable with integral 0 | Thomae's function (local Wikipedia) | CONFIRMED |
 | 673 | Its upper sums over N cells fall like 1/sqrt N | not looked up (hand estimate) | NOT FOUND. Computed: times sqrt N they are 1.31, 1.18, 1.11, still drifting; the 15% clause of R6 failed |
 
+## AH. Stop 32 (general topology), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 674 | Topologies on a finite set are the same as preorders; the open sets are the up-sets; T0 means a partial order | Finite topological space (local Wikipedia) | CONFIRMED |
+| 675 | Numbers of topologies on n points (1, 4, 29, 355, 6942, 209527, 9535241), of T0 ones, and of both up to relabelling (1, 3, 9, 33, 139; 1, 2, 5, 16, 63) | Finite topological space (local Wikipedia): table rows read for n = 5 (6942, 4231, 139, 63) and n = 7 (9535241) | CONFIRMED on the rows read. All computed, 1 to 6 points, and 7 for the total |
+| 676 | Connected topologies: 1, 3, 19, 233, 4851, 158175 | OEIS A001929 | CONFIRMED |
+| 677 | Topologies in which every open set is closed are the partition topologies, counted by Bell's numbers | Finite topological space (local Wikipedia): the preorder is then an equivalence relation and the topology the partition topology | CONFIRMED |
+| 678 | Counts by number of open sets: 2^n - 2 with three, 3^n - 3 2^n + 2^(n-1) + 2 with four; the largest non-discrete has 3 2^(n-2), and there are n(n-1) of them | not looked up (hand reasoning) | NOT FOUND. Computed for up to 6 points |
+| 679 | Kuratowski: closure and complement give at most 14 sets; the subset (0,1) + (1,2) + {3} + rationals of [4,5] of the line gives 14 | Kuratowski's closure-complement problem (local Wikipedia) | CONFIRMED |
+| 680 | Closing a seventh time gives nothing new (k c k c k c k = k c k) | Kuratowski's closure-complement problem (local Wikipedia): kckckckS = kckS | CONFIRMED. Computed for every subset of every topology on up to 7 points |
+| 681 | 14 sets are first reached on 7 points | web search: not in the results (MathWorld cites Anusiak and Shum, Remarks on finite topological spaces, not read) | NOT FOUND. Computed over all 9,535,241 topologies on 7 points and all smaller ones: largest 2, 4, 6, 8, 10, 12, 14 |
+| 682 | A finite space has the homotopy groups of its complex of chains (McCord); the circle has a model with four points | Finite topological space (local Wikipedia): the pseudocircle; a weak homotopy equivalence for every finite simplicial complex; McCord 1966 | CONFIRMED |
+| 683 | Stong's rule: a point with a largest point below it or a smallest above it can be removed | Finite topological space (local Wikipedia): Stong 1966 is cited; the rule was not on the lines read | PARTLY |
+| 684 | The smallest finite space like the n-sphere has 2n + 2 points and is unique | web search: Barmak and Minian, Minimal finite models (arXiv math/0611156) | CONFIRMED. Computed with Betti numbers mod 2 only: 6 labelled spaces of one shape on 4 points, 90 of one shape on 6 |
+| 685 | The number of independent sets of a cycle is a Lucas number | Lucas number (local Wikipedia) | CONFIRMED |
+| 686 | Dedekind's numbers 168 and 7581 | Dedekind number (local Wikipedia) | CONFIRMED |
+| 687 | The 2-adic integers are homeomorphic to Cantor's set | Cantor set (local Wikipedia) | CONFIRMED |
+| 688 | Cantor's set is homeomorphic to its own square | Cantor set (local Wikipedia): homeomorphic to a countable product of two-point spaces (the square is not named on the lines read) | PARTLY. Computed: splitting digits is one-to-one at each step |
+| 689 | Every compact metric space is a continuous image of Cantor's set | Cantor space (local Wikipedia): a Hausdorff space is compact metrizable if and only if it is a continuous image of a Cantor space | CONFIRMED |
+| 690 | Distances under the two maps: between 3^-(k+1) and 3^-k; squared distance over distance between 1/9 and 9 | not looked up (hand reasoning) | NOT FOUND. Computed for all pairs: 0.146 to 5.95 |
+| 691 | Hilbert's curve: squared distance at most 6 times the difference of parameters, 6 being best | web search: Bauman, The dilation factor of the Peano-Hilbert curve, Mathematical Notes 80 (2006) 609-620 (abstract) | CONFIRMED. Computed on cell centres: 1, 2.5, 3.625, 4.481, 5.233, 5.620 for orders 1 to 6 |
+| 692 | H(1/2) = H(1/6) = H(5/6) = the centre, and ten more exact values | not looked up (hand reasoning from the curve's four maps) | NOT FOUND. Computed exactly |
+| 693 | Gluings of a 2n-gon by genus (Harer and Zagier): 1; 2, 1; 5, 10; 14, 70, 21; 42, 420, 483; 132, 2310, 6468, 1485 | OEIS A035309 | CONFIRMED. The recurrence I used gives the same rows; it was not itself looked up |
+| 694 | The square glued in all ways: sphere 2, torus 1, projective plane 5, Klein bottle 4 | not looked up (hand enumeration) | NOT FOUND. Computed |
+| 695 | Closed surfaces are classified by Euler characteristic and sidedness; first homology has 2g free generators, or k - 1 free and one of order 2 | Fundamental polygon (local Wikipedia): the two-sided case (genus = half the rank); Surface (topology) (local Wikipedia) names the examples | PARTLY |
+| 696 | Gluing opposite sides of a regular 4g-gon by translations gives genus g; of a (4g+2)-gon also genus g, with two classes of corners | Translation surface (local Wikipedia): the 4g-gon (the line was cut before the genus); the other case not on the lines read | PARTLY. Computed from stop 1's coordinates for 4 to 24 sides |
+| 697 | Hausdorff's distance between convex bodies is the largest difference of their support functions | Support function (local Wikipedia): 'an isometry between this cone, endowed with the Hausdorff metric, and' (lines cut); Hausdorff distance (local Wikipedia): the definition | PARTLY. Computed: the two ways agree to 4e-9 on three pairs of polygons |
+| 698 | Inradius over circumradius of the solids: 1/3, 1/sqrt 3, 0.794654 | Platonic solid (local Wikipedia): the ratio is given by a formula (line cut) | PARTLY. Computed from stop 1's coordinates |
+| 699 | The closed long ray is omega_1 x [0,1) in the lexicographic order | Long line (topology) (local Wikipedia) | CONFIRMED. pi-base gives the name to its one-point compactification: the cause of G7's failure |
+| 700 | The table of 18 spaces and 13 properties (234 cells) | pi-base (github.com/pi-base/data, version 3e5220e8, CC BY 4.0): 19 cells stated there, 214 derived from 86 of its theorems by my engine, 1 not decided | CONFIRMED for 233 cells with the long ray matched by definition (amendment 1); by name, 4 cells of that row disagree |
+| 701 | 19 implications between the properties | pi-base's theorems: each follows (machine check) | CONFIRMED |
+| 702 | The Sorgenfrey plane is not locally compact | not decided by pi-base; not on the lines read (Sorgenfrey plane, local Wikipedia) | NOT FOUND |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1015,6 +1050,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    without cutting it at zero, which is wrong for polygons with an odd number of sides (off by 1.8 for the
    triangle); corrected. (b) and (c) were seen in the first build's output, before the judge was run; the
    first values are kept in the tables. R6 also failed, on a tolerance of mine (15%) for a hand estimate.
+25. Stop 32: a space named but not defined. G7's table has a row 'closed long ray', and G7 says the spaces
+   are matched to pi-base 'by name'. I meant omega_1 x [0,1) (Wikipedia's closed long ray, and the row is marked
+   not compact); pi-base gives that name to the one-point compactification. Matched by name, 4 cells disagree
+   and G7 is kept as failed. Amendment 1, registered after seeing those 4 cells and pi-base's definitions but
+   before any property of the other space, matches by definition (G7b: no disagreement in 233 cells).
 
 ## What this check does not do
 

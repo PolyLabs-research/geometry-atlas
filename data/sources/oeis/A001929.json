@@ -1,0 +1,53 @@
+[
+	{
+		"number": 1929,
+		"id": "M3070 N1245",
+		"data": "1,1,3,19,233,4851,158175,7724333,550898367,56536880923,8267519506789,1709320029453719,496139872875425839,200807248677750187825,112602879608997769049739,86955243134629606109442219,91962123875462441868790125305,132524871920295877733718959290203,259048612476248175744581063815546423",
+		"name": "Number of connected topologies on n labeled points.",
+		"reference": [
+			"K. K.-H. Butler and G. Markowsky, Enumeration of finite topologies, Proc. 4th S-E Conf. Combin., Graph Theory, Computing, Congress. Numer. 8 (1973), 169-184.",
+			"N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+			"N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+		],
+		"link": [
+			"C. M. Bender et al., \u003ca href=\"https://arxiv.org/abs/quant-ph/0604164\"\u003eCombinatorics and Field theory\u003c/a\u003e, arXiv:quant-ph/0604164, 2006.",
+			"Gunnar Brinkmann and Brendan D. McKay, \u003ca href=\"https://doi.org/10.1023/A:1016543307592\"\u003ePosets on up to 16 Points\u003c/a\u003e, Order 19(2) (2002), 147-179. See Table IV, up to 18 points.",
+			"Kim Ki-Hang Butler and George Markowsky, \u003ca href=\"http://aturing.umcs.maine.edu/~markov/Enumeration.pdf\"\u003eEnumeration of finite topologies\u003c/a\u003e, Proc. 4th S-E Conf. Combin., Graph Theory, Computing, Congress. Numer. 8 (1973), 169-184.",
+			"Kim Ki-Hang Butler and George Markowsky, \u003ca href=\"/A000798/a000798_1.pdf\"\u003eEnumeration of finite topologies\u003c/a\u003e, Proc. 4th S-E Conf. Combin., Graph Theory, Computing, Congress. Numer. 8 (1973), 169-184. [Annotated scan of pages 180 and 183 only]",
+			"Sangmin Chun, Gangyong Lee, Mauricio Medina-Barcenas, and Cosmin S. Roman, \u003ca href=\"https://doi.org/10.1142/S0219498826420053\"\u003eRudimentary Structural Matrix Rings\u003c/a\u003e, J. Alg. Appl. (2026). See p. 13.",
+			"Marcel Erné, \u003ca href=\"https://doi.org/10.1007/BF01173716\"\u003eStruktur- und Anzahlformeln für Topologien auf Endlichen Mengen\u003c/a\u003e, Manuscripta Math. 11 (1974), 221-259.",
+			"Marcel Erné, \u003ca href=\"/A006056/a006056.pdf\"\u003eStruktur- und Anzahlformeln für Topologien auf Endlichen Mengen\u003c/a\u003e, Manuscripta Math. 11 (1974), 221-259. (Annotated scanned copy)",
+			"Marcel Erné and Kurt Stege, \u003ca href=\"https://doi.org/10.1007/BF00383446\"\u003eCounting Finite Posets and Topologies\u003c/a\u003e, Order 8 (1991), 247-265.",
+			"N. J. A. Sloane, \u003ca href=\"/A000112/a000112_2.pdf\"\u003eList of sequences related to partial orders, circa 1972\u003c/a\u003e.",
+			"J. A. Wright, \u003ca href=\"/A000798/a000798_3.pdf\"\u003eThere are 718 6-point topologies, quasiorderings and transgraphs\u003c/a\u003e, Preprint, 1970 [Annotated scanned copy]",
+			"J. A. Wright, \u003ca href=\"/A000798/a000798_4.pdf\"\u003eLetter to N. J. A. Sloane, Apr 06 1972, listing 18 sequences\u003c/a\u003e."
+		],
+		"formula": [
+			"a(n) = Sum_{k=0..n} Stirling2(n,k)*A001927(k). - _Vladeta Jovovic_, Apr 10 2006"
+		],
+		"mathematica": [
+			"A001035 = {1, 1, 3, 19, 219, 4231, 130023, 6129859, 431723379, 44511042511, 6611065248783, 1396281677105899, 414864951055853499, 171850728381587059351, 98484324257128207032183, 77567171020440688353049939, 83480529785490157813844256579, 122152541250295322862941281269151, 241939392597201176602897820148085023};",
+			"max = Length[A001035]-1;",
+			"B[x_] = Sum[A001035[[k+1]]*x^k/k!, {k, 0, max}];",
+			"A[x_] = 1 + Log[B[x]];",
+			"A001927 = CoefficientList[ A[x] + O[x]^(max-1), x]*Range[0, max-2]!;",
+			"a[n_] := Sum[StirlingS2[n, k] *A001927[[k+1]], {k, 0, n}];",
+			"Table[a[n], {n, 0, max -2}] (* _Jean-François Alcover_, Aug 30 2018, after _Vladeta Jovovic_ *)"
+		],
+		"xref": [
+			"Cf. A001928, A001930.",
+			"Sequences in the Erné (1974) paper: A000798, A001035, A006056, A006057, A001929, A001927, A006058, A006059, A000110."
+		],
+		"keyword": "nonn,nice",
+		"offset": "0,3",
+		"author": "_N. J. A. Sloane_",
+		"ext": [
+			"More terms from _Vladeta Jovovic_, Apr 10 2006",
+			"a(17)-a(18) using data from A001035 from _Alois P. Heinz_, Aug 30 2018"
+		],
+		"references": 13,
+		"revision": 51,
+		"time": "2026-04-20T11:24:59-04:00",
+		"created": "1991-04-30T03:00:00-04:00"
+	}
+]

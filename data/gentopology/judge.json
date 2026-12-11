@@ -1,0 +1,50 @@
+[
+ {
+  "prediction": "G1",
+  "held": true,
+  "rows_checked": 82,
+  "detail": "(a) counts [1, 4, 29, 355, 6942, 209527], T0, connected, partitions, classes [1, 3, 9, 33, 139]: True; (b) open sets: True; (c) families of subsets [1, 4, 29, 355]: True"
+ },
+ {
+  "prediction": "G2",
+  "held": true,
+  "rows_checked": 21,
+  "detail": "(a) never above 14 and the identity on 1 to 6 points: True; (b) largest by number of points [2, 4, 6, 8, 10, 12, 14], 9535241 topologies on 7 points, 10080 with a 14-set: True; (c) the line: 14 sets, named ones as predicted: True"
+ },
+ {
+  "prediction": "G3",
+  "held": true,
+  "rows_checked": 25,
+  "detail": "(a) 19 shapes: points = faces, T0, connected, nothing removable, one point left with the body: True; (b) open sets (polygons, tetrahedron 166, 5-cell 7579, cube = octahedron = 15935): True; (c) Betti numbers as stop 10: True; (d) with a hole: [0, 0, 0, 6, 410, 26420], with a void: [0, 0, 0, 0, 0, 90]: True"
+ },
+ {
+  "prediction": "G4",
+  "held": true,
+  "rows_checked": 48,
+  "detail": "(a) 2-adic distances and Cantor's set, all triples isosceles: True; (b) the square: one-to-one, ratio 0.1464 to 5.9504: True; (c) the staircase on the ends: True; (d) Hilbert: 13 points exact, ratios [1.0, 2.5, 3.625, 4.481, 5.233, 5.62]: True"
+ },
+ {
+  "prediction": "G5",
+  "held": true,
+  "rows_checked": 43,
+  "detail": "(a) two-sided gluings by genus [[1], [2, 1], [5, 10], [14, 70, 21], [42, 420, 483], [132, 2310, 6468, 1485]]: True; (b) spheres [1, 2, 5, 14, 42], the square {'sphere': 2, 'torus': 1, 'projective plane': 5, 'Klein bottle': 4}, first homology of 32054 words: True; (c) opposite sides of the 4- to 24-gon: genus [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6]: True"
+ },
+ {
+  "prediction": "G6",
+  "held": true,
+  "rows_checked": 18,
+  "detail": "15 shapes against the circle or sphere, largest error 1.4e-15; 3 pairs of polygons, two methods apart by at most 4.3e-09; no sampled direction beyond: True"
+ },
+ {
+  "prediction": "G7",
+  "held": false,
+  "rows_checked": 233,
+  "detail": "none of the 19 implications broken: True; spaces matched by name: pi-base decides 233 of 234 cells; 4 disagree: [('closed long ray', 'compact'), ('closed long ray', 'Lindelof'), ('closed long ray', 'first countable'), ('closed long ray', 'path connected')]"
+ },
+ {
+  "prediction": "G7b",
+  "held": true,
+  "rows_checked": 233,
+  "detail": "(amendment 1) the closed long ray matched by definition to pi-base's Long ray: pi-base decides 233 of 234 cells; 0 disagree: []"
+ }
+]
