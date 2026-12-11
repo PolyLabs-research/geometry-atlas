@@ -1,0 +1,150 @@
+{
+ "D1": {
+  "string_tolerance": 1e-08,
+  "mean_of_potential": 1.718281828459045,
+  "within_at_10": 0.01,
+  "within_at_20": 0.003,
+  "zeros_n_minus_1_up_to": 10,
+  "sphere_dims": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "degrees": 12,
+  "eigenvalue_tolerance": 1e-08,
+  "interlacing_pairs": 66,
+  "airy": [
+   2.33810741,
+   4.08794944,
+   5.52055983
+  ],
+  "airy_tolerance": 1e-06,
+  "wkb": [
+   2.320251,
+   4.08181,
+   5.517164
+  ]
+ },
+ "D2": {
+  "triangles": {
+   "1/2,1/3,1/3": 12,
+   "1/2,1/3,1/4": 24,
+   "1/2,1/3,1/5": 60,
+   "1/2,1/2,1/3": 6,
+   "1/2,1/2,1/4": 8,
+   "1/2,1/2,1/5": 10
+  },
+  "infinite": "1/2,1/3,1/7",
+  "infinite_more_than": 2000,
+  "stop13_binary_orders": [
+   24,
+   48,
+   120
+  ],
+  "eigenvalue_tolerance": 1e-08,
+  "elliptic": {
+   "a": 0.5,
+   "b": 0.5,
+   "c": 1,
+   "trace_M0": 2,
+   "trace_M1": 2,
+   "trace_M0_M1": -2
+  }
+ },
+ "D3": {
+  "q": 1,
+  "edges": [
+   -0.4551386,
+   -0.1102488,
+   1.8591081,
+   3.9170248,
+   4.371301
+  ],
+  "trace_at_edges": [
+   2,
+   -2,
+   -2,
+   2,
+   2
+  ],
+  "tolerance": 1e-06,
+  "small_q": 0.1,
+  "small_q_edges": [
+   -0.0049945313,
+   0.8987655599,
+   1.0987343099
+  ],
+  "a_inverted": -0.3
+ },
+ "D4": {
+  "picard_third_iterate_of_tangent": [
+   "0",
+   "1",
+   "0",
+   "1/3",
+   "0",
+   "2/15",
+   "0",
+   "1/63"
+  ],
+  "blow_up_y_squared": {
+   "0.5": 2,
+   "1": 1,
+   "2": 0.5
+  },
+  "blow_up_tangent": 1.5707963267948966,
+  "exact_tolerance": 1e-09,
+  "blow_up_x2_plus_y2": 2.003147,
+  "blow_up_x_plus_y2": 1.986352,
+  "recalled_tolerance": 1e-05,
+  "routes_agree_to": 1e-08,
+  "nonunique_start": 1e-12,
+  "nonunique_value_at_2": 1.000002000001,
+  "nonunique_tolerance": 1e-06
+ },
+ "D5": {
+  "m_values": [
+   0.1,
+   1,
+   10,
+   100
+  ],
+  "amplitude": 2,
+  "amplitude_tolerance": 0.03,
+  "period_small": 6.287112297996574,
+  "period_small_tolerance": 1e-05,
+  "period_large": {
+   "10": 19.3928,
+   "100": 162.8818,
+   "1000": 1614.4071
+  },
+  "period_large_relative_tolerance": {
+   "10": 0.025,
+   "100": 0.001,
+   "1000": 0.0002
+  },
+  "step_ratio_above": 10
+ },
+ "D6": {
+  "eps": [
+   0.01,
+   0.001,
+   0.0001
+  ],
+  "ratio_spread_below": 0.1,
+  "collocation_tolerance": 1e-06,
+  "outer_error_at_0": 2.718281828459045
+ },
+ "D7": {
+  "helix_radius": 0.8,
+  "helix_pitch": 2.5132741228718345,
+  "helix_tolerance": 1e-08,
+  "spiral_limit": 0.8862269254527579,
+  "spiral_s": 40,
+  "spiral_tolerance": 0.0001,
+  "log_spiral_tolerance": 1e-08
+ }
+}
