@@ -109,10 +109,10 @@ volumes shrink at the exact rate 13.6667, and the Kaplan-Yorke dimension is 2.06
 - At r = 3.83 there are 1, 1, 2, 1, 2, 2, 4, 5 cycles of periods 1 to 8.
 - The cat map's cloud: chi-squared per degree of freedom 39,973, 16,640, 6,076, 1,731, 171, 3.4, 1.18
   at steps 3 to 9; all 100 boxes are occupied from step 7.
-- The stadium's separation grows from 1e-9 to 3e-5 in 10 bounces and to 0.09 in 20: a factor near 2.8
-  per bounce. The circle's grows linearly, 5e-10 per bounce.
+- The stadium's separation grows from 1e-9 to 3e-5 in 10 bounces and to 0.09 in 20: a factor of 2.8 per
+  bounce over the first ten, 2.2 over the next ten. The circle's grows linearly, 5e-10 per bounce.
 - The focal factor is right to 5e-16, 1e-13, 2e-11, 4e-9 at bounces 1 to 4 and wrong in the fifth
-  digit at bounce 5: the path is then within 2e-5 of the axis and rounding takes over.
+  digit at bounce 5: the path is then within 3e-6 radians of the axis and rounding takes over.
 - The Lorenz exponents: 0.9113, -0.0017, -14.5762, with standard errors 0.0057, 0.0028, 0.0041; their
   sum -13.666660.
 
