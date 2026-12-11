@@ -1,0 +1,261 @@
+{
+ "J1": {
+  "determinant_coefficients": [
+   "1",
+   "-1/6",
+   "1/120",
+   "-1/5040"
+  ],
+  "trapezoid_sizes_for_inverse": [
+   8,
+   16,
+   64
+  ],
+  "c_values": [
+   1,
+   5,
+   20
+  ],
+  "trapezoid_sizes": [
+   16,
+   64,
+   256,
+   1024
+  ],
+  "slope": -2,
+  "slope_tolerance": 0.05,
+  "green_determinant": {
+   "1": 0.841470984808,
+   "5": 0.351844907876,
+   "20": -0.217184318351,
+   "-3": 1.580586563567
+  },
+  "min_determinant": {
+   "1": 0.540302305868,
+   "5": -0.617272876457,
+   "20": -0.237948391981,
+   "-3": 2.914577440176
+  },
+  "determinant_tolerance": 1e-06,
+  "green_zeros_over_pi_squared": [
+   1,
+   4,
+   9
+  ],
+  "min_zero_over_pi_squared": 0.25,
+  "resolvent_points": [
+   0,
+   0.25,
+   0.5,
+   0.9
+  ],
+  "resolvent_tolerance": 1e-08,
+  "alternative_c_over_pi_squared": 4,
+  "residual_for_right_side_x": 0.22507907903927654,
+  "residual_tolerance": 1e-08,
+  "neumann_ratio_c_5": 0.5066059182116889,
+  "neumann_ratio_tolerance": 1e-06,
+  "neumann_growth_c_12": 1000
+ },
+ "J2": {
+  "smooth_error_at_8_points_below": 1e-12,
+  "smooth_factor_per_point_3_to_7_above": 50,
+  "kinked_trapezoid_slope": -2,
+  "slope_tolerance": 0.05,
+  "kinked_gauss_64_error_between": [
+   1e-07,
+   0.001
+  ],
+  "love_plus": {
+   "u0": 0.65741,
+   "u1": 0.75572
+  },
+  "love_minus": {
+   "u0": 1.91903,
+   "u1": 1.6397
+  },
+  "love_tolerance": 2e-05
+ },
+ "J3": {
+  "powers": [
+   -0.5,
+   0,
+   0.5,
+   1,
+   2,
+   5
+  ],
+  "points": [
+   0.3,
+   1
+  ],
+  "cycloid_heights": [
+   0.1,
+   0.5,
+   1,
+   1.5,
+   1.9
+  ],
+  "cycloid_time": 3.141592653589793,
+  "circle_radius": 4,
+  "circle_angles_degrees": [
+   10,
+   45,
+   90
+  ],
+  "circle_times": [
+   3.1475842618,
+   3.2671726149,
+   3.7081493546
+  ],
+  "chord_time": 4,
+  "time_tolerance": 1e-09,
+  "sphere_dims": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "constants_beta_half_d_over_2": [
+   3.14159265359,
+   2.0,
+   1.570796326795,
+   1.333333333333,
+   1.178097245096,
+   1.066666666667
+  ],
+  "transform_tolerance": 1e-09,
+  "inversion_dims": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "inversion_tolerance": 1e-08
+ },
+ "J4": {
+  "ellipses": [
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "points_on_curve": 200,
+  "eigenvalue_tolerance": 1e-12,
+  "dirichlet_points": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0.3
+   ],
+   [
+    -1,
+    -0.4
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "dirichlet_error_at_128_below": 1e-10,
+  "dirichlet_factor_per_doubling_above": 10,
+  "sphere_factor": "1/(2l + d - 1)",
+  "sphere_dims": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "degrees": 12,
+  "sphere_tolerance": 1e-10,
+  "circle_factor": "0, then 1/(2l)",
+  "circle_tolerance": 1e-08
+ },
+ "J5": {
+  "capacity": {
+   "3": 0.7304992431,
+   "4": 0.8346268417,
+   "5": 0.888855273,
+   "6": 0.9203713733,
+   "7": 0.9402225423,
+   "8": 0.9535055294,
+   "9": 0.9628192587,
+   "10": 0.9695971617,
+   "11": 0.9746809081,
+   "12": 0.9785904998
+  },
+  "relative_tolerance": 0.0001,
+  "segment_length": 4,
+  "segment_capacity": 1,
+  "corner_exponents": {
+   "3": -0.4,
+   "4": -0.3333333333,
+   "6": -0.25
+  },
+  "exponent_tolerance": 0.03,
+  "fit_range_in_sides": [
+   1e-05,
+   0.001
+  ]
+ },
+ "J6": {
+  "cube": 0.6607,
+  "cube_tolerance": 0.0015,
+  "order": [
+   "tetrahedron",
+   "cube",
+   "octahedron",
+   "dodecahedron",
+   "icosahedron"
+  ],
+  "c_over_volume_radius": "decreasing in that order",
+  "c_over_surface_radius": "below 1 and increasing in that order",
+  "face_centre_density_over_mean": "below 1"
+ },
+ "J7": {
+  "w_values": [
+   0.5,
+   0.9
+  ],
+  "wall": [
+   1.4142135624,
+   3.1622776602
+  ],
+  "deep": [
+   2,
+   10
+  ],
+  "relative_tolerance": 0.0001,
+  "toeplitz_first_entry_steps_1": [
+   1.4641016151,
+   3.7321099373
+  ],
+  "toeplitz_tolerance": 1e-09,
+  "toeplitz_size": 2000,
+  "h_integral": {
+   "0.5": 1.1715728753,
+   "0.9": 1.5194938533,
+   "1": 2
+  },
+  "h_first_moment_w_1": 1.1547005384,
+  "h_at_1_w_1": 2.9078,
+  "h_at_1_tolerance": 5e-05,
+  "hopf_constant": 0.710446,
+  "hopf_tolerance": 1e-06
+ }
+}
