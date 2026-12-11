@@ -1,0 +1,151 @@
+{
+ "written": "2026-12-11, before any stop-24 code",
+ "graphs": 23,
+ "heat_times": [
+  0.1,
+  0.5,
+  1,
+  2
+ ],
+ "spectral_gap_600_cell": 2.2917960675006306,
+ "product_formula": {
+  "steps": [
+   64,
+   1024
+  ],
+  "slope_alternating": -1,
+  "slope_symmetric": -2,
+  "tolerance": 0.05
+ },
+ "volterra": {
+  "singular_values": "2/((2k-1) pi)",
+  "top_k": 10,
+  "norm": 0.6366197723675814,
+  "powers": 12,
+  "limit": 0.5,
+  "within_at_12": 0.02
+ },
+ "green": {
+  "eigenvalues": "1/(n^2 pi^2)",
+  "traces": [
+   0.16666666666666666,
+   0.011111111111111112,
+   0.0010582010582010583
+  ]
+ },
+ "toeplitz": {
+  "size": 1000,
+  "small": 1e-08,
+  "next_above": 1e-06,
+  "cyclotomic_factor": [
+   2,
+   16
+  ],
+  "winding_symbols": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "shift_c": [
+   0.5,
+   0.8
+  ],
+  "real_symbol_range": [
+   -1.5,
+   3
+  ],
+  "gap_factor": [
+   12,
+   20
+  ],
+  "determinant_limit": 2.718281828459045,
+  "permutations_without_long_increasing_run": {
+   "1": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "2": [
+    1,
+    1,
+    2,
+    5,
+    14,
+    42,
+    132,
+    429,
+    1430
+   ],
+   "3": [
+    1,
+    1,
+    2,
+    6,
+    23,
+    103,
+    513,
+    2761,
+    15767
+   ]
+  }
+ },
+ "numerical_range": {
+  "polygons": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "jordan_radius": "cos(pi/(n+1))",
+  "jordan_sizes": [
+   2,
+   20
+  ]
+ },
+ "jacobi": {
+  "outside": {
+   "1.5": 2.1666666666666665,
+   "2": 2.5,
+   "3": 3.3333333333333335,
+   "-2": -2.5
+  },
+  "none": [
+   0.5,
+   1,
+   -1
+  ],
+  "gegenbauer_cases": 72
+ },
+ "gauss_map": {
+  "eigenvalues": [
+   1,
+   -0.3036630029,
+   0.1008845093,
+   -0.035496159
+  ],
+  "tolerances": [
+   1e-09,
+   1e-09,
+   1e-09,
+   1e-08
+  ],
+  "trace": 0.7711,
+  "trace_tolerance": 0.0001
+ }
+}
