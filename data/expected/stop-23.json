@@ -1,0 +1,115 @@
+{
+ "written": "2026-12-11, before any stop-23 code",
+ "lorentz": {
+  "random_pairs": 200,
+  "wigner": "cos e = (g1 + g2)/(1 + g1 g2)",
+  "cross_ratios": 495,
+  "circles": 20
+ },
+ "orbits": {
+  "advance": "4 K(m)/sqrt(1 - (6 - 2e)/p) - 2 pi, m = 4e/(p - 6 + 2e)",
+  "second_order": "(6 pi/p)(1 + (18 + e^2)/(4p))",
+  "second_order_tolerance": "30/p^2",
+  "mercury_arcsec_per_century": 42.98,
+  "mercury_constants": {
+   "GM_over_c2_m": 1476.625,
+   "a_m": 57909000000.0,
+   "e": 0.20563,
+   "period_days": 87.969,
+   "century_days": 36525
+  }
+ },
+ "light": {
+  "impact_parameters": [
+   20,
+   50,
+   100,
+   1000,
+   10000,
+   100000
+  ],
+  "series": "d b/4 = 1 + (15 pi/16)/b",
+  "tolerance": "20/b^2",
+  "sun_arcsec": 1.751,
+  "sun_radius_m": 695700000.0
+ },
+ "special_orbits": {
+  "light_circle": 3,
+  "critical_impact": 5.196152422706632,
+  "isco": 6,
+  "isco_energy": 0.9428090415820634,
+  "isco_angular_momentum": 3.4641016151377544,
+  "bound": 4
+ },
+ "kepler_radii": [
+  8,
+  10,
+  20,
+  100
+ ],
+ "free_fall": {
+  "from_10": 35.124073655203624,
+  "from_2.0001": 3.141592653589793
+ },
+ "vacuum": [
+  "Schwarzschild",
+  "Schwarzschild (Painleve-Gullstrand)",
+  "Kerr",
+  "plane wave, x^2 - y^2",
+  "empty expanding universe"
+ ],
+ "kretschmann": {
+  "Schwarzschild": "48/r^6",
+  "Kerr": "48 (r^6 - 15 a^2 r^4 c^2 + 15 a^4 r^2 c^4 - a^6 c^6)/(r^2 + a^2 c^2)^6",
+  "Reissner-Nordstrom": "48/r^6 - 96 Q^2/r^7 + 56 Q^4/r^8",
+  "de Sitter": "24/l^4"
+ },
+ "einstein_constants": {
+  "de Sitter": "3/l^2",
+  "anti-de Sitter": "-3/l^2",
+  "Schwarzschild-de Sitter": "Lambda"
+ },
+ "ricci_over_curvature": 3,
+ "reissner_nordstrom_einstein": [
+  -1,
+  -1,
+  1,
+  1
+ ],
+ "pressure_over_density": {
+  "t^(2/3)": 0,
+  "t^(1/2)": 0.3333333333333333,
+  "exp(Ht)": -1
+ },
+ "ages": {
+  "matter": 0.6666666666666666,
+  "radiation": 0.5,
+  "0.3 matter + 0.7 constant": 0.9641
+ },
+ "regge": {
+  "shapes": 38,
+  "ratios": {
+   "5-cell": 1.4101,
+   "16-cell": 1.2052,
+   "tesseract": 1.147,
+   "24-cell": 1.0759,
+   "600-cell": 1.0202,
+   "120-cell": 1.0129
+  },
+  "tolerance": 0.001
+ },
+ "kerr": {
+  "spins": [
+   0,
+   0.3,
+   0.6,
+   0.9,
+   0.99
+  ],
+  "area": "8 pi r+",
+  "angular_velocity": "a/(2 r+)",
+  "surface_gravity": "sqrt(1 - a^2)/(2 r+)",
+  "extremal_irreducible_mass": 0.7071067811865476,
+  "extractable": 0.2928932188134524
+ }
+}
