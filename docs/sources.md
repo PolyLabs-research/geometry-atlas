@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 540 items: 346 confirmed, 122 partly, 72 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 568 items: 363 confirmed, 126 partly, 79 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB).
-Nineteen imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC).
+Twenty imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -746,6 +746,39 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 539 | Euler's spiral (curvature = arc length) winds in to the point (sqrt pi/2, sqrt pi/2) | Euler spiral (local Wikipedia): curvature linear in length, two limit points; the value was not on the lines read | PARTLY. Computed: within 1.4e-5 at s = 40 |
 | 540 | A curve with curvature 1/s is a logarithmic spiral | not found (Logarithmic spiral, local Wikipedia: no match; web search: nothing) | NOT FOUND. Computed against (s^(1+i) - 1)/(1 + i) to 5e-11 |
 
+## AC. Stop 27 (dynamical systems), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 541 | Three gaps: the points k a mod 1 cut the circle into arcs of at most three lengths, the largest the sum of the other two | Three-gap theorem (local Wikipedia) | CONFIRMED |
+| 542 | Slater: the return times of a rotation to an arc take at most three values, one the sum of the other two, built from the denominators of the continued fraction | web search: 'at most three different return times, one of them being the sum of the other two'; two are consecutive denominators | CONFIRMED (web search) |
+| 543 | Kac: the mean return time to a set is the reciprocal of its measure | Kac's lemma (local Wikipedia) | CONFIRMED |
+| 544 | Gauss and Kuzmin: the digit k occurs with frequency log2(1 + 1/(k(k + 2))) | Gauss-Kuzmin distribution (local Wikipedia) | CONFIRMED |
+| 545 | Khinchin's constant 2.685452 | Khinchin's constant (local Wikipedia): 2.6854520010... | CONFIRMED |
+| 546 | Levy's constant pi^2/(12 log 2); Euclid's algorithm takes (12 log 2/pi^2) log a steps on average | Levy's constant (local Wikipedia): 1.1865691104. Euclidean algorithm (local Wikipedia): the average (12/pi^2) ln 2 ln a + C | CONFIRMED |
+| 547 | Densities under the Gauss map approach Gauss's density at the rate of the second eigenvalue -0.3036630 (Wirsing) | Gauss-Kuzmin-Wirsing operator (local Wikipedia, read for stop 24): the eigenvalue; the statement about the rate was not on the lines read | PARTLY. Computed: the factor is -0.30366316 at step 12 |
+| 548 | Feigenbaum's constants 4.669201609 and 2.502907875 | Feigenbaum constants (local Wikipedia): 4.6692... and 2.5029... | CONFIRMED. Computed: 4.669202 and -2.502908 at n = 10 |
+| 549 | The logistic map has 1/2 on a cycle of period 2 at r = 1 + sqrt 5 | not looked up (hand calculation) | NOT FOUND. Computed to 1e-12 |
+| 550 | At r = 4 the logistic map has the invariant density 1/(pi sqrt(x(1 - x))) and Lyapunov exponent log 2 | web search: both, in two sources | CONFIRMED (web search) |
+| 551 | At r = 4 it is Chebyshev's T_2 in other coordinates, 1 - 2 f(x) = T_2(1 - 2x), and f^n(x) = x has 2^n solutions | web search: conjugate to the tent map and the bit shift; the form with T_2 was not in the summary | PARTLY. Computed exactly from stop 6's coefficients; 2^n counted for n = 1 to 10 |
+| 552 | Chebyshev's polynomials nest: T_m(T_n) = T_mn | Chebyshev polynomials (local Wikipedia) | CONFIRMED |
+| 553 | The window of period 3 opens at r = 1 + sqrt 8 | web search: not confirmed in the summary | NOT FOUND. Computed: 2 solutions of f^3 = x at 3.8274, 8 at 3.8294 |
+| 554 | Sharkovskii: a cycle of period 3 forces cycles of every period | Sharkovskii's theorem (local Wikipedia) | CONFIRMED |
+| 555 | Words without two neighbouring 1s are counted by Fibonacci numbers (the golden shift); closed into rings, by Lucas numbers | Subshift of finite type (local Wikipedia): the golden shift and its Fibonacci counts; the rings were not on the lines read | CONFIRMED (the words). The rings are computed |
+| 556 | The cat map has 1, 5, 16, 45, 121, 320 points of period dividing n | Arnold's cat map (local Wikipedia): '1, 5, 16, 45, 121, 320, 841, 2205' | CONFIRMED |
+| 557 | On an N x N grid the cat map's period is the order of its matrix mod N: the Pisano period, or half of it when that is even | Pisano period (local Wikipedia): it is the order of the Fibonacci matrix mod n. The halving (the cat matrix is the square of that matrix) is my step | PARTLY. Computed for 14 values of N |
+| 558 | The cat map is mixing | Arnold's cat map (local Wikipedia): 'ergodic and mixing' | CONFIRMED |
+| 559 | In a polygon with angles that are rational parts of pi a billiard path takes finitely many directions, permuted by a dihedral group | web search: the group is dihedral of order 2N, N the least common multiple of the angles' denominators (2n directions for odd n, n for even n follow) | CONFIRMED (web search) |
+| 560 | In the regular n-gon the path through the midpoints of the sides has length n sin(2 pi/n), twice the area for circumradius 1 | not looked up (my derivation) | NOT FOUND. Computed to 1e-14 |
+| 561 | In an ellipse x v_x/a^2 + y v_y/b^2 is the same at every bounce; paths through a focus pass through the foci in turn | Dynamical billiards (local Wikipedia): the three kinds of path in an ellipse, one through the focus; the invariant was not on the lines read | PARTLY. Computed to 1e-14 |
+| 562 | For a focal path the cotangent of half the angle shrinks by (a - c)/(a + c) per bounce | not looked up (my derivation from the half-angle rule of a triangle) | NOT FOUND. Computed: 0.0717967697 to 5e-16 at the first bounce |
+| 563 | The stadium is chaotic | Dynamical billiards (local Wikipedia): the Bunimovich stadium has positive Lyapunov exponents | CONFIRMED |
+| 564 | The Lorenz equations have rest points (+-sqrt(b(r - 1)), +-sqrt(b(r - 1)), r - 1), which lose stability in a Hopf bifurcation at r = 24.74 | Lorenz system (local Wikipedia) | CONFIRMED |
+| 565 | The linearisation there has eigenvalues -13.8546 and 0.0940 +- 10.1945 i (11.8277, -22.8277, -2.6667 at the origin) | not looked up (recalled; checked by hand against the cubic) | NOT FOUND. Computed |
+| 566 | At the Hopf point the frequency is sqrt(b (s + r)) | not looked up (hand calculation) | NOT FOUND. Computed to 1e-15 |
+| 567 | The Lyapunov exponents are 0.906, 0, -14.572 | web search: not listed in the summary (which notes they are consistent with the trace and the dimension) | NOT FOUND. Computed: 0.911, -0.002, -14.576 with standard errors 0.006, 0.003, 0.004 |
+| 568 | The Kaplan-Yorke dimension of the Lorenz attractor is 2.062 | Lorenz system (local Wikipedia): 2.06 +- 0.01 | CONFIRMED. Computed: 2.0625 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -824,6 +857,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    only the head of that table while planning. Found when the build stopped on the missing row; amendment 2 then
    joins to stop 1's reflection groups. D2 stays failed as committed. (c) My helper for van der Pol's equation
    assumed three crossings in every run; the short stiffness run has two, and the build stopped. Fixed.
+20. Stop 27: a faulty check of mine. To count the solutions of f^n(x) = x for the logistic map at r = 4 I looked
+   for sign changes on a grid with 64 points per expected solution. Near x = 0 the solutions come in pairs
+   closer together than that spacing, so the first build found 254, 506, 1010 for n = 8, 9, 10 instead of 256,
+   512, 1024. Seen in the build's output before the judge was run; the grid was refined (8 x 4^n points) and
+   both counts are kept in the table. The prediction was not changed.
 
 ## What this check does not do
 

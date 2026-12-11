@@ -1,0 +1,19 @@
+{
+ "logistic_is_chebyshev": true,
+ "window": {
+  "r": 3.83,
+  "period_3_error": 0.0,
+  "period_1_distance": 0.348517171724808,
+  "mean_log_derivative": -0.3695399143551831
+ },
+ "lorenz": {
+  "sum_of_exponents": -13.666660451305763,
+  "minus_s_plus_1_plus_b": -13.666666666666666,
+  "kaplan_yorke_dimension": 2.0625206376251763,
+  "orbits": 200,
+  "length": 20.0,
+  "step": 0.005,
+  "seconds": 0.6
+ },
+ "seconds": 1.8
+}
