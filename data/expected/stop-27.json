@@ -1,0 +1,195 @@
+{
+ "Y1": {
+  "rotations": [
+   "(sqrt 5 - 1)/2",
+   "sqrt 2 - 1",
+   "pi - 3",
+   "e - 2"
+  ],
+  "N_up_to": 2000,
+  "arc": 0.1,
+  "returns": 100000,
+  "mean_return": 10,
+  "mean_tolerance": 0.01,
+  "digits_of_the_fraction": 20000,
+  "frequencies": [
+   0.41503749927884376,
+   0.16992500144231237,
+   0.09310940439148145
+  ],
+  "frequency_tolerance": 0.01,
+  "khinchin": 2.685452,
+  "khinchin_tolerance": 0.07,
+  "levy_ratio_tolerance": 0.02,
+  "wirsing": -0.303663,
+  "wirsing_step": 12,
+  "wirsing_tolerance": 0.0001,
+  "limit_at_1": 0.7213475204444817
+ },
+ "Y2": {
+  "R1": 3.23606797749979,
+  "delta": 4.669201609,
+  "delta_tolerance": {
+   "6": 0.001,
+   "8": 0.0001
+  },
+  "alpha": -2.502907875,
+  "alpha_tolerance_at_8": 0.001,
+  "solutions_at_4": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024
+  ],
+  "lyapunov": 0.6931471805599453,
+  "lyapunov_tolerance": 0.01,
+  "ks_below": 0.005,
+  "mean_return_to_0.2_0.3": 13.54226625839328,
+  "return_tolerance": 0.03,
+  "stop25_density": 0.15916,
+  "density_tolerance": 0.03,
+  "chebyshev_pairs": 12,
+  "solutions_of_f3": {
+   "3.8274": 2,
+   "3.8294": 8
+  },
+  "window_r": 3.83,
+  "periods_present": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "Y3": {
+  "fibonacci_words": [
+   2,
+   3,
+   5,
+   8,
+   13,
+   21,
+   34,
+   55,
+   89,
+   144,
+   233,
+   377,
+   610,
+   987,
+   1597,
+   2584,
+   4181,
+   6765,
+   10946,
+   17711
+  ],
+  "lucas_rings": [
+   1,
+   3,
+   4,
+   7,
+   11,
+   18,
+   29,
+   47
+  ],
+  "golden_ratio": 1.618033988749895,
+  "cat_periodic_points": [
+   1,
+   5,
+   16,
+   45,
+   121,
+   320
+  ],
+  "cat_grid_periods": {
+   "2": 3,
+   "3": 4,
+   "4": 3,
+   "5": 10,
+   "6": 12,
+   "7": 8,
+   "8": 6,
+   "9": 12,
+   "10": 30,
+   "11": 5,
+   "12": 12,
+   "13": 14,
+   "100": 150,
+   "101": 25
+  },
+  "chi2_above_for_steps_0_to_3": 100,
+  "chi2_below_at_step_12": 1.5,
+  "translation_chi2_above_at_12": 100
+ },
+ "Y4": {
+  "n": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "length_tolerance": 1e-10,
+  "bounces_for_directions": 2000,
+  "joachimsthal_tolerance": 1e-10,
+  "focal_factor": 0.07179676972449085,
+  "focal_tolerance": 1e-08,
+  "circle_below": 1e-06,
+  "stadium_above": 0.0001,
+  "bounces": 60
+ },
+ "Y5": {
+  "rest_point": [
+   8.48528137423857,
+   8.48528137423857,
+   27
+  ],
+  "eigenvalues_at_rest_point": [
+   -13.8546,
+   [
+    0.094,
+    10.1945
+   ]
+  ],
+  "eigenvalues_at_origin": [
+   11.8277,
+   -22.8277,
+   -2.6667
+  ],
+  "eigenvalue_tolerance": 0.001,
+  "hopf_r": 24.736842105263158,
+  "hopf_frequency": 9.624530063715756,
+  "hopf_tolerance": 1e-06,
+  "lyapunov": [
+   0.906,
+   0.0,
+   -14.572
+  ],
+  "lyapunov_tolerance": [
+   0.02,
+   0.01,
+   0.03
+  ],
+  "sum": -13.666666666666666,
+  "sum_tolerance": 0.001,
+  "kaplan_yorke": 2.062,
+  "kaplan_yorke_tolerance": 0.003
+ }
+}
