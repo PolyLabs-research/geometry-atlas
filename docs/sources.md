@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 447 items: 298 confirmed, 95 partly, 54 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 472 items: 312 confirmed, 102 partly, 58 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y).
-Sixteen imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z).
+Seventeen imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -638,6 +638,36 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 446 | At a = 1 the irreducible mass is 1/sqrt 2: 29% of the mass can be extracted | Penrose process (local Wikipedia): extraction of rotational energy; 20.7% for a single decay. The 29% was not on the lines read | NOT FOUND. Computed |
 | 447 | Schwarzschild: temperature 1/(8 pi), entropy a quarter of the area, 4 pi | Hawking radiation (local Wikipedia): temperature inversely proportional to the mass; the values were not on the lines read | PARTLY |
 
+## Z. Stop 24 (operator theory), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 448 | A diagonalisable matrix has as minimal polynomial the product of (x - e) over its distinct eigenvalues; its spectral projections are Lagrange polynomials of the matrix, and f(A) is the sum of f(e) P | Minimal polynomial (linear algebra) (local Wikipedia): diagonalisable exactly when the minimal polynomial has distinct linear factors. Sylvester's formula (local Wikipedia): f(A) = sum of f(e_i) A_i with the Frobenius covariants | CONFIRMED |
+| 449 | The projection on a character's part of the group algebra is (chi(1)/(order of G)) sum of chi(g^-1) g | Group ring (local Wikipedia): the idempotent (d_k/(order of G)) sum of chi_k(g^-1) g | CONFIRMED |
+| 450 | exp(-tL) of a graph is a Markov semigroup and approaches the constants at the rate of the smallest non-zero eigenvalue | Spectral gap (local Wikipedia): the definition; the statement was not on the lines read | PARTLY. Computed |
+| 451 | Product formulas: exact when the parts commute; error 1/n for alternating steps (Lie, Trotter), 1/n^2 for the symmetric form (Strang) | Lie product formula, Strang splitting (local Wikipedia) | CONFIRMED |
+| 452 | The Volterra operator has singular values 2/((2k - 1) pi), norm 2/pi, and no spectrum but 0 | Volterra operator (local Wikipedia): Hilbert-Schmidt, its singular values, 'V is a quasinilpotent operator'. Web search: the norm 2/pi (Halmos) | CONFIRMED |
+| 453 | k! times the norm of V^k tends to 1/2 from above, below sqrt(k / (2 (2k - 1))) | web search: Kershaw's bounds 1/(2 n!) <= norm(V^n) <= (1/(2 n!)) (1 - 1/(2n))^(-1/2) (the upper bound is my Hilbert-Schmidt value), after a conjecture of Lao and Whitley | CONFIRMED (web search) |
+| 454 | The Green's operator with kernel min(x, y)(1 - max(x, y)) has eigenvalues 1/(n^2 pi^2); the traces of its powers are zeta(2k)/pi^(2k) = 1/6, 1/90, 1/945 | Green's function, Basel problem (local Wikipedia): not on the lines read | NOT FOUND. Computed, and equal to stop 19's values |
+| 455 | A Toeplitz operator is Fredholm exactly when its symbol has no zero, and its index is minus the winding number | Toeplitz operator (local Wikipedia) | CONFIRMED |
+| 456 | Of a large Toeplitz matrix exactly (size of the winding number) singular values go to zero and the others stay away from zero | web search: Roch and Silbermann's result, as quoted in a later paper | CONFIRMED (web search) |
+| 457 | When the symbol has zeros on the circle the smallest singular value falls only like a power of the size | not looked up | NOT FOUND. Computed: by a factor 3.94 to 3.97 from size 250 to 1,000 |
+| 458 | A truncated shift has only the eigenvalue 0, yet the smallest singular value of J - c falls like (size of c)^n: the whole disc is spectrum of the infinite shift | Unilateral shift operator (local Wikipedia): the closed disc. Pseudospectrum (local Wikipedia): the definition | PARTLY. Computed |
+| 459 | A tridiagonal Toeplitz matrix with 1 beside the diagonal has eigenvalues 2 cos(k pi/(n+1)) | Tridiagonal matrix (local Wikipedia): a - 2 sqrt(bc) cos(k pi/(n+1)) | CONFIRMED |
+| 460 | A Toeplitz matrix of a real symbol has its eigenvalues strictly inside the symbol's range, the extreme ones approaching the ends like 1/n^2 | Toeplitz matrix (local Wikipedia): Grenander and Szego's theorem. Web search: the rate was not found | PARTLY. Computed: the gap shrinks 15.66-fold from n = 100 to 400 |
+| 461 | Szego: the determinants of the Toeplitz matrices of exp(z + 1/z) tend to e | Szego limit theorems (local Wikipedia): the theorems; the value e is my calculation from them | PARTLY. Computed: to 1e-15 at n = 10 |
+| 462 | Gessel: the power series of that determinant counts the permutations without an increasing run longer than n: Catalan numbers for n = 2; 1, 1, 2, 6, 23, 103, 513, 2761, 15767 for n = 3 | OEIS A005802 (permutations with longest increasing subsequence at most 3): the same list. Longest increasing subsequence (local Wikipedia): Baik, Deift and Johansson. Gessel's identity itself was not found | PARTLY. Computed exactly for n = 1 to 4 against stop 3's hook numbers |
+| 463 | The numerical range is convex; for a normal matrix it is the hull of the eigenvalues | Numerical range (local Wikipedia): the Hausdorff-Toeplitz theorem | CONFIRMED |
+| 464 | The shift matrix of size n has as numerical range the disc of radius cos(pi/(n+1)); a 2 x 2 matrix an ellipse with foci at the eigenvalues | Numerical range (local Wikipedia): cites a proof of the elliptical range theorem; the statements were not on the lines read | PARTLY. Computed |
+| 465 | The numerical radius lies between half the norm and the norm, and w(A^k) <= w(A)^k (Berger) | web search: Berger's power inequality, a conjecture of Halmos | CONFIRMED (web search) |
+| 466 | Adding b at the end of the free Jacobi matrix creates one eigenvalue b + 1/b outside [-2, 2] exactly when b is beyond 1 in size; the new eigenvalues interlace the old | web search: not found. Min-max theorem (local Wikipedia): Cauchy's interlacing theorem | PARTLY. Computed |
+| 467 | The eigenvalues of the Jacobi matrix are the zeros of the orthogonal polynomial (Golub and Welsch); the Gegenbauer recurrence | Gaussian quadrature (local Wikipedia): the Golub-Welsch algorithm and the Jacobi matrix. Gegenbauer polynomials (local Wikipedia): the recurrence | CONFIRMED. Computed for 72 cases |
+| 468 | The Gauss map's transfer operator has eigenvalue 1 with density 1/(1 + x) and second eigenvalue -0.3036630029 | Gauss-Kuzmin-Wirsing operator (local Wikipedia): the invariant density. Web search: -0.3036630029 (OEIS A038517) | CONFIRMED |
+| 469 | Its third and fourth eigenvalues are 0.1008845093 and -0.035496159 | web search: not confirmed | NOT FOUND. Computed two ways, agreeing to 1e-10 |
+| 470 | Mayer: the trace is the sum over the fixed points of x^2/(1 + x^2); it is 0.7711 | web search: tr L_s = sum of z^(2s)/(1 + z^2) over the fixed points (here s = 1); the number was not found | CONFIRMED. Computed: 0.771125523656 both ways |
+| 471 | The matrix of the operator on the powers of (x - 1) has entries (-1)^(j+k) sum of (-1)^i C(k, i) C(i+j+1, j) (zeta(i+j+2) - 1) (used after my first method failed) | not looked up (my derivation) | NOT FOUND. Computed: its trace equals the fixed-point sum to 2e-16 |
+| 472 | The ratio of successive eigenvalues of the Gauss map's operator tends to minus the square of the golden ratio (not in the predictions; met during this check and used in the report) | Gauss-Kuzmin-Wirsing operator (local Wikipedia): conjectured in 1995 by Flajolet and Vallee; Alkauskas (2018) argues for (-1)^(n+1) lambda_n = phi^(-2n) (1 + C/sqrt n + d(n)/n) with C = 1.10197856 | CONFIRMED as a conjecture. Computed after the fact: the ratio of each eigenvalue to the next runs from -2.76 to -2.65 over eigenvalues 5 to 12 (the limit would be -2.618), and d(n) settles from 0.43 to 0.38 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -693,6 +723,16 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    slip in my substitution). The Sun's value came out as 268,412 seconds of arc. Seen in the build's output
    before the judge was run, and corrected; the ray integration then agrees with it to 5e-11. The prediction
    was not changed.
+17. Stop 24: four slips in my methods, none in a prediction. (a) I computed spectral projections as products of
+   matrix factors in double precision; for the 120-cell (27 close eigenvalues) that is accurate only to 1e-3.
+   Replaced by exact whole-number arithmetic for the minimal polynomial and 70-digit arithmetic for that graph's
+   projections. (b) I assumed stop 1's 600-cell has the coordinates of stop 10's quaternions; it is turned
+   differently. The comparison with the characters is now made on the quaternions' own graph. (c) For the Gauss
+   map I used collocation at Chebyshev points; it gives the four leading eigenvalues but also a drifting false
+   one (0.021), so its trace (0.792) is useless. Replaced by the matrix on powers of (x - 1) with 80-digit
+   entries. (d) The judge first marked O1 failed for all 23 graphs: I had measured a relative residual at the
+   eigenvalue 0, and used one random vector as a witness, which can miss an eigenspace (it did, for the cube).
+   Both checks were replaced. All four were found in the build or the first run of the judge.
 
 ## What this check does not do
 

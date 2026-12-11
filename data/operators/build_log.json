@@ -1,0 +1,43 @@
+{
+ "large_graph": {
+  "name": "120-cell",
+  "digits": 70,
+  "largest_change_of_an_eigenvalue_on_refining": 1.8003294023596864e-14,
+  "diagonal_entries_differ_by_at_most": 2.2952831870713e-68,
+  "pairs_tested_for_orthogonality": 28,
+  "columns_tested_for_symmetry": 3,
+  "eigenvector_projections_agree_with_polynomial_ones_to": 1.887379141862766e-15
+ },
+ "product_formulas": {
+  "tesseract_directions": 4,
+  "edges_per_direction": [
+   8
+  ],
+  "tesseract_error": 9.905146612828668e-16,
+  "tesseract_largest_commutator": 0.0,
+  "icosahedron_commutator": 6.451395147703582,
+  "slope_alternating": -1.0080171033448333,
+  "slope_symmetric": -2.000040250553989
+ },
+ "green_symmetry_error": 0.0,
+ "toeplitz_of_2_cos": {
+  "largest_difference_from_2_cos_k_pi_over_n_plus_1": 1.3322676295501878e-15
+ },
+ "numerical_range": {
+  "ellipse_error_20_matrices": 3.3306690738754696e-15,
+  "largest_half_norm_minus_radius": -0.6014960039379913,
+  "largest_radius_minus_norm": -0.25407049727498787,
+  "largest_relative_excess_of_w_of_power": -0.026770352133108855
+ },
+ "free_jacobi_error": 1.3322676295501878e-15,
+ "gauss_map": {
+  "eigenfunction_coefficients_minus_those_of_1_over_1_plus_x": 8.881784197001252e-16,
+  "trace_of_the_matrix_in_powers_of_x_minus_1": 0.7711255236556589,
+  "the_same_with_40_powers": 0.7711255236556248,
+  "sum_of_60_eigenvalues": 0.7711255236556571,
+  "sum_over_fixed_points": 0.7711255236556591,
+  "trace_of_the_collocation_matrix": 0.7921751705197955,
+  "largest_diagonal_entry_beyond_50": 2.4930096378815658e-17
+ },
+ "seconds": 11.2
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "O1",
+  "held": true,
+  "rows_checked": 41,
+  "detail": "(a) 23 graphs: minimal polynomial (exact) of degree = stop 20's number of eigenvalues, up to 27 for the 120-cell; projections idempotent, orthogonal, complete, traces = multiplicities (failures []); (b) 600-cell projections = characters of stop 13 to 7e-12: True; (c) functions of L to 1e-10; (d) heat semigroup: True; (e) tesseract product exact to 1e-15, slopes -1.008 and -2.0000: True"
+ },
+ {
+  "prediction": "O2",
+  "held": true,
+  "rows_checked": 35,
+  "detail": "(a) Volterra singular values 2/((2k-1) pi) to 8e-17: True; (b) k! |V^k| = [0.6366, 0.5688, 0.5449, 0.5331, 0.5262, 0.5217, 0.5185, 0.5161, 0.5143, 0.5128, 0.5116, 0.5106]: True; (c) Green eigenvalues to 3e-17, traces [0.16666666666666607, 0.011111111111111089, 0.0010582010582010596] = stop 19's zeta values over powers of pi: True"
+ },
+ {
+  "prediction": "O3",
+  "held": true,
+  "rows_checked": 78,
+  "detail": "(a) 16 polynomials: small singular values = zeros inside = winding number [0, 1, 1, 0, 0, 2, 1, 0, 0, 2, 3, 0, 2, 1, 0, 2], next above 1.8e-02; cyclotomic factors [3.97, 3.94, 3.94] (failures []); (b) winding -3..3 gives [3, 2, 1, 0, 1, 2, 3] (failures []); (c) shift: [1.0042, 1.0458]: True; (d) real symbol: gap factor 15.66: True; (e) determinant at n = 10 minus e = -1.3e-15; Gessel coefficients = hook sums for 36 of 36: True"
+ },
+ {
+  "prediction": "O4",
+  "held": true,
+  "rows_checked": 29,
+  "detail": "(a) cyclic shifts: regular polygons with stop 1's areas (support function to 9e-16): True; (b) shift matrices: discs of radius cos(pi/(n+1)) to 2e-16: True; (c) ellipses to 3e-15; (d) w between norm/2 and norm, w(A^k) <= w(A)^k (largest relative excess -0.027): True"
+ },
+ {
+  "prediction": "O5",
+  "held": true,
+  "rows_checked": 79,
+  "detail": "(a) free matrix to 1e-15; (b) eigenvalue outside [-2, 2] [(1.5, 2.166666666666662), (2.0, 2.499999999999997), (3.0, 3.3333333333333384), (-2.0, -2.4999999999999796), (0.5, None), (1.0, None), (-1.0, None)], interlacing (failures []); (c) 72 Gegenbauer matrices: eigenvalues = zeros of stop 6's polynomials to 4e-14"
+ },
+ {
+  "prediction": "O6",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "eigenvalues [1.0, -0.3036630029, 0.1008845093, -0.035496159] (errors ['4e-16', '1e-12', '7e-12', '2e-11']); eigenfunction 1/(1 + x) to 9e-16; sum of eigenvalues 0.771125523656 = sum over fixed points 0.771125523656"
+ }
+]
