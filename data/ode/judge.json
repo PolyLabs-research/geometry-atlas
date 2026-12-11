@@ -1,0 +1,58 @@
+[
+ {
+  "prediction": "D1",
+  "held": true,
+  "rows_checked": 187,
+  "detail": "(a) string to 5e-12; with e^x the shift is 1.71791 at n = 10 and 1.71819 at 20; zeros n - 1: True; (b) Gegenbauer eigenvalues = stop 6's to 7e-13, interlacing 66 of 66: True; (c) Airy levels [2.33810741, 4.08794944, 5.52055983], rule errors ['0.76%', '0.15%', '0.06%']: True",
+  "amendment": false
+ },
+ {
+  "prediction": "D2",
+  "held": false,
+  "rows_checked": 8,
+  "detail": "(a) eigenvalues to 2e-12: True; (b) orders [12, 24, 60, 6, 8, 10, None] (None = more than 2,000): True; half of stop 13's binary orders 24, 48, 120: False (stop 13 has [24, None, 120]); (c) traces 2.000000000, 2.000000000, -2.000000000, squares 4e-12: True",
+  "amendment": false
+ },
+ {
+  "prediction": "D2b",
+  "held": true,
+  "rows_checked": 3,
+  "detail": "amendment 2: orders [12, 24, 60] are half of stop 1's reflection group orders [24, 48, 120] and of stop 13's binary orders where present [24, None, 120]",
+  "amendment": true
+ },
+ {
+  "prediction": "D3",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "(a) edges at q = 1: [-0.4551386, -0.1102488, 1.8591081, 3.9170248, 4.371301]: True; (b) at q = 0.1: [-0.0049945438, 0.898765557, 1.098734313]: True; (c) trace at a = -0.3: 5.7675 for q = 0, -0.0868 for q = 1: True",
+  "amendment": false
+ },
+ {
+  "prediction": "D4",
+  "held": true,
+  "rows_checked": 23,
+  "detail": "(a) Picard: True; (b) blow-up at [2.0, 1.0, 0.5, 1.5707963268, 2.0031473594, 1.9863527074], the two routes agree to 2e-13: True; (c) from 0: 0.0, from 1e-12: 1.000002000: True",
+  "amendment": false
+ },
+ {
+  "prediction": "D5",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "(a) amplitudes [2.0001, 2.0086, 2.0143, 2.0013, 2.0001]: True; (b) periods [6.28711, 6.66329, 19.07837, 162.83707, 1614.40113], large-m formula off by ['-1.62e-02', '-2.75e-04', '-3.70e-06']: True; (c) steps 18563 against 1318: True",
+  "amendment": false
+ },
+ {
+  "prediction": "D6",
+  "held": false,
+  "rows_checked": 3,
+  "detail": "largest difference / e = [2.4192, 2.6738, 2.7124]; as committed (spread below 10%): False (spread 10.8%); by amendment 1 (values [2.347533, 2.666879, 2.711759], to 2%, 0.5%, 0.5%): False (off by ['3.05%', '0.26%', '0.03%']); solver 3e-13, outer solution: True",
+  "amendment": false
+ },
+ {
+  "prediction": "D7",
+  "held": true,
+  "rows_checked": 16,
+  "detail": "(a) helix radius 0.8000000000, advance 2.5132741229: True; (b) Euler's spiral at s = 40: [0.8862339, 0.8862129]: True; (c) logarithmic spiral to 5e-11: True",
+  "amendment": false
+ }
+]

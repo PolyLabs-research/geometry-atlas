@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 511 items: 332 confirmed, 111 partly, 68 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 540 items: 346 confirmed, 122 partly, 72 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA).
-Eighteen imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB).
+Nineteen imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -712,6 +712,40 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 510 | Hopf's constant 0.710446, as the ratio of the second moment of H to the first | web search: q(infinity) = 0.71044608959876 (OEIS A240907). The relation to the moments is from memory and was not in the summary | CONFIRMED (web search). Computed: 0.7104460896 |
 | 511 | With constant panels of size h the error of a solid's capacity falls like h to the power 2 pi/B, B the outside angle at an edge (4/3 for the cube); not in the predictions, used in the report | not looked up (my reasoning from row 497's exponent) | NOT FOUND. Computed after the fact: observed orders 1.17, 1.37, 1.37, 1.49, 1.58 against 1.24, 1.33, 1.44, 1.48, 1.62 |
 
+## AB. Stop 26 (ordinary differential equations), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 512 | Sturm: the n-th eigenfunction of -u'' + q u = L u with zero end values has exactly n - 1 zeros inside | Sturm-Liouville theory (local Wikipedia): oscillation properties are named; the count was not on the lines read. Web search: named as a standard tool, not stated | PARTLY. Computed for n = 1 to 10, two potentials |
+| 513 | The eigenvalues are n^2 pi^2 plus the mean of q, plus terms that vanish | web search: L_n = n^2 pi^2 + integral of q - (cos(2 pi n x), q) + O(1/n) | CONFIRMED (web search) |
+| 514 | Gegenbauer's equation (1 - x^2) y'' - (2a + 1) x y' + n(n + 2a) y = 0 | Gegenbauer polynomials (local Wikipedia) | CONFIRMED |
+| 515 | The zeros of orthogonal polynomials of neighbouring degrees interlace | Orthogonal polynomials (local Wikipedia): a zero of P_n between any two zeros of P_m | CONFIRMED |
+| 516 | The zeros of the Airy function are -2.33810741, -4.08794944, -5.52055983 | Airy function (local Wikipedia): -2.33811, -4.08795, -5.52056 | CONFIRMED. The further digits agree with scipy's |
+| 517 | The rule (3 pi (4n - 1)/8)^(2/3) for the size of the n-th zero | not on the lines read | NOT FOUND. Computed: off by 0.76%, 0.15%, 0.06% |
+| 518 | The hypergeometric equation has exponents 0, 1 - c at 0; 0, c - a - b at 1; a, b at infinity | Hypergeometric function (local Wikipedia): the solutions z^(1-c) F(...) and (1 - z)^(c-a-b) F(...) | CONFIRMED. Computed: the monodromy eigenvalues to 2e-12 |
+| 519 | Schwarz: with exponent differences (1/2, 1/3, 1/3), (1/2, 1/3, 1/4), (1/2, 1/3, 1/5), (1/2, 1/2, 1/n) the monodromy is finite, of 12, 24, 60, 2n elements up to scalars | Schwarz's list (local Wikipedia): the 15 cases of finite monodromy. Web search: a table with tetrahedral 12, octahedral 24, icosahedral 60, dihedral 2n | CONFIRMED |
+| 520 | With (1/2, 1/3, 1/7) the group is infinite | Schwarz triangle (local Wikipedia): the (2, 3, 7) triangle tiles Hurwitz surfaces (a hyperbolic case) | PARTLY. Computed: more than 2,000 elements |
+| 521 | K(k) = (pi/2) F(1/2, 1/2; 1; k^2) | Elliptic integral (local Wikipedia) | CONFIRMED |
+| 522 | For that equation the matrices round 0 and round 1 have trace 2 and are not the identity, and their product has trace -2 | not looked up (hand reasoning from the exponents) | NOT FOUND. Computed to 4e-12 |
+| 523 | Floquet: a periodic equation has a matrix over one period whose eigenvalues decide stability; for Mathieu's equation, the size of its trace against 2 | Floquet theory (local Wikipedia): the monodromy matrix and its multipliers; the trace rule was not on the lines read | PARTLY. Computed |
+| 524 | Mathieu's band edges at q = 1: -0.4551386, -0.1102488, 1.8591081, 3.9170248, 4.3713010 | web search: the order a0 < b1 < a1 < b2 < a2 (DLMF); the numbers were not in the summary. scipy's mathieu_a and mathieu_b give the same to 1e-8 | PARTLY. Computed: equal to the recalled digits and to the library |
+| 525 | Their series in q: -q^2/2 + 7q^4/128; 1 -+ q - q^2/8 +- q^3/64 - q^4/1536 | web search: a general expansion that reduces to -q^2/2 + 7q^4/128 (as worked out in the summary, not stated) | PARTLY. Computed to 1e-8 at q = 0.1 |
+| 526 | A shaken pendulum can stand upside down | Kapitza's pendulum (local Wikipedia) | CONFIRMED |
+| 527 | Picard's iteration; for y' = 1 + y^2 the iterates are t, t + t^3/3, ... | Picard-Lindelof theorem (local Wikipedia): the example y = tan t with the second iterate t + t^3/3 | CONFIRMED |
+| 528 | y' = x^2 + y^2 from y(0) = 0 becomes infinite at x = 2.003147 | web search: 'blows up at x = 2.00315', the solution in Bessel functions of order 1/4 and -1/4 | CONFIRMED (web search). Computed: 2.0031473594 |
+| 529 | y' = x + y^2 from y(0) = 0 becomes infinite at x = 1.986352 | web search: not found | NOT FOUND. Computed by two routes: 1.9863527074 |
+| 530 | Riccati: y = -u'/u turns y' = x^k + y^2 into u'' + x^k u = 0, and y is infinite where u vanishes | Riccati equation (local Wikipedia): the page; the substitution was not on the lines read | PARTLY. Computed: the two routes agree to 2e-13 |
+| 531 | Without a Lipschitz condition a solution need not be unique (y' = sqrt of the size of y) | Peano existence theorem (local Wikipedia): an equation whose right side is not Lipschitz at 0 has more than one solution from 0 | CONFIRMED |
+| 532 | Van der Pol's equation has one limit cycle, of amplitude close to 2 | Van der Pol oscillator (local Wikipedia): a unique limit cycle (Lienard); the amplitude was not on the lines read | PARTLY. Computed: 2.0001 to 2.0143 |
+| 533 | Its period for small m is 2 pi (1 + m^2/16) | Van der Pol oscillator (local Wikipedia): 'the period at small mu has serial expansion' (the formula not on the line) | PARTLY. Computed: 6.287111 at m = 0.1 |
+| 534 | For large m the period is (3 - 2 log 2) m + 3 (2.338) m^(-1/3) | web search: the leading term; one paper has 3 times the Airy zero for the next coefficient, another source quotes 2 pi | PARTLY. Computed: the coefficient is 6.81 at m = 100 and 6.96 at m = 1000, so 7.014 and not 6.283 |
+| 535 | Stiff equations force explicit methods to tiny steps | Stiff equation (local Wikipedia) | CONFIRMED |
+| 536 | Matched expansions: an outer and an inner solution joined into one approximation | Method of matched asymptotic expansions (local Wikipedia); its example is another equation. The estimate for my equation is my own, and it was 3% off at 0.01 | CONFIRMED (the method) |
+| 537 | A curve of constant curvature k and torsion t is a helix of radius k/(k^2 + t^2) advancing 2 pi t/(k^2 + t^2) per turn | Helix (local Wikipedia): constant curvature and torsion. Web search: formulas that give mine on inversion (as worked out in the summary) | PARTLY. Computed to 1e-13 |
+| 538 | The frame of a curve turns about the Darboux vector t T + k B | Darboux vector (local Wikipedia) | CONFIRMED |
+| 539 | Euler's spiral (curvature = arc length) winds in to the point (sqrt pi/2, sqrt pi/2) | Euler spiral (local Wikipedia): curvature linear in length, two limit points; the value was not on the lines read | PARTLY. Computed: within 1.4e-5 at s = 40 |
+| 540 | A curve with curvature 1/s is a logarithmic spiral | not found (Logarithmic spiral, local Wikipedia: no match; web search: nothing) | NOT FOUND. Computed against (s^(1+i) - 1)/(1 + i) to 5e-11 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -782,6 +816,14 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    integral that gives the H-function from the symbol I formed 1 - w (1 - x^2/3 + ...), which is 1 - 1 for w = 1
    and tiny x; the first build stopped there on the logarithm of 0. Rewritten as (1 - w) + w (x^2/3 - ...).
    (The failed clause of J6 is a failed prediction, not an imprecision: it stays failed.)
+19. Stop 26: three slips. (a) D6 as committed said the boundary layer's error over e changes by less than 10%
+   between e = 0.01 and 0.0001. A hand estimate after the commit, before any code, showed about 13%; amendment 1
+   gave values instead. The amendment's own tolerance at e = 0.01 (2%) was too tight for a first-order estimate:
+   the build gave 2.419 against 2.348 (3.1%). D6 stays failed under both wordings (the committed one by 10.8%
+   against 10%). (b) D2 said stop 13 holds binary groups of orders 24, 48, 120; it holds 24 and 120. I had read
+   only the head of that table while planning. Found when the build stopped on the missing row; amendment 2 then
+   joins to stop 1's reflection groups. D2 stays failed as committed. (c) My helper for van der Pol's equation
+   assumed three crossings in every run; the short stiffness run has two, and the build stopped. Fixed.
 
 ## What this check does not do
 
