@@ -1,0 +1,15 @@
+{
+ "stop22_virial": {
+  "hydrogen_rows": 15,
+  "largest_error_of_mean_potential_over_2_energy": 1.9761969838327786e-13,
+  "oscillator_rows": 12,
+  "largest_error_of_2_mean_potential_over_energy": 1.4199752484955752e-13
+ },
+ "figure_eight_exchange": [
+  2,
+  0,
+  1
+ ],
+ "integrator_seconds": 0.3,
+ "seconds": 2.4
+}

@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 568 items: 363 confirmed, 126 partly, 79 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 591 items: 379 confirmed, 128 partly, 84 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC).
-Twenty imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD).
+Twenty-one imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -779,6 +779,34 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 567 | The Lyapunov exponents are 0.906, 0, -14.572 | web search: not listed in the summary (which notes they are consistent with the trace and the dimension) | NOT FOUND. Computed: 0.911, -0.002, -14.576 with standard errors 0.006, 0.003, 0.004 |
 | 568 | The Kaplan-Yorke dimension of the Lorenz attractor is 2.062 | Lorenz system (local Wikipedia): 2.06 +- 0.01 | CONFIRMED. Computed: 2.0625 |
 
+## AD. Stop 28 (mechanics of particles and systems), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 569 | Kepler's problem keeps the vector A = p x L - r/r fixed; its length is the eccentricity | Laplace-Runge-Lenz vector (local Wikipedia) | CONFIRMED |
+| 570 | Brackets: {L_i, A_j} = e_ijk A_k, {A_i, A_j} = -2 H e_ijk L_k, an so(4) for negative energy; L.A = 0 and A^2 = 1 + 2 H L^2 | web search: the brackets with -2h, 'so(4) (when h < 0)'; A.L = 0 and the norm relation | CONFIRMED (web search) |
+| 571 | So L^2 + A^2/(-2H) = 1/(-2H), which is n^2 at the energy of the n-th shell, 1 more than the quantum n^2 - 1 | not looked up (hand reasoning; the quantum value is stop 22's) | NOT FOUND. Computed for n = 1 to 5 |
+| 572 | Kepler's third law: the period is 2 pi a^(3/2) | Elliptic orbit (local Wikipedia): T = 2 pi sqrt(a^3/mu) | CONFIRMED |
+| 573 | Over a period the average of 1/r is 1/a and the average potential energy is twice the total energy | Elliptic orbit (local Wikipedia): the time averages of 1/r and of the potential and kinetic energy. Virial theorem (local Wikipedia) | CONFIRMED |
+| 574 | The time average of r is a (1 + e^2/2) | Semi-major and semi-minor axes (local Wikipedia): the time and angle averages are discussed; the formula was not on the line read. Web search: not covered | PARTLY. Computed to 2e-12 |
+| 575 | Bertrand: only the inverse-square force and the linear force close every bound orbit | Bertrand's theorem (local Wikipedia) | CONFIRMED |
+| 576 | Under the force r^n a nearly round orbit has apsidal angle pi/sqrt(3 + n) | web search: not covered | NOT FOUND. Computed for five powers, to 5e-6 |
+| 577 | Moments of inertia of the regular solids of edge s: tetrahedron s^2/20, octahedron s^2/10, dodecahedron (39 phi + 28)/150 s^2, icosahedron phi^2/10 s^2; hollow dodecahedron (39 phi + 28)/90, hollow icosahedron phi^2/6 | List of moments of inertia (local Wikipedia): all six | CONFIRMED. The cube's 1/6 and the other hollow values are computed |
+| 578 | For a solid with an inscribed sphere the hollow moment is 5/3 of the full one | not looked up (my derivation) | NOT FOUND. Computed to 1e-15 for the five solids |
+| 579 | A free body turns steadily about its first and third axes but not about the middle one | Tennis racket theorem (local Wikipedia) | CONFIRMED. The rates 1/sqrt 3 and 1 for moments 1, 2, 3 are my calculation, computed |
+| 580 | Dehn: a convex polyhedron with triangular faces, as bars and joints, has no motions but the rigid ones | web search: 'every simplicial convex polytope in R^3 is infinitesimally rigid' (Dehn) | CONFIRMED (web search) |
+| 581 | The same holds in higher dimensions when all two-dimensional faces are triangles (Whiteley) | web search: Whiteley's and Alexandrov's extensions are named; this statement was not in the summary | PARTLY. Computed for 15 polytopes in dimensions 4 to 8 |
+| 582 | A polytope with d edges at every corner (cubes, dodecahedron, 120-cell) carries no self-stress, so it has d V - E motions without energy | not looked up (my reasoning) | NOT FOUND. Computed for 8 polytopes |
+| 583 | The d-simplex of unit masses and springs has squared frequencies d + 1, (d + 1)/2 (d times) and 1 ((d + 1)(d - 2)/2 times) | not looked up (my derivation) | NOT FOUND. Computed for d = 3 to 8 |
+| 584 | Earth-Moon points of rest on the axis at 0.836915, 1.155682, -1.005063 with Jacobi constants 3.188341, 3.172160, 3.012147 | web search: a table with 0.837, 1.156, -1.005 and 3.188, 3.172, 3.013 (another source uses a constant shifted so that the triangular points have 3) | CONFIRMED (web search), to the digits shown there |
+| 585 | Jacobi's constant x^2 + y^2 + 2(1 - m)/r1 + 2m/r2 - v^2 | Jacobi integral (local Wikipedia) | CONFIRMED |
+| 586 | The triangular points are stable below the mass ratio 0.0385209 (Routh) | Lagrange point (local Wikipedia): stable when M1/M2 exceeds (25 + 3 sqrt 69)/2 = 24.9599 | CONFIRMED. The two frequencies are my calculation, computed |
+| 587 | The figure-eight orbit of three equal masses: Simo's starting values and the period 6.32591398 | web search: the same numbers in Chenciner and Montgomery's paper. Three-body problem (local Wikipedia): Moore 1993, Chenciner and Montgomery 2000 | CONFIRMED |
+| 588 | Three equal masses can turn rigidly as an equilateral triangle (Lagrange); N on a regular N-gon with squared speed (1/4) sum of 1/sin(pi k/N) | Three-body problem (local Wikipedia): Lagrange's equilateral family. The N-gon's speed is my calculation | CONFIRMED (the triangle). The N-gon is computed to 2e-14 |
+| 589 | Leapfrog is of second order, reversible in time and symplectic | Leapfrog integration (local Wikipedia) | CONFIRMED. That it keeps the angular momentum exactly is my reasoning, computed to 3e-14 |
+| 590 | Energy over frequency is an adiabatic invariant of an oscillator | Adiabatic invariant (local Wikipedia): the area enclosed in phase space is kept under slow change | CONFIRMED |
+| 591 | Foucault's pendulum turns by 2 pi sin(latitude) in a day | Foucault pendulum (local Wikipedia): a full turn takes 23 h 56 min / sin(latitude) | CONFIRMED |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -862,6 +890,9 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    closer together than that spacing, so the first build found 254, 506, 1010 for n = 8, 9, 10 instead of 256,
    512, 1024. Seen in the build's output before the judge was run; the grid was refined (8 x 4^n points) and
    both counts are kept in the table. The prediction was not changed.
+21. Stop 28: an arithmetic slip in a committed prediction. M5 (c) gave -2 pi sin(48.85 degrees) as -4.7313631;
+   it is -4.7311722. The formula and the expected value in the JSON were right and the difference is inside
+   the tolerance. Found on re-reading and noted as amendment 1 before any code.
 
 ## What this check does not do
 
