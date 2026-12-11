@@ -1,0 +1,22 @@
+{
+ "stop22_designs": {
+  "rows": 7,
+  "largest_error_of_first_frame_potential_times_dimension": 4.440892098500626e-16
+ },
+ "sine_series": {
+  "largest_ratio_anywhere": 0.38992429537955525,
+  "largest_excess_over_sqrt_x_1_minus_x": -0.0442943141236912
+ },
+ "h1": {
+  "largest_value_on_the_grid": 1.3130352854993317,
+  "where": 0.0,
+  "best_constant": 1.1458775176690272,
+  "largest_error_on_201_points": 8.881784197001252e-16,
+  "with_6_functions_per_piece_instead_of_12": 1.0819767068693267,
+  "largest_condition_number": 4870782.5449219905,
+  "largest_error_of_the_one_basis_method_first_used": 0.005582920747426501,
+  "largest_error_of_the_second_method": 1.4804886871999656e-08,
+  "largest_error_of_the_second_method_with_a_least_norm_solve": 1.6380631073786844e-08
+ },
+ "seconds": 3.5
+}

@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 591 items: 379 confirmed, 128 partly, 84 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 614 items: 391 confirmed, 134 partly, 89 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD).
-Twenty-one imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE).
+Twenty-two imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -807,6 +807,34 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 590 | Energy over frequency is an adiabatic invariant of an oscillator | Adiabatic invariant (local Wikipedia): the area enclosed in phase space is kept under slow change | CONFIRMED |
 | 591 | Foucault's pendulum turns by 2 pi sin(latitude) in a day | Foucault pendulum (local Wikipedia): a full turn takes 23 h 56 min / sin(latitude) | CONFIRMED |
 
+## AE. Stop 29 (functional analysis), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 592 | The unit ball of the l1 norm is the cross-polytope, the dual of the hypercube; the polar of a polytope is its dual | Cross-polytope, Mahler volume (local Wikipedia) | CONFIRMED |
+| 593 | The polar of the polar of a convex body round the origin is the body again | Polar set (local Wikipedia): the bipolar | CONFIRMED. Computed to 3e-14 for 23 polytopes |
+| 594 | Volume times volume of the polar: 4^n/n! for the cube and cross-polytope, conjectured least among symmetric bodies; largest for the ball (Blaschke, Santalo) | Mahler volume (local Wikipedia) | CONFIRMED |
+| 595 | For the simplex round its centroid the product is (n + 1)^(n + 1)/(n!)^2 | web search: only from the summary's own memory | NOT FOUND. Computed for n = 3 to 8 |
+| 596 | John: the smallest ellipsoid round a convex body is at most n times the largest one inside it, sqrt n for a symmetric body; simplex and cube reach these | John ellipsoid (local Wikipedia): 'larger than the inner one by a factor of at most n'; the line on symmetric bodies was cut off | CONFIRMED (the factor n). Computed: d and sqrt d for the regular ones |
+| 597 | Khinchin's inequality with the best constant 1/sqrt 2, reached by two equal coefficients (Szarek) | web search: Szarek 1976, equality when two coefficients are 1/sqrt 2 and the rest vanish | CONFIRMED (web search) |
+| 598 | For n equal coefficients the mean tends to sqrt(2/pi) | not looked up (hand reasoning) | NOT FOUND. Computed: 0.785522 at n = 16, 0.797386 at n = 400 |
+| 599 | Ball: no central slice of the unit cube exceeds sqrt 2, reached perpendicular to (1, 1, 0, ..., 0) | web search: Ball 1986; equality only for directions (e_i +- e_j)/sqrt 2 | CONFIRMED (web search) |
+| 600 | Vaaler: no central slice is smaller than 1 | web search: Vaaler's theorem on the smallest sections is named; the value 1 was not in the summary | PARTLY. Computed: 4,000 random slices, smallest 1.0006 |
+| 601 | The slice perpendicular to the main diagonal has volume sqrt n times (1/pi) integral of (sin t/t)^n: 3 sqrt 3/4, 4/3, sqrt 5 (115/192), sqrt 6 (11/20) | web search: Polya's integral formula and the limit sqrt(6/pi); the four values were not in the summary | PARTLY. Computed to 2e-15 |
+| 602 | Best constants between a function and its derivative on an interval of length 1: 1/pi^2 with both ends fixed or mean zero, 1/(4 pi^2) for periodic functions of mean zero | Wirtinger's inequality for functions (local Wikipedia): the three versions | CONFIRMED. One end fixed (4/pi^2) is stop 24's singular value |
+| 603 | With both ends fixed, the size of u(x) is at most sqrt(x(1 - x)) times the norm of u', so at most 1/2 | not looked up (hand reasoning from the kernel) | NOT FOUND. Computed |
+| 604 | The space with norm^2 = integral of u^2 + u'^2 on [0, 1] has the kernel cosh(min) cosh(1 - max)/sinh 1; the best constant for the largest value is sqrt(coth 1) | web search: not returned | NOT FOUND. Computed to 9e-16 on 201 points by a method that does not use it |
+| 605 | A tight frame: the sum of v v^T is a multiple of the identity; the corners of a regular polytope form one | Frame (linear algebra) (local Wikipedia): tight frames. The statement about polytopes is my reasoning | PARTLY. Computed for 23 polytopes |
+| 606 | Welch's bound sqrt((N - d)/(d (N - 1))) on the largest the size of cos among N lines in d dimensions, reached exactly by equiangular tight frames | Welch bounds (local Wikipedia): the page; the formula was not on the lines read | PARTLY. Computed: reached in 8 cases |
+| 607 | Six lines at equal angles in three dimensions, through the corners of the icosahedron, the size of cos = 1/sqrt 5 | Equiangular lines (local Wikipedia): the maximum in dimension 3 is 6; the icosahedron was not on the lines read | PARTLY. Computed |
+| 608 | Determinants of Hilbert's matrix: 1, 1/12, 1/2160, 1/6048000, 1/266716800000 | OEIS A005249 (determinant of the inverse): 1, 12, 2160, 6048000, 266716800000. Hilbert matrix (local Wikipedia) | CONFIRMED |
+| 609 | Muntz: the powers x^l span everything exactly when the sum of 1/l diverges; the distance from x^m to their span is (1/sqrt(2m + 1)) times the product of abs(m - l)/(m + l + 1) | Muntz-Szasz theorem (local Wikipedia). Web search: the distance formula, from Gram's determinants | CONFIRMED |
+| 610 | The Lebesgue constants of Fourier sums grow like (4/pi^2) log n; the first is 1/3 + 2 sqrt 3/pi; minus (4/pi^2) log(2n + 1) they tend to 0.9894 | Dirichlet kernel (local Wikipedia): its L1 norm grows like log n; the values were not found | PARTLY. Computed: 0.9894313 at n = 1000 |
+| 611 | Fejer's kernel is positive, so its constant is 1 | Fejer kernel (local Wikipedia): a positive summability kernel | CONFIRMED |
+| 612 | Interpolation: the Lebesgue constant grows like 2^(n+1)/(e n log n) for equally spaced points and like (2/pi) log(n + 1) + 0.9625 for Chebyshev's | Lebesgue constant (local Wikipedia) | CONFIRMED |
+| 613 | It is 10986.53 for 21 equally spaced points | web search: not returned | NOT FOUND. Computed: 10986.71; my recalled figure was 0.18 low |
+| 614 | Runge: interpolation of 1/(1 + 25 x^2) at equally spaced points diverges near the ends | Runge's phenomenon (local Wikipedia) | CONFIRMED. Computed: largest errors 59.82 and 0.0153 with 21 points |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -893,6 +921,15 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 21. Stop 28: an arithmetic slip in a committed prediction. M5 (c) gave -2 pi sin(48.85 degrees) as -4.7313631;
    it is -4.7311722. The formula and the expected value in the JSON were right and the difference is inside
    the tolerance. Found on re-reading and noted as amendment 1 before any code.
+22. Stop 29: three slips. (a) Three decimals in the committed predictions were wrong beside correct formulas
+   (1.339292 for 1.339312, 0.113487 for 0.113479, 1.1458776 for 1.1458775); amendment 1, before any code.
+   (b) My tool rounded the facet equations of a hull to 8 decimals, which moved the polar's corners by 2e-8 and
+   made the polar of the 600-cell's polar come out wrong; seen in the first build, fixed (rounding is now used
+   only to tell facets apart). (c) For the kernel of F3 (c) I first used one polynomial basis, which has not
+   converged inside the interval (error 5.6e-3: the kernel has a kink); then polynomials plus |y - x| times
+   polynomials, nearly dependent and good to 1.5e-8 only, so that the judge's first run marked F3 failed on a
+   test of my own (201 points to 1e-8) while the two numbers the prediction states held; then polynomials on
+   each side of the point, good to 9e-16. The prediction was not changed.
 
 ## What this check does not do
 

@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "F1",
+  "held": true,
+  "rows_checked": 23,
+  "detail": "(a) polar of the polar to 3e-14, corners of the polar = stop 1's facets, f-vectors reversed: True; (b) volume products: others [('icosahedron', 14.0764), ('dodecahedron', 14.0764), ('24-cell', 16.0), ('600-cell', 22.0626), ('120-cell', 22.0626)]: True; (c) radius ratios d and sqrt d, equal in dual pairs (1.258409, 1.080363): True; (d) facets through a corner: True"
+ },
+ {
+  "prediction": "F2",
+  "held": true,
+  "rows_checked": 18,
+  "detail": "(a) smallest mean 0.748652, at (1, 1, 0, ...) 0.707106781187, n = 16: 0.7855224609, n = 400: 0.797386: True; (b) nine slices to 2e-15: True; (c) random slices between 1.0006 and 1.3996: True"
+ },
+ {
+  "prediction": "F3",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "(a) ratios [0.3183098862, 0.6366197724, 0.3183098862]: True; (b) tent functions reach sqrt(x(1 - x)); largest ratio among the sine series 0.3899: True; (c) best constant 1.145877518 at x = 0.0, squared constant at the middle 1.081976707 (the one-basis method first used gave 1.076394): True"
+ },
+ {
+  "prediction": "F4",
+  "held": true,
+  "rows_checked": 52,
+  "detail": "(a) 23 tight frames to 1e-14, stop 22's seven sets too: True; (b) equal angles: icosahedron 0.447214, cube 0.333333, simplices 1/d; dodecahedron [0.333333333, 0.745355992] above 0.509175: True; (c) Hilbert determinants and three distances exact; the second distance 0.113479: True"
+ },
+ {
+  "prediction": "F5",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "(a) L_1 = 1.4359911242; L_100 minus the logarithm 0.989432; Fejer [1.0, 1.0, 1.0]: True; (b) 21 points: 10986.71 equally spaced, 2.9003 Chebyshev: True; (c) Runge's function: errors 59.822 and 0.01533: True"
+ }
+]
