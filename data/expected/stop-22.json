@@ -1,0 +1,202 @@
+{
+ "written": "2026-12-11, before any stop-22 code",
+ "spins": [
+  "1/2",
+  "1",
+  "3/2",
+  "2",
+  "5/2",
+  "3",
+  "7/2",
+  "4"
+ ],
+ "clebsch_gordan_pairs": 21,
+ "su3_products": {
+  "3 x 3bar": [
+   [
+    "0",
+    1
+   ],
+   [
+    "6",
+    8
+   ]
+  ],
+  "3 x 3": [
+   [
+    "8/3",
+    3
+   ],
+   [
+    "20/3",
+    6
+   ]
+  ],
+  "3 x 3 x 3": [
+   [
+    "0",
+    1
+   ],
+   [
+    "6",
+    16
+   ],
+   [
+    "12",
+    10
+   ]
+  ],
+  "3 x 3 x 3bar": [
+   [
+    "8/3",
+    6
+   ],
+   [
+    "20/3",
+    6
+   ],
+   [
+    "32/3",
+    15
+   ]
+  ],
+  "8 x 8": [
+   [
+    "0",
+    1
+   ],
+   [
+    "6",
+    16
+   ],
+   [
+    "12",
+    20
+   ],
+   [
+    "16",
+    27
+   ]
+  ]
+ },
+ "rotations_from_120_quaternions": 60,
+ "clifford": {
+  "pauli": {
+   "span": 8,
+   "commutant": 2
+  },
+  "dirac": {
+   "span": 16,
+   "commutant": 4
+  }
+ },
+ "coulomb": {
+  "levels": 15,
+  "top_n": 5,
+  "energy": "-1/(2 n^2)"
+ },
+ "oscillator": {
+  "levels": 12,
+  "top_N": 5,
+  "energy": "N + 3/2"
+ },
+ "so4_n": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "screening_length": 20,
+ "screened_2s_below_2p_by_more_than": 0.0005,
+ "virial": {
+  "coulomb_potential_over_energy": 2.0,
+  "oscillator_potential_over_energy": 0.5
+ },
+ "chsh": {
+  "classical": 2,
+  "quantum": 2.8284271247461903
+ },
+ "mermin": {
+  "classical": 2,
+  "quantum": 4
+ },
+ "peres_mermin": {
+  "assignments_satisfying_all": 0,
+  "most_satisfied": 5
+ },
+ "pauli_2": {
+  "operators": 15,
+  "triples": 35,
+  "commuting_triples": 15,
+  "through_each": 3,
+  "squares": 10,
+  "spreads": 6,
+  "symplectic_maps": 720
+ },
+ "pauli_3": {
+  "operators": 63,
+  "commuting_triples": 315,
+  "largest_commuting_sets": 135,
+  "triples_through_each": 15,
+  "sets_through_each": 15,
+  "symplectic_maps": 1451520
+ },
+ "stabiliser_states": [
+  6,
+  60,
+  1080
+ ],
+ "codes": {
+  "5 qubits": {
+   "dimension": 2,
+   "group": {
+    "0": 1,
+    "4": 15
+   },
+   "commuting": {
+    "0": 1,
+    "3": 30,
+    "4": 15,
+    "5": 18
+   },
+   "distance": 3
+  },
+  "7 qubits": {
+   "dimension": 2,
+   "group": {
+    "0": 1,
+    "4": 21,
+    "6": 42
+   },
+   "commuting": {
+    "0": 1,
+    "3": 21,
+    "4": 21,
+    "5": 126,
+    "6": 42,
+    "7": 45
+   },
+   "distance": 3
+  },
+  "4 qubits": {
+   "dimension": 4,
+   "distance": 2,
+   "commuting_weight_2": 18
+  }
+ },
+ "design_strength": {
+  "tetrahedron": 2,
+  "octahedron": 3,
+  "cube": 3,
+  "icosahedron": 5,
+  "dodecahedron": 5
+ },
+ "stabiliser_design_strength": 3,
+ "overlaps_from_one_of_the_60": {
+  "1/2": 12,
+  "1/4": 32,
+  "0": 15
+ }
+}
