@@ -1,0 +1,45 @@
+{
+ "spin_rotations": {
+  "full_turn_plus_identity": 8.200821523359857e-16,
+  "quaternions": 120,
+  "rotations": 60,
+  "each_hit": [
+   2
+  ],
+  "all_proper": true,
+  "closed_under_products": true,
+  "orbit_of_a_fivefold_axis": 12,
+  "orbit_has_stop1_icosahedron_distances": true,
+  "stop1_order_of_H3": 120
+ },
+ "dirac_spectrum_error": 1.3322676295501878e-15,
+ "singlet_correlation_error": 2.220446049250313e-16,
+ "bloch_and_hopf": {
+  "matrix": [
+   [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  ],
+  "orthogonality_error": 1.5543122344752192e-15,
+  "largest_residual": 8.881784197001252e-16,
+  "determinant": -1.0000000000000002
+ },
+ "stabiliser_states": {
+  "1": 6,
+  "2": 60,
+  "3": 1080
+ },
+ "seconds": 4.6
+}

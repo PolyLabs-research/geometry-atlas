@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "U1",
+  "held": true,
+  "rows_checked": 36,
+  "detail": "(a) spins 1/2 to 4: relations and j(j+1) hold, twice it = stop 3's value for 3 weights: True; (b) 21 of 21 products decompose as predicted; (c) full turn = -1; 120 quaternions give 60 rotations, each twice, of an icosahedron of stop 1's shape: True; (d) su(3) products (failures []); (e) Pauli algebra (8, 2), Dirac algebra (16, 4) as in stop 15, Dirac spectrum to 1e-15: True"
+ },
+ {
+  "prediction": "U2",
+  "held": true,
+  "rows_checked": 50,
+  "detail": "(a) 15 Coulomb levels = -1/(2n^2) to 5e-14; shells of dimension n^2 = stop 20's multiplicities: True; (b) so(4) model for n = 1 to 6: True; (c) 12 oscillator levels = N + 3/2 to 4e-13; shells (N+1)(N+2)/2 = stop 3's dimensions for N up to 3: True; (d) screened: E(2p) - E(2s) = 0.00103, 3s < 3p < 3d < 0 [-0.01935, -0.01856, -0.01692]: True; (e) virial ratios to 4e-13"
+ },
+ {
+  "prediction": "U3",
+  "held": true,
+  "rows_checked": 3,
+  "detail": "(a) CHSH: 16 assignments give at most 2; singlet reaches 2.828427125; largest eigenvalue over 1,000 random settings 2.827817: True; (b) Mermin: classical 2, quantum 4.0, no assignment matches: True; (c) magic square: 0 of 512 assignments satisfy all six rules, at most 5: True"
+ },
+ {
+  "prediction": "U4",
+  "held": true,
+  "rows_checked": 37,
+  "detail": "(a) 2 qubits: 35 triples = the lines of stop 5's PG(3,2), 15 of them commuting, 3 through each operator: True; (b) 10 magic squares, all with an odd number of minus signs, 6 splits giving unbiased bases: True; (c) 720 and 1451520 maps = stop 1's A5 order and half its E7 order: True; (d) 3 qubits: 315 triples, 135 largest sets, 15 and 15 through each: True; (e) stabiliser states [6, 60, 1080]: True"
+ },
+ {
+  "prediction": "U5",
+  "held": true,
+  "rows_checked": 3,
+  "detail": "5 qubits: dimension 2, distance 3, weights {\"0\": 1, \"3\": 30, \"4\": 15, \"5\": 18}, 15 different syndromes; 7 qubits (Fano plane): dimension 2, distance 3, weights {\"0\": 1, \"3\": 21, \"4\": 21, \"5\": 126, \"6\": 42, \"7\": 45}, the 7 X-operators of weight 3 are the lines; 4 qubits: dimension 4, distance 2, 18 of weight 2 (failures [])"
+ },
+ {
+  "prediction": "U6",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "(a) Bloch vector = a fixed orthogonal matrix [[0.0, -0.0, -1.0], [-0.0, -1.0, 0.0], [1.0, -0.0, -0.0]] applied to the Hopf map (residual 9e-16): True; (b) tetrahedron overlaps 1/3, projectors sum to 2; one-qubit stabiliser states = octahedron: True; (c) strengths [('tetrahedron', 2), ('octahedron', 3), ('cube', 3), ('icosahedron', 5), ('dodecahedron', 5)] (failures []); (d) stabiliser states of 2 and 3 qubits: strength 3 and 3, overlaps from one state {'1/2': 12, '1/4': 32, '0': 15}: True"
+ }
+]

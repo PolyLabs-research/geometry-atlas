@@ -13,10 +13,10 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 390 items: 267 confirmed, 79 partly, 44 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 421 items: 287 confirmed, 85 partly, 49 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W).
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X).
 Fifteen imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -570,6 +570,42 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 388 | The moment map of complex projective space has a simplex as image and carries the volume to a flat measure (Archimedes; Duistermaat and Heckman) | web search: the image is a simplex; 'the volume measure on complex projective space is the product of the flat measure on the simplex and the flat measure on the torus'. Duistermaat-Heckman formula (local Wikipedia) | CONFIRMED |
 | 389 | The volume of CP^n (curvature from 1 to 4) is pi^n / n!, the area of the unit (2n+1)-sphere over 2 pi | web search: both statements | CONFIRMED (web search) |
 | 390 | The shortest closed geodesic of a quotient of the 3-sphere has length 2 pi / (largest order of an element) | not looked up (hand reasoning) | NOT FOUND. Computed for 41 classes |
+
+## X. Stop 22 (quantum theory), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 391 | Spin matrices satisfy [Jx, Jy] = i Jz and Jx^2 + Jy^2 + Jz^2 = j(j + 1) | Angular momentum operator (local Wikipedia): the commutation relations | CONFIRMED |
+| 392 | A product of spins j1 and j2 contains each total spin from the difference to the sum once | Clebsch-Gordan coefficients (local Wikipedia): the triangular condition | CONFIRMED |
+| 393 | A spin-1/2 state changes sign under a full turn | Spinor, Spin-1/2 (local Wikipedia): 'transforms to its negative when the space rotates through 360 degrees' | CONFIRMED |
+| 394 | The 120 quaternions of stop 10 cover the 60 rotations of an icosahedron twice | Binary icosahedral group (local Wikipedia): a group of order 120; the covering was not on the lines read | PARTLY. Computed |
+| 395 | su(3): 3 x 3bar = 8 + 1; 3 x 3 x 3 = 10 + 8 + 8 + 1; 8 x 8 = 27 + 10 + 10bar + 8 + 8 + 1; 3 x 3 x 3bar = 15 + 6bar + 3 + 3; 3 x 3 = 6 + 3bar | Quark model (local Wikipedia): the first two. Clebsch-Gordan coefficients for SU(3) (local Wikipedia): D(1,1) x D(1,1), and D(1,0) x D(1,1) = D(2,1) + D(0,2) + D(1,0), which with the first gives the fourth. 3 x 3 was not on the lines read | CONFIRMED. Computed for all five |
+| 396 | The 27-dimensional representation has Casimir value 16 in stop 3's scale (it is not in stop 3's table) | not looked up (my formula) | NOT FOUND. Computed: 27 states at 16 in 8 x 8 |
+| 397 | The Pauli matrices generate the Clifford algebra of 3-space | Pauli matrices (local Wikipedia) | CONFIRMED |
+| 398 | Dirac's four matrices anticommute and square to 1; the energies are plus and minus sqrt(p^2 + m^2) | Dirac equation (local Wikipedia): alpha_i^2 = 1 and the square-root relation they were built for | CONFIRMED |
+| 399 | Hydrogen: levels -1/(2 n^2), with l = 0, ..., n - 1 in shell n | Hydrogen atom (local Wikipedia) | CONFIRMED |
+| 400 | The shells carry so(4); Fock: the bound problem is free motion on a 3-sphere (so shell n is the sphere's degree n - 1, with n^2 - 1 = k(k + 2)) | Laplace-Runge-Lenz vector (local Wikipedia): so(4); 'equivalent to the problem of a free particle confined to a three-dimensional unit sphere in four-dimensional space' (Fock 1935). The value n^2 - 1 is my arithmetic | CONFIRMED. Computed for n = 1 to 6 |
+| 401 | The oscillator in three dimensions: levels N + 3/2 with (N + 1)(N + 2)/2 states, a unitary symmetry | Quantum harmonic oscillator (local Wikipedia): g_n = (n + 1)(n + 2)/2; 'invariant under the dynamic symmetry group U(N)' | CONFIRMED |
+| 402 | A screened Coulomb potential separates the levels of one shell, lower l lying lower | Hydrogen atom (local Wikipedia): the degeneracy in l 'is a specific property of hydrogen'. Yukawa potential (local Wikipedia): the definition. The order was not found | PARTLY. Computed |
+| 403 | Virial theorem: twice the kinetic energy is n times the potential energy for a potential r^n | Virial theorem (local Wikipedia) | CONFIRMED |
+| 404 | Clauser, Horne, Shimony and Holt: at most 2 classically, 2 sqrt 2 in quantum theory (Tsirelson), reached on a maximally entangled state | CHSH inequality, Tsirelson's bound (local Wikipedia) | CONFIRMED |
+| 405 | Mermin's three-particle combination: at most 2 classically, 4 on the state of Greenberger, Horne and Zeilinger | Greenberger-Horne-Zeilinger state, Bell's theorem (local Wikipedia): the argument and Mermin's three-particle form; the numbers were not on the lines read | PARTLY. Computed |
+| 406 | Peres and Mermin's square of nine two-qubit operators admits no assignment of values | Kochen-Specker theorem (local Wikipedia): proofs by Mermin and by Peres. Quantum pseudo-telepathy (local Wikipedia): the magic square; 'equal in 8 out of 9 cells' | CONFIRMED |
+| 407 | The 15 two-qubit Pauli operators and their 15 commuting triples form the generalized quadrangle of order 2; it holds 10 magic squares | Generalized quadrangle (local Wikipedia): GQ(2,2), the doily. Web search: 15 points and 15 lines, three on each; 'the 10 possible Mermin squares one can construct from two-qubit Pauli operators' | CONFIRMED |
+| 408 | There are 6 ways to split the 15 operators into 5 commuting triples, each giving 5 mutually unbiased bases | Mutually unbiased bases (local Wikipedia): Pauli eigenvectors for one qubit; at most d + 1 bases. The number 6 was not found | PARTLY. Computed |
+| 409 | The maps preserving commutation form the symplectic group, of order 720 for 2 qubits and 1,451,520 for 3; it is the Clifford group modulo the Pauli group | web search: order 2^(n^2) times the product of (2^(2j) - 1); the quotient is Sp(2n, 2). That these are the order of stop 1's A5 group and half that of its E7 group is read from stop 1; the isomorphisms were not looked up | CONFIRMED (web search) |
+| 410 | Three qubits: 63 operators, 315 commuting triples, 135 largest commuting sets | web search: the symplectic polar space W(5,2) 'contains 63 points, 315 lines, 135 Fano planes' | CONFIRMED (web search) |
+| 411 | Stabiliser states: 6, 60, 1,080 on 1, 2, 3 qubits (2^n times the number of largest commuting sets) | web search: not found | NOT FOUND. Computed |
+| 412 | The 5-qubit code: generators XZZXI and shifts; group weights (1, 0, 0, 0, 15, 0), commuting operators (1, 0, 0, 30, 15, 18) | Five-qubit error correcting code (local Wikipedia): the generators; the smallest code correcting one error. Web search: both weight lists | CONFIRMED |
+| 413 | Steane's code comes from the Hamming code of length 7; group weights 1, 21 (weight 4), 42 (weight 6); commuting operators 1, 21, 21, 126, 42, 45 | Steane code (local Wikipedia): built from the [7,4,3] Hamming code. Web search: A(z) = 1 + 21 z^4 + 42 z^6. The second list was not found | PARTLY. Computed |
+| 414 | The words of weight 3 of the Hamming code are the lines of the Fano plane | Hamming code, Fano plane (local Wikipedia): not on the lines read | NOT FOUND. Computed against stop 5's table |
+| 415 | The 4-qubit code with XXXX and ZZZZ encodes 2 qubits at distance 2 | web search: not found | NOT FOUND. Computed |
+| 416 | The map from qubit states to the Bloch sphere is the Hopf map | Bloch sphere (local Wikipedia): 'to the Bloch sphere is the Hopf fibration' | CONFIRMED. Computed: equal up to one fixed reflection |
+| 417 | The symmetric informationally complete measurement of a qubit is a tetrahedron; overlaps 1/(d + 1) | SIC-POVM (local Wikipedia) | CONFIRMED |
+| 418 | As designs the tetrahedron has strength 2, the octahedron and cube 3, the icosahedron and dodecahedron 5 | web search: a table of the Platonic solids' strengths, and two further papers | CONFIRMED (web search) |
+| 419 | The stabiliser states of qubits form a 3-design and not a 4-design | web search: Kueng and Gross; Zhu | CONFIRMED (web search) |
+| 420 | A set of states is a t-design exactly when the average of the 2t-th powers of the overlaps reaches its lower bound 1/C(d + t - 1, t) | Quantum t-design (local Wikipedia): the Welch bounds are mentioned; the statement was not on the lines read | PARTLY |
+| 421 | From one two-qubit stabiliser state the others lie at overlap 1/2 (12), 1/4 (32), 0 (15) | not looked up (derived from the design property) | NOT FOUND. Computed |
 
 ## My imprecisions
 
