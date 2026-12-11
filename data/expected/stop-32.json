@@ -483,5 +483,11 @@
   ],
   "largest_number_of_disagreements": 2,
   "smallest_number_of_decided_cells": 150
+ },
+ "G7b": {
+  "amendment": 1,
+  "closed long ray is matched to": "S000038",
+  "largest_number_of_disagreements": 2,
+  "smallest_number_of_decided_cells": 150
  }
 }
