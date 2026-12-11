@@ -38,6 +38,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 32 (general topology: every topology on up to 6 points, Kuratowski's 14 sets, the polygons, solids and 4-polytopes as finite spaces, Cantor's set and Hilbert's curve, surfaces from gluing polygons, Hausdorff's distance, 18 classical spaces against pi-base): docs/stop-32-report.md, data/gentopology/.
 - Stop 33 (difference and functional equations: walks on the solids and their recurrences, Conway and Coxeter's friezes on triangulated polygons, recurrences that repeat, the five-term relation of the dilogarithm, the pentagram map, Schroeder's and Abel's equations, the gamma function among its rivals, Cauchy's equation, Bernoulli's and Stirling's numbers): docs/stop-33-report.md, data/funceq/.
 - Stop 34 (partial differential equations: drums with exact notes and what their notes tell, the lowest note and the torsion of the regular polygons against the disc, the Laplacian on the surfaces of the five solids, waves in two and three dimensions, Burgers's shock): docs/stop-34-report.md, data/pde/.
+- Stop 35 (potential theory: the solids' graphs as resistor networks and random walks, Brownian motion leaving the regular polygons, the gravity of the five solids, charges on a sphere at their corners): docs/stop-35-report.md, data/potential/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

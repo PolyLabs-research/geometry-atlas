@@ -13,15 +13,16 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 752 items: 463 confirmed, 160 partly, 129 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 768 items: 468 confirmed, 163 partly, 137 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
 rows 637 to 673 cover stop 31 (22, 6, 9; section AG);
 rows 674 to 702 cover stop 32 (17, 6, 6; section AH);
 rows 703 to 731 cover stop 33 (14, 6, 9; section AI);
-rows 732 to 752 cover stop 34 (8, 3, 10; section AJ).
-Twenty-seven imprecisions or errors of mine are listed at the end.
+rows 732 to 752 cover stop 34 (8, 3, 10; section AJ);
+rows 753 to 768 cover stop 35 (5, 3, 8; section AK).
+Twenty-eight imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1002,6 +1003,27 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 751 | Burgers's equation: characteristics, and a shock where they cross (first at t = 1/pi here) | Burgers' equation (local Wikipedia): the implicit solution and the shock; the breaking time was not on the lines read | PARTLY |
 | 752 | At t = 5 the largest value is the root of u = sin(5 pi u), 0.187962; the integral of u^2 is 0.023560 | not looked up (hand reasoning) | NOT FOUND. Computed with Godunov's scheme to 0.2% |
 
+## AK. Stop 35 (potential theory), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 753 | Foster: over the edges of a network the resistances add up to V - 1, so (V - 1)/E for each edge of a solid | not on the lines read (Resistance distance) | NOT FOUND. Computed exactly for the five solids |
+| 754 | Resistances of the cube 7/12, 3/4, 5/6; farthest corners of the octahedron 1/2, icosahedron 1/2, dodecahedron 7/6 | web search: not covered by the results | NOT FOUND. Computed exactly, as fractions |
+| 755 | The sum of resistances over all pairs is V times the sum of 1/lambda over the Laplacian's eigenvalues (Kirchhoff's index) | Resistance distance (local Wikipedia) | CONFIRMED |
+| 756 | The mean time for a walk to go from one corner to another and back is 2E times the resistance | Resistance distance (local Wikipedia): commute time 'related as' (formula cut); Chandra and others 1989 | PARTLY. Computed exactly: 6, 10, 15, 35 steps one way |
+| 757 | The place where Brownian motion leaves a region has the law called harmonic measure (Kakutani) | Harmonic measure (local Wikipedia) | CONFIRMED |
+| 758 | Walks on spheres sample that place without following the path | Walk-on-spheres method (local Wikipedia) | CONFIRMED. The mean time r^2/2 per circle is my own addition, by hand |
+| 759 | The mean time to leave is the torsion function of stop 34 | not looked up (hand reasoning) | NOT FOUND. Computed: within 1 standard error for 3, 4, 6 sides |
+| 760 | The map of the disc onto a regular n-gon has derivative (1 - w^n)^(-2/n) | Schwarz-Christoffel mapping (local Wikipedia): the general formula; the regular case was not on the lines read | PARTLY |
+| 761 | Chance of leaving through the middle half of a side: 0.857845, 0.728113, 0.628945 for 3, 4, 6 sides (amendment 1) | not looked up (from that map by hand) | NOT FOUND. Computed: ten million further walks give 0.857854 and 0.728121 for 3 and 4 sides |
+| 762 | The harmonic function with boundary values log of the distance takes at the centre the log of the conformal radius | not looked up (hand reasoning) | NOT FOUND. Computed: agrees with stop 25's radii to 2e-8 |
+| 763 | The potential at the centre of a solid is half its inradius times the potential there of its charged surface | not looked up (hand calculation) | NOT FOUND. Computed to 2e-15 |
+| 764 | Centre of the unit cube: 3 log(2 + sqrt 3) - pi/2 = 2.3800774 | web search: Chappell and others, The gravitational field of a cube (arXiv 1206.3857): 24 log((1 + sqrt 3)/sqrt 2) - 2 pi = 9.52017 for edge 2 | CONFIRMED |
+| 765 | Among bodies of one volume the ball has the largest potential at its centre | not looked up (hand reasoning) | NOT FOUND. Computed for the five solids only |
+| 766 | Far from a solid the first correction to M/r falls with the 3rd, 4th or 6th power (tetrahedron; cube and octahedron; icosahedron and dodecahedron) | not looked up (hand reasoning from the symmetry groups) | NOT FOUND. Computed exponents 3.02, 4.00, 4.00, 6.00, 6.00 |
+| 767 | Least energies of 4, 6, 8, 12, 20 charges on a sphere: 3.674234614, 9.985281374, 19.675287861, 49.165253058, 150.881568334; 8 is a square antiprism; the cube and dodecahedron are not least | Thomson problem (local Wikipedia) | CONFIRMED |
+| 768 | The cube and the dodecahedron are saddles of that energy | Thomson problem (local Wikipedia): not the least; nothing on saddles on the lines read | PARTLY. Computed: 2 and 8 directions of descent |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1127,6 +1149,13 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    about 1e-10; it is of the size of exp(-(sqrt 3/4)^2/t), far larger. The tolerance held by luck, not by my
    estimate. (b) I credited the corner term of the heat trace to Kac, McKean and Singer; the sources read
    confirm the formula but not that credit.
+28. Stop 35: three slips. (a) I committed the predictions without reading the script's output: the three
+   chances of V2 (c) were printed as -1 (my integral ran into the far corner, where the integrand is
+   infinite). Amendment 1 gives the numbers from the same rule, registered before any code. (b) My first
+   rule for the potential at a solid's centre (16 points a side) was off by 9e-9 for the tetrahedron where
+   V3 (a) says 1e-9; replaced by 48 points (2e-15), the first value kept in the table. (c) Adding a second
+   sample of walks to the build moved the random numbers of the judged sample; I noticed, gave the second
+   sample its own generator, and the judged run is again the first build's. The moved run also passed.
 
 ## What this check does not do
 

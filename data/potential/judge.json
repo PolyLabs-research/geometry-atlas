@@ -1,0 +1,26 @@
+[
+ {
+  "prediction": "V1",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "(a) neighbours ['1/2', '5/12', '7/12', '11/30', '19/30']: True; (b) farthest corners ['1/2', '1/2', '5/6', '1/2', '7/6'], cube ['7/12', '3/4', '5/6']: True; (c) sums over pairs ['3', '13/2', '58/3', '28', '548/3'] as from stop 20's eigenvalues: True; (d) mean steps ['3', '6', '10', '15', '35'] and the layers' potentials: True"
+ },
+ {
+  "prediction": "V2",
+  "held": true,
+  "rows_checked": 13,
+  "detail": "(a) mean time to leave [0.05557, 0.14729, 0.40475] against stop 34's [0.05556, 0.14734, 0.40479]: True; (b) sides alike (largest departure 1.8 standard errors): True; (c, amended numbers) middle half [0.85733, 0.72768, 0.62848] against [0.85785, 0.72811, 0.62894]: True; (d) the centre value against stop 25's conformal radius, largest difference 2e-08: True"
+ },
+ {
+  "prediction": "V3",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "(a) centre potential = half inradius times surface potential, largest difference 2e-15 (with the 16-point rule first used: 9e-09); cube 2.3800774: True; (b) over the ball, in the predicted order [0.94404, 0.98432, 0.9871, 0.99702, 0.99789]: True; (c) exponents [3.024, 3.996, 4.002, 6.0, 6.0]: True"
+ },
+ {
+  "prediction": "V4",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "(a) energies as predicted: True; (b) above the recalled least by [0.0, 0.0, 0.065486, -0.0, 0.917052]: True; (c) at rest; negative directions [0, 0, 2, 0, 8]: True; (d) twisted cube 19.675288; descent from the dodecahedron ends at 150.881568: True"
+ }
+]
