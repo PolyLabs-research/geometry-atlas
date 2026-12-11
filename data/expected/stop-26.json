@@ -136,7 +136,20 @@
   ],
   "ratio_spread_below": 0.1,
   "collocation_tolerance": 1e-06,
-  "outer_error_at_0": 2.718281828459045
+  "outer_error_at_0": 2.718281828459045,
+  "amendment_1": {
+   "ratios": [
+    2.347533,
+    2.666879,
+    2.711759
+   ],
+   "relative_tolerances": [
+    0.02,
+    0.005,
+    0.005
+   ],
+   "original_clause": "ratio_spread_below 0.10, kept as written, expected to fail"
+  }
  },
  "D7": {
   "helix_radius": 0.8,

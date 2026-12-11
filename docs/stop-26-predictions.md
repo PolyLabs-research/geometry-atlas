@@ -88,3 +88,20 @@ matched expansions; the fundamental theorem of curves; Fresnel's integrals.
 ## What would count as a failure
 
 Any entry of the JSON not reproduced. A check on no rows fails. Tolerances as stated.
+
+## Amendment 1 (2026-12-11, before any stop-26 code)
+
+D6 as committed is wrong, by my own hand reasoning done after the commit and before any code; nothing had
+been computed. Inside the layer (x = e s) the difference between the exact solution and the matched
+approximation, divided by e, is 2.71828 (1 - 2 e s - (1 + s) e^(-s)) to first order. Its largest value
+is reached where s e^(-s) = 2 e, and it approaches 2.71828 only slowly:
+
+- e = 0.01: s = 5.6423, largest difference / e = 2.3475
+- e = 0.001: s = 8.3351, largest difference / e = 2.6669
+- e = 0.0001: s = 10.9066, largest difference / e = 2.7118
+
+So the three values differ by about 13%, not by less than 10%. The first clause of D6 as committed is
+therefore expected to fail; it is kept as written and its outcome will be reported. The amended clause,
+on which D6 is judged: the largest difference divided by e is 2.348, 2.667, 2.712
+(to 2%, 0.5%, 0.5%), rising towards 2.71828. The other two clauses of D6 are unchanged. This is recorded
+as an imprecision of mine.
