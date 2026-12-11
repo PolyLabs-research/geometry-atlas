@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 472 items: 312 confirmed, 102 partly, 58 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 511 items: 332 confirmed, 111 partly, 68 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z).
-Seventeen imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA).
+Eighteen imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -668,6 +668,50 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 471 | The matrix of the operator on the powers of (x - 1) has entries (-1)^(j+k) sum of (-1)^i C(k, i) C(i+j+1, j) (zeta(i+j+2) - 1) (used after my first method failed) | not looked up (my derivation) | NOT FOUND. Computed: its trace equals the fixed-point sum to 2e-16 |
 | 472 | The ratio of successive eigenvalues of the Gauss map's operator tends to minus the square of the golden ratio (not in the predictions; met during this check and used in the report) | Gauss-Kuzmin-Wirsing operator (local Wikipedia): conjectured in 1995 by Flajolet and Vallee; Alkauskas (2018) argues for (-1)^(n+1) lambda_n = phi^(-2n) (1 + C/sqrt n + d(n)/n) with C = 1.10197856 | CONFIRMED as a conjecture. Computed after the fact: the ratio of each eigenvalue to the next runs from -2.76 to -2.65 over eigenvalues 5 to 12 (the limit would be -2.618), and d(n) settles from 0.43 to 0.38 |
 
+## AA. Stop 25 (integral equations), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 473 | The Fredholm determinant is the exponential of a series in the traces of the powers, so its coefficients follow from the traces | Fredholm determinant (local Wikipedia): det(1 + A) = exp(sum of (-1)^(n+1) Tr(A^n)/n) | CONFIRMED |
+| 474 | The string's kernel min(x, y)(1 - max(x, y)) has the determinant sin(sqrt c)/sqrt c, the kernel min(x, y) has cos(sqrt c) | Kosambi-Karhunen-Loeve theorem (local Wikipedia): eigenvalues 1/((k - 1/2)^2 pi^2) for min(s, t). Web search: 1/(pi n)^2 for the Brownian bridge. The two determinants were not found stated | PARTLY. Computed to 6e-9 |
+| 475 | min(x, y) is the kernel of V V*, V the Volterra operator of stop 24 | not looked up (hand reasoning) | NOT FOUND. Computed: the determinant from V V* is cos(sqrt c) |
+| 476 | With the trapezoid rule the matrix h G is the inverse of the second-difference matrix, and det(1 - c h G) = sin(n t)/(n sin t) | Chebyshev polynomials (local Wikipedia): they are determinants of tridiagonal matrices. The statement is my derivation | PARTLY. Computed: exact to 8e-16 |
+| 477 | Fredholm's alternative: at an eigenvalue the equation is solvable exactly for right sides orthogonal to the null functions | Fredholm alternative (local Wikipedia) | CONFIRMED. The residual sqrt 2/(2 pi) is my calculation, met to 1e-16 |
+| 478 | Neumann's series converges only while c times the largest eigenvalue is below 1 (here c < pi^2); the terms' ratio tends to c/pi^2 | Liouville-Neumann series (local Wikipedia): the series, for a parameter 'small enough so that the series converges' | PARTLY. Computed |
+| 479 | Nystrom's method converges at the rate of its quadrature rule; a Gauss rule suits a smooth kernel | Nystrom method (local Wikipedia): 'Gaussian quadrature is normally a good choice for smooth, non-singular problems' | CONFIRMED. The rate 1/n^2 on the kinked kernel is computed |
+| 480 | Love's equation with kernel 1/(pi (1 + (x - y)^2)): u(0) = 0.65741, u(1) = 0.75572 (plus sign); 1.91903, 1.63970 (minus sign) | web search: the equation and its kernel; the four values were not in the summary | NOT FOUND. Computed: 0.6574115, 0.7557181, 1.9190320, 1.6396952 (32 and 64 points agree to 1e-15) |
+| 481 | A x^p = B(1/2, p + 1) x^(p + 1/2); applying the Abel operator twice gives pi times integration | Riemann-Liouville integral (local Wikipedia): the operator with (x - t)^(a - 1)/Gamma(a). Volterra integral equation (local Wikipedia): Abel's equation. The two formulas were not on the lines read | PARTLY. Computed to 3e-14 |
+| 482 | The curve of equal descent times is the cycloid; the time is pi sqrt(r/g) | Tautochrone curve (local Wikipedia) | CONFIRMED |
+| 483 | The circle that fits the cycloid at its lowest point has radius 4r | Cycloid (local Wikipedia): the cycloidal pendulum has length L = 4r | CONFIRMED |
+| 484 | A pendulum's quarter period is sqrt(l/g) K(sin^2(angle/2)) | Pendulum (mechanics) (local Wikipedia): T = 4 sqrt(l/g) F(pi/2, sin(angle/2)) | CONFIRMED |
+| 485 | Galileo: down every chord of a circle to its lowest point the time is the same; the arc is quicker than the chord | Two New Sciences, Brachistochrone curve (local Wikipedia) | CONFIRMED. The value 2 sqrt(R/g) is my calculation, met to 1e-15 |
+| 486 | The Abel transform F(y) = 2 integral of f(r) r dr / sqrt(r^2 - y^2) and its inversion formula | Abel transform (local Wikipedia) | CONFIRMED |
+| 487 | The Abel transform takes the weight (1 - r^2)^((d-2)/2) of the d-sphere to that of the (d+1)-sphere, with the constant B(1/2, d/2) = ratio of the spheres' areas | not looked up (my derivation) | NOT FOUND. Computed to 3e-15, and equal to stop 6's ratios |
+| 488 | The double-layer operator has the eigenvalue 1/2 on the constants | Neumann-Poincare operator (local Wikipedia) | CONFIRMED |
+| 489 | On an ellipse its other eigenvalues are +-(1/2)((a - b)/(a + b))^k | web search: +-(1/2)((1 - r)/(1 + r))^n for an ellipse of aspect ratio r | CONFIRMED (web search) |
+| 490 | Dirichlet's problem is solved by a double layer whose density satisfies an equation of the second kind | Double layer potential, Neumann-Poincare operator (local Wikipedia): the potential and Neumann's method; the equation's form was not on the lines read | PARTLY. Computed: errors down to 6e-15 |
+| 491 | Funk and Hecke: a kernel depending on the angle acts on harmonics of degree l by a factor given by an integral against the zonal polynomial; the single layer of the unit d-sphere gives 1/(2l + d - 1) | web search: 1/(2n + 1) for the kernel 1/(4 pi r) on the sphere; the factor as 2 pi times the integral of P_n f; in n dimensions the density (2k + n - 2) Y_k reproduces the harmonic | CONFIRMED (web search) |
+| 492 | On the circle the kernel -(1/(2 pi)) log of the distance gives 0 on constants and 1/(2l) on degree l | Clausen function (local Wikipedia): the integral of log(2 sin(x/2)); the cosine series was not on the lines read | PARTLY. Computed to 2e-14 |
+| 493 | The logarithmic capacity is the conformal radius of the outside seen from infinity (and the transfinite diameter) | Conformal radius (local Wikipedia) | CONFIRMED |
+| 494 | The capacity of the regular n-gon with circumradius 1 is sin(pi/n) Gamma(1/n)^2/(2 pi Gamma(2/n)) | web search: Gamma(1/n)/(2^(1+2/n) sqrt pi Gamma(1/2 + 1/n)) times the side; Gamma(1/4)^2/(4 pi^(3/2)) for the unit square (the same by the duplication formula) | CONFIRMED (web search) |
+| 495 | Conformal radius < radius of the disc of equal area < capacity | web search: capacity >= sqrt(area/pi) (Polya); the regular n-gon has the largest conformal radius for its area. The inner inequality was not found stated | PARTLY. Computed for n = 3 to 12 |
+| 496 | A segment of length L has capacity L/4 | not found on the lines read (Transfinite diameter, Logarithmic capacity, local Wikipedia) | NOT FOUND. Computed: 0.999999995 for length 4 |
+| 497 | Near a corner where the outside angle is A the charge density grows like the distance to the power pi/A - 1 | web search: the field at a conducting wedge goes like the distance to the power pi/(angle of the field region) - 1; -1/2 at the edge of a thin plate | CONFIRMED (web search) |
+| 498 | Symm's equation: the density with constant logarithmic potential on the curve; the constant is the logarithm of the capacity | not looked up | NOT FOUND. Computed: capacities to 3e-10 of the formula |
+| 499 | The capacity of the unit cube is 0.6607 (unit ball = 1) | web search: 0.66067815 (a boundary integral solver) and 0.66067813 (random walks) | CONFIRMED (web search). Computed: 0.660674 |
+| 500 | Poincare, Faber, Szego: the capacity is at least the radius of the ball of equal volume | web search: Cap(K) >= (3/(4 pi))^(1/3) vol(K)^(1/3), equality for balls | CONFIRMED (web search) |
+| 501 | Szego: for a convex body the capacity is at most M/(4 pi), M the integral of the mean curvature | web search: 'Szego gave a capacity bound ... in terms of the integral of mean curvature'; the form was not in the summary | PARTLY. Computed: holds for the five solids |
+| 502 | The potential of a uniformly charged flat triangle is a closed sum over its three edges (Wilton and others, 1984) | not looked up | NOT FOUND. Computed: agrees with brute-force quadrature to 1e-15 at six points |
+| 503 | On a half-line the solution with right side 1 is 1/sqrt(1 - w) at the wall for every even kernel of mass 1 (the square-root law) | web search: the square-root-epsilon law for the source function at the surface (Sobolev); that it holds for every kernel was not in the summary | PARTLY. Computed for three kernels to 2e-5 |
+| 504 | For the kernel exp(-abs(x))/2 the solution is (1 - (1 - s) e^(-s x))/s^2, s = sqrt(1 - w) | not looked up (my derivation) | NOT FOUND. Computed to 2e-5 |
+| 505 | Szego: the ratio of successive Toeplitz determinants tends to the geometric mean of the symbol | Szego limit theorems (local Wikipedia): the first theorem | CONFIRMED |
+| 506 | For a Toeplitz matrix with symbol 1 - w c(z) the first entry of the solution of T x = 1 is 1/sqrt(G (1 - w)) | not looked up (my derivation from the factorisation) | NOT FOUND. Computed to 6e-15 |
+| 507 | Chandrasekhar's H-function: its equation, the second form with sqrt(1 - w), the solution as a logarithmic integral of the symbol, the relation for its integral | Chandrasekhar's H-function (local Wikipedia) | CONFIRMED |
+| 508 | For w = 1 the integral of H is 2 and its first moment 2/sqrt 3 | web search: 2 and 2/sqrt d for conservative scattering in d dimensions | CONFIRMED (web search) |
+| 509 | H(1) = 2.9078 for w = 1 | web search: not found | NOT FOUND. Computed: 2.907811 by two methods |
+| 510 | Hopf's constant 0.710446, as the ratio of the second moment of H to the first | web search: q(infinity) = 0.71044608959876 (OEIS A240907). The relation to the moments is from memory and was not in the summary | CONFIRMED (web search). Computed: 0.7104460896 |
+| 511 | With constant panels of size h the error of a solid's capacity falls like h to the power 2 pi/B, B the outside angle at an edge (4/3 for the cube); not in the predictions, used in the report | not looked up (my reasoning from row 497's exponent) | NOT FOUND. Computed after the fact: observed orders 1.17, 1.37, 1.37, 1.49, 1.58 against 1.24, 1.33, 1.44, 1.48, 1.62 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -733,6 +777,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    entries. (d) The judge first marked O1 failed for all 23 graphs: I had measured a relative residual at the
    eigenvalue 0, and used one random vector as a witness, which can miss an eigenspace (it did, for the cube).
    Both checks were replaced. All four were found in the build or the first run of the judge.
+18. Stop 25: two slips in my code, neither in a prediction. (a) In the half-line equation I wrote the mass of the
+   kernel beyond the last cell as 1 - K where K was meant; found on re-reading, before the first run. (b) In the
+   integral that gives the H-function from the symbol I formed 1 - w (1 - x^2/3 + ...), which is 1 - 1 for w = 1
+   and tiny x; the first build stopped there on the logarithm of 0. Rewritten as (1 - w) + w (x^2/3 - ...).
+   (The failed clause of J6 is a failed prediction, not an imprecision: it stays failed.)
 
 ## What this check does not do
 

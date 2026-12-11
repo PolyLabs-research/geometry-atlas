@@ -28,6 +28,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 22 (quantum theory: spin and su(3), hidden symmetries of the hydrogen atom and the oscillator, Bell inequalities and the magic square, the finite geometry of Pauli operators, stabiliser codes on the Fano plane, qubit states as designs): docs/stop-22-report.md, data/quantum/.
 - Stop 23 (relativity and gravitation: the Lorentz group and the sky, orbits and light round a black hole, curvature of exact solutions from their metrics, Regge's deficit angles on the four-dimensional shapes, Kerr black holes): docs/stop-23-report.md, data/relativity/.
 - Stop 24 (operator theory: minimal polynomials and spectral projections of the regular shapes' graphs, heat flow and product formulas, the Volterra and Green's operators, Toeplitz matrices and the winding number, Szego's limit and Gessel's counts, the numerical range, Jacobi matrices, the transfer operator of the Gauss map): docs/stop-24-report.md, data/operators/.
+- Stop 25 (integral equations: Fredholm's determinant and alternative on the string, Nystrom's method and Love's equation, Abel's equation and the curve of equal descent times, layer potentials on an ellipse and on spheres, the capacity of the regular polygons and of the five regular solids, equations on a half-line and Chandrasekhar's H-function): docs/stop-25-report.md, data/integraleq/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.
