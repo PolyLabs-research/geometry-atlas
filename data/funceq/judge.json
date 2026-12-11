@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "E1",
+  "held": true,
+  "rows_checked": 15,
+  "detail": "(a) open sets of the n-gon spaces are Lucas numbers, by powers of phi, by the matrix and by a(n+1) = 3a(n) - a(n-1): True; (b) closed walks on the five solids as from stop 20's eigenvalues, shortest recurrences [2, 3, 4, 4, 6]: True"
+ },
+ {
+  "prediction": "E2",
+  "held": true,
+  "rows_checked": 208,
+  "detail": "(a) 195 triangulations all give closing friezes; counts [2, 5, 14, 42, 132], up to symmetry [1, 1, 3, 4, 12]: True; (b) the converse for n = 4 to 7 ([16, 243, 4096, 78125] sequences tried): True; (c) the regular polygons' friezes, largest error 3e-13: True"
+ },
+ {
+  "prediction": "E3",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "(a, c) periods [{'5': 100}, {'6': 100}, {'8': 100}, {'9': 100}, {'5': 100}]: True; (b) Lyness with a = 2, 3, 1/2: no return, quantity constant: True; (c) Rogers's dilogarithm over the cycle: largest error 2.7e-15; three special values: True"
+ },
+ {
+  "prediction": "E4",
+  "held": true,
+  "rows_checked": 11,
+  "detail": "(a) regular polygons: scale [0.381966, 0.57735, 0.692021, 0.765367, 0.815207, 0.850651, 0.876769, 0.896575], turn pi/n: True; (b) pentagons equivalent to their image: 50 of 50: True; (c) hexagons after two steps: 50 of 50, after one: 0: True"
+ },
+ {
+  "prediction": "E5",
+  "held": true,
+  "rows_checked": 62,
+  "detail": "(a) Schroeder: series, Koenigs's limit, the square root of the logistic map (error 1e-14): True; (b) Chebyshev compositions, 36 pairs: True; (c) Abel: constant 1.7680, |n x_n - 1| = 1.558e-05: True; (d) gamma variants first fail at k = [1, 3, 26]: True; (e) Cauchy: values -956 to 915 near 0, 400 cells; Hyers 0.779419: True"
+ },
+ {
+  "prediction": "E6",
+  "held": true,
+  "rows_checked": 35,
+  "detail": "(a) Bernoulli's numbers to B_12: True; (b) Euler and Maclaurin's remainder [0.982305, 0.995486]: True; (c) sums of powers, k = 1 to 10: True; (d) Stirling's numbers, sums [1, 2, 5, 15, 52, 203, 877, 4140]: True"
+ }
+]

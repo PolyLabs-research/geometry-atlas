@@ -13,13 +13,14 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 702 items: 441 confirmed, 151 partly, 110 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 731 items: 455 confirmed, 157 partly, 119 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
 rows 637 to 673 cover stop 31 (22, 6, 9; section AG);
-rows 674 to 702 cover stop 32 (17, 6, 6; section AH).
-Twenty-five imprecisions or errors of mine are listed at the end.
+rows 674 to 702 cover stop 32 (17, 6, 6; section AH);
+rows 703 to 731 cover stop 33 (14, 6, 9; section AI).
+Twenty-six imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -940,6 +941,40 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 701 | 19 implications between the properties | pi-base's theorems: each follows (machine check) | CONFIRMED |
 | 702 | The Sorgenfrey plane is not locally compact | not decided by pi-base; not on the lines read (Sorgenfrey plane, local Wikipedia) | NOT FOUND |
 
+## AI. Stop 33 (difference and functional equations), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 703 | Lucas's numbers have a closed formula in powers of phi | Lucas number (local Wikipedia): 'their closed formula is given as' (the formula itself was not on the lines read) | PARTLY. Computed: equal to stop 32's counts for n = 3 to 12 |
+| 704 | The entries of the n-th power of the adjacency matrix count walks of n steps | Adjacency matrix (local Wikipedia) | CONFIRMED |
+| 705 | Conway and Coxeter: friezes of positive whole numbers correspond to triangulations of a polygon, the first row counting triangles at each corner; period n; Catalan's number of them | web search: Morier-Genoud, Coxeter's frieze patterns at the crossroads of algebra, geometry and combinatorics (arXiv 1503.05049), and others | CONFIRMED. Computed for 4 to 8 sides, the converse by trying all sequences for 4 to 7 |
+| 706 | Triangulations of the 4- to 8-gon up to rotation and reflection: 1, 1, 3, 4, 12 | OEIS A000207 | CONFIRMED |
+| 707 | Every solution of V(j+1) = a_j V(j) - V(j-1) changes sign after one turn of such a sequence | not in the summaries read | NOT FOUND. Computed for all 195 triangulations |
+| 708 | Ptolemy's theorem (used for the diagonals of a regular polygon: d_k^2 - d_(k-1) d_(k+1) = d_1^2) | Ptolemy's theorem (local Wikipedia) | CONFIRMED. The polygon form computed from stop 1's coordinates to 1e-13 |
+| 709 | Lyness's recurrence has period 5, Todd's period 8 | web search: Cima, Gasull, Manosa, Global periodicity conditions for maps and recurrences via normal forms (arXiv 1205.0923) and related preprints | CONFIRMED |
+| 710 | x(n+1) = x(n)/x(n-1) has period 6 | not looked up (hand reasoning) | NOT FOUND. Computed exactly for 100 starts |
+| 711 | x(n+1) = abs(x(n)) - x(n-1) has period 9 | web search: not in the results | NOT FOUND. Computed exactly for 100 starts |
+| 712 | Lyness's recurrence with a constant a keeps (1 + x)(1 + y)(a + x + y)/(x y) | not in the summaries read (checked by hand algebra before predicting) | NOT FOUND. Computed exactly |
+| 713 | Abel's five-term relation: Rogers's dilogarithm over the 5-cycle x, 1 - xy, y, (1 - y)/(1 - xy), (1 - x)/(1 - xy) adds up to pi^2/2 | Dilogarithm (local Wikipedia): 'Abel's functional equation or five-term relation where ... is the Rogers L-function' (the formula was not on the lines read) | PARTLY. Computed to 3e-15 for 100 random x, y |
+| 714 | L(1/phi) = pi^2/10, L(1/phi^2) = pi^2/15, L(1/2) = pi^2/12 | Dilogarithm (local Wikipedia): Li2((3 - sqrt 5)/2) = pi^2/15 - log^2 phi, which gives the second | CONFIRMED for the second; all three computed to 1e-12 |
+| 715 | The pentagram map does nothing to pentagons and has period 2 on hexagons, up to projective maps; polygons shrink under it | Pentagram map (local Wikipedia): 'the dynamic is trivial for the classes of pentagons and hexagons'; a section 'Exponential shrinking' | CONFIRMED |
+| 716 | The pentagram map sends the regular n-gon to one smaller by cos(2 pi/n)/cos(pi/n) | not looked up (hand reasoning) | NOT FOUND. Computed from stop 1's coordinates |
+| 717 | Two cross ratios at each corner (Schwartz's corner invariants) whose products the map keeps | Pentagram map (local Wikipedia): corner invariants defined as cross ratios (the formulas were not on the lines read) | PARTLY. Computed with my version: both products constant to 1e-14 over 4 steps for 7 and 8 sides |
+| 718 | Schroeder's equation for 4x(1 - x): the function arcsin(sqrt x)^2, multiplier 4, iterates sin^2(2^t arcsin sqrt x); Koenigs's limit | Schroeder's equation (local Wikipedia) | CONFIRMED |
+| 719 | Chebyshev: T_m(T_n) = T_mn | Chebyshev polynomials (local Wikipedia) | CONFIRMED |
+| 720 | For x - x^2: 1/x_n = n + log n + a constant + ... | not looked up (hand reasoning) | NOT FOUND. Computed: the constant is 1.7680 from x_0 = 1/2 |
+| 721 | Bohr and Mollerup: Gamma is the only log-convex f with f(x+1) = x f(x), f(1) = 1 | Bohr-Mollerup theorem (local Wikipedia) | CONFIRMED |
+| 722 | The second derivative of log(Gamma(x)(1 + e sin 2 pi x)) at k + 1/4 is trigamma(k + 1/4) - 4 pi^2 e/(1 + e) | not looked up (hand calculation) | NOT FOUND. Computed by second differences: first negative at k = 1, 3, 26 |
+| 723 | Cauchy's equation has other solutions than the linear ones (Hamel 1905), with graphs dense in the plane | Cauchy's functional equation (local Wikipedia): Hamel 1905; the line on density was cut | PARTLY. Computed for f(a + b sqrt 2) = a |
+| 724 | Hyers 1941: a map additive up to e lies within e of an additive one, the limit of f(2^n x)/2^n | Hyers-Ulam-Rassias stability (local Wikipedia): Hyers's theorem is named; the bound and the limit were not on the lines read | PARTLY |
+| 725 | The largest value of abs(sin(x+y) - sin x - sin y) is 3 sqrt 3/2 | not looked up (hand calculation) | NOT FOUND. Computed on a grid: 2.59806 |
+| 726 | Bernoulli's numbers to B_12 = -691/2730 | Bernoulli number (local Wikipedia) | CONFIRMED |
+| 727 | H(n) = log n + gamma + 1/(2n) - 1/(12 n^2) + 1/(120 n^4) - 1/(252 n^6) + 1/(240 n^8) - 1/(132 n^10) | Harmonic number (local Wikipedia): 'the corresponding asymptotic expansion is' (its terms were not on the lines read) | PARTLY. Computed: the remainder behaves as predicted |
+| 728 | Euler's constant to 50 places, as typed into the build | Euler's constant (local Wikipedia); OEIS A001620 | CONFIRMED |
+| 729 | Sums of powers through Bernoulli's numbers with B_1 = +1/2 (Faulhaber) | Faulhaber's formula (local Wikipedia) | CONFIRMED |
+| 730 | Stirling's numbers of the second kind turn powers into falling powers and add up to Bell's numbers | Stirling numbers of the second kind (local Wikipedia) | CONFIRMED. As differences of x^n at 0: computed |
+| 731 | The trace of the m-th power of [[1, 1], [1, 0]] is the Lucas number L(m) | not looked up (hand reasoning) | NOT FOUND. Computed |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1055,6 +1090,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    not compact); pi-base gives that name to the one-point compactification. Matched by name, 4 cells disagree
    and G7 is kept as failed. Amendment 1, registered after seeing those 4 cells and pi-base's definitions but
    before any property of the other space, matches by definition (G7b: no disagreement in 233 cells).
+26. Stop 33: two slips, neither touching a prediction. (a) My judge first allowed 3e-11 for F(x+1) = x F(x)
+   where the prediction says 1e-12; seen on re-reading the judge after its first run and set to 1e-12 (the
+   errors are 4e-15). (b) My example start (1, 2) for the pentagon recurrence passes through 0 and stops the
+   recurrence; the first build stopped there. The example was replaced. E3 (c) says the recurrence has
+   period 5 for its starts without saying that starts whose orbit meets 0 have no orbit at all.
 
 ## What this check does not do
 
