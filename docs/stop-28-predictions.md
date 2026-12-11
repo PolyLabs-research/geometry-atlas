@@ -85,3 +85,9 @@ invariants; Foucault.
 ## What would count as a failure
 
 Any entry of the JSON not reproduced. A check on no rows fails. Tolerances as stated.
+
+## Amendment 1 (2026-12-11, before any stop-28 code)
+
+An arithmetic slip in M5 (c) as committed: -2 pi sin(48.85 degrees) is -4.7311722, not -4.7313631. The
+formula and the value in the JSON are right; the difference (1.9e-4) is inside the stated tolerance. Found
+on re-reading, before any code. Recorded as an imprecision.
