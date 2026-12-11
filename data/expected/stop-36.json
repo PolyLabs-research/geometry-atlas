@@ -1,0 +1,73 @@
+{
+ "O1": {
+  "images_between_two_mirrors": {
+   "2": 4,
+   "3": 6,
+   "4": 8,
+   "5": 10,
+   "6": 12,
+   "7": 14,
+   "8": 16,
+   "9": 18,
+   "10": 20,
+   "11": 22,
+   "12": 24
+  },
+  "images_among_three": {
+   "[3,3]": 24,
+   "[4,3]": 48,
+   "[5,3]": 120
+  },
+  "circumradius_for_edge_1": {
+   "truncated octahedron": 1.5811388300841898,
+   "truncated cuboctahedron": 2.3176109128927664,
+   "truncated icosidodecahedron": 3.8023944998512937
+  }
+ },
+ "O2": {
+  "twelve_gon_first_zero": 3.92108705631136,
+  "decay_along_a_normal": -2,
+  "decay_through_a_corner_even_n": -4
+ },
+ "O3": {
+  "lowest_free_note": {
+   "3": 17.545963379714415,
+   "4": 9.869604401089358
+  },
+  "disc_free_note_times_area": 10.649866258676436,
+  "disc_ratio": 1.7059758399064817
+ },
+ "O4": {
+  "brewster_degrees": 56.309932474020215,
+  "critical_degrees": 41.810314895778596,
+  "normal_reflectance": 0.04000000000000001,
+  "coated_reflectance": 0.01411045864177841,
+  "mirror_stack": {
+   "2": 0.7071843935788791,
+   "5": 0.9840049013075349,
+   "10": 0.9999025071943115
+  },
+  "largest_phase_difference_degrees": 45.23972989608086,
+  "at_degrees": 51.67118189854413
+ },
+ "O5": {
+  "polarisers": {
+   "2": 0.12500000000000003,
+   "10": 0.3902730348905704,
+   "100": 0.48781345707194906
+  },
+  "phase_round_a_face": {
+   "tetrahedron": 1.5707963267948966,
+   "cube": 1.0471975511965976,
+   "octahedron": 0.7853981633974483,
+   "dodecahedron": 0.5235987755982988,
+   "icosahedron": 0.3141592653589793
+  }
+ },
+ "O6": {
+  "rainbow_degrees": {
+   "primary": 42.0296588656977,
+   "secondary": 50.97809352567567
+  }
+ }
+}
