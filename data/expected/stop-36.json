@@ -69,5 +69,18 @@
    "primary": 42.0296588656977,
    "secondary": 50.97809352567567
   }
+ },
+ "O2b": {
+  "amendment": 1,
+  "tolerance": 0.15,
+  "power_along_a_normal": 2,
+  "power_through_a_corner": {
+   "3": 2,
+   "4": 4,
+   "5": 2,
+   "6": 4,
+   "7": 2,
+   "8": 4
+  }
  }
 }
