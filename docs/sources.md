@@ -13,14 +13,15 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 731 items: 455 confirmed, 157 partly, 119 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 752 items: 463 confirmed, 160 partly, 129 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
 rows 637 to 673 cover stop 31 (22, 6, 9; section AG);
 rows 674 to 702 cover stop 32 (17, 6, 6; section AH);
-rows 703 to 731 cover stop 33 (14, 6, 9; section AI).
-Twenty-six imprecisions or errors of mine are listed at the end.
+rows 703 to 731 cover stop 33 (14, 6, 9; section AI);
+rows 732 to 752 cover stop 34 (8, 3, 10; section AJ).
+Twenty-seven imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -975,6 +976,32 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 730 | Stirling's numbers of the second kind turn powers into falling powers and add up to Bell's numbers | Stirling numbers of the second kind (local Wikipedia) | CONFIRMED. As differences of x^n at 0: computed |
 | 731 | The trace of the m-th power of [[1, 1], [1, 0]] is the Lucas number L(m) | not looked up (hand reasoning) | NOT FOUND. Computed |
 
+## AJ. Stop 34 (partial differential equations), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 732 | Notes of the square, pi^2 (m^2 + n^2), and of the right isosceles triangle (the same with m > n) | not looked up | NOT FOUND. Computed: finite elements agree for the first six to 2e-6 |
+| 733 | Lame: notes of the equilateral triangle of side 1 are (16 pi^2/9)(m^2 + mn + n^2), m, n >= 1 | web search: the summaries give this formula with m, n >= 0 for the free triangle (Laugesen and Siudeja, arXiv 1102.0071), another form for the fixed one with lowest note 16 pi^2/3, and Lame 1852 | PARTLY. Computed: finite elements agree for the first six, with their multiplicities |
+| 734 | Notes of half the equilateral triangle: the same with m > n | not looked up (hand reasoning: the odd ones) | NOT FOUND. Computed |
+| 735 | Weyl: the number of notes below lambda is A lambda/(4 pi) - L sqrt(lambda)/(4 pi) | Hearing the shape of a drum (local Wikipedia): the area from the count; 'the next term ... would give the perimeter' (formula cut) | PARTLY. Computed: within 0.12% at 50,000 |
+| 736 | Heat trace of a polygon: A/(4 pi t) - L/(8 sqrt(pi t)) + sum over corners of (pi^2 - a^2)/(24 pi a) | web search: Mazzeo and Rowlett, A heat trace anomaly on polygons (arXiv 0901.0019), and others | CONFIRMED. Computed from exact notes to 1e-8 |
+| 737 | That expansion is due to Kac, McKean and Singer | web search: the summaries do not credit them for the corner term | NOT FOUND |
+| 738 | Faber and Krahn: the disc has the lowest first note for its area | Rayleigh-Faber-Krahn inequality (local Wikipedia) | CONFIRMED |
+| 739 | The first zero of Bessel's J_0 is 2.404825557695773 | Bessel function (local Wikipedia): 2.40483; the build takes it from scipy, equal to 1e-15 | CONFIRMED |
+| 740 | The hexagon of side 1 has lowest note 7.1553 | web search: not in the results | NOT FOUND. Computed 7.1553392, extrapolation changing the seventh decimal |
+| 741 | Grinfeld and Strang: for the regular N-gon of area pi the lowest note is the disc's times 1 + 4 zeta(3)/N^3 + ... | web search: Berghaus and others (arXiv 2210.13229); Jones (arXiv 1712.06082) | CONFIRMED. Computed: 5.0135 at 6 sides, 4.8358 at 12 |
+| 742 | zeta(3) = 1.2020569031595942 | Apery's constant (local Wikipedia) | CONFIRMED |
+| 743 | Torsion of the square of side 1: P = 0.1405770 (the series with tanh) | Torsion constant (local Wikipedia): about 2.25 a^4 for side 2a, that is 0.1406 | CONFIRMED to three places. Computed 0.1405770 |
+| 744 | Torsion of the equilateral triangle of side 1: u = (4/sqrt 3) d1 d2 d3, P = sqrt 3/80 | not on the lines read (hand calculation) | NOT FOUND. Computed: P to 1e-7, u to 2e-6 |
+| 745 | Saint-Venant: the disc has the greatest torsional rigidity for its area | Saint-Venant's theorem (local Wikipedia) | CONFIRMED |
+| 746 | Kohler-Jobin: P lambda_1^2 is least for the disc | web search: not in the results | NOT FOUND. Computed: it falls from 59.99 to 52.571 for 3 to 12 sides, above the disc's 52.536 |
+| 747 | The tetrahedron's surface is a flat torus folded in two, with notes (4 pi^2/3)(m^2 + mn + n^2) | not looked up (hand reasoning) | NOT FOUND. Computed: finite elements agree for the first ten to 2e-5 |
+| 748 | Hersch: on a sphere with any metric, lambda_1 A <= 8 pi | web search: not covered by the results | NOT FOUND. Computed: the five solids give 22.79 to 25.126, below 25.133 |
+| 749 | Huygens's principle holds in odd dimensions only (Kirchhoff's and Poisson's formulas) | Wave equation (local Wikipedia) | CONFIRMED |
+| 750 | The values at the centre: t (1 - t^2)^2 then 0 in space; an integral with a tail in the plane | not looked up (from those formulas by hand) | NOT FOUND. Computed by finite differences to 2e-7 |
+| 751 | Burgers's equation: characteristics, and a shock where they cross (first at t = 1/pi here) | Burgers' equation (local Wikipedia): the implicit solution and the shock; the breaking time was not on the lines read | PARTLY |
+| 752 | At t = 5 the largest value is the root of u = sin(5 pi u), 0.187962; the integral of u^2 is 0.023560 | not looked up (hand reasoning) | NOT FOUND. Computed with Godunov's scheme to 0.2% |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1095,6 +1122,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    errors are 4e-15). (b) My example start (1, 2) for the pentagon recurrence passes through 0 and stops the
    recurrence; the first build stopped there. The example was replaced. E3 (c) says the recurrence has
    period 5 for its starts without saying that starts whose orbit meets 0 have no orbit at all.
+27. Stop 34: two loose ends, neither changing a verdict. (a) P2 gives the heat traces 'to 1e-8'. For the half
+   triangle at t = 0.01 the difference is 8.8e-9: inside, but only just. I had reckoned the neglected term at
+   about 1e-10; it is of the size of exp(-(sqrt 3/4)^2/t), far larger. The tolerance held by luck, not by my
+   estimate. (b) I credited the corner term of the heat trace to Kac, McKean and Singer; the sources read
+   confirm the formula but not that credit.
 
 ## What this check does not do
 

@@ -1,0 +1,38 @@
+{
+ "disc": {
+  "j01": 2.4048255576957724,
+  "note_times_area": 18.168414535537227,
+  "P_over_area_squared": 0.15915494309189535,
+  "P_times_note_squared": 52.53565995545859,
+  "four_zeta_3": 4.808227612638377
+ },
+ "triangle_torsion_function_largest_error": 1.695833164845617e-06,
+ "tetrahedron_groups": [
+  [
+   13.159473,
+   3
+  ],
+  [
+   39.478418,
+   3
+  ],
+  [
+   52.63789,
+   3
+  ],
+  [
+   92.116308,
+   6
+  ],
+  [
+   118.435253,
+   3
+  ]
+ ],
+ "burgers": {
+  "shock_time": 0.3183098861837907,
+  "foot_of_the_last_surviving_characteristic_at_t_5": 0.06018829224666801,
+  "sawtooth_estimate_of_energy_2_over_3_t_squared": 0.02666666666666667
+ },
+ "seconds": 13.1
+}

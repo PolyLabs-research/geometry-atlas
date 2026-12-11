@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "P1",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "24 notes of four drums: the formulas' values as predicted, finite elements within 2.4e-06 of them"
+ },
+ {
+  "prediction": "P2",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "heat traces at t = 0.005, 0.01 against area, perimeter and corner terms: largest difference 8.8e-09: True; notes below 50,000 against two terms: largest relative difference 0.0012: True"
+ },
+ {
+  "prediction": "P3",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "(a) lowest note times area [22.7929, 19.7392, 18.9191, 18.5901, 18.43, 18.3422, 18.2898, 18.2566, 18.2345, 18.2193], falling, above the disc's 18.1684: True; (b) hexagon 7.155339: True; (c) excess times n^3: 5.0135 at 6, 4.8358 at 12: True"
+ },
+ {
+  "prediction": "P4",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "(a) triangle P = 0.0216506, u against the cubic within 1.7e-06: True; (b) square P = 0.1405770: True; (c) P/A^2 rises to 0.158374 below 0.159155; P lambda^2 falls to 52.5708 above 52.5357: True"
+ },
+ {
+  "prediction": "P5",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "(a) tetrahedron: groups [(13.1595, 3), (39.4784, 3), (52.6379, 3), (92.1163, 6), (118.4353, 3)], finite elements within 1.6e-05, heat trace within 3.6e-15: True; (b) first note triple, lambda A below 8 pi = 25.1327: True; (c) lambda A in the predicted order [22.7929, 24.787, 24.9967, 25.1085, 25.1256]: True"
+ },
+ {
+  "prediction": "P6",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "(a) waves at the centre: largest difference 1.6e-07: True; (b) Burgers: integral of u^2 at 0.3 = 0.999393; at t = 5 largest 0.187997, integral 0.023597: True"
+ }
+]
