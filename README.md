@@ -33,6 +33,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 27 (dynamical systems: rotations, three gaps and continued fractions, the logistic map and Feigenbaum's constants, shifts and the cat map, billiards in the regular polygons, an ellipse and a stadium, the Lorenz equations and their Lyapunov exponents): docs/stop-27-report.md, data/dynamics/.
 - Stop 28 (mechanics of particles and systems: Kepler's problem and its hidden symmetry, moments of inertia of the regular solids, frameworks of masses and springs on the 23 regular polytopes, Lagrange's points and the figure-eight, leapfrog and adiabatic invariants, Foucault's pendulum): docs/stop-28-report.md, data/mechanics/.
 - Stop 29 (functional analysis: the regular polytopes as unit balls and their polars, volume products and John's ratios, Khinchin's inequality and slices of the cube, best constants on an interval, tight frames and equiangular lines, Hilbert's determinants and Muntz's distances, Lebesgue constants and Runge's example): docs/stop-29-report.md, data/functional/.
+- Stop 30 (measure and integration: Cantor's sets and the devil's staircase, flakes of the regular polygons and solids and their dimensions, iterated integrals that disagree, concentration on spheres and cubes, Haar measure and the rotation groups of the solids): docs/stop-30-report.md, data/measure/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

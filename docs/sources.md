@@ -13,11 +13,11 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 614 items: 391 confirmed, 134 partly, 89 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 636 items: 402 confirmed, 139 partly, 95 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
-rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE).
-Twenty-two imprecisions or errors of mine are listed at the end.
+rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF).
+Twenty-three imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -835,6 +835,33 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 613 | It is 10986.53 for 21 equally spaced points | web search: not returned | NOT FOUND. Computed: 10986.71; my recalled figure was 0.18 low |
 | 614 | Runge: interpolation of 1/(1 + 25 x^2) at equally spaced points diverges near the ends | Runge's phenomenon (local Wikipedia) | CONFIRMED. Computed: largest errors 59.82 and 0.0153 with 21 points |
 
+## AF. Stop 30 (measure and integration), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 615 | Cantor's set has length 0 | Smith-Volterra-Cantor set (local Wikipedia): 'the Cantor set has zero measure' | CONFIRMED |
+| 616 | The fat Cantor set (middles of length 4^-n removed) is nowhere dense and has measure 1/2 | Smith-Volterra-Cantor set (local Wikipedia) | CONFIRMED |
+| 617 | So its indicator has a Lebesgue integral but no Riemann integral | not on the lines read (hand reasoning) | NOT FOUND. Computed: the covering cells keep total length above 1/2 and none lies inside the set |
+| 618 | The devil's staircase is singular and its graph has length 2 | Cantor function (local Wikipedia): Scheeffer 1884 | CONFIRMED. The lengths of the approximations are my formula, computed to 1e-15 |
+| 619 | The staircase has integral 1/2 and integral of its square 3/10 | not looked up (hand calculation from its self-similarity) | NOT FOUND. Computed to 2e-11 |
+| 620 | Cantor's measure has mean 1/2, variance 1/8 and characteristic function e^(it/2) times the product of cos(t/3^k) | Cantor distribution (local Wikipedia) | CONFIRMED |
+| 621 | Its Fourier coefficients at 3^n all have the size of the product of cos(2 pi/3^k), 0.3714 | follows from the product above; not found stated | PARTLY. Computed from the measure itself for n = 0 to 6 |
+| 622 | The n-flake's scale factor 1/(2 (1 + sum of cos(2 pi k/n) for k up to n/4)) and dimension log m/log(1/r) | N-flake (local Wikipedia) | CONFIRMED |
+| 623 | The same ratio is g/(1 + g), g the size of an edge in the norm of the difference body | not looked up (my derivation) | NOT FOUND. Computed: equal for 10 polygons and 5 solids to 1e-9 |
+| 624 | Dimensions 0.6309 (Cantor), 1.2619 (Koch), 1.6309 (hexagon), 1.8928 (carpet), 2.3296 (dodecahedron), 2.5819 (icosahedron), 2.5849 (octahedron), 2.7268 (Menger) | List of fractals by Hausdorff dimension (local Wikipedia): all eight | CONFIRMED |
+| 625 | For such sets the dimension read from distances between sampled points equals the similarity dimension | Correlation dimension (local Wikipedia): the definition | PARTLY. Computed: within 4.1% for 11 sets |
+| 626 | (x^2 - y^2)/(x^2 + y^2)^2 on the unit square has iterated integrals pi/4 and -pi/4 | Fubini's theorem (local Wikipedia): the same example | CONFIRMED |
+| 627 | The integral of its absolute value over [e, 1]^2 is log(1/e) - pi/2 + 2 arctan e | not looked up (hand calculation) | NOT FOUND. Computed to 1e-15 |
+| 628 | The array with 1 on the diagonal and -1 below it sums to 1 by rows and 0 by columns | not looked up | NOT FOUND. Computed |
+| 629 | The Gaussian integral in polar coordinates gives area of the (d-1)-sphere times Gamma(d/2)/2 = pi^(d/2) | Gaussian integral (local Wikipedia): the polar method; the identity in d dimensions was not on the lines read | PARTLY. Computed with stop 6's areas, to 1e-15 |
+| 630 | The integral of n x^(n-1)/(1 + x) over [0, 1] is (n/2)(psi((n+1)/2) - psi(n/2)) and tends to 1/2; n^2 x e^(-n x) keeps integral 1 | not looked up (hand calculation) | NOT FOUND. Computed to 2e-13 |
+| 631 | A coordinate of a uniform point on the sphere in d dimensions has variance 1/d and density proportional to (1 - x^2)^((d-3)/2); the sphere's measure gathers near any equator | Concentration of measure (local Wikipedia): bounds of the form C exp(-c n eps^2) on spheres; the law of one coordinate was not on the lines read | PARTLY. Computed |
+| 632 | The volume of the unit ball tends to 0 as the dimension grows, so the ball inscribed in a cube holds a vanishing share of it | Volume of an n-ball (local Wikipedia) | CONFIRMED |
+| 633 | The uniform measure on rotations is the uniform measure on unit quaternions | 3D rotation group (local Wikipedia) | CONFIRMED. The angle's density (1 - cos t)/pi and mean pi/2 + 2/pi are my calculation; sampled within 2.2 standard errors |
+| 634 | The characters sin((2j+1)a)/sin a of SU(2) are orthonormal for (2/pi) sin^2 a da | Representation theory of SU(2) (local Wikipedia): the characters are treated; the formula was not on the lines read | PARTLY. Computed to 2e-15 |
+| 635 | Burnside: the number of orbits is the average number of fixed points | Burnside's lemma (local Wikipedia) | CONFIRMED |
+| 636 | The rotation groups of the solids have 12, 24, 60 elements, with 8 turns of 120 degrees in the first; 6 of 90, 8 of 120, 9 of 180 in the second; 12 of 72, 12 of 144, 20 of 120, 15 of 180 in the third | Tetrahedral symmetry, Octahedral symmetry, Icosahedral symmetry (local Wikipedia) | CONFIRMED |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -930,6 +957,12 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    polynomials, nearly dependent and good to 1.5e-8 only, so that the judge's first run marked F3 failed on a
    test of my own (201 points to 1e-8) while the two numbers the prediction states held; then polynomials on
    each side of the point, good to 9e-16. The prediction was not changed.
+23. Stop 30: three slips. (a) My generator for Sierpinski's carpet kept 4 of the 9 squares instead of 8: it
+   made a Cantor dust (dimension 1.26, 4^k cells). Seen in the first build's output before the judge, and
+   fixed. (b) I first counted cells by sampling 4 million points, which cannot reach all 20^5 cells of the
+   sponge; replaced by exact enumeration. (c) L2 (c) says cells that 'meet' the set; the counts 2^k, 8^k, 20^k
+   are for cells whose inside meets it (in L1 (a) I count closed cells, which gives more). The first build
+   also stopped in a progress print (a division by a zero standard error).
 
 ## What this check does not do
 

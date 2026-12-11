@@ -1,0 +1,20 @@
+{
+ "fat_cantor": {
+  "removed_through_13_steps": 0.49993896484375,
+  "one_half_minus_2_to_minus_14": 0.49993896484375,
+  "cells_of_length_2_to_minus_8_and_2_to_minus_12_containing_no_piece_of_a_gap": 0
+ },
+ "double_series": {
+  "sum_of_row_sums": 1,
+  "sum_of_column_sums": 0,
+  "terms": 200
+ },
+ "cube_d_100": {
+  "share_nearer_the_centre_than_sqrt_d_over_12": 0.50435,
+  "points": 200000,
+  "mean_distance": 2.883729205640398,
+  "sqrt_d_over_12": 2.886751345948129,
+  "spread_of_distance": 0.1290505457990831
+ },
+ "seconds": 13.4
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "L1",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "(a) cells meeting Cantor's set at k = 15: total length 0.00571: True; (b) fat set: [0.61719, 0.53076, 0.50778, 0.50195], excess over sqrt of cell length [1.875, 1.9688, 1.9922, 1.998]: True; (c) staircase integrals 0.5000000, 0.3000000, lengths to 1e-9: True; (d) moments and Fourier sizes 0.3714373567 for n = 0 to 6: True"
+ },
+ {
+  "prediction": "L2",
+  "held": true,
+  "rows_checked": 41,
+  "detail": "(a) touching ratios from the gauge = the formulas for 10 polygons and 5 solids: True; (b) similarity dimensions: True; (c) cell counts 2^k, 8^k, 20^k: True; (d) dimensions from pairs off by ['+1.1%', '-1.3%', '-0.7%', '-0.6%', '-0.7%', '-3.0%', '-0.5%', '-1.2%', '-0.8%', '-0.5%', '-4.1%']: True"
+ },
+ {
+  "prediction": "L3",
+  "held": true,
+  "rows_checked": 21,
+  "detail": "(a) iterated integrals 0.7853981634 and -0.7853981634; absolute value [0.9311261, 3.0543732, 5.338959]: True; (b) sums 1 and 0: True; (c) stop 6's areas and volumes: True; (d) limits [0.524877401, 0.502499875, 0.50025], escaping mass [1.0, 1.0, 1.0]: True"
+ },
+ {
+  "prediction": "L4",
+  "held": true,
+  "rows_checked": 18,
+  "detail": "(a) variances 1/d; bands [0.963212502, 0.955065275, 0.954553977], sampled [0.963148, 0.955347, 0.95447]: True; (b) shells [0.703704, 0.651322, 0.633968, 0.632305]: True; (c) cube and ball: sampled within 5 standard errors for d = 2 to 6; share at d = 100: 0.5043: True"
+ },
+ {
+  "prediction": "L5",
+  "held": true,
+  "rows_checked": 24,
+  "detail": "(a) mean angle 2.20598 (2.2 standard errors off), quarter turn 0.18216: True; (b) 15 pairs of characters by quadrature to 2e-15, sampled within 5: True; (c) rotation groups [12, 24, 24, 60, 60] with the predicted angles: True"
+ }
+]
