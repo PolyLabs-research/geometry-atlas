@@ -1,0 +1,151 @@
+{
+ "F1": {
+  "polytopes": 23,
+  "bipolar_tolerance": 1e-09,
+  "cube_orthoplex_product": {
+   "3": 10.666666666666666,
+   "4": 10.666666666666666,
+   "5": 8.533333333333333,
+   "6": 5.688888888888889,
+   "7": 3.250793650793651,
+   "8": 1.6253968253968254
+  },
+  "simplex_product": {
+   "3": 7.111111111111111,
+   "4": 5.425347222222222,
+   "5": 3.24,
+   "6": 1.5886246141975309,
+   "7": 0.6604787100025196,
+   "8": 0.2383096002072704
+  },
+  "product_relative_tolerance": 1e-06,
+  "others_between_bounds": [
+   "icosahedron",
+   "dodecahedron",
+   "24-cell",
+   "600-cell",
+   "120-cell"
+  ],
+  "ratio_tolerance": 1e-09,
+  "facets_through_a_corner": {
+   "icosahedron": 5,
+   "dodecahedron": 3,
+   "24-cell": 6,
+   "600-cell": 20,
+   "120-cell": 4
+  }
+ },
+ "F2": {
+  "vectors": 100000,
+  "dimension": 8,
+  "khinchin_lower": 0.7071067811865475,
+  "n16": 0.7855224609375,
+  "limit": 0.7978845608028654,
+  "n400_tolerance": 0.001,
+  "slices": {
+   "3": [
+    1,
+    1.4142135623730951,
+    1.299038105676658
+   ],
+   "4": [
+    1,
+    1.4142135623730951,
+    1.299038105676658,
+    1.3333333333333333
+   ],
+   "5_diagonal": 1.3393115490233116,
+   "6_diagonal": 1.3472193585307477
+  },
+  "slice_tolerance": 1e-09,
+  "random_directions": 1000,
+  "bounds": [
+   1,
+   1.4142135623730951
+  ]
+ },
+ "F3": {
+  "both_ends": 0.3183098861837907,
+  "one_end": 0.6366197723675814,
+  "mean_zero": 0.3183098861837907,
+  "tolerance": 1e-09,
+  "sup_constant": 0.5,
+  "random_series": 10000,
+  "h1_constant": 1.145877517669027,
+  "h1_squared_at_middle": 1.0819767068693262,
+  "h1_tolerance": 1e-08
+ },
+ "F4": {
+  "frame_tolerance": 1e-09,
+  "stop22_rows": 7,
+  "icosahedron_cos": 0.4472135954999579,
+  "cube_cos": 0.3333333333333333,
+  "dodecahedron_cos": [
+   0.3333333333333333,
+   0.7453559924999299
+  ],
+  "dodecahedron_welch": 0.5091750772173156,
+  "hilbert_determinants": [
+   "1",
+   "1/12",
+   "1/2160",
+   "1/6048000",
+   "1/266716800000"
+  ],
+  "muntz_cases": [
+   [
+    5,
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    1,
+    [
+     0,
+     4,
+     16,
+     64,
+     256
+    ]
+   ],
+   [
+    1,
+    [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ]
+  ],
+  "muntz_distance_second_case": 0.113487
+ },
+ "F5": {
+  "L1": 1.4359911241769174,
+  "L_tolerance": 1e-08,
+  "limit_constant": 0.98943,
+  "limit_tolerance_at_100": 0.001,
+  "fejer": 1,
+  "equispaced_21": 10986.53,
+  "equispaced_tolerance": 0.5,
+  "chebyshev_21": 2.901,
+  "chebyshev_tolerance": 0.01,
+  "runge_equispaced_between": [
+   58,
+   62
+  ],
+  "runge_chebyshev_below": 0.05
+ }
+}
