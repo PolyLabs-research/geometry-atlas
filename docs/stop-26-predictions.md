@@ -105,3 +105,15 @@ therefore expected to fail; it is kept as written and its outcome will be report
 on which D6 is judged: the largest difference divided by e is 2.348, 2.667, 2.712
 (to 2%, 0.5%, 0.5%), rising towards 2.71828. The other two clauses of D6 are unchanged. This is recorded
 as an imprecision of mine.
+
+## Amendment 2 (2026-12-11, after the build's first part had run, before any monodromy was computed)
+
+What had been seen: the Sturm-Liouville part of the build had run (its output is D1's), and the build then
+stopped while reading stop 13's table. D2 (b) says the three orders are half the orders 24, 48, 120 "of
+stop 13's binary groups". That is wrong about stop 13: its table holds the binary tetrahedral group
+(24) and the binary icosahedral group (120) but not the binary octahedral group (48). The statement
+about the monodromy groups (12, 24, 60 elements) is unchanged. D2 as committed is kept and will be
+reported as failed on this clause. Amended clause D2b: the three orders are half of 24, 48, 120, the
+orders of the reflection groups of the tetrahedron, octahedron and icosahedron in stop 1's table
+(largest_constructing_group_order), and half of stop 13's binary orders where stop 13 has the group (24
+and 120). This is recorded as an imprecision of mine.

@@ -52,6 +52,17 @@
    "trace_M0": 2,
    "trace_M1": 2,
    "trace_M0_M1": -2
+  },
+  "amendment_2": {
+   "stop1_reflection_group_orders": {
+    "tetrahedron": 24,
+    "octahedron": 48,
+    "icosahedron": 120
+   },
+   "stop13_binary_orders_present": [
+    24,
+    120
+   ]
   }
  },
  "D3": {
