@@ -130,7 +130,8 @@
     ]
    ]
   ],
-  "muntz_distance_second_case": 0.113487
+  "muntz_distance_second_case": 0.113479,
+  "amendment_1": "the decimal was 0.113487 as first committed; the product formula gives 0.113479"
  },
  "F5": {
   "L1": 1.4359911241769174,

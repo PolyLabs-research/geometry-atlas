@@ -82,3 +82,15 @@ the uniform boundedness principle and Runge's example.
 ## What would count as a failure
 
 Any entry of the JSON not reproduced. A check on no rows fails. Tolerances as stated.
+
+## Amendment 1 (2026-12-11, before any stop-29 code)
+
+Three decimals in the committed text were mis-typed or mis-multiplied by hand; the formulas beside them are
+right and are what is predicted. Found by evaluating the same closed formulas again, before any code.
+
+- F2 (b): sqrt 5 (115/192) is 1.339312, not 1.339292.
+- F4 (c): the distance from x to the span of 1, x^4, x^16, x^64, x^256 is 0.113479, not 0.113487. (This
+  decimal was also in the JSON; it is corrected there.)
+- F3 (c): sqrt(coth 1) is 1.1458775 to seven places, not 1.1458776.
+
+Recorded as an imprecision of mine.
