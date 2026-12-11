@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 768 items: 468 confirmed, 163 partly, 137 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 788 items: 474 confirmed, 170 partly, 144 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -21,8 +21,9 @@ rows 637 to 673 cover stop 31 (22, 6, 9; section AG);
 rows 674 to 702 cover stop 32 (17, 6, 6; section AH);
 rows 703 to 731 cover stop 33 (14, 6, 9; section AI);
 rows 732 to 752 cover stop 34 (8, 3, 10; section AJ);
-rows 753 to 768 cover stop 35 (5, 3, 8; section AK).
-Twenty-eight imprecisions or errors of mine are listed at the end.
+rows 753 to 768 cover stop 35 (5, 3, 8; section AK);
+rows 769 to 788 cover stop 36 (6, 7, 7; section AL).
+Twenty-nine imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1024,6 +1025,31 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 767 | Least energies of 4, 6, 8, 12, 20 charges on a sphere: 3.674234614, 9.985281374, 19.675287861, 49.165253058, 150.881568334; 8 is a square antiprism; the cube and dodecahedron are not least | Thomson problem (local Wikipedia) | CONFIRMED |
 | 768 | The cube and the dodecahedron are saddles of that energy | Thomson problem (local Wikipedia): not the least; nothing on saddles on the lines read | PARTLY. Computed: 2 and 8 directions of descent |
 
+## AL. Stop 36 (optics and electromagnetic theory), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 769 | Wythoff's kaleidoscope: the images of a point in three mirrors are the corners of a uniform polyhedron; a point equally far from all three gives the truncated octahedron, cuboctahedron, icosidodecahedron | Wythoff construction (local Wikipedia): three mirrors, uniform polyhedra; the equidistant case was not on the lines read | PARTLY. Computed: the same distances as stop 1's solids to 1e-14 |
+| 770 | Three mirrors at right angles reverse a ray | Corner reflector (local Wikipedia) | CONFIRMED |
+| 771 | The far field of a round opening first vanishes at j_(1,1) = 3.8317 (the 1.22 lambda/d of Airy's disc) | Airy disk (local Wikipedia): sin theta = 1.22 lambda/d | CONFIRMED (3.8317/pi = 1.2197) |
+| 772 | The far field of a polygon as a sum over its sides | not looked up (divergence theorem, by hand) | NOT FOUND. Computed against a direct integral to 6e-15 |
+| 773 | Its intensity falls like k^-2 along the normal of a side and like k^-4 through a corner of an even polygon | not looked up (hand reasoning) | NOT FOUND. Computed: the powers show, but both my tolerances failed (O2, O2b) |
+| 774 | TM waves of a pipe have the notes of the drum, TE waves those of the free membrane; the lowest is called dominant | Waveguide (radio frequency) (local Wikipedia): the dominant mode; the two boundary conditions were not on the lines read | PARTLY |
+| 775 | Free notes of the equilateral triangle: (16 pi^2/9)(m^2 + mn + n^2), m, n >= 0 | web search of stop 34 (Laugesen and Siudeja, arXiv 1102.0071) | CONFIRMED. Computed 17.54597 against 17.54596 |
+| 776 | Szego and Weinberger: the disc has the highest first free note for its area | not looked up | NOT FOUND. Computed: 7.598 rising to 10.636 for 3 to 12 sides, below 10.650 |
+| 777 | The first zero of the derivative of J_1 is 1.8411837813 | not read in a source | NOT FOUND. It satisfies its equation to 1e-13 and equals scipy's value |
+| 778 | The lowest drum note over the lowest free note falls with the number of sides and stays above the disc's 1.7060 | not looked up (my guess) | NOT FOUND. Computed: 3, 2, 1.827, ... 1.713 |
+| 779 | Fresnel's formulas; no reflection of the in-plane polarisation at arctan n | Brewster's angle (local Wikipedia) | CONFIRMED |
+| 780 | Under total reflection the two polarisations differ in phase by at most 2 arctan((n^2 - 1)/(2n)), at sin^2 = 2/(n^2 + 1) | Total internal reflection (local Wikipedia): phase shifts and Fresnel's rhomb; the formula was not on the lines read | PARTLY. Computed 45.2397 degrees at 51.671 |
+| 781 | A quarter-wave film of index sqrt(n) on glass reflects nothing; magnesium fluoride (1.38) leaves 1.41% | Anti-reflective coating (local Wikipedia): the quarter-wave layer, MgF2 of index 1.38; the square-root rule was not on the lines read | PARTLY. Computed by the matrix method |
+| 782 | Reflectance of N quarter-wave pairs: ((1 - n_s (n_H/n_L)^2N)/(1 + n_s (n_H/n_L)^2N))^2 | Distributed Bragg reflector (local Wikipedia): 'the DBR's reflectivity' (formula cut) | PARTLY. Computed by the matrix method to 1e-15 |
+| 783 | Malus's law | Polarizer (local Wikipedia) | CONFIRMED. The chain of N + 1 polarisers is my own use of it |
+| 784 | A wave plate turns the sphere of polarisation states by its retardance about the axis at twice its angle | no match on the lines read (Waveplate) | NOT FOUND. Computed for 20 random plates to 1e-15 |
+| 785 | Pancharatnam: a state carried round a loop on the sphere gains a phase of half the solid angle | Geometric phase (local Wikipedia): Pancharatnam's phase; solid angle enclosed (the half was not on the lines read) | PARTLY. Computed: 2 pi/F for every face of the five solids to 1e-15 |
+| 786 | The rainbow at about 42 degrees | Rainbow (local Wikipedia) | CONFIRMED. Computed 42.0297 for index 4/3 |
+| 787 | The second rainbow at 50.98 degrees; the rules cos^2 i = (n^2 - 1)/3 and (n^2 - 1)/8 | not on the lines read | NOT FOUND. Computed by tracing rays: 50.9781 |
+| 788 | A resonator of two mirrors is stable when 0 < g_1 g_2 < 1 | Optical cavity (local Wikipedia): a stability diagram (the rule was not on the lines read) | PARTLY. Computed for 142 pairs |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1156,6 +1182,17 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    V3 (a) says 1e-9; replaced by 48 points (2e-15), the first value kept in the table. (c) Adding a second
    sample of walks to the build moved the random numbers of the judged sample; I noticed, gave the second
    sample its own generator, and the judged run is again the first build's. The moved run also passed.
+29. Stop 36: a prediction with a measuring rule that could not carry its tolerance, and five faults in my
+   build and checks. (a) O2 (c) prescribed 'largest value in a window' to fit a decay exponent to 0.15; the
+   first crest in a window moves the result by several tenths. O2 failed. The amended measure O2b (15%)
+   failed too, at 16.5%: for odd polygons the next term falls only like 1/k, which I had not worked out.
+   (b) A search for a zero by change of sign never ended for odd polygons and then failed on the square's
+   diagonal, where the far field touches zero without crossing; the first build had to be stopped. (c) My
+   test point for two mirrors at a right angle was at infinity (tan of pi/2). (d) I took the wrong sign in
+   comparing the two phases under total reflection (179.85 degrees instead of 45.24). (e) I added to the
+   judge a criterion the prediction does not have (|F| below 1e-9 at the zero) and my minimiser could not
+   meet it; replaced by an exact root. (f) My one starting ray lay exactly along a shrinking direction of
+   two unstable resonators; two rays are used now. (c) to (f) were faults of checks, not of predictions.
 
 ## What this check does not do
 
