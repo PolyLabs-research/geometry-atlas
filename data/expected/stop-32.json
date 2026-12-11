@@ -1,0 +1,487 @@
+{
+ "G1": {
+  "all": [
+   1,
+   4,
+   29,
+   355,
+   6942,
+   209527
+  ],
+  "T0": [
+   1,
+   3,
+   19,
+   219,
+   4231,
+   130023
+  ],
+  "connected": [
+   1,
+   3,
+   19,
+   233,
+   4851,
+   158175
+  ],
+  "every_open_set_closed": [
+   1,
+   2,
+   5,
+   15,
+   52,
+   203
+  ],
+  "T1": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "classes_n_1_to_5": [
+   1,
+   3,
+   9,
+   33,
+   139
+  ],
+  "T0_classes_n_1_to_5": [
+   1,
+   2,
+   5,
+   16,
+   63
+  ],
+  "open_sets_n_3": {
+   "2": 1,
+   "3": 6,
+   "4": 9,
+   "5": 6,
+   "6": 6,
+   "8": 1
+  },
+  "exactly_3_open_sets": {
+   "2": 2,
+   "3": 6,
+   "4": 14,
+   "5": 30,
+   "6": 62
+  },
+  "exactly_4_open_sets": {
+   "3": 9,
+   "4": 43,
+   "5": 165,
+   "6": 571
+  },
+  "largest_non_discrete_[open_sets, how_many]": {
+   "2": [
+    3,
+    2
+   ],
+   "3": [
+    6,
+    6
+   ],
+   "4": [
+    12,
+    12
+   ],
+   "5": [
+    24,
+    20
+   ],
+   "6": [
+    48,
+    30
+   ]
+  },
+  "subset_families_n_1_to_4": [
+   1,
+   4,
+   29,
+   355
+  ]
+ },
+ "G2": {
+  "never_more_than": 14,
+  "largest_by_n": {
+   "1": 2,
+   "2": 4
+  },
+  "below_14_up_to_n": 6,
+  "reaches_14_at_n": 7,
+  "topologies_on_7_points": 9535241,
+  "line_example_sets": 14,
+  "line_example": {
+   "kA": "[0,2] + {3} + [4,5]",
+   "iA": "(0,1) + (1,2)",
+   "kiA": "[0,2]",
+   "ikiA": "(0,2)",
+   "ikA": "(0,2) + (4,5)",
+   "kikA": "[0,2] + [4,5]"
+  }
+ },
+ "G3": {
+  "shapes": [
+   "2d-0001 to 2d-0010",
+   "3d-0001",
+   "3d-0002",
+   "3d-0003",
+   "3d-0006",
+   "3d-0007",
+   "4d-0001",
+   "4d-0002",
+   "4d-0004",
+   "4d-0007"
+  ],
+  "open_sets_polygon": {
+   "3": 18,
+   "4": 47,
+   "5": 123,
+   "6": 322,
+   "7": 843,
+   "8": 2207,
+   "9": 5778,
+   "10": 15127,
+   "11": 39603,
+   "12": 103682
+  },
+  "open_sets_tetrahedron": 166,
+  "open_sets_5_cell": 7579,
+  "cube_equals_octahedron": true,
+  "labelled_T0_with_b1_by_n": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 6
+  },
+  "labelled_T0_with_b2_by_n": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 90
+  }
+ },
+ "G4": {
+  "cantor_ratio_bounds": [
+   "1/9",
+   "9"
+  ],
+  "hilbert_points": {
+   "0": [
+    0,
+    0
+   ],
+   "1/12": [
+    "1/2",
+    0
+   ],
+   "1/6": [
+    "1/2",
+    "1/2"
+   ],
+   "1/4": [
+    0,
+    "1/2"
+   ],
+   "1/3": [
+    0,
+    1
+   ],
+   "5/12": [
+    "1/2",
+    1
+   ],
+   "1/2": [
+    "1/2",
+    "1/2"
+   ],
+   "7/12": [
+    "1/2",
+    1
+   ],
+   "2/3": [
+    1,
+    1
+   ],
+   "3/4": [
+    1,
+    "1/2"
+   ],
+   "5/6": [
+    "1/2",
+    "1/2"
+   ],
+   "11/12": [
+    "1/2",
+    0
+   ],
+   "1": [
+    1,
+    0
+   ]
+  },
+  "hilbert_ratio_at_most": 6,
+  "hilbert_ratio_at_order_6_at_least": 5
+ },
+ "G5": {
+  "orientable_by_genus": {
+   "1": [
+    1
+   ],
+   "2": [
+    2,
+    1
+   ],
+   "3": [
+    5,
+    10
+   ],
+   "4": [
+    14,
+    70,
+    21
+   ],
+   "5": [
+    42,
+    420,
+    483
+   ],
+   "6": [
+    132,
+    2310,
+    6468,
+    1485
+   ]
+  },
+  "spheres": [
+   1,
+   2,
+   5,
+   14,
+   42,
+   132
+  ],
+  "square": {
+   "sphere": 2,
+   "torus": 1,
+   "projective plane": 5,
+   "Klein bottle": 4
+  },
+  "translation_gluing_genus": {
+   "2": 1,
+   "3": 1,
+   "4": 2,
+   "5": 2,
+   "6": 3,
+   "7": 3,
+   "8": 4,
+   "9": 4,
+   "10": 5,
+   "11": 5,
+   "12": 6
+  },
+  "translation_gluing_vertex_classes": {
+   "2": 1,
+   "3": 2,
+   "4": 1,
+   "5": 2,
+   "6": 1,
+   "7": 2,
+   "8": 1,
+   "9": 2,
+   "10": 1,
+   "11": 2,
+   "12": 1
+  }
+ },
+ "G6": {
+  "polygon": {
+   "3": 0.4999999999999999,
+   "4": 0.2928932188134524,
+   "5": 0.19098300562505255,
+   "6": 0.1339745962155613,
+   "7": 0.09903113209758085,
+   "8": 0.07612046748871326,
+   "9": 0.06030737921409157,
+   "10": 0.04894348370484647,
+   "11": 0.04050702638550263,
+   "12": 0.03407417371093169
+  },
+  "solid": {
+   "tetrahedron": 0.6666666666666667,
+   "cube": 0.42264973081037416,
+   "octahedron": 0.42264973081037416,
+   "dodecahedron": 0.2053455277082339,
+   "icosahedron": 0.2053455277082339
+  }
+ },
+ "G7": {
+  "properties": [
+   "Hausdorff",
+   "Tychonoff",
+   "normal Hausdorff (T4)",
+   "compact",
+   "Lindelof",
+   "separable",
+   "first countable",
+   "second countable",
+   "metrizable",
+   "connected",
+   "path connected",
+   "locally compact (every point has a compact neighbourhood)",
+   "sequentially compact"
+  ],
+  "table": {
+   "real line": "1110111111110",
+   "rationals": "1110111110000",
+   "Cantor set": "1111111110011",
+   "Sorgenfrey line": "1110111000000",
+   "Sorgenfrey plane": "1100011000000",
+   "Sierpinski space": "0001111101111",
+   "cofinite topology on a countably infinite set": "0001111101011",
+   "cocountable topology on an uncountable set": "0000100001000",
+   "omega_1 = [0, omega_1) with the order topology": "1110001000011",
+   "omega_1 + 1 = [0, omega_1]": "1111100000011",
+   "closed long ray": "1110001001111",
+   "topologist's sine curve (closed)": "1111111111011",
+   "Niemytzki (Moore) plane": "1100011001100",
+   "Stone-Cech compactification of the integers": "1111110000010",
+   "uncountable discrete space": "1110001010010",
+   "Hilbert cube": "1111111111111",
+   "indiscrete space on two points": "0001111101111",
+   "one-point compactification of an uncountable discrete space": "1111100000011"
+  },
+  "implications": [
+   [
+    [
+     "metrizable"
+    ],
+    "normal Hausdorff (T4)"
+   ],
+   [
+    [
+     "normal Hausdorff (T4)"
+    ],
+    "Tychonoff"
+   ],
+   [
+    [
+     "Tychonoff"
+    ],
+    "Hausdorff"
+   ],
+   [
+    [
+     "second countable"
+    ],
+    "first countable"
+   ],
+   [
+    [
+     "second countable"
+    ],
+    "separable"
+   ],
+   [
+    [
+     "second countable"
+    ],
+    "Lindelof"
+   ],
+   [
+    [
+     "compact"
+    ],
+    "Lindelof"
+   ],
+   [
+    [
+     "compact"
+    ],
+    "locally compact (every point has a compact neighbourhood)"
+   ],
+   [
+    [
+     "path connected"
+    ],
+    "connected"
+   ],
+   [
+    [
+     "metrizable"
+    ],
+    "first countable"
+   ],
+   [
+    [
+     "metrizable",
+     "separable"
+    ],
+    "second countable"
+   ],
+   [
+    [
+     "metrizable",
+     "Lindelof"
+    ],
+    "second countable"
+   ],
+   [
+    [
+     "compact",
+     "Hausdorff"
+    ],
+    "normal Hausdorff (T4)"
+   ],
+   [
+    [
+     "compact",
+     "metrizable"
+    ],
+    "sequentially compact"
+   ],
+   [
+    [
+     "sequentially compact",
+     "metrizable"
+    ],
+    "compact"
+   ],
+   [
+    [
+     "compact",
+     "first countable"
+    ],
+    "sequentially compact"
+   ],
+   [
+    [
+     "Lindelof",
+     "Tychonoff"
+    ],
+    "normal Hausdorff (T4)"
+   ],
+   [
+    [
+     "locally compact (every point has a compact neighbourhood)",
+     "Hausdorff"
+    ],
+    "Tychonoff"
+   ],
+   [
+    [
+     "sequentially compact",
+     "Lindelof"
+    ],
+    "compact"
+   ]
+  ],
+  "largest_number_of_disagreements": 2,
+  "smallest_number_of_decided_cells": 150
+ }
+}
