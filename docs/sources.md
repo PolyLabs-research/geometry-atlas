@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 844 items: 496 confirmed, 182 partly, 166 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 860 items: 506 confirmed, 184 partly, 170 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -25,8 +25,9 @@ rows 753 to 768 cover stop 35 (5, 3, 8; section AK);
 rows 769 to 788 cover stop 36 (6, 7, 7; section AL);
 rows 789 to 805 cover stop 37 (5, 4, 8; section AM);
 rows 806 to 821 cover stop 38 (7, 2, 7; section AN);
-rows 822 to 844 cover stop 39 (10, 6, 7; section AO).
-Thirty-two imprecisions or errors of mine are listed at the end.
+rows 822 to 844 cover stop 39 (10, 6, 7; section AO);
+rows 845 to 860 cover stop 40 (10, 2, 4; section AP).
+Thirty-three imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1124,6 +1125,27 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 843 | Equation of time: largest +16.4 min (3 Nov), smallest -14.2 min (11 Feb); zeros near 15 Apr, 13 Jun, 1 Sep, 25 Dec | Equation of time (local Wikipedia): 16 min 33 s around 3 November, 14 min 6 s around 11 February; the four zeros as I had them | PARTLY. Zeros confirmed; my recalled extremes are 0.15 and 0.1 min from the source, my computed 16.42 and -14.25 are 0.13 and 0.15 from it |
 | 844 | Second extremes +3.7 min (mid-May) and -6.4 min (late July) | not on the lines read | NOT FOUND. Computed 3.68 and -6.51 |
 
+## AP. Stop 40 (calculus of variations and optimal control), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 845 | The curve of fastest descent is a cycloid (Johann Bernoulli, 1696) | Brachistochrone curve (local Wikipedia) | CONFIRMED. Computed: 200 straight pieces take pi (1 + 2.8e-6) |
+| 846 | On a cycloid the time to the bottom is pi sqrt(r/g) from any start | Tautochrone curve (local Wikipedia) | CONFIRMED. Computed to 1e-12 |
+| 847 | A catenoid between two rings exists only for half-gaps up to 0.6627 of the radius | web search: Brakke's Surface Evolver page (separation over diameter below 0.66274) and others | CONFIRMED. That it is Laplace's limit of stop 39 (both from y = coth y) is my observation |
+| 848 | Of the two catenoids the one with the larger waist is stable | web search: Brakke (thick-necked stable, thin-necked unstable) | CONFIRMED |
+| 849 | Goldschmidt: the catenoid has less area than the two discs only for half-gaps below 0.5277 | web search: not found (another ratio, 0.4717945, appears for a volume constraint) | NOT FOUND. Computed 0.527697 |
+| 850 | Zenodorus: among n-gons of one perimeter the regular one has the largest area | Isoperimetric inequality (local Wikipedia): the quotient of the regular n-gon; Zenodorus not on the lines read | PARTLY. Computed from random starts for n = 3 to 10 |
+| 851 | Steiner points have three edges at 120 degrees; at most N - 2 of them | Steiner tree problem (local Wikipedia) | CONFIRMED |
+| 852 | For the regular polygons with more than five sides the shortest network is the perimeter less one side | Steiner tree problem (local Wikipedia): 'for N > 5 is the circumference less one side' | CONFIRMED. Computed for 6, 7, 8 over all topologies |
+| 853 | The Steiner ratio is at least sqrt 3/2, reached by the equilateral triangle (Gilbert and Pollak) | Steiner tree problem (local Wikipedia): Gilbert-Pollak conjecture 2/sqrt 3 for MST over SMT | CONFIRMED (as a conjecture with partial proofs) |
+| 854 | There are (2n - 5)!! full Steiner topologies on n terminals | not looked up | NOT FOUND. Counted: 1, 3, 15, 105, 945, 10395 |
+| 855 | The eight corners of the unit cube: 3 sqrt 3 + 1 = 6.19615 | web search: OEIS A374948 (Bridges 1994; the tree proposed as optimal) | CONFIRMED. Computed 6.196152423 over all 10,395 topologies |
+| 856 | Smith's reweighted least squares converges to the shortest tree of a topology | not looked up | NOT FOUND. Its lengths only fall (the method majorises) |
+| 857 | Shortest paths: cube corners sqrt 5, octahedron corners sqrt 3, tetrahedron midpoints 1 | not looked up (unfoldings by hand) | NOT FOUND. Computed to 3e-6 |
+| 858 | Dudeney's spider and fly: 40, over five faces, against 42 | web search: Wikipedia's 'The spider and the fly problem' and MathWorld | CONFIRMED. Computed 40.00013 (see imprecision 33) |
+| 859 | Time-optimal control of x'' = u with bounded u is bang-bang with one switch | Bang-bang control (local Wikipedia): bang-bang optimal controls in general; the double integrator not on the lines read | PARTLY. Computed by linear programs: at most one step off the bounds |
+| 860 | The linear-quadratic regulator from the algebraic Riccati equation | Linear-quadratic regulator (local Wikipedia) | CONFIRMED. P and K worked out by hand |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1285,6 +1307,13 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    therefore covers n only to 334 and 725 for e = 0.1 and 0.3 (the prediction says 1,000). (c) My recalled
    extremes of the equation of time (16.4 and -14.2 min) are 0.15 and 0.1 min from Wikipedia's 16 min 33 s and
    14 min 6 s; they held within my 0.3 min.
+33. Stop 40: (a) C5's 1e-4 for shortest paths on a graph of 400 points per edge: while planning I estimated the
+   spider and fly's error at 1e-4 to 3e-4 and kept 1e-4 anyway. It came out at 1.3e-4 and C5 failed. With 200
+   and 800 points per edge the error is 1.9e-5 and 2.9e-5: it depends on where the points fall, not steadily
+   on their number. (b) My build first gave the Riccati equation the weight x^2 + v^2 + u^2 where C6 (b) says
+   x^2 + u^2 (so sqrt 3 for sqrt 2); fixed before the judge existed. (c) My check of the 120-degree rule first
+   looked at the hexagon's best full topology (5.000000017), which is not the shortest network (5, with no
+   extra points); replaced, the first value kept in the table.
 
 ## What this check does not do
 

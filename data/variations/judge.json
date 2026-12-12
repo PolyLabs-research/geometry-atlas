@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "C1",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "(a) least time 3.1416015, above pi by 2.8e-06; straight line 3.724192: True; (b) times to the bottom [3.1415926536, 3.1415926536, 3.1415926536, 3.1415926536]: True"
+ },
+ {
+  "prediction": "C2",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "(a) largest half-gap 0.6627434193 = stop 39's 0.6627434193: True; (b) Goldschmidt's gap 0.527697: True; (c) least areas [3.7114353, 5.9917989] against [3.7114349, 5.991797]; at 0.7 waist 0.000, area 6.283224: True"
+ },
+ {
+  "prediction": "C3",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "largest polygons regular for n = 3 to 10; largest area error 1e-17; equal to stop 31's quotients"
+ },
+ {
+  "prediction": "C4",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "(a) polygons [3.0, 3.8637033, 4.5743292, 5.0, 5.2066049, 5.3575681] against trees without extra points [3.4641016, 4.2426407, 4.702282, 5.0, 5.2066049, 5.3575681]: True; (b) angles at free Steiner points within 7e-14 degrees of 120: True; (c) ratios [0.86603, 0.91068, 0.97279, 1.0, 1.0, 1.0, 0.88516]: True; (d) cube 6.196152423: True"
+ },
+ {
+  "prediction": "C5",
+  "held": false,
+  "rows_checked": 5,
+  "detail": "lengths [('opposite corners', 2.236069), ('centres of opposite faces', 2.000003), ('midpoints of opposite edges', 1.000002), ('opposite corners', 1.732053), ('spider and fly', 40.000133)]; largest difference 1.3e-04 (the tolerance is 1e-4)"
+ },
+ {
+  "prediction": "C6",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "(a) least times [2.0, 3.000013, 2.415482, 3.316609, 2.741659] against [2.0, 3.0, 2.415476, 3.31659, 2.741657], bang-bang with one switch: True; (b) P [[1.4142135623730938, 0.9999999999999991], [0.9999999999999991, 1.4142135623730945]], K [0.9999999999999991, 1.4142135623730945]: True"
+ }
+]
