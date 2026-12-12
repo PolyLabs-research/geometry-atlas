@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "E1",
+  "held": true,
+  "rows_checked": 59,
+  "detail": "stops reaching stop 1: 59 of 59"
+ },
+ {
+  "prediction": "E2",
+  "held": true,
+  "rows_checked": 59,
+  "detail": "steps to stop 1: {'0': 1, '1': 53, '2': 6, '3': 0, '4': 0, '5': 0}"
+ },
+ {
+  "prediction": "E3",
+  "held": false,
+  "rows_checked": 60,
+  "detail": "longest chain 28 stops: [60, 59, 58, 50, 49, 44, 35, 33, 32, 31, 30, 29, 22, 21, 16, 15, 14, 13, 12, 11, 9, 8, 7, 6, 4, 3, 2, 1]"
+ },
+ {
+  "prediction": "E4",
+  "held": false,
+  "rows_checked": 60,
+  "detail": "needed by the most later stops: [[1, 59], [2, 58], [3, 57], [4, 55], [5, 55], [6, 54], [7, 53]]"
+ },
+ {
+  "prediction": "E5",
+  "held": false,
+  "rows_checked": 49,
+  "detail": "plain-terms section easier in 36 of 49 reports (mean Flesch 61.9 against 59.2)"
+ }
+]

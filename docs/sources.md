@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 1146 items: 645 confirmed, 242 partly, 259 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1148 items: 647 confirmed, 242 partly, 259 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -45,8 +45,9 @@ rows 1096 to 1111 cover stop 55 (6, 1, 9; section BE);
 rows 1112 to 1124 cover stop 56 (6, 2, 5; section BF);
 rows 1125 to 1138 cover stop 57 (9, 3, 2; section BG);
 rows 1139 to 1146 cover stop 58 (5, 1, 2; section BH);
-stop 59 adds no rows (section BI); stop 60 adds none either (section BJ).
-Fifty imprecisions or errors of mine are listed at the end.
+stop 59 adds no rows (section BI); stop 60 adds none either (section BJ);
+rows 1147 to 1148 cover stop 61 (2, 0, 0; section BK).
+Fifty-one imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1551,6 +1552,13 @@ checked against it directly; no fact from memory about mathematics or the world 
 No rows. The birth years are data read from the local Wikipedia's pages by a stated procedure (data/history/people.parquet
 keeps the line each year came from), not facts from my memory; the predictions' expectations were stated as such.
 
+## BK. Stop 61 (mathematics education), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 1147 | Flesch reading ease 206.835 - 1.015 (words/sentences) - 84.6 (syllables/words) | Flesch-Kincaid readability tests (local Wikipedia) | CONFIRMED. Syllables counted by vowel groups, an approximation |
+| 1148 | Kahn's algorithm for a topological order (1962) | Topological sorting (local Wikipedia) | CONFIRMED |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1803,6 +1811,10 @@ keeps the line each year came from), not facts from my memory; the predictions' 
    own: 9 of the 73 resolved names are the wrong person (Saint Roch for Roch, the printer Gutenberg, Paul Klee, Franz
    Schubert, Gustav Mahler, Rudolf Ising the animator, a sumo wrestler for Terao, a family and a surname page).
    All earlier judges and tables are kept in data/history/first_run/.
+51. Stop 61: three predictions about the atlas's own structure missed. I thought of direct references when predicting
+   which stop is needed by the most later stops (E4: stop 5 or 7); counted through chains, the earliest stops win (stop
+   2 is needed by 58 of 59 later stops). The longest chain of prerequisites (E3) runs through 28 stops, not at most 25.
+   And the plain-language sections read more easily than the predictions documents in only 73% of reports, not 80% (E5).
 
 ## What this check does not do
 
