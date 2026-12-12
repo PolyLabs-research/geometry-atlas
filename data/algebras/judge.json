@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "G1",
+  "held": true,
+  "rows_checked": 25,
+  "detail": "25 chain orders = stop 1's (largest E6 51840, indices [2, 3, 4, 5, 6, 72]); 19 trivial-subgroup enumerations agree"
+ },
+ {
+  "prediction": "G2",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "reduced [1, 1, 1, 4, 56, 9408], all [1, 2, 12, 576, 161280, 812851200]"
+ },
+ {
+  "prediction": "G3",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "labelled semigroups [1, 8, 113, 3492]"
+ },
+ {
+  "prediction": "G4",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "free distributive lattices [1, 4, 18, 166, 7579] (n = 5 not predicted: 7579 = 7581 - 2)"
+ },
+ {
+  "prediction": "G5",
+  "held": true,
+  "rows_checked": 19,
+  "detail": "19 length counts = prod (1 + ... + q^(d-1)) over stop 1's degrees (e.g. D5 [1, 5, 14, 30, 54, 85]...)"
+ },
+ {
+  "prediction": "G6",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "Steiner quasigroups [('7', 30), ('9', 840)] = stop 5's; all Latin"
+ }
+]
