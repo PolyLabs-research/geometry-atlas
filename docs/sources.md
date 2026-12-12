@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 1124 items: 631 confirmed, 238 partly, 255 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1138 items: 640 confirmed, 241 partly, 257 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -42,8 +42,9 @@ rows 1051 to 1068 cover stop 52 (9, 4, 5; section BB);
 rows 1069 to 1084 cover stop 53 (9, 1, 6; section BC);
 rows 1085 to 1095 cover stop 54 (3, 3, 5; section BD);
 rows 1096 to 1111 cover stop 55 (6, 1, 9; section BE);
-rows 1112 to 1124 cover stop 56 (6, 2, 5; section BF).
-Forty-six imprecisions or errors of mine are listed at the end.
+rows 1112 to 1124 cover stop 56 (6, 2, 5; section BF);
+rows 1125 to 1138 cover stop 57 (9, 3, 2; section BG).
+Forty-seven imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1506,6 +1507,25 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 1123 | Zero-one law: almost every graph satisfies every extension axiom | Random graph (local Wikipedia): the countable random graph is almost surely the Rado graph; the finite law not on the lines read | PARTLY |
 | 1124 | Union bound n(n-1)(3/4)^(n-2) on failing the first extension axiom | not looked up (my bound) | NOT FOUND. Held at n = 30, 40, 60 |
 
+## BG. Stop 57 (order, lattices, ordered algebraic structures), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 1125 | A convex polytope's face lattice is Eulerian: mu(x, y) = (-1)^(rank y - rank x) | Eulerian poset (local Wikipedia) | CONFIRMED. 71,677 intervals on 25 shapes |
+| 1126 | Every face of a polytope is an intersection of facets | not looked up | NOT FOUND. The faces so built have stop 1's f-vectors |
+| 1127 | The weak order on permutations is a lattice whose Hasse diagram is the permutohedron (Bjorner) | Inversion (discrete mathematics) and Permutohedron (local Wikipedia): the Hasse diagram seen; the lattice property not | PARTLY. Checked for n <= 5 |
+| 1128 | Weak order: mu(e, w) = (-1)^size(J) if w is the longest element of a parabolic subgroup W_J, else 0 | not looked up | NOT FOUND. Held for n = 3, 4, 5 |
+| 1129 | Sperner: the largest antichain of subsets has C(n, n/2 rounded down) members | Sperner's theorem (local Wikipedia) | CONFIRMED |
+| 1130 | Dilworth: the largest antichain equals the fewest chains covering the order | Dilworth's theorem (local Wikipedia) | CONFIRMED |
+| 1131 | The hook length formula counts standard Young tableaux | Hook length formula (local Wikipedia) | CONFIRMED |
+| 1132 | The squares of the numbers of standard tableaux of the shapes of size n add up to n! | Robinson-Schensted correspondence (local Wikipedia) | CONFIRMED |
+| 1133 | The Tamari lattice has Catalan many elements; its Hasse diagram is the associahedron's graph | Tamari lattice (local Wikipedia) | CONFIRMED |
+| 1134 | Tamari intervals 2 (4n+1)! / ((n+1)! (3n+2)!) (Chapoton 2005) | Tamari lattice (local Wikipedia): Chapoton's paper on the number of intervals cited; the formula not on the lines read | PARTLY. 1, 3, 13, 68, 399, 2530 counted |
+| 1135 | Farey length 1 + sum phi(m); F_10 has 33 | Farey sequence (local Wikipedia); OEIS A005728 (saved) | CONFIRMED |
+| 1136 | F_1000 has 304,193 fractions | OEIS A005728 (saved): the b-file to 20,000 is named; the value was not read | PARTLY. Computed by listing and by the totient sum |
+| 1137 | Farey neighbours a/b < c/d have bc - ad = 1 | Farey sequence (local Wikipedia) | CONFIRMED |
+| 1138 | Ford circles of Farey neighbours touch | Ford circle (local Wikipedia) | CONFIRMED. 3,044 pairs in exact fractions |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1739,6 +1759,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    and table are kept in data/logic/first_run/. Before that, the build tried at most 6 colours (too few for the larger
    simplices and cross-polytopes), caught before the judge, and a smoke test showed the 2-state busy beaver values and
    the tetrahedron's Sturm count before the build.
+47. Stop 57: my face-lattice code rounded each facet's plane to 7 decimals and then tested corners against the rounded
+   plane; with coordinates near 7.6 that moved the plane by about 4e-7, more than the 1e-7 tolerance, so corners went
+   missing from facets of the truncated icosidodecahedron, 600-cell and 120-cell, and O1 failed in the first judge.
+   Fixed (exact planes, tolerance scaled to the size) and rerun; O1 then held, O2 to O6 unchanged. First verdicts and
+   table kept in data/order/first_run/.
 
 ## What this check does not do
 

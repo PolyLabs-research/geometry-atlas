@@ -1,0 +1,10 @@
+{
+ "farey_10_length": 33,
+ "farey_1000_length": 304193,
+ "farey_1000_listed": 304193,
+ "neighbour_pairs_checked": 104359,
+ "neighbour_pairs_failing": 0,
+ "ford_pairs_checked": 3044,
+ "ford_pairs_tangent": 3044,
+ "seconds": 7.017041206359863
+}

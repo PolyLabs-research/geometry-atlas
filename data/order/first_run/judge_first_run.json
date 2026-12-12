@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "O1",
+  "held": false,
+  "rows_checked": 25,
+  "detail": "25 face lattices = stop 1's f-vectors; 32370 intervals, all with mu = (-1)^(rank difference)"
+ },
+ {
+  "prediction": "O2",
+  "held": true,
+  "rows_checked": 3,
+  "detail": "covers [6, 36, 240]; lattices; Moebius by the parabolic rule, nonzero [4, 8, 16]"
+ },
+ {
+  "prediction": "O3",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "widths [1, 2, 3, 6, 10, 20, 35]"
+ },
+ {
+  "prediction": "O4",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "p(n) = stop 7's to 10; chain counts = hook lengths; squares sum to n! (largest count 768 at n = 10)"
+ },
+ {
+  "prediction": "O5",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "elements [1, 2, 5, 14, 42, 132], intervals [1, 3, 13, 68, 399, 2530], all lattices"
+ },
+ {
+  "prediction": "O6",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "|F_10| = 33, |F_1000| = 304193; 104359 neighbour pairs with bc - ad = 1; 3044 Ford circle pairs tangent"
+ }
+]
