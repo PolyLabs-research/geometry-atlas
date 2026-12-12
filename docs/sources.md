@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 885 items: 517 confirmed, 189 partly, 179 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 897 items: 521 confirmed, 193 partly, 183 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -28,7 +28,8 @@ rows 806 to 821 cover stop 38 (7, 2, 7; section AN);
 rows 822 to 844 cover stop 39 (10, 6, 7; section AO);
 rows 845 to 860 cover stop 40 (10, 2, 4; section AP);
 rows 861 to 872 cover stop 41 (4, 4, 4; section AQ);
-rows 873 to 885 cover stop 42 (7, 1, 5; section AR; no new imprecision).
+rows 873 to 885 cover stop 42 (7, 1, 5; section AR; no new imprecision);
+rows 886 to 897 cover stop 43 (4, 4, 4; section AS; no new imprecision).
 Thirty-four imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -1182,6 +1183,23 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 883 | Black and Scholes's formula | Black-Scholes model (local Wikipedia) | CONFIRMED. 10.450584 and 5.573526 computed |
 | 884 | Cox, Ross and Rubinstein's tree tends to Black and Scholes's price | Binomial options pricing model (local Wikipedia): Cox, Ross and Rubinstein 1979; convergence not on the lines read | PARTLY. Computed: -0.020 at 100 steps, -0.0020 at 1,000 |
 | 885 | Kelly's fraction p - q, growth 0.020136 per bet at p = 0.6; betting more risks ruin | Kelly criterion (local Wikipedia): the same example, 'a 2.034% average gain each round' (exp(0.020136) - 1) | CONFIRMED |
+
+## AS. Stop 43 (statistics), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 886 | Spherical t-designs (Delsarte, Goethals and Seidel 1977) and the test by sums of Gegenbauer polynomials over pairs | Spherical design (local Wikipedia): the concept and the 1977 paper; the Gegenbauer test was not on the lines read | PARTLY. The test agrees with monomial averages on the five solids |
+| 887 | The icosahedron is a 5-design; the orthoplex is a 3-design in any dimension | web search: Fixed-strength spherical designs (arXiv 2502.06002) | CONFIRMED |
+| 888 | Simplices 2-designs, cubes 3-designs, the dodecahedron and 24-cell 5-designs, the 600-cell and 120-cell 11-designs | web search: not in the results | NOT FOUND. Computed for all 23 polytopes |
+| 889 | A solid's design strength is one less than the exponent of its far field of gravity (stop 35) | my observation | NOT FOUND (as a statement). Computed for the five solids |
+| 890 | Cramer and Rao's bound; an estimator meeting it is efficient | Cramer-Rao bound (local Wikipedia) | CONFIRMED |
+| 891 | The unbiased estimator (n - 1)/sum of an exponential rate has variance rate^2/(n - 2) | not looked up (hand calculation) | NOT FOUND. Sampled 0.12458 against 0.125 |
+| 892 | The median of Cauchy's law is 8/pi^2 = 81% efficient | Cauchy distribution (local Wikipedia): 'only about 81% as asymptotically efficient' | CONFIRMED. Sampled 0.805 at n = 1,001 |
+| 893 | The bootstrap standard deviation of the mean is the plug-in sqrt(s^2/n) | not looked up | NOT FOUND. 1.0030 of it with 100,000 resamples |
+| 894 | Percentile intervals cover too seldom for small skewed samples | Bootstrapping (statistics) (local Wikipedia): coverage accuracy of the methods discussed (Hall; DiCiccio and Efron) | PARTLY. Sampled 90.3% for a nominal 95% |
+| 895 | Pearson's statistic for k equally likely faces: mean k - 1, variance 2(k - 1)(1 - 1/n) | Pearson's chi-squared test (local Wikipedia): degrees of freedom; the exact variance not on the lines read | PARTLY. Sampled for 4 to 20 faces |
+| 896 | German tank: m + m/k - 1 is the minimum-variance unbiased estimator, variance (N - k)(N + 1)/(k(k + 2)) | German tank problem (local Wikipedia): the estimator and 'this has a variance' named; the formulas were cut | PARTLY. Sampled 3,867.6 against 3,866.6 |
+| 897 | Marchenko and Pastur's edges (1 +- sqrt(y))^2 | Marchenko-Pastur distribution (local Wikipedia) | CONFIRMED |
 
 ## My imprecisions
 

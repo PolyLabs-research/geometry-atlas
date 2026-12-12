@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "T1",
+  "held": true,
+  "rows_checked": 23,
+  "detail": "strengths [('tetrahedron', 2), ('octahedron', 3), ('cube', 3), ('icosahedron', 5), ('dodecahedron', 5), ('5-cell', 2), ('16-cell', 3), ('tesseract', 3), ('24-cell', 5), ('600-cell', 11), ('120-cell', 11), ('5-simplex', 2), ('5-orthoplex', 3), ('5-cube', 3), ('6-simplex', 2), ('6-orthoplex', 3), ('6-cube', 3), ('7-simplex', 2), ('7-orthoplex', 3), ('7-cube', 3), ('8-simplex', 2), ('8-orthoplex', 3), ('8-cube', 3)]; the five solids by monomials too, and equal to stop 35's exponents less one"
+ },
+ {
+  "prediction": "T2",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "[('variance of the mean of 10 normals', 0.10035, 0.1), ('variance of 9/(sum of 10 exponenti', 0.12458, 0.125), ('mean of 9/(sum of 10 exponentials)', 0.99936, 1.0), ('efficiency of the Cauchy median of', 0.80496, 0.81057)]"
+ },
+ {
+  "prediction": "T3",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "(a) resampled over ideal standard deviation 1.0030; (b) coverage of the 95% percentile interval 0.903"
+ },
+ {
+  "prediction": "T4",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "means [3.0068, 5.0013, 6.9902, 10.9992, 18.991], variances [5.925, 9.841, 13.674, 21.622, 37.083] against [5.9, 9.833, 13.767, 21.633, 37.367]"
+ },
+ {
+  "prediction": "T5",
+  "held": true,
+  "rows_checked": 1,
+  "detail": "mean 999.975 (standard error 0.139), variance 3867.6 against 3866.6"
+ },
+ {
+  "prediction": "T6",
+  "held": true,
+  "rows_checked": 1,
+  "detail": "eigenvalues from 0.2568 to 2.2523; mean 1.00002, mean square 1.25066; distance 0.0062"
+ }
+]

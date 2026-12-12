@@ -1,0 +1,24 @@
+{
+ "bootstrap": {
+  "standard_deviation_over_resamples": 0.17215494974312792,
+  "ideal": 0.17163972942024558,
+  "ratio": 1.0030017544575642,
+  "coverage": 0.903,
+  "coverage_standard_error": 0.006617816860566631
+ },
+ "tank": {
+  "mean": 999.9746826666667,
+  "standard_error": 0.13906102269965612,
+  "variance": 3867.593606854855,
+  "expected_variance": 3866.607843137255
+ },
+ "marchenko_pastur": {
+  "smallest": 0.2567917954458522,
+  "largest": 2.2523153240642086,
+  "mean": 1.0000241114044508,
+  "mean_square": 1.2506575921022567,
+  "largest_cdf_difference": 0.006217358077167397,
+  "density_mass": 0.9999999736951313
+ },
+ "seconds": 2.3
+}
