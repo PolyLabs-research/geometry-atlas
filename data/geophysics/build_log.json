@@ -1,0 +1,33 @@
+{
+ "figures": {
+  "largest_rate_at_e": 0.9299556835042938,
+  "largest_omega2_over_pi_G_rho": 0.4493314121239137,
+  "triaxial_b_0.999": {
+   "short_axis": 0.5824326410145307,
+   "omega2_over_pi_G_rho": 0.3742295244251212
+  },
+  "triaxial_b_0.99": {
+   "short_axis": 0.5797941632149252,
+   "omega2_over_pi_G_rho": 0.3742145024696493
+  },
+  "earth_m": 0.00346139189851305,
+  "uniform_earth_flattening": 0.004312090015260228,
+  "radau_darwin_flattening": 0.0033446178886450354,
+  "observed_flattening": 0.0033528106647474805
+ },
+ "cube": {
+  "volume": 1.0000000000000004,
+  "mean_pull_at_distance_3": 0.11111111111111116,
+  "one_ninth": 0.1111111111111111,
+  "exponent_above_a_face_3_to_6": -3.980516634096082,
+  "exponent_along_a_diagonal_3_to_6": -4.045827252375682
+ },
+ "nu_1": {
+  "corners_are_stop1s_icosahedron": true,
+  "face_middles_point_at_stop1s_dodecahedron": true,
+  "largest_cosine_between_a_face_middle_and_a_dodecahedron_corner": 0.9999999999999999
+ },
+ "gnomonic_largest_departure_from_a_line": 2.542849513422605e-15,
+ "rays_traced": 100001,
+ "seconds": 2.4
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "T1",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "(a) potentials against Maclaurin's formula, largest difference 2e-14, level surface to 8e-15: True; (b) largest rate 0.449331 at e = 0.92996: True; (c) three-axis figure with b = 0.999: short axis 0.58243, rate 0.37423: True; (d) flattening 1/231.9 uniform, 1/299.0 by Radau and Darwin: True"
+ },
+ {
+  "prediction": "T2",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "(a) mean pull at distance 3 less 1/9: 6e-17: True; (b) weaker above a face (-8.85e-04), stronger along a diagonal (6.26e-04): True; (c) exponent -3.981: True"
+ },
+ {
+  "prediction": "T3",
+  "held": true,
+  "rows_checked": 18,
+  "detail": "(a) counts and neighbours for nu = 1 to 16; nu = 1 is stop 1's icosahedron, its face middles stop 1's dodecahedron: True; (b) areas add to 4 pi: True; (c) largest over smallest area [1.2031, 1.5166, 1.7354, 1.8595, 1.925, 1.9586] towards 1.9928: True"
+ },
+ {
+  "prediction": "T4",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "(a) Mercator keeps shapes, scale 1/cos: True; (b) Lambert keeps areas, not shapes: True; (c) stereographic keeps shapes, scale 2/(1 + sin): True; (d) great circles straight on the gnomonic map (3e-15): True"
+ },
+ {
+  "prediction": "T5",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "rays that miss the core reach 113.783 degrees, rays through it arrive from 137.676, least total angle 174.295; none in the shadow"
+ },
+ {
+  "prediction": "T6",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "ranges 0.5352 m and 0.2458 m; the exact potential changes them by 0.0112 and 2.8e-05"
+ }
+]

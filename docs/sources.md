@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 805 items: 479 confirmed, 174 partly, 152 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 821 items: 486 confirmed, 176 partly, 159 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -23,8 +23,9 @@ rows 703 to 731 cover stop 33 (14, 6, 9; section AI);
 rows 732 to 752 cover stop 34 (8, 3, 10; section AJ);
 rows 753 to 768 cover stop 35 (5, 3, 8; section AK);
 rows 769 to 788 cover stop 36 (6, 7, 7; section AL);
-rows 789 to 805 cover stop 37 (5, 4, 8; section AM).
-Thirty imprecisions or errors of mine are listed at the end.
+rows 789 to 805 cover stop 37 (5, 4, 8; section AM);
+rows 806 to 821 cover stop 38 (7, 2, 7; section AN).
+Thirty-one imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1073,6 +1074,27 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 804 | The wall shear vanishes at b = -0.198838 | Falkner-Skan boundary layer (local Wikipedia) | CONFIRMED. Computed -0.1988377 |
 | 805 | Karman's street: speed tanh(pi h/a)/(2a); not unstable to small disturbances only at h/a = arcsinh(1)/pi = 0.2806 | no match on the lines read (Karman vortex street, local Wikipedia) | NOT FOUND. Computed: growth 0.30, 0.11, 2e-8, 0.07, 0.22 at h/a = 0.2, 0.25, 0.2806, 0.3, 0.35 |
 
+## AN. Stop 38 (geophysics), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 806 | Maclaurin's formula for Omega^2/(pi G rho) in terms of the eccentricity | not on the lines read (Maclaurin spheroid) | NOT FOUND. Computed: equal to the rate got from surface potentials to 2e-14 |
+| 807 | The rate is largest, 0.449331, at e = 0.92996 | Maclaurin spheroid (local Wikipedia) | CONFIRMED |
+| 808 | Jacobi's ellipsoids branch off at e = 0.81267, Omega^2/(pi G rho) = 0.37423 | Maclaurin spheroid (local Wikipedia): 0.812670; the rate was not on the lines read | CONFIRMED for e. Computed rate 0.3742295 on a figure with axes 1 and 0.999 |
+| 809 | Near the branch the short axis depends on the long ones only through their product, to first order | not looked up (hand reasoning by symmetry) | NOT FOUND. Computed: 0.5824326 against 0.5824327 |
+| 810 | A uniform Earth would be flattened by about 1/230 (Newton) | not on the lines read (Clairaut's theorem, local Wikipedia) | NOT FOUND. Computed from Maclaurin's formula: 1/231.9 |
+| 811 | Radau and Darwin's rule with C = 0.3307 M a^2 gives the Earth's flattening | Darwin-Radau equation (local Wikipedia): the flattening 1/298.257 and a moment factor 0.3313 on the lines read; the rule itself not read | PARTLY. Computed 1/299.0 with 0.3307 |
+| 812 | Gauss: the mean pull over a sphere round a body is that of a point mass | not looked up | NOT FOUND. Computed for the cube at distance 3: 1/9 to 6e-17 |
+| 813 | A cube pulls less than a point mass above its faces and more along its diagonals, the difference falling with the 4th power | not looked up (hand calculation of its lowest moment) | NOT FOUND. Computed: -8.8e-4 and +6.3e-4 at distance 3, exponent -3.98 |
+| 814 | A geodesic grid has six triangles at every corner but 12, which have five | Geodesic polyhedron (local Wikipedia) | CONFIRMED. The counts 10 nu^2 + 2, 30 nu^2, 20 nu^2 computed for nu up to 64 |
+| 815 | Pushing a flat grid out to the sphere shrinks areas by the cube of a cosine, so areas differ by up to (R/r)^3 = 1.9928 | not looked up (hand reasoning) | NOT FOUND. Computed: 1.2031, 1.5166, ... 1.9586 for nu = 2 to 64 |
+| 816 | Mercator's map keeps shapes | Mercator projection (local Wikipedia) | CONFIRMED. Scale 1/cos(latitude) computed to 2e-10 |
+| 817 | Lambert's cylindrical map keeps areas | Lambert cylindrical equal-area projection (local Wikipedia) | CONFIRMED |
+| 818 | The stereographic map keeps shapes | Stereographic projection (local Wikipedia) | CONFIRMED. Scale 2/(1 + sin(latitude)) computed |
+| 819 | On the gnomonic map great circles are straight | Gnomonic projection (local Wikipedia) | CONFIRMED |
+| 820 | The core throws a shadow because waves bend at its surface; total angle 2(i - arcsin(q sin i)) + pi - 2 arcsin(v sin i) for two uniform shells | Shadow zone (local Wikipedia): the core's shadow; the two-shell formula is mine, by hand | PARTLY. Computed by tracing 100,001 rays: shadow from 113.783 to 137.676 degrees |
+| 821 | Equilibrium tide: ranges 0.535 m (Moon) and 0.246 m (Sun) | Theory of tides (local Wikipedia): the equilibrium theory; the numbers were not on the lines read | NOT FOUND. Computed from the bodies' exact potentials: 0.5412 and 0.2458 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1222,6 +1244,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    problem is too sensitive for it, and the tool now bisects on whether the profile overshoots. (c) Q3 (c)
    says the cube's vortices leave by 0.1 before t = 100, which needs a growth rate above 0.115; I had not
    worked out the rate (it is 0.154). Q6's '0.01' was likewise a guess. Both held.
+31. Stop 38: T5 says 100,001 rays; my first build traced 14,001. Seen on re-reading the prediction after
+   the first judge run; the build now traces 100,001 and the verdict is the same. The take-off angles are
+   spaced evenly in the incidence at the core, not evenly in themselves: evenly spaced ones miss the
+   grazing rays and put the edge of the shadow at 138.82 degrees instead of 137.67. The prediction did
+   not say which spacing; it should have.
 
 ## What this check does not do
 
