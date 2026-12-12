@@ -1,0 +1,30 @@
+{
+ "H1": {
+  "earliest_before": 0,
+  "latest_after": 1950
+ },
+ "H2": {
+  "median_between": [
+   1800,
+   1900
+  ]
+ },
+ "H3": {
+  "century": "1801-1900"
+ },
+ "H4": {
+  "abs_spearman_below": 0.4
+ },
+ "H5": {
+  "most_borrowed_one_of": [
+   "Euler",
+   "Gauss",
+   "Cauchy",
+   "Coxeter",
+   "Riemann"
+  ]
+ },
+ "H6": {
+  "share_scientists_at_least": 0.9
+ }
+}
