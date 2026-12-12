@@ -51,7 +51,6 @@ stops when its upper and lower bounds meet within 1e-13. I6's independence numbe
 
 - Stop 5: PG(2,2) (the relabelling is the identity: both were built on the nonzero vectors of GF(2)^3) and PG(3,2)'s
   35 lines. Stop 7: E8's shells. Stop 1: the 240-corner shape 8d-0011. Stop 49: the Platonic independence numbers.
-  Stop 43 used the same lattices' shells as designs.
 
 ## Not predicted, read from the data
 
