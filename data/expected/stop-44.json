@@ -1,0 +1,128 @@
+{
+ "P1": {
+  "return_time": {
+   "tetrahedron": 4,
+   "octahedron": 6,
+   "cube": 8,
+   "icosahedron": 12,
+   "dodecahedron": 20,
+   "5-cell": 5,
+   "16-cell": 8,
+   "tesseract": 16,
+   "24-cell": 24,
+   "600-cell": 120,
+   "120-cell": 600,
+   "5-simplex": 6,
+   "5-orthoplex": 10,
+   "5-cube": 32,
+   "6-simplex": 7,
+   "6-orthoplex": 12,
+   "6-cube": 64,
+   "7-simplex": 8,
+   "7-orthoplex": 14,
+   "7-cube": 128,
+   "8-simplex": 9,
+   "8-orthoplex": 16,
+   "8-cube": 256
+  },
+  "hitting_to_farthest": {
+   "tetrahedron": "3",
+   "octahedron": "6",
+   "cube": "10",
+   "icosahedron": "15",
+   "dodecahedron": "35"
+  },
+  "tetrahedron_cover": "11/2",
+  "cover_bounds": {
+   "tetrahedron": {
+    "at_least": "3",
+    "at_most": "11/2"
+   },
+   "octahedron": {
+    "at_least": "6",
+    "at_most": "137/10"
+   },
+   "cube": {
+    "at_least": "10",
+    "at_most": "363/14"
+   },
+   "icosahedron": {
+    "at_least": "15",
+    "at_most": "83711/1848"
+   },
+   "dodecahedron": {
+    "at_least": "35",
+    "at_most": "275295799/2217072"
+   }
+  }
+ },
+ "P2": {
+  "polya_three_dimensions": 0.34053732955099913,
+  "watson_u": 1.516386059151978,
+  "recalled": 0.3405373296
+ },
+ "P3": {
+  "hit_probability": {
+   "3": 0.6615946745061506,
+   "4": 0.7202530529256849,
+   "5": 0.7483914270309112,
+   "6": 0.7639437268410976,
+   "7": 0.7734131082468418,
+   "8": 0.7795962867235463,
+   "9": 0.7838524288408132,
+   "10": 0.7869053144667727,
+   "11": 0.7891686713016816,
+   "12": 0.7908927435722954
+  },
+  "needle": 0.3183098861837907,
+  "mean_width": {
+   "tetrahedron": 0.9122601719540891,
+   "cube": 1.5000000000000002,
+   "octahedron": 1.1754796560918221,
+   "dodecahedron": 2.64312286762175,
+   "icosahedron": 1.742096453990775
+  },
+  "cube_mean_width": 1.5
+ },
+ "P4": {
+  "shevtsova": 0.4748,
+  "limit_sqrt_n_distance": {
+   "tetrahedron": 0.17841241161527713,
+   "cube": 0.11679834016380371,
+   "octahedron": 0.08705634275513634,
+   "dodecahedron": 0.05778334439991997,
+   "icosahedron": 0.034592682860076926
+  }
+ },
+ "P5": {
+  "uniform": true,
+  "beta_2_1_mean": 0.6666666666666666
+ },
+ "P6": {
+  "spanning_trees": {
+   "tetrahedron": 15.999999999999979,
+   "octahedron": 383.99999999999955,
+   "cube": 383.9999999999993,
+   "icosahedron": 5183999.999999954,
+   "dodecahedron": 5183999.9999998985,
+   "5-cell": 125.0,
+   "16-cell": 82943.99999999984,
+   "tesseract": 42467327.9999997,
+   "24-cell": 2.0615843020799685e+19,
+   "600-cell": 3.974837436149036e+123,
+   "5-simplex": 1295.999999999999,
+   "5-orthoplex": 32767999.999999963,
+   "5-cube": 2.077601987473414e+19,
+   "6-simplex": 16806.99999999995,
+   "6-orthoplex": 20735999999.9999,
+   "6-cube": 1.6575091270476427e+45,
+   "7-simplex": 262143.99999999919,
+   "7-orthoplex": 19271206305791.9,
+   "7-cube": 1.5385084434978776e+101,
+   "8-simplex": 4782968.999999962,
+   "8-orthoplex": 2.4759631762948004e+16
+  },
+  "icosahedron_equals_dodecahedron": 5184000,
+  "tetrahedron_reliability_at_half": "19/32"
+ }
+}
