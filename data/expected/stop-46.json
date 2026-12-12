@@ -1,0 +1,211 @@
+{
+ "B1": {
+  "capsids": [
+   {
+    "h": 1,
+    "k": 0,
+    "T": 1,
+    "corners": 12,
+    "subunits": 60,
+    "hexamers": 0,
+    "stop38_corners": 12
+   },
+   {
+    "h": 1,
+    "k": 1,
+    "T": 3,
+    "corners": 32,
+    "subunits": 180,
+    "hexamers": 20,
+    "stop38_corners": null
+   },
+   {
+    "h": 2,
+    "k": 0,
+    "T": 4,
+    "corners": 42,
+    "subunits": 240,
+    "hexamers": 30,
+    "stop38_corners": 42
+   },
+   {
+    "h": 2,
+    "k": 1,
+    "T": 7,
+    "corners": 72,
+    "subunits": 420,
+    "hexamers": 60,
+    "stop38_corners": null
+   },
+   {
+    "h": 3,
+    "k": 0,
+    "T": 9,
+    "corners": 92,
+    "subunits": 540,
+    "hexamers": 80,
+    "stop38_corners": 92
+   },
+   {
+    "h": 2,
+    "k": 2,
+    "T": 12,
+    "corners": 122,
+    "subunits": 720,
+    "hexamers": 110,
+    "stop38_corners": null
+   },
+   {
+    "h": 3,
+    "k": 1,
+    "T": 13,
+    "corners": 132,
+    "subunits": 780,
+    "hexamers": 120,
+    "stop38_corners": null
+   },
+   {
+    "h": 4,
+    "k": 0,
+    "T": 16,
+    "corners": 162,
+    "subunits": 960,
+    "hexamers": 150,
+    "stop38_corners": 162
+   },
+   {
+    "h": 3,
+    "k": 2,
+    "T": 19,
+    "corners": 192,
+    "subunits": 1140,
+    "hexamers": 180,
+    "stop38_corners": null
+   },
+   {
+    "h": 4,
+    "k": 1,
+    "T": 21,
+    "corners": 212,
+    "subunits": 1260,
+    "hexamers": 200,
+    "stop38_corners": null
+   },
+   {
+    "h": 5,
+    "k": 0,
+    "T": 25,
+    "corners": 252,
+    "subunits": 1500,
+    "hexamers": 240,
+    "stop38_corners": 252
+   },
+   {
+    "h": 3,
+    "k": 3,
+    "T": 27,
+    "corners": 272,
+    "subunits": 1620,
+    "hexamers": 260,
+    "stop38_corners": null
+   },
+   {
+    "h": 4,
+    "k": 2,
+    "T": 28,
+    "corners": 282,
+    "subunits": 1680,
+    "hexamers": 270,
+    "stop38_corners": null
+   },
+   {
+    "h": 5,
+    "k": 1,
+    "T": 31,
+    "corners": 312,
+    "subunits": 1860,
+    "hexamers": 300,
+    "stop38_corners": null
+   }
+  ],
+  "loeschian_up_to_100": [
+   1,
+   3,
+   4,
+   7,
+   9,
+   12,
+   13,
+   16,
+   19,
+   21,
+   25,
+   27,
+   28,
+   31,
+   36,
+   37,
+   39,
+   43,
+   48,
+   49,
+   52,
+   57,
+   61,
+   63,
+   64,
+   67,
+   73,
+   75,
+   76,
+   79,
+   81,
+   84,
+   91,
+   93,
+   97,
+   100
+  ]
+ },
+ "B2": {
+  "golden_angle_degrees": 137.50776405003785
+ },
+ "B3": {
+  "sir": {
+   "final_size": 0.7968121300200202,
+   "S_at_peak": 0.5,
+   "peak_I": 0.15342640972002736
+  },
+  "lv_small_period": 6.283185307179586
+ },
+ "B4": {
+  "moran": "2357947691/15937424601",
+  "moran_decimal": 0.14795035898410147,
+  "kimura": 0.02290058367058745,
+  "neutral": 0.01
+ },
+ "B5": {
+  "radius_ratio": 0.7937005259840998,
+  "half_angle_degrees": 37.467311210936366,
+  "angle_between_daughters": 74.93462242187273,
+  "junction_height": 1.695233973495893
+ },
+ "B6": {
+  "unrooted_trees": {
+   "3": 1,
+   "4": 3,
+   "5": 15,
+   "6": 105,
+   "7": 945,
+   "8": 10395
+  },
+  "stop40_topologies": {
+   "3": 1,
+   "4": 3,
+   "5": 15,
+   "6": 105,
+   "7": 945,
+   "8": 10395
+  }
+ }
+}
