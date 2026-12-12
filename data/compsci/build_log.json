@@ -1,0 +1,9 @@
+{
+ "square_slope_against_ln_n": 2.6260701584484885,
+ "square_slope_log_log": 0.09956455716933589,
+ "triangle_slope_against_ln_n": 2.0145835279287096,
+ "triangle_slope_log_log": 0.094607500241062,
+ "disk_slope_against_ln_n": 43.40306480054957,
+ "disk_slope_log_log": 0.33404904920024775,
+ "seconds": 234.1777365207672
+}

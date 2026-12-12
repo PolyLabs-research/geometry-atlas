@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 1008 items: 578 confirmed, 217 partly, 213 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1030 items: 588 confirmed, 223 partly, 219 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -35,8 +35,9 @@ rows 914 to 928 cover stop 45 (8, 4, 3; section AU);
 rows 929 to 940 cover stop 46 (6, 4, 2; section AV; no new imprecision);
 rows 941 to 961 cover stop 47 (12, 5, 4; section AW);
 rows 962 to 989 cover stop 48 (13, 5, 10; section AX);
-rows 990 to 1008 cover stop 49 (12, 3, 4; section AY).
-Thirty-nine imprecisions or errors of mine are listed at the end.
+rows 990 to 1008 cover stop 49 (12, 3, 4; section AY);
+rows 1009 to 1030 cover stop 50 (10, 6, 6; section AZ).
+Forty imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1348,6 +1349,33 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 1007 | An independent set of a d-regular graph has at most V/2 corners, equality only if bipartite | not looked up (my argument) | NOT FOUND. Held on 63 shapes |
 | 1008 | Independence numbers: icosahedron 3, dodecahedron 8 | Icosahedral graph, Dodecahedral graph (local Wikipedia): not on the lines read | NOT FOUND. The integer programs give 3 and 8 |
 
+## AZ. Stop 50 (computer science), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 1009 | Renyi and Sulanke: hull corners of n random points in an r-gon grow like (2r/3) ln n | web search: arXiv 1111.5340 (E = (2 kappa/3) log n + const + o(1)); Fodor, Kevei and Vigh restate it | CONFIRMED. Square 2.626, triangle 2.015 |
+| 1010 | In a disk (smooth boundary) they grow like n^(1/3) | web search: the same papers (an integral of the curvature to the power 1/3) | CONFIRMED. Log-log slope 0.334 |
+| 1011 | Disk constant 2 pi Gamma(5/3) (2/(3 pi))^(1/3) = 3.3832 (recalled after the build, not registered) | web search: the prefactor was not in the excerpts | NOT FOUND. Measured 3.386 at n = 10^6 |
+| 1012 | Permutohedron: edges swap neighbouring values; distance from a corner = inversions; layers = Mahonian numbers | Inversion (discrete mathematics) (local Wikipedia) | CONFIRMED. Equal to stop 6's q-factorials |
+| 1013 | Mean number of inversions n(n-1)/4 | not on the lines read | NOT FOUND. Held exactly on four permutohedra |
+| 1014 | Ford and Johnson's worst case sum of ceil(log2(3k/4)): 0, 1, 3, 5, 7, 10, 13, 16, 19, 22, 26, 30 | Merge-insertion sort (local Wikipedia): the same sequence, OEIS A001768 | CONFIRMED |
+| 1015 | It equals ceil(log2 n!) up to n = 11 | Merge-insertion sort (local Wikipedia): the sequence was seen, the comparison with the bound was not | PARTLY. Held for n = 1 to 9 over all inputs |
+| 1016 | Worst cases: binary insertion sum ceil(log2 k), merge sort n ceil(lg n) - 2^ceil(lg n) + 1 | not looked up | NOT FOUND. Held over all inputs, n = 1 to 9 |
+| 1017 | Binary reflected Gray code i xor (i >> 1); successive words differ in one bit | Gray code (local Wikipedia): reflected binary code, one bit per step; the xor formula was not on the lines read | PARTLY. Walked stop 1's d-cubes, d = 2 to 8 |
+| 1018 | Hamiltonian cycles of the n-cube: 6 (n = 3), 1344 (n = 4) | OEIS A066037 (saved) | CONFIRMED |
+| 1019 | The dodecahedron has 30 Hamiltonian cycles | web search: Wikipedia, Icosian calculus (30 circuits) | CONFIRMED |
+| 1020 | The octahedron has 16 Hamiltonian cycles | web search: not found | NOT FOUND. Counted 16 |
+| 1021 | The icosahedron has 1280 Hamiltonian cycles | web search: arXiv 1010.2450 gives 512 through a fixed edge; 30 x 512 / 12 = 1280 | PARTLY. Counted 1280 |
+| 1022 | Each graph's automorphisms are exactly its polytope's symmetries (Mani for 3-connected planar graphs) | not looked up | NOT FOUND. Held on 22 graphs; 5 other 4-dimensional graphs exceed stop 1's lower bound |
+| 1023 | Colour refinement gives one class on a regular graph, so it cannot tell regular graphs of one size and degree apart | Weisfeiler Leman graph isomorphism test (local Wikipedia): non-separable pairs exist; the regular case was not on the lines read | PARTLY. One class on all 22 |
+| 1024 | Batcher's comparator counts 1, 5, 19, 63 for n = 2, 4, 8, 16 | OEIS A006282 (saved) | CONFIRMED |
+| 1025 | Batcher depth p(p+1)/2 | Batcher odd-even mergesort (local Wikipedia): O(log^2 n); the exact depth was not seen | PARTLY |
+| 1026 | Bitonic sorter: (n/2) p(p+1)/2 comparators | Bitonic sorter (local Wikipedia): O(log^2 n) only | PARTLY. Counted 1, 6, 24, 80 |
+| 1027 | The zero-one principle | Sorting network (local Wikipedia) | CONFIRMED |
+| 1028 | Dedekind numbers 2, 3, 6, 20, 168, 7581, 7828354 | OEIS A000372 (saved); Dedekind number (local Wikipedia) for the definition | CONFIRMED |
+| 1029 | Huang: some corner of 2^(n-1) + 1 cube corners has at least sqrt n neighbours among them | Sensitivity theorem (local Wikipedia): s(f) >= sqrt(deg f), sets of more than 2^(n-1) corners | CONFIRMED |
+| 1030 | The bound is reached: 2 for n = 2, 3, 4 (constructions of Chung, Furedi, Graham and Seymour) | not looked up | NOT FOUND. Exhaustive search gives 2, 2, 2 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1551,6 +1579,8 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    neighbour can be the last corner instead, so the hexagon was rejected at once; and the 120-cell used its whole
    budget of 20 million steps. Also, I stopped the first amended build early, thinking the 120-cell would take
    hours; it had already finished. The build was rerun in full, unchanged.
+40. Stop 50: a smoke test of the sorting tools, run before the build, already computed the worst cases for n = 1 to 7
+   (all as predicted), so those seven of the 27 judged sorting numbers were seen before the judged run.
 
 ## What this check does not do
 

@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "C1",
+  "held": true,
+  "rows_checked": 28,
+  "detail": "16 hulls = stop 1's f-vectors and face sizes; slopes: square 2.6261 (8/3 = 2.6667), triangle 2.0146 (2), disk log-log 0.3340 (1/3)"
+ },
+ {
+  "prediction": "C2",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "layers = stop 6's q-factorials on 4 permutohedra (mean distance n(n-1)/4); worst cases: Ford-Johnson [0, 1, 3, 5, 7, 10, 13, 16, 19] = ceil(log2 n!), insertion and merge as predicted"
+ },
+ {
+  "prediction": "C3",
+  "held": true,
+  "rows_checked": 13,
+  "detail": "Gray codes walk stop 1's d-cubes, d = 2 to 8; Hamiltonian cycles {'tetrahedron': 3, 'octahedron': 16, 'cube': 6, 'icosahedron': 1280, 'dodecahedron': 30, 'tesseract': 1344}"
+ },
+ {
+  "prediction": "C4",
+  "held": true,
+  "rows_checked": 22,
+  "detail": "22 graphs: automorphism counts = stop 1's group orders (up to 14400); colour refinement one class on all"
+ },
+ {
+  "prediction": "C5",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "Batcher [1, 5, 19, 63], bitonic [1, 6, 24, 80], depths [1, 3, 6, 10]; all 0-1 inputs and permutations sorted"
+ },
+ {
+  "prediction": "C6",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "Dedekind [2, 3, 6, 20, 168, 7581, 7828354] (brute force agrees to n = 4); smallest largest degree [2, 2, 2]"
+ }
+]
