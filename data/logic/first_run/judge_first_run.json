@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "L1",
+  "held": false,
+  "rows_checked": 18,
+  "detail": "18 graphs: Sturm counts [2, 2, 4, 4, 5, 2, 2, 4, 4, 2, 2, 6, 2, 2, 2, 2, 2, 2] = stop 41's"
+ },
+ {
+  "prediction": "L2",
+  "held": true,
+  "rows_checked": 50,
+  "detail": "29 chromatic numbers as predicted; 21 model counts (up to 362880)"
+ },
+ {
+  "prediction": "L3",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "S = [6, 21], Sigma = [4, 6] (capped runs [130, 19485])"
+ },
+ {
+  "prediction": "L4",
+  "held": true,
+  "rows_checked": 108,
+  "detail": "108 games: Duplicator wins exactly when m = n or both >= 2^k - 1"
+ },
+ {
+  "prediction": "L5",
+  "held": true,
+  "rows_checked": 13,
+  "detail": "half point 4.455; shares [1.0, 1.0, 1.0, 0.98, 0.81, 0.59, 0.48, 0.25, 0.09, 0.04, 0.02, 0.0, 0.0]"
+ },
+ {
+  "prediction": "L6",
+  "held": true,
+  "rows_checked": 3,
+  "detail": "failures [('30', 400), ('40', 50), ('60', 0)] of 2000; bounds [0.2762, 0.0279, 0.0002]"
+ }
+]

@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 1111 items: 625 confirmed, 236 partly, 250 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1124 items: 631 confirmed, 238 partly, 255 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -41,8 +41,9 @@ rows 1031 to 1050 cover stop 51 (10, 4, 6; section BA);
 rows 1051 to 1068 cover stop 52 (9, 4, 5; section BB);
 rows 1069 to 1084 cover stop 53 (9, 1, 6; section BC);
 rows 1085 to 1095 cover stop 54 (3, 3, 5; section BD);
-rows 1096 to 1111 cover stop 55 (6, 1, 9; section BE).
-Forty-five imprecisions or errors of mine are listed at the end.
+rows 1096 to 1111 cover stop 55 (6, 1, 9; section BE);
+rows 1112 to 1124 cover stop 56 (6, 2, 5; section BF).
+Forty-six imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1487,6 +1488,24 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 1110 | Hilbert transform of 1/(1 + x^2) is x/(1 + x^2) | not on the lines read | NOT FOUND. To 1e-16 |
 | 1111 | Kramers-Kronig: Re chi from the principal value of Im chi for a causal response | not looked up | NOT FOUND. Held to 1e-15 |
 
+## BF. Stop 56 (mathematical logic and foundations), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 1112 | Sturm's theorem: sign variations count the distinct real roots | Sturm's theorem (local Wikipedia) | CONFIRMED |
+| 1113 | Faddeev-LeVerrier: the characteristic polynomial from traces of powers | Faddeev-LeVerrier algorithm (local Wikipedia) | CONFIRMED |
+| 1114 | Tarski: the first-order theory of the real numbers is decidable | not looked up | NOT FOUND |
+| 1115 | DPLL: unit propagation and backtracking decide satisfiability | not looked up | NOT FOUND. My solver agrees with every predicted colouring and count |
+| 1116 | Brooks: chi <= maximum degree except complete graphs and odd cycles | Brooks' theorem (local Wikipedia) | CONFIRMED |
+| 1117 | The cuboctahedron and icosidodecahedron, line graphs of the cube and dodecahedron, need 3 colours | not looked up | NOT FOUND. DPLL gives 3 |
+| 1118 | The icosahedron needs 4 colours (odd wheels), the dodecahedron 3 | not looked up | NOT FOUND. DPLL gives 4 and 3 |
+| 1119 | Busy beaver S(3) = 21 and Sigma(3) = 6 (Lin and Rado 1965) | Busy beaver (local Wikipedia) | CONFIRMED |
+| 1120 | Busy beaver S(2) = 6 and Sigma(2) = 4 | Busy beaver (local Wikipedia): the 2-state tables are named; the values were not on the lines read | PARTLY. Enumeration gives 6 and 4 |
+| 1121 | Ehrenfeucht-Fraisse on linear orders: Duplicator wins k rounds when both sizes are at least 2^k - 1 (sharp) | web search: arXiv 1111.5901, with lecture notes (Oxford, Toronto) | CONFIRMED. 108 games |
+| 1122 | Random 3-SAT threshold about 4.267 (survey propagation) | web search: arXiv 1712.04888 (cavity method) | CONFIRMED. At 40 variables the half point is 4.455 |
+| 1123 | Zero-one law: almost every graph satisfies every extension axiom | Random graph (local Wikipedia): the countable random graph is almost surely the Rado graph; the finite law not on the lines read | PARTLY |
+| 1124 | Union bound n(n-1)(3/4)^(n-2) on failing the first extension axiom | not looked up (my bound) | NOT FOUND. Held at n = 30, 40, 60 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1714,6 +1733,12 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    were below 0.03. Also, my chord routine let near-flat edges divide by almost zero: the first build's tables (kept in
    data/transforms/first_run_buggy_chords/) had integral errors of 1.3; fixed before judging. And the inverse Abel step
    first crashed on 0/0 at s = r = 0.
+46. Stop 56: my polynomial division stopped when the remainder reached zero, dropping trailing zero coefficients of
+   the quotient, so square-free parts lost their root at 0; L1 failed in the first judge (2 distinct roots for the
+   octahedron instead of 3). Fixed and rerun; L1 then held, and L2 to L6 were byte for byte the same. The first verdicts
+   and table are kept in data/logic/first_run/. Before that, the build tried at most 6 colours (too few for the larger
+   simplices and cross-polytopes), caught before the judge, and a smoke test showed the 2-state busy beaver values and
+   the tetrahedron's Sturm count before the build.
 
 ## What this check does not do
 
