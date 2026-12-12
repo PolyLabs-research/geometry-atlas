@@ -45,8 +45,8 @@ rows 1096 to 1111 cover stop 55 (6, 1, 9; section BE);
 rows 1112 to 1124 cover stop 56 (6, 2, 5; section BF);
 rows 1125 to 1138 cover stop 57 (9, 3, 2; section BG);
 rows 1139 to 1146 cover stop 58 (5, 1, 2; section BH);
-stop 59 adds no rows (section BI).
-Forty-nine imprecisions or errors of mine are listed at the end.
+stop 59 adds no rows (section BI); stop 60 adds none either (section BJ).
+Fifty imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1546,6 +1546,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 No rows. This stop's claims were about the repository itself (its git history, judges, documents and tables) and were
 checked against it directly; no fact from memory about mathematics or the world was used.
 
+## BJ. Stop 60 (history and biography)
+
+No rows. The birth years are data read from the local Wikipedia's pages by a stated procedure (data/history/people.parquet
+keeps the line each year came from), not facts from my memory; the predictions' expectations were stated as such.
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1791,6 +1796,13 @@ checked against it directly; no fact from memory about mathematics or the world 
    comparison table (dimensions 6, 7, 8) as items, and the join parse read "stop 37 and 90 degrees" as naming stop 90;
    both were narrowed, C3 then held. Re-running the build after the first judge made C5 fail on this stop's own folder,
    whose README I had not yet written; with it written, C5 held. All three judges are kept.
+50. Stop 60: my reader of Wikipedia leads went through three fixes after judging. The first took the first person on
+   surname pages (a gymnast for Arimoto, a speedway rider for Balinski), read BC infobox years as AD, and missed real
+   people whose dates sit in nested brackets or on the line after "Born" (the first judge: 2 of 6). The second read
+   the scientist check from the wrong line; the third from too few lines. The final measure, 0.849, fails H6 on its
+   own: 9 of the 73 resolved names are the wrong person (Saint Roch for Roch, the printer Gutenberg, Paul Klee, Franz
+   Schubert, Gustav Mahler, Rudolf Ising the animator, a sumo wrestler for Terao, a family and a surname page).
+   All earlier judges and tables are kept in data/history/first_run/.
 
 ## What this check does not do
 

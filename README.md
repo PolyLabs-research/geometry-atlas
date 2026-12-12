@@ -63,6 +63,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 57 (order and lattices: Eulerian face lattices of 25 of stop 1's polytopes, the weak order on permutations (stop 49's permutohedra), Sperner widths of the Boolean cube, Young's lattice with stop 7's partitions and hook lengths, Tamari intervals, Farey sequences and Ford circles): docs/stop-57-report.md, data/order/.
 - Stop 58 (general algebraic systems: Todd-Coxeter rebuilding stop 1's 25 Coxeter groups from their presentations, Poincare polynomials from stop 1's degrees, Latin squares, labelled semigroups, free distributive lattices against stop 50's Dedekind numbers, Steiner quasigroups = stop 5's triple systems): docs/stop-58-report.md, data/algebras/.
 - Stop 59 (general; the atlas as a collection: predictions committed before code for all 58 stops, all 58 judges re-run byte for byte, the source record's bookkeeping, the join graph between stops (stop 1 named by 52 reports; C4 failed on two forward references), a catalogue of 563 tables): docs/stop-59-report.md, data/collection/.
+- Stop 60 (history and biography: the people in the Borrowed sections dated from the local Wikipedia, Archimedes to Viazovska, median born 1878, Gauss borrowed most, the atlas's order unrelated to history's; H6 failed: surname lookups find the wrong person about 12% of the time): docs/stop-60-report.md, data/history/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

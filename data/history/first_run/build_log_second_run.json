@@ -1,0 +1,65 @@
+{
+ "mentions": 778,
+ "distinct_names": 566,
+ "resolved_names": 73,
+ "people": 73,
+ "earliest": "Archimedes",
+ "earliest_birth": -287,
+ "latest": "Maryna Viazovska",
+ "latest_birth": 1984,
+ "median_birth": 1878.0,
+ "centuries": {
+  "-1": 1,
+  "1": 1,
+  "1301": 2,
+  "1401": 1,
+  "1501": 3,
+  "1601": 2,
+  "1701": 9,
+  "1801": 30,
+  "1901": 24
+ },
+ "spearman": -0.078330888648456,
+ "spearman_p": 0.580968675593379,
+ "most_borrowed": [
+  [
+   "Carl Friedrich Gauss",
+   12
+  ],
+  [
+   "Leonhard Euler",
+   10
+  ],
+  [
+   "Hermann Weyl",
+   8
+  ],
+  [
+   "Augustin-Louis Cauchy",
+   7
+  ],
+  [
+   "H. S. M. Coxeter",
+   6
+  ],
+  [
+   "David Hilbert",
+   5
+  ],
+  [
+   "Henri Lebesgue",
+   5
+  ],
+  [
+   "Pierre-Simon Laplace",
+   4
+  ]
+ ],
+ "scientist_share": 0.7534246575342466,
+ "unresolved_how": {
+  "no page": 37,
+  "disambiguation": 0,
+  "no birth year": 161
+ },
+ "seconds": 0.7453107833862305
+}

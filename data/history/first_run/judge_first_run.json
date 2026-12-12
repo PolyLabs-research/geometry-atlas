@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "H1",
+  "held": false,
+  "rows_checked": 187,
+  "detail": "earliest Ptolemy (100), latest Pauling (2003)"
+ },
+ {
+  "prediction": "H2",
+  "held": false,
+  "rows_checked": 187,
+  "detail": "median birth year 1903.0"
+ },
+ {
+  "prediction": "H3",
+  "held": false,
+  "rows_checked": 187,
+  "detail": "by century {1: 1, 201: 1, 301: 1, 801: 1, 1201: 1, 1301: 2, 1501: 5, 1601: 6, 1701: 16, 1801: 56, 1901: 96, 2001: 1}"
+ },
+ {
+  "prediction": "H4",
+  "held": true,
+  "rows_checked": 57,
+  "detail": "Spearman -0.096 over 57 stops"
+ },
+ {
+  "prediction": "H5",
+  "held": true,
+  "rows_checked": 187,
+  "detail": "most borrowed [['Leonhard Euler', 10], ['Hermann Weyl', 8], ['Augustin-Louis Cauchy', 7], ['Poincar\u00e9', 5], ['David Hilbert', 5]]"
+ },
+ {
+  "prediction": "H6",
+  "held": false,
+  "rows_checked": 187,
+  "detail": "share of resolved pages calling their subject a scientist: 0.305"
+ }
+]

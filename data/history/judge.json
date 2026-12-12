@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "H1",
+  "held": true,
+  "rows_checked": 73,
+  "detail": "earliest Archimedes (-287), latest Maryna Viazovska (1984)"
+ },
+ {
+  "prediction": "H2",
+  "held": true,
+  "rows_checked": 73,
+  "detail": "median birth year 1878.0"
+ },
+ {
+  "prediction": "H3",
+  "held": true,
+  "rows_checked": 73,
+  "detail": "by century {-1: 1, 1: 1, 1301: 2, 1401: 1, 1501: 3, 1601: 2, 1701: 9, 1801: 30, 1901: 24}"
+ },
+ {
+  "prediction": "H4",
+  "held": true,
+  "rows_checked": 52,
+  "detail": "Spearman -0.078 over 52 stops"
+ },
+ {
+  "prediction": "H5",
+  "held": true,
+  "rows_checked": 73,
+  "detail": "most borrowed [['Carl Friedrich Gauss', 12], ['Leonhard Euler', 10], ['Hermann Weyl', 8], ['Augustin-Louis Cauchy', 7], ['H. S. M. Coxeter', 6]]"
+ },
+ {
+  "prediction": "H6",
+  "held": false,
+  "rows_checked": 73,
+  "detail": "share of resolved pages calling their subject a scientist: 0.849"
+ }
+]
