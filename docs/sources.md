@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 1068 items: 607 confirmed, 231 partly, 230 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1084 items: 616 confirmed, 232 partly, 236 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -38,8 +38,9 @@ rows 962 to 989 cover stop 48 (13, 5, 10; section AX);
 rows 990 to 1008 cover stop 49 (12, 3, 4; section AY);
 rows 1009 to 1030 cover stop 50 (10, 6, 6; section AZ);
 rows 1031 to 1050 cover stop 51 (10, 4, 6; section BA);
-rows 1051 to 1068 cover stop 52 (9, 4, 5; section BB).
-Forty-two imprecisions or errors of mine are listed at the end.
+rows 1051 to 1068 cover stop 52 (9, 4, 5; section BB);
+rows 1069 to 1084 cover stop 53 (9, 1, 6; section BC).
+Forty-three imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1426,6 +1427,27 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 1067 | Hilbert condition numbers grow like (1 + sqrt 2)^(4n) / sqrt n | Hilbert matrix (local Wikipedia) | CONFIRMED. Ratio at n = 60: 33.49 against 33.97 |
 | 1068 | kappa_1(H_3) = 748 | not looked up | NOT FOUND. Exact |
 
+## BC. Stop 53 (approximations and expansions), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 1069 | Chebyshev: T_n / 2^(n-1) has the least maximum, 2^(1-n), among monic polynomials on [-1, 1] | Chebyshev polynomials (local Wikipedia) | CONFIRMED |
+| 1070 | Remez's exchange; equal alternating errors mark the best approximation | Remez algorithm (local Wikipedia) | CONFIRMED |
+| 1071 | Bernstein's constant 0.2801694990 (Varga and Carpenter) | Bernstein's constant (local Wikipedia) | CONFIRMED. 64 E_64 = 0.28012659 |
+| 1072 | The best quadratic for abs(x) is x^2 + 1/8, error 1/8 | not looked up | NOT FOUND. Remez gives 2 E_2 = 0.25 |
+| 1073 | Gibbs: the overshoot tends to (1/pi) int_0^pi sin t / t dt - 1/2 = 0.08949 of the jump | Gibbs phenomenon (local Wikipedia) | CONFIRMED |
+| 1074 | Fejer means do not overshoot (the Fejer kernel is never negative) | Gibbs phenomenon (local Wikipedia) | CONFIRMED. Largest 0.99937 |
+| 1075 | G(Z^n) = 1/12 | web search: arXiv 2611.00100 (Liu, Optimality of the D4 lattice quantizer) | CONFIRMED |
+| 1076 | G(D4) = 13/(120 sqrt 2) | web search: arXiv 2611.00100 | CONFIRMED. Exact from stop 1's 24-cell to 1e-15 |
+| 1077 | G(A2) = 5/(36 sqrt 3) | web search: not given | NOT FOUND. Exact from stop 1's hexagon |
+| 1078 | G(bcc) = 19/(192 2^(1/3)) and G(fcc) = 0.0787451 | web search: not given | NOT FOUND. Exact from stop 1's truncated octahedron and the cuboctahedron's polar |
+| 1079 | G(E8) = 929/12960 | web search: E8 named the best known; the fraction not given | NOT FOUND. Monte Carlo 0.0716647 +- 0.0000079 |
+| 1080 | Conway and Sloane's nearest-point decoders for Z^n, D_n, A_n, E8 | not looked up | NOT FOUND. Their Monte Carlo agrees with the exact cells within 2.2 standard errors |
+| 1081 | Pade of e^z: [m/n] = 1F1(-m; -m-n; z) / 1F1(-n; -m-n; -z), the closed forms used | Pade table (local Wikipedia) | CONFIRMED |
+| 1082 | e^x Q - P begins with (-1)^n m! n! / ((m+n)! (m+n+1)!) x^(m+n+1) | not on the lines read | NOT FOUND. Exact for all 49 |
+| 1083 | Archimedes: 223/71 < pi < 22/7 from 96-gons | Approximations of pi (local Wikipedia) | CONFIRMED |
+| 1084 | Snell and Huygens: (2p + q)/3 - pi = pi^5/(20 n^4) + ... | Approximations of pi (local Wikipedia): Snell 1621 and Huygens 1654 on the inscribed polygon converging twice as fast; the combination's constant not seen | PARTLY. Ratio 1.0004 to 1.110 on 15 polygons |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1640,6 +1662,10 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    prediction did not state and tighter than the floating-point nodes' own asymmetry (1.7e-12, checked exactly with
    fractions); it was replaced by 1e-9 relative and N4 held. First verdicts kept in data/numerics/judge_first_run.json.
    N1's first threshold (1e-6) was caught before the commit: Gauss-Legendre misses x^24 by only 1.8e-7.
+43. Stop 53: three slips in my code, none in a prediction. A smoke test of the Remez code on x^3 showed one of A1's
+   twelve values (0.25) before the build. The first build crashed: my starting points for |x| clustered like t^2 near 0
+   and made the system singular at degree 62 (condition about 1e16); Chebyshev points in t = x^2 fixed it. The second
+   crashed evaluating the [0/1] Pade approximant at x = 1, where its denominator 1 - x is 0 (an unpredicted column).
 
 ## What this check does not do
 

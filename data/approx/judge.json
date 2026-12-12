@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "A1",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "errors 2^(1-n) for n = 1..12 (worst relative 5.5e-14); extremes at cos(k pi/n) to 2.3e-08"
+ },
+ {
+  "prediction": "A2",
+  "held": true,
+  "rows_checked": 32,
+  "detail": "2 E_2 = 0.250000000000; 64 E_64 = 0.28012659 against 0.280169499 (-0.015%)"
+ },
+ {
+  "prediction": "A3",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "peak 1.178980076 against (2/pi) Si(pi) = 1.178979744; Fejer mean max 0.999365"
+ },
+ {
+  "prediction": "A4",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "exact: Z2 0.083333333, A2 0.080187537, Z3 0.083333333, A3 0.078745066, A3* 0.078543281, Z4 0.083333333, D4 0.076603235; Monte Carlo within 2.21 standard errors (E8 0.0716647 +- 7.9e-06)"
+ },
+ {
+  "prediction": "A5",
+  "held": true,
+  "rows_checked": 49,
+  "detail": "49 Pade approximants equal the closed forms exactly; [6/6] at x = 1 misses e by 4.8e-13"
+ },
+ {
+  "prediction": "A6",
+  "held": true,
+  "rows_checked": 15,
+  "detail": "15 polygons bracket pi; Huygens ratio to pi^5/(20 n^4) from 1.00038 to 1.11024 (n = 6: 1.11024, bound 1.13889); 223/71 < 3.14103195 < pi < 3.14271460 < 22/7"
+ }
+]
