@@ -1,0 +1,229 @@
+{
+ "N1": {
+  "gauss_legendre_n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "designs_stop43": {
+   "tetrahedron": {
+    "dim": 3,
+    "strength": 2
+   },
+   "octahedron": {
+    "dim": 3,
+    "strength": 3
+   },
+   "cube": {
+    "dim": 3,
+    "strength": 3
+   },
+   "icosahedron": {
+    "dim": 3,
+    "strength": 5
+   },
+   "dodecahedron": {
+    "dim": 3,
+    "strength": 5
+   },
+   "5-cell": {
+    "dim": 4,
+    "strength": 2
+   },
+   "16-cell": {
+    "dim": 4,
+    "strength": 3
+   },
+   "tesseract": {
+    "dim": 4,
+    "strength": 3
+   },
+   "24-cell": {
+    "dim": 4,
+    "strength": 5
+   },
+   "600-cell": {
+    "dim": 4,
+    "strength": 11
+   },
+   "120-cell": {
+    "dim": 4,
+    "strength": 11
+   },
+   "5-simplex": {
+    "dim": 5,
+    "strength": 2
+   },
+   "5-orthoplex": {
+    "dim": 5,
+    "strength": 3
+   },
+   "5-cube": {
+    "dim": 5,
+    "strength": 3
+   },
+   "6-simplex": {
+    "dim": 6,
+    "strength": 2
+   },
+   "6-orthoplex": {
+    "dim": 6,
+    "strength": 3
+   },
+   "6-cube": {
+    "dim": 6,
+    "strength": 3
+   },
+   "7-simplex": {
+    "dim": 7,
+    "strength": 2
+   },
+   "7-orthoplex": {
+    "dim": 7,
+    "strength": 3
+   },
+   "7-cube": {
+    "dim": 7,
+    "strength": 3
+   },
+   "8-simplex": {
+    "dim": 8,
+    "strength": 2
+   },
+   "8-orthoplex": {
+    "dim": 8,
+    "strength": 3
+   },
+   "8-cube": {
+    "dim": 8,
+    "strength": 3
+   }
+  }
+ },
+ "N2": {
+  "shift": 0.01,
+  "graphs_stop41": {
+   "tetrahedron": {
+    "shape": "3d-0001",
+    "distinct": 2
+   },
+   "octahedron": {
+    "shape": "3d-0002",
+    "distinct": 3
+   },
+   "cube": {
+    "shape": "3d-0003",
+    "distinct": 4
+   },
+   "icosahedron": {
+    "shape": "3d-0006",
+    "distinct": 4
+   },
+   "dodecahedron": {
+    "shape": "3d-0007",
+    "distinct": 6
+   },
+   "5-cell": {
+    "shape": "4d-0001",
+    "distinct": 2
+   },
+   "16-cell": {
+    "shape": "4d-0002",
+    "distinct": 3
+   },
+   "tesseract": {
+    "shape": "4d-0004",
+    "distinct": 5
+   },
+   "24-cell": {
+    "shape": "4d-0007",
+    "distinct": 5
+   },
+   "600-cell": {
+    "shape": "4d-0020",
+    "distinct": 9
+   },
+   "120-cell": {
+    "shape": "4d-0031",
+    "distinct": 27
+   },
+   "5-simplex": {
+    "shape": "5d-0001",
+    "distinct": 2
+   },
+   "5-orthoplex": {
+    "shape": "5d-0002",
+    "distinct": 3
+   },
+   "5-cube": {
+    "shape": "5d-0008",
+    "distinct": 6
+   },
+   "6-simplex": {
+    "shape": "6d-0001",
+    "distinct": 2
+   },
+   "6-orthoplex": {
+    "shape": "6d-0002",
+    "distinct": 3
+   },
+   "6-cube": {
+    "shape": "6d-0010",
+    "distinct": 7
+   },
+   "7-simplex": {
+    "shape": "7d-0001",
+    "distinct": 2
+   },
+   "7-orthoplex": {
+    "shape": "7d-0002",
+    "distinct": 3
+   },
+   "7-cube": {
+    "shape": "7d-0012",
+    "distinct": 8
+   },
+   "8-simplex": {
+    "shape": "8d-0001",
+    "distinct": 2
+   },
+   "8-orthoplex": {
+    "shape": "8d-0002",
+    "distinct": 3
+   },
+   "8-cube": {
+    "shape": "8d-0015",
+    "distinct": 9
+   }
+  }
+ },
+ "N3": {
+  "newton_order": 2.0,
+  "secant_order": 1.618033988749895,
+  "basin_share": 0.3333333333333333
+ },
+ "N4": {
+  "rho": 1.219803902718557,
+  "decay_per_degree": 0.19869011034924142,
+  "lebesgue_low": 0.962522826760713,
+  "lebesgue_high": 1.0
+ },
+ "N5": {
+  "eccentricity": 0.6,
+  "rk4_ratio": 16,
+  "leapfrog_ratio": 4
+ },
+ "N6": {
+  "kappa1_H3": 748,
+  "ratio_limit": 33.970562748477136
+ }
+}
