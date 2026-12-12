@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 1050 items: 598 confirmed, 227 partly, 225 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1068 items: 607 confirmed, 231 partly, 230 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -37,8 +37,9 @@ rows 941 to 961 cover stop 47 (12, 5, 4; section AW);
 rows 962 to 989 cover stop 48 (13, 5, 10; section AX);
 rows 990 to 1008 cover stop 49 (12, 3, 4; section AY);
 rows 1009 to 1030 cover stop 50 (10, 6, 6; section AZ);
-rows 1031 to 1050 cover stop 51 (10, 4, 6; section BA).
-Forty-one imprecisions or errors of mine are listed at the end.
+rows 1031 to 1050 cover stop 51 (10, 4, 6; section BA);
+rows 1051 to 1068 cover stop 52 (9, 4, 5; section BB).
+Forty-two imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1402,6 +1403,29 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 1049 | alpha(C5 x C5) = 5, so the pentagon's Shannon capacity is sqrt 5 | Shannon capacity of a graph (local Wikipedia): the pentagon is the example; the five-word code was not on the lines read | PARTLY. Exhaustive search gives 5 |
 | 1050 | theta of the icosahedron 3 sqrt 5 - 3, of the dodecahedron 15 sqrt 5 - 25 | not looked up | NOT FOUND. Held to 1e-14 |
 
+## BB. Stop 52 (numerical analysis), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 1051 | Gauss-Legendre with n points is exact to degree 2n - 1 | Gaussian quadrature (local Wikipedia) | CONFIRMED |
+| 1052 | Its miss on x^(2n) is 2^(2n+1) (n!)^4 / ((2n+1) ((2n)!)^2) | not on the lines read | NOT FOUND. Computed 1.8e-7 at n = 12, as the formula |
+| 1053 | A spherical t-design averages every polynomial of degree <= t exactly | Spherical design (local Wikipedia) | CONFIRMED |
+| 1054 | Sphere averages of monomials: prod (a_i - 1)!! / (d (d+2) ... (d + m - 2)), m the degree | not looked up | NOT FOUND. Exact to 1.6e-15 on 23 designs |
+| 1055 | Conjugate gradients stop after as many steps as the distinct eigenvalues the right side meets | Conjugate gradient method (local Wikipedia): at most n steps in exact arithmetic; the eigenvalue form not on the lines read | PARTLY. Held on 23 graphs (residual below 2e-13) |
+| 1056 | Newton's method converges quadratically at a simple root | Newton's method (local Wikipedia) | CONFIRMED |
+| 1057 | x^3 - 2x - 5 is Newton's example (published by Wallis, 1685) | Newton's method (local Wikipedia): the 1685 Wallis publication was seen, the polynomial was not | PARTLY |
+| 1058 | The secant method's order is the golden ratio | Secant method (local Wikipedia) | CONFIRMED |
+| 1059 | Newton's three basins for z^3 = 1 take a third each of a centred disk | not looked up (symmetry) | NOT FOUND. 0.3335, 0.3333, 0.3333 |
+| 1060 | Runge's function 1/(1 + 25 x^2): equal spacing diverges, Chebyshev points converge | Runge's phenomenon (local Wikipedia) | CONFIRMED |
+| 1061 | Chebyshev interpolation error falls like rho^(-n), rho = 1/5 + sqrt(1 + 1/25) (Bernstein ellipse) | not on the lines read | NOT FOUND. Measured 0.198578 per degree against 0.198690 |
+| 1062 | Chebyshev Lebesgue constant between (2/pi) ln(n+1) + 0.9625 and (2/pi) ln(n+1) + 1 | Lebesgue constant (local Wikipedia) | CONFIRMED |
+| 1063 | 0.9625 = (2/pi)(gamma + ln(8/pi)) | Lebesgue constant (local Wikipedia): 0.9625... seen, the closed form not | PARTLY |
+| 1064 | Runge-Kutta 4 is fourth order | Runge-Kutta methods (local Wikipedia) | CONFIRMED. Ratios 19.5, 17.9, 17.0 still approaching 16 |
+| 1065 | Leapfrog (Stormer-Verlet) is second order and symplectic; its energy error stays bounded | Verlet integration (local Wikipedia): symplectic seen; bounded energy not on the lines read | PARTLY. Held over 1,000 periods |
+| 1066 | Hilbert inverse (-1)^(i+j) (i+j-1) C(n+i-1, n-j) C(n+j-1, n-i) C(i+j-2, i-1)^2 | Hilbert matrix (local Wikipedia) | CONFIRMED |
+| 1067 | Hilbert condition numbers grow like (1 + sqrt 2)^(4n) / sqrt n | Hilbert matrix (local Wikipedia) | CONFIRMED. Ratio at n = 60: 33.49 against 33.97 |
+| 1068 | kappa_1(H_3) = 748 | not looked up | NOT FOUND. Exact |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1609,6 +1633,13 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    (all as predicted), so those seven of the 27 judged sorting numbers were seen before the judged run.
 41. Stop 51: I6 promised Lovasz's theta to 1e-9 but minimised a function with a kink at its minimum by Brent's
    method, which stopped 1e-9 to 2.6e-8 away; I6 failed (kept). Amendment 1 (ternary search) held to 5e-15.
+42. Stop 52: two bounds I wrote without deriving them failed. N2 said the conjugate-gradient residual one step before
+   termination stays above 1e-4; on the 120-cell it was 3.6e-6. N5 said Runge-Kutta 4's last two error ratios lie within
+   10% of 16; at eccentricity 0.6 they were 17.9 and 17.0, still approaching. Both failed (kept). My judge for N4 also
+   demanded the grid's largest Lebesgue value not exceed the value at x = 1 by more than 1e-12, a tolerance the
+   prediction did not state and tighter than the floating-point nodes' own asymmetry (1.7e-12, checked exactly with
+   fractions); it was replaced by 1e-9 relative and N4 held. First verdicts kept in data/numerics/judge_first_run.json.
+   N1's first threshold (1e-6) was caught before the commit: Gauss-Legendre misses x^24 by only 1.8e-7.
 
 ## What this check does not do
 

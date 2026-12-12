@@ -1,0 +1,17 @@
+{
+ "root_60_digits": "2.094551481542326591482386540579302963857306105628239180304128",
+ "Newton_order_at_last_step_above_1e-500": 2.0,
+ "Newton_that_step": 7,
+ "secant_order_at_last_step_above_1e-500": 1.618108633715757,
+ "secant_that_step": 13,
+ "basin_points": 502624,
+ "basin_shares": [
+  0.33349780352708985,
+  0.3332510982364551,
+  0.3332510982364551
+ ],
+ "basin_unconverged": 0.0,
+ "chebyshev_slope": -0.1985780750226851,
+ "hilbert_ratio_61_60": 33.490959225974585,
+ "seconds": 2.462724447250366
+}

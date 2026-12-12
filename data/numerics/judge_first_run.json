@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "N1",
+  "held": true,
+  "rows_checked": 35,
+  "detail": "Gauss-Legendre exact to 2n-1 (worst 1.2e-15), miss at 2n down to 1.8e-07; 23 polytopes exact to stop 43's t (worst 1.6e-15), miss at t+1 down to 7.6e-05"
+ },
+ {
+  "prediction": "N2",
+  "held": false,
+  "rows_checked": 23,
+  "detail": "23 graphs: residual after m steps at most 1.8e-13, after m-1 at least 3.6e-06; distinct eigenvalues here = stop 41's on 23"
+ },
+ {
+  "prediction": "N3",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "Newton order 2.000000, secant 1.618109 (golden ratio 1.618034); basin shares [0.3335, 0.33325, 0.33325], unconverged 0.0e+00"
+ },
+ {
+  "prediction": "N4",
+  "held": false,
+  "rows_checked": 254,
+  "detail": "Chebyshev decay 0.198578 per degree (ln rho = 0.198690); equally spaced errors [1.916, 59.822, 2388.281, 104667.697]; Lebesgue offsets from 0.962524 to 0.972942"
+ },
+ {
+  "prediction": "N5",
+  "held": false,
+  "rows_checked": 2008,
+  "detail": "RK4 ratios [19.533, 17.937, 17.016], leapfrog [4.024, 4.01, 4.003]; leapfrog energy 3.68e-03 then 3.68e-03; RK4 energy 3.36e-04 at 100, 3.32e-03 at 1000"
+ },
+ {
+  "prediction": "N6",
+  "held": true,
+  "rows_checked": 15,
+  "detail": "inverse formula checked n <= 8; kappa1(H3) = 748; kappa(H61)/kappa(H60) = 33.4910 against 33.9706"
+ }
+]
