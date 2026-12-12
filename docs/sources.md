@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 1095 items: 619 confirmed, 235 partly, 241 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1111 items: 625 confirmed, 236 partly, 250 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -40,8 +40,9 @@ rows 1009 to 1030 cover stop 50 (10, 6, 6; section AZ);
 rows 1031 to 1050 cover stop 51 (10, 4, 6; section BA);
 rows 1051 to 1068 cover stop 52 (9, 4, 5; section BB);
 rows 1069 to 1084 cover stop 53 (9, 1, 6; section BC);
-rows 1085 to 1095 cover stop 54 (3, 3, 5; section BD).
-Forty-four imprecisions or errors of mine are listed at the end.
+rows 1085 to 1095 cover stop 54 (3, 3, 5; section BD);
+rows 1096 to 1111 cover stop 55 (6, 1, 9; section BE).
+Forty-five imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1465,6 +1466,27 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 1094 | Quadratic Gauss sums by n mod 4: (1+i) sqrt n, sqrt n, 0, i sqrt n | Quadratic Gauss sum (local Wikipedia) | CONFIRMED |
 | 1095 | The unit disk's transform is J_1(2 pi abs(xi))/abs(xi) | not looked up | NOT FOUND. Stop 1's polygons approach it at rate n^-1.89 |
 
+## BE. Stop 55 (integral transforms, operational calculus), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 1096 | Radon transform, the Fourier slice theorem and filtered back-projection | not looked up | NOT FOUND. Back-projection within 0.025 of the polygons inside |
+| 1097 | Ram-Lak kernel h(0) = 1/(4 d^2), h(odd n) = -1/(pi^2 n^2 d^2) (Kak and Slaney) | not looked up | NOT FOUND |
+| 1098 | Mean width of a convex region = perimeter / pi (Cauchy) | Mean width (local Wikipedia) | CONFIRMED. To 5e-5 over 360 directions |
+| 1099 | Mean shadow of a convex solid = surface area / 4 (Cauchy) | web search: MathWorld, Cauchy's Surface Area Formula; arXiv 1604.05815 | CONFIRMED. 16 solids within 2.4 standard errors |
+| 1100 | A convex polytope's shadow = half the sum over faces of abs(u.n) times area | not looked up | NOT FOUND. Equal to the hull's area to 4e-14 |
+| 1101 | Abel transform and its inverse | Abel transform (local Wikipedia): the page exists; the pairs below were not on the lines read | PARTLY |
+| 1102 | Abel pairs: disk to 2 sqrt(1 - s^2), exp(-r^2) to sqrt(pi) exp(-s^2), sqrt(1 - r^2) to (pi/2)(1 - s^2) | not on the lines read | NOT FOUND. To 1e-15 |
+| 1103 | Fixed Talbot (Abate and Valko 2004): r = 2M/(5t), sigma = theta + (theta cot theta - 1) cot theta | web search: Kuhlman, review of inverse Laplace algorithms, arXiv 1204.4754 | CONFIRMED. To 3e-12 at M = 20 |
+| 1104 | Laplace pairs 1/sqrt s and 1/sqrt(pi t); exp(-sqrt s)/s and erfc(1/(2 sqrt t)) | not looked up | NOT FOUND. Talbot agrees to 3e-12 |
+| 1105 | The Mellin transform of exp(-x) is Gamma(s) | not looked up (Euler's integral) | NOT FOUND. To 1e-15 |
+| 1106 | Riemann: psi(x) = sum exp(-n^2 pi x), and pi^(-s/2) Gamma(s/2) zeta(s) as integrals of psi split at 1 | Riemann zeta function (local Wikipedia) | CONFIRMED |
+| 1107 | zeta(-1) = -1/12, zeta(3) = 1.2020569032 | Particular values of the Riemann zeta function (local Wikipedia) | CONFIRMED |
+| 1108 | zeta(1/2) = -1.4603545088 | not on the lines read | NOT FOUND. Computed -1.46035450881 from the theta route |
+| 1109 | Hilbert transform: cos to sin, sin to -cos | Hilbert transform (local Wikipedia) | CONFIRMED |
+| 1110 | Hilbert transform of 1/(1 + x^2) is x/(1 + x^2) | not on the lines read | NOT FOUND. To 1e-16 |
+| 1111 | Kramers-Kronig: Re chi from the principal value of Im chi for a causal response | not looked up | NOT FOUND. Held to 1e-15 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1686,6 +1708,12 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 44. Stop 54: H3 measured the generic-direction decay of polygon transforms from abs(xi) = 100; for polygons with many sides
    that is not yet the far range (a nearly-normal edge still dominates), and the 20-gon's slope came out -1.913
    against -2 +- 0.05. H3 failed (kept). From 1,000 to 10,000 every polygon gives -1.98 to -2.01.
+45. Stop 55: the filtered back-projection I registered (T1 c) used a 201 x 201 grid on [-1.1, 1.1]^2, whose corners
+   (radius 1.56) lie beyond the detector's half-width 1.25, with 360 views, too few to keep streaks away beyond radius
+   1; outside pixels there were off by up to 0.71 against 0.05, and T1 failed (kept). Inside the unit disk all errors
+   were below 0.03. Also, my chord routine let near-flat edges divide by almost zero: the first build's tables (kept in
+   data/transforms/first_run_buggy_chords/) had integral errors of 1.3; fixed before judging. And the inverse Abel step
+   first crashed on 0/0 at s = r = 0.
 
 ## What this check does not do
 
