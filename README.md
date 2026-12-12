@@ -66,5 +66,6 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 60 (history and biography: the people in the Borrowed sections dated from the local Wikipedia, Archimedes to Viazovska, median born 1878, Gauss borrowed most, the atlas's order unrelated to history's; H6 failed: surname lookups find the wrong person about 12% of the time): docs/stop-60-report.md, data/history/.
 - Stop 61 (mathematics education: the atlas as a course, a prerequisite graph from the reports; every stop leads back to stop 1, 53 directly; the longest chain runs through 28 stops; the plain-language sections read only slightly more easily; E3, E4, E5 failed). The route through the 63 MSC2020 areas is complete (area 52 was part of stop 1's start block).
 - docs/sources.md: every item taken from memory, with the source it was checked against.
+- docs/hubs/hub-structure.html: an interactive page on the hubs (the joins between stops, where 13 recurring objects and ideas are mentioned, and whether the mentions follow the joins); made by scripts/hubs_data.py, data in docs/hubs/hub-data.json.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

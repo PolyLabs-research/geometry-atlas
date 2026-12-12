@@ -1,0 +1,4364 @@
+{
+ "stops": [
+  {
+   "stop": 1,
+   "name": "group theory, entered through reflection groups",
+   "area": "20",
+   "area_name": "Group theory and generalizations",
+   "held": 13,
+   "verdicts": 13,
+   "named_by": 53,
+   "needed_by": 59,
+   "names_earlier": 0,
+   "steps_to_stop1": 0,
+   "longest_chain": 1
+  },
+  {
+   "stop": 2,
+   "name": "Lie groups, entered through root systems",
+   "area": "22",
+   "area_name": "Topological groups, Lie groups",
+   "held": 17,
+   "verdicts": 17,
+   "named_by": 13,
+   "needed_by": 58,
+   "names_earlier": 1,
+   "steps_to_stop1": 1,
+   "longest_chain": 2
+  },
+  {
+   "stop": 3,
+   "name": "harmonic analysis on groups",
+   "area": "43",
+   "area_name": "Abstract harmonic analysis",
+   "held": 15,
+   "verdicts": 15,
+   "named_by": 14,
+   "needed_by": 57,
+   "names_earlier": 2,
+   "steps_to_stop1": 1,
+   "longest_chain": 3
+  },
+  {
+   "stop": 4,
+   "name": "series and summability, kept small",
+   "area": "40",
+   "area_name": "Sequences, series, summability",
+   "held": 6,
+   "verdicts": 7,
+   "named_by": 2,
+   "needed_by": 55,
+   "names_earlier": 3,
+   "steps_to_stop1": 2,
+   "longest_chain": 4
+  },
+  {
+   "stop": 5,
+   "name": "combinatorics: designs, mirror matroids, face counts",
+   "area": "05",
+   "area_name": "Combinatorics",
+   "held": 12,
+   "verdicts": 12,
+   "named_by": 17,
+   "needed_by": 55,
+   "names_earlier": 3,
+   "steps_to_stop1": 1,
+   "longest_chain": 4
+  },
+  {
+   "stop": 6,
+   "name": "special functions, kept small",
+   "area": "33",
+   "area_name": "Special functions",
+   "held": 11,
+   "verdicts": 11,
+   "named_by": 14,
+   "needed_by": 54,
+   "names_earlier": 5,
+   "steps_to_stop1": 2,
+   "longest_chain": 5
+  },
+  {
+   "stop": 7,
+   "name": "number theory: lattices, finite fields, partitions, primes",
+   "area": "11",
+   "area_name": "Number theory",
+   "held": 15,
+   "verdicts": 16,
+   "named_by": 19,
+   "needed_by": 53,
+   "names_earlier": 6,
+   "steps_to_stop1": 2,
+   "longest_chain": 6
+  },
+  {
+   "stop": 8,
+   "name": "linear algebra, kept small",
+   "area": "15",
+   "area_name": "Linear and multilinear algebra; matrix theory",
+   "held": 9,
+   "verdicts": 9,
+   "named_by": 5,
+   "needed_by": 51,
+   "names_earlier": 7,
+   "steps_to_stop1": 1,
+   "longest_chain": 7
+  },
+  {
+   "stop": 9,
+   "name": "K-theory: Witt groups, representation rings, Bott periodicity, class groups",
+   "area": "19",
+   "area_name": "K-theory",
+   "held": 8,
+   "verdicts": 8,
+   "named_by": 2,
+   "needed_by": 48,
+   "names_earlier": 8,
+   "steps_to_stop1": 2,
+   "longest_chain": 8
+  },
+  {
+   "stop": 10,
+   "name": "algebraic topology: quotients of the 3-sphere from the 600-cell, projective spaces, Betti numbers of Lie groups, flag manifolds, Grassmannians",
+   "area": "55",
+   "area_name": "Algebraic topology",
+   "held": 9,
+   "verdicts": 9,
+   "named_by": 14,
+   "needed_by": 49,
+   "names_earlier": 8,
+   "steps_to_stop1": 1,
+   "longest_chain": 8
+  },
+  {
+   "stop": 11,
+   "name": "category theory and homological algebra: the orbit category of the 600-cell's group, a functor to chain complexes, mapping cones, a natural transformation, group homology from two resolutions, the atlas's own joins",
+   "area": "18",
+   "area_name": "Category theory; homological algebra",
+   "held": 7,
+   "verdicts": 8,
+   "named_by": 2,
+   "needed_by": 47,
+   "names_earlier": 10,
+   "steps_to_stop1": 1,
+   "longest_chain": 9
+  },
+  {
+   "stop": 12,
+   "name": "manifolds: a census of the 600-cell's free quotients, fundamental groups from cells, linking numbers, surfaces, products of spheres",
+   "area": "57",
+   "area_name": "Manifolds and cell complexes",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 6,
+   "needed_by": 46,
+   "names_earlier": 11,
+   "steps_to_stop1": 1,
+   "longest_chain": 10
+  },
+  {
+   "stop": 13,
+   "name": "algebraic geometry: curves over finite fields, singularities and McKay graphs, the 27 lines, blow-up lattices, reflexive polygons",
+   "area": "14",
+   "area_name": "Algebraic geometry",
+   "held": 7,
+   "verdicts": 7,
+   "named_by": 8,
+   "needed_by": 45,
+   "names_earlier": 12,
+   "steps_to_stop1": 1,
+   "longest_chain": 11
+  },
+  {
+   "stop": 14,
+   "name": "commutative algebra: invariant rings, face rings and the Lefschetz property, functions on orbits, Groebner bases, Betti numbers by Hochster's formula",
+   "area": "13",
+   "area_name": "Commutative algebra",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 2,
+   "needed_by": 44,
+   "names_earlier": 13,
+   "steps_to_stop1": 1,
+   "longest_chain": 12
+  },
+  {
+   "stop": 15,
+   "name": "associative rings and algebras: group algebras and their blocks, icosians and Hurwitz's quaternions, Clifford algebras, Hecke algebras and Kazhdan-Lusztig polynomials, quaternion algebras over Q",
+   "area": "16",
+   "area_name": "Associative rings and algebras",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 3,
+   "needed_by": 37,
+   "names_earlier": 14,
+   "steps_to_stop1": 1,
+   "longest_chain": 13
+  },
+  {
+   "stop": 16,
+   "name": "nonassociative algebras: all 31 simple Lie algebras as multiplication tables, octonions and their integral forms, Jordan algebras, G2, F4 and E6 from derivations",
+   "area": "17",
+   "area_name": "Nonassociative rings and algebras",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 1,
+   "needed_by": 36,
+   "names_earlier": 15,
+   "steps_to_stop1": 2,
+   "longest_chain": 14
+  },
+  {
+   "stop": 17,
+   "name": "field theory and polynomials: Galois groups from factor degrees modulo primes, period and cyclotomic polynomials, subfields of finite fields, constructible polygons, solvability",
+   "area": "12",
+   "area_name": "Field theory and polynomials",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 3,
+   "needed_by": 40,
+   "names_earlier": 9,
+   "steps_to_stop1": 1,
+   "longest_chain": 9
+  },
+  {
+   "stop": 18,
+   "name": "several complex variables: Milnor and Tjurina numbers, Bergman kernels of the ball, bidisc and an egg, theta series and the j-function, Hodge numbers from Jacobian rings, domains of convergence",
+   "area": "32",
+   "area_name": "Several complex variables and analytic spaces",
+   "held": 5,
+   "verdicts": 6,
+   "named_by": 2,
+   "needed_by": 41,
+   "names_earlier": 14,
+   "steps_to_stop1": 1,
+   "longest_chain": 13
+  },
+  {
+   "stop": 19,
+   "name": "functions of a complex variable: conformal maps onto regular polygons, zeros of polynomials and Mahler measures, the zeta function and its 649 zeros up to height 1,000, the explicit formula against the table of primes, Riemann surfaces of 14 algebraic functions",
+   "area": "30",
+   "area_name": "Functions of a complex variable",
+   "held": 4,
+   "verdicts": 6,
+   "named_by": 3,
+   "needed_by": 36,
+   "names_earlier": 16,
+   "steps_to_stop1": 1,
+   "longest_chain": 14
+  },
+  {
+   "stop": 20,
+   "name": "global analysis: Laplace operators and harmonic chains on 60 complexes, spectra of regular polytope graphs and of the 42 quotients of the 3-sphere, Morse counts on simple polytopes and geodesics on spheres, Lefschetz numbers, perturbed singularities, angle defects",
+   "area": "58",
+   "area_name": "Global analysis, analysis on manifolds",
+   "held": 7,
+   "verdicts": 7,
+   "named_by": 17,
+   "needed_by": 39,
+   "names_earlier": 15,
+   "steps_to_stop1": 1,
+   "longest_chain": 14
+  },
+  {
+   "stop": 21,
+   "name": "differential geometry: curvature of the 31 compact simple groups and of 24 symmetric spaces from brackets, second Einstein metrics, Gauss-Bonnet and parallel transport round triangles, the Hopf map on the 600-cell, torus knots, the moment map, shortest closed geodesics of the 42 quotients",
+   "area": "53",
+   "area_name": "Differential geometry",
+   "held": 7,
+   "verdicts": 7,
+   "named_by": 2,
+   "needed_by": 35,
+   "names_earlier": 19,
+   "steps_to_stop1": 1,
+   "longest_chain": 15
+  },
+  {
+   "stop": 22,
+   "name": "quantum theory: spin and su(3), hidden symmetries of the hydrogen atom and the oscillator, Bell inequalities and the magic square, the finite geometry of Pauli operators, stabiliser codes on the Fano plane, qubit states as designs",
+   "area": "81",
+   "area_name": "Quantum theory",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 4,
+   "needed_by": 34,
+   "names_earlier": 20,
+   "steps_to_stop1": 1,
+   "longest_chain": 16
+  },
+  {
+   "stop": 23,
+   "name": "relativity and gravitation: the Lorentz group and the sky, orbits and light round a black hole, curvature of exact solutions from their metrics, Regge's deficit angles on the four-dimensional shapes, Kerr black holes",
+   "area": "83",
+   "area_name": "Relativity and gravitational theory",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 2,
+   "needed_by": 7,
+   "names_earlier": 21,
+   "steps_to_stop1": 1,
+   "longest_chain": 17
+  },
+  {
+   "stop": 24,
+   "name": "operator theory: minimal polynomials and spectral projections of the regular shapes' graphs, heat flow and product formulas, the Volterra and Green's operators, Toeplitz matrices and the winding number, Szego's limit and Gessel's counts, the numerical range, Jacobi matrices, the transfer operator of the Gauss map",
+   "area": "47",
+   "area_name": "Operator theory",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 5,
+   "needed_by": 35,
+   "names_earlier": 18,
+   "steps_to_stop1": 1,
+   "longest_chain": 15
+  },
+  {
+   "stop": 25,
+   "name": "integral equations: Fredholm's determinant and alternative on the string, Nystrom's method and Love's equation, Abel's equation and the curve of equal descent times, layer potentials on an ellipse and on spheres, the capacity of the regular polygons and of the five regular solids, equations on a half-line and Chandrasekhar's H-function",
+   "area": "45",
+   "area_name": "Integral equations",
+   "held": 6,
+   "verdicts": 7,
+   "named_by": 15,
+   "needed_by": 33,
+   "names_earlier": 19,
+   "steps_to_stop1": 1,
+   "longest_chain": 16
+  },
+  {
+   "stop": 26,
+   "name": "ordinary differential equations: Sturm-Liouville problems, the hypergeometric equation round its singular points and Schwarz's polyhedral groups, Mathieu's band edges, Picard's iteration and blow-up, van der Pol's limit cycle, a boundary layer, curves from curvature",
+   "area": "34",
+   "area_name": "Ordinary differential equations",
+   "held": 6,
+   "verdicts": 8,
+   "named_by": 1,
+   "needed_by": 2,
+   "names_earlier": 23,
+   "steps_to_stop1": 1,
+   "longest_chain": 17
+  },
+  {
+   "stop": 27,
+   "name": "dynamical systems: rotations, three gaps and continued fractions, the logistic map and Feigenbaum's constants, shifts and the cat map, billiards in the regular polygons, an ellipse and a stadium, the Lorenz equations and their Lyapunov exponents",
+   "area": "37",
+   "area_name": "Dynamical systems and ergodic theory",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 1,
+   "needed_by": 2,
+   "names_earlier": 20,
+   "steps_to_stop1": 1,
+   "longest_chain": 17
+  },
+  {
+   "stop": 28,
+   "name": "mechanics of particles and systems: Kepler's problem and its hidden symmetry, moments of inertia of the regular solids, frameworks of masses and springs on the 23 regular polytopes, Lagrange's points and the figure-eight, leapfrog and adiabatic invariants, Foucault's pendulum",
+   "area": "70",
+   "area_name": "Mechanics of particles and systems",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 3,
+   "needed_by": 6,
+   "names_earlier": 25,
+   "steps_to_stop1": 1,
+   "longest_chain": 18
+  },
+  {
+   "stop": 29,
+   "name": "functional analysis: the regular polytopes as unit balls and their polars, volume products and John's ratios, Khinchin's inequality and slices of the cube, best constants on an interval, tight frames and equiangular lines, Hilbert's determinants and Muntz's distances, Lebesgue constants and Runge's example",
+   "area": "46",
+   "area_name": "Functional analysis",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 5,
+   "needed_by": 30,
+   "names_earlier": 24,
+   "steps_to_stop1": 1,
+   "longest_chain": 17
+  },
+  {
+   "stop": 30,
+   "name": "measure and integration: Cantor's sets and the devil's staircase, flakes of the regular polygons and solids and their dimensions, iterated integrals that disagree, concentration on spheres and cubes, Haar measure and the rotation groups of the solids",
+   "area": "28",
+   "area_name": "Measure and integration",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 3,
+   "needed_by": 29,
+   "names_earlier": 25,
+   "steps_to_stop1": 1,
+   "longest_chain": 18
+  },
+  {
+   "stop": 31,
+   "name": "real functions: Takagi's and Weierstrass's functions without a derivative, bounded and unbounded variation, Minkowski's question-mark function, convex duality on the regular polytopes, the classical inequalities, isoperimetric quotients and Minkowski sums of the solids, Gauss's arithmetic-geometric mean, Thomae's function",
+   "area": "26",
+   "area_name": "Real functions",
+   "held": 4,
+   "verdicts": 6,
+   "named_by": 3,
+   "needed_by": 28,
+   "names_earlier": 26,
+   "steps_to_stop1": 1,
+   "longest_chain": 19
+  },
+  {
+   "stop": 32,
+   "name": "general topology: every topology on up to 6 points, Kuratowski's 14 sets, the polygons, solids and 4-polytopes as finite spaces, Cantor's set and Hilbert's curve, surfaces from gluing polygons, Hausdorff's distance, 18 classical spaces against pi-base",
+   "area": "54",
+   "area_name": "General topology",
+   "held": 7,
+   "verdicts": 8,
+   "named_by": 7,
+   "needed_by": 27,
+   "names_earlier": 27,
+   "steps_to_stop1": 1,
+   "longest_chain": 20
+  },
+  {
+   "stop": 33,
+   "name": "difference and functional equations: walks on the solids and their recurrences, Conway and Coxeter's friezes on triangulated polygons, recurrences that repeat, the five-term relation of the dilogarithm, the pentagram map, Schroeder's and Abel's equations, the gamma function among its rivals, Cauchy's equation, Bernoulli's and Stirling's numbers",
+   "area": "39",
+   "area_name": "Difference and functional equations",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 5,
+   "needed_by": 23,
+   "names_earlier": 28,
+   "steps_to_stop1": 1,
+   "longest_chain": 21
+  },
+  {
+   "stop": 34,
+   "name": "partial differential equations: drums with exact notes and what their notes tell, the lowest note and the torsion of the regular polygons against the disc, the Laplacian on the surfaces of the five solids, waves in two and three dimensions, Burgers's shock",
+   "area": "35",
+   "area_name": "Partial differential equations",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 5,
+   "needed_by": 22,
+   "names_earlier": 28,
+   "steps_to_stop1": 1,
+   "longest_chain": 21
+  },
+  {
+   "stop": 35,
+   "name": "potential theory: the solids' graphs as resistor networks and random walks, Brownian motion leaving the regular polygons, the gravity of the five solids, charges on a sphere at their corners",
+   "area": "31",
+   "area_name": "Potential theory",
+   "held": 4,
+   "verdicts": 4,
+   "named_by": 5,
+   "needed_by": 19,
+   "names_earlier": 30,
+   "steps_to_stop1": 1,
+   "longest_chain": 22
+  },
+  {
+   "stop": 36,
+   "name": "optics and electromagnetic theory: kaleidoscopes of the reflection groups, diffraction by polygonal openings, waveguides with polygonal cross-section, Fresnel's surface and thin films, polarisation and the geometric phase round the faces of the solids, rainbows and resonators",
+   "area": "78",
+   "area_name": "Optics, electromagnetic theory",
+   "held": 5,
+   "verdicts": 7,
+   "named_by": 2,
+   "needed_by": 3,
+   "names_earlier": 29,
+   "steps_to_stop1": 1,
+   "longest_chain": 22
+  },
+  {
+   "stop": 37,
+   "name": "fluid mechanics: flow in pipes of polygonal section, the added mass of a moving polygon, point vortices on a sphere at the solids' corners, water waves and Kelvin's wake, boundary layers, Karman's vortex street",
+   "area": "76",
+   "area_name": "Fluid mechanics",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 2,
+   "needed_by": 3,
+   "names_earlier": 31,
+   "steps_to_stop1": 1,
+   "longest_chain": 23
+  },
+  {
+   "stop": 38,
+   "name": "geophysics: Maclaurin's spheroids and Jacobi's branch from direct potentials, the pull of a buried cube, geodesic grids from the icosahedron, four map projections, the shadow of a planet's core, equilibrium tides",
+   "area": "86",
+   "area_name": "Geophysics",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 1,
+   "needed_by": 1,
+   "names_earlier": 31,
+   "steps_to_stop1": 1,
+   "longest_chain": 23
+  },
+  {
+   "stop": 39,
+   "name": "astronomy and astrophysics: Kepler's equation and Laplace's limit, stars as polytropes and Chandrasekhar's mass, Roche lobes and Hill's sphere, Kepler's nested solids against the planets, black-body light, the equation of time",
+   "area": "85",
+   "area_name": "Astronomy and astrophysics",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 1,
+   "needed_by": 2,
+   "names_earlier": 33,
+   "steps_to_stop1": 1,
+   "longest_chain": 23
+  },
+  {
+   "stop": 40,
+   "name": "calculus of variations and optimal control: the brachistochrone and tautochrone, soap films between rings, the largest polygon of given perimeter, Steiner's shortest networks on the regular polygons and the cube, shortest paths on the solids' surfaces, bang-bang control and the quadratic regulator",
+   "area": "49",
+   "area_name": "Calculus of variations and optimal control; optimization",
+   "held": 5,
+   "verdicts": 6,
+   "named_by": 1,
+   "needed_by": 1,
+   "names_earlier": 34,
+   "steps_to_stop1": 1,
+   "longest_chain": 24
+  },
+  {
+   "stop": 41,
+   "name": "systems theory and control: consensus on the polytopes' graphs, steering a network from its corners, Routh and Kharitonov, the inverted pendulum, a Nyquist loop, Kalman's filter and Fibonacci's numbers",
+   "area": "93",
+   "area_name": "Systems theory; control",
+   "held": 5,
+   "verdicts": 6,
+   "named_by": 6,
+   "needed_by": 14,
+   "names_earlier": 29,
+   "steps_to_stop1": 1,
+   "longest_chain": 22
+  },
+  {
+   "stop": 42,
+   "name": "game theory, economics, finance: hide and seek on the polytopes' graphs, Morra, Nash equilibria and Wilson's oddness, Condorcet's paradox and its angle, power in the Security Council, the binomial tree and Black and Scholes, Kelly's bet",
+   "area": "91",
+   "area_name": "Game theory, economics, finance, and other social and behavioral sciences",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 33,
+   "steps_to_stop1": 1,
+   "longest_chain": 24
+  },
+  {
+   "stop": 43,
+   "name": "statistics: the polytopes' corners as spherical designs and their link to stop 35's gravity, Cramer and Rao, the bootstrap, dice shaped as the solids, the German tank problem, Marchenko and Pastur",
+   "area": "62",
+   "area_name": "Statistics",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 2,
+   "needed_by": 2,
+   "names_earlier": 31,
+   "steps_to_stop1": 1,
+   "longest_chain": 23
+  },
+  {
+   "stop": 44,
+   "name": "probability theory: random walks on the polytopes' graphs, the ballot problem and Polya's walk, Buffon and Crofton on the polygons and the solids' mean widths, Berry and Esseen for dice, Polya's urn, spanning trees and connected frames",
+   "area": "60",
+   "area_name": "Probability theory and stochastic processes",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 2,
+   "needed_by": 9,
+   "names_earlier": 32,
+   "steps_to_stop1": 1,
+   "longest_chain": 23
+  },
+  {
+   "stop": 45,
+   "name": "statistical mechanics and the structure of matter: frustrated magnets on the solids and the dual's perfect matchings, the square-lattice Ising model by transfer matrices, Voronoi cells of stop 7's lattices as stop 1's polytopes, the 32 crystal classes, Einstein and Debye, square ice",
+   "area": "82",
+   "area_name": "Statistical mechanics, structure of matter",
+   "held": 5,
+   "verdicts": 6,
+   "named_by": 1,
+   "needed_by": 1,
+   "names_earlier": 30,
+   "steps_to_stop1": 1,
+   "longest_chain": 23
+  },
+  {
+   "stop": 46,
+   "name": "biology: virus capsids folded onto the icosahedron, Vogel's sunflower and Fibonacci, predators and prey, an epidemic, fixation of a gene, Murray's law for vessels, phylogenetic trees as stop 40's Steiner topologies",
+   "area": "92",
+   "area_name": "Biology and other natural sciences",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 36,
+   "steps_to_stop1": 1,
+   "longest_chain": 25
+  },
+  {
+   "stop": 47,
+   "name": "classical thermodynamics and heat transfer: Carnot, Otto and Diesel engines integrated along their strokes, heat dying away on the solids' surfaces at stop 34's notes, Neumann's melting front, radiation view factors between the solids' faces, van der Waals's critical point and Maxwell's equal areas",
+   "area": "80",
+   "area_name": "Classical thermodynamics, heat transfer",
+   "held": 5,
+   "verdicts": 5,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 30,
+   "steps_to_stop1": 1,
+   "longest_chain": 23
+  },
+  {
+   "stop": 48,
+   "name": "mechanics of deformable solids: rigidity of bar frames on stop 1's edges (Cauchy, Dehn, Whiteley, Kalai's stresses), their spring vibrations, elastic constants of spring lattices on stop 7's lattices (isotropic exactly for the 4-design shells A2, D4, E6, E7, E8), Euler buckling and the elastica with stop 31's mean, Kirsch's hole; E6 failed, amendment held",
+   "area": "74",
+   "area_name": "Mechanics of deformable solids",
+   "held": 6,
+   "verdicts": 7,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 32,
+   "steps_to_stop1": 1,
+   "longest_chain": 24
+  },
+  {
+   "stop": 49,
+   "name": "operations research: Klee-Minty cubes by an exact simplex method, diameters of stop 1's shapes under the Hirsch bound, the assignment problem and Birkhoff's polytope, maximum flows, shortest tours of the corners, vertex cover; O5 and its amendment failed on my cycle searches",
+   "area": "90",
+   "area_name": "Operations research, mathematical programming",
+   "held": 5,
+   "verdicts": 7,
+   "named_by": 4,
+   "needed_by": 7,
+   "names_earlier": 33,
+   "steps_to_stop1": 1,
+   "longest_chain": 24
+  },
+  {
+   "stop": 50,
+   "name": "computer science: a brute-force hull recovering stop 1's solids, random hulls (Renyi-Sulanke), sorting as walks on stop 1's permutohedra with stop 6's q-factorials and exhaustive worst cases, Gray codes and Hamiltonian cycle counts, graph automorphisms against stop 1's group orders, Batcher's networks on the cube's 0-1 corners, Dedekind numbers and Huang's sensitivity bound",
+   "area": "68",
+   "area_name": "Computer science",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 3,
+   "needed_by": 5,
+   "names_earlier": 34,
+   "steps_to_stop1": 1,
+   "longest_chain": 25
+  },
+  {
+   "stop": 51,
+   "name": "information and communication: Hamming codes and stop 5's Fano plane, Golay codes and Steiner systems, E8 by Construction A = stop 7's lattice and stop 1's 240-corner shape, perfect-code parameters, channel capacities by Blahut-Arimoto, Lovasz theta and the pentagon's Shannon capacity; I6 failed on precision, amendment held",
+   "area": "94",
+   "area_name": "Information and communication theory, circuits",
+   "held": 6,
+   "verdicts": 7,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 34,
+   "steps_to_stop1": 1,
+   "longest_chain": 25
+  },
+  {
+   "stop": 52,
+   "name": "numerical analysis: Gauss quadrature and stop 43's polytopes as sphere rules, conjugate gradients stopping at stop 41's eigenvalue counts, Newton and secant orders, Chebyshev interpolation and Lebesgue constants, Kepler integrators, Hilbert matrices; N2 and N5 failed on bounds I had not derived",
+   "area": "65",
+   "area_name": "Numerical analysis",
+   "held": 4,
+   "verdicts": 6,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 35,
+   "steps_to_stop1": 1,
+   "longest_chain": 24
+  },
+  {
+   "stop": 53,
+   "name": "approximations and expansions: Remez and Chebyshev's minimal deviation, Bernstein's constant, Gibbs and Fejer, lattice quantizers' second moments from stop 1's polytopes and by Monte Carlo, Pade approximants of e^x, Archimedes's and Huygens's polygons",
+   "area": "41",
+   "area_name": "Approximations and expansions",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 31,
+   "steps_to_stop1": 1,
+   "longest_chain": 24
+  },
+  {
+   "stop": 54,
+   "name": "harmonic analysis on Euclidean spaces: Poisson summation on stop 7's lattices and their duals, E8's shells as 240 sigma_3, Gauss's circle problem, Fourier transforms of stop 1's polygons, Hermite functions and Heisenberg, Gauss sums, polygons tending to the disk; H3 failed on too early a window",
+   "area": "42",
+   "area_name": "Harmonic analysis on Euclidean spaces",
+   "held": 5,
+   "verdicts": 6,
+   "named_by": 1,
+   "needed_by": 1,
+   "names_earlier": 7,
+   "steps_to_stop1": 1,
+   "longest_chain": 7
+  },
+  {
+   "stop": 55,
+   "name": "integral transforms: Radon transforms and back-projection of stop 1's polygons, Cauchy's mean width and mean shadow for stop 1's polygons and solids, Abel, Talbot's Laplace inversion, Mellin and zeta from stop 54's theta, Hilbert and Kramers-Kronig; T1 failed on my back-projection setup",
+   "area": "44",
+   "area_name": "Integral transforms, operational calculus",
+   "held": 5,
+   "verdicts": 6,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 34,
+   "steps_to_stop1": 1,
+   "longest_chain": 24
+  },
+  {
+   "stop": 56,
+   "name": "mathematical logic and foundations: Sturm counts of exact characteristic polynomials = stop 41's eigenvalue counts, my DPLL solver colouring stop 1's graphs and counting colourings, busy beavers, Ehrenfeucht-Fraisse games on linear orders, random 3-SAT near its threshold, the zero-one law's first extension axiom",
+   "area": "03",
+   "area_name": "Mathematical logic and foundations",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 35,
+   "steps_to_stop1": 1,
+   "longest_chain": 26
+  },
+  {
+   "stop": 57,
+   "name": "order and lattices: Eulerian face lattices of 25 of stop 1's polytopes, the weak order on permutations (stop 49's permutohedra), Sperner widths of the Boolean cube, Young's lattice with stop 7's partitions and hook lengths, Tamari intervals, Farey sequences and Ford circles",
+   "area": "06",
+   "area_name": "Order, lattices, ordered algebraic structures",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 35,
+   "steps_to_stop1": 1,
+   "longest_chain": 26
+  },
+  {
+   "stop": 58,
+   "name": "general algebraic systems: Todd-Coxeter rebuilding stop 1's 25 Coxeter groups from their presentations, Poincare polynomials from stop 1's degrees, Latin squares, labelled semigroups, free distributive lattices against stop 50's Dedekind numbers, Steiner quasigroups = stop 5's triple systems",
+   "area": "08",
+   "area_name": "General algebraic systems",
+   "held": 6,
+   "verdicts": 6,
+   "named_by": 1,
+   "needed_by": 2,
+   "names_earlier": 35,
+   "steps_to_stop1": 1,
+   "longest_chain": 26
+  },
+  {
+   "stop": 59,
+   "name": "general; the atlas as a collection: predictions committed before code for all 58 stops, all 58 judges re-run byte for byte, the source record's bookkeeping, the join graph between stops (stop 1 named by 52 reports; C4 failed on two forward references), a catalogue of 563 tables",
+   "area": "00",
+   "area_name": "General and overarching topics; collections",
+   "held": 5,
+   "verdicts": 6,
+   "named_by": 1,
+   "needed_by": 1,
+   "names_earlier": 42,
+   "steps_to_stop1": 1,
+   "longest_chain": 27
+  },
+  {
+   "stop": 60,
+   "name": "history and biography: the people in the Borrowed sections dated from the local Wikipedia, Archimedes to Viazovska, median born 1878, Gauss borrowed most, the atlas's order unrelated to history's; H6 failed: surname lookups find the wrong person about 12% of the time",
+   "area": "01",
+   "area_name": "History and biography",
+   "held": 5,
+   "verdicts": 6,
+   "named_by": 0,
+   "needed_by": 0,
+   "names_earlier": 43,
+   "steps_to_stop1": 2,
+   "longest_chain": 28
+  },
+  {
+   "stop": 61,
+   "name": "mathematics education: the atlas as a course, a prerequisite graph from the reports; every stop leads back to stop 1, 53 directly; the longest chain runs through 28 stops; the plain-language sections read only slightly more easily; E3, E4, E5 failed",
+   "area": "97",
+   "area_name": "Mathematics education",
+   "held": 2,
+   "verdicts": 5,
+   "named_by": 0,
+   "needed_by": null,
+   "names_earlier": null,
+   "steps_to_stop1": null,
+   "longest_chain": null
+  }
+ ],
+ "edges": [
+  [
+   2,
+   1
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   9,
+   5
+  ],
+  [
+   9,
+   7
+  ],
+  [
+   9,
+   8
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   10,
+   5
+  ],
+  [
+   10,
+   6
+  ],
+  [
+   10,
+   8
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   11,
+   2
+  ],
+  [
+   11,
+   4
+  ],
+  [
+   11,
+   6
+  ],
+  [
+   11,
+   7
+  ],
+  [
+   11,
+   8
+  ],
+  [
+   11,
+   9
+  ],
+  [
+   11,
+   10
+  ],
+  [
+   12,
+   1
+  ],
+  [
+   12,
+   5
+  ],
+  [
+   12,
+   7
+  ],
+  [
+   12,
+   10
+  ],
+  [
+   12,
+   11
+  ],
+  [
+   13,
+   1
+  ],
+  [
+   13,
+   2
+  ],
+  [
+   13,
+   3
+  ],
+  [
+   13,
+   5
+  ],
+  [
+   13,
+   7
+  ],
+  [
+   13,
+   8
+  ],
+  [
+   13,
+   10
+  ],
+  [
+   13,
+   12
+  ],
+  [
+   14,
+   1
+  ],
+  [
+   14,
+   2
+  ],
+  [
+   14,
+   5
+  ],
+  [
+   14,
+   7
+  ],
+  [
+   14,
+   10
+  ],
+  [
+   14,
+   13
+  ],
+  [
+   15,
+   1
+  ],
+  [
+   15,
+   2
+  ],
+  [
+   15,
+   3
+  ],
+  [
+   15,
+   5
+  ],
+  [
+   15,
+   7
+  ],
+  [
+   15,
+   8
+  ],
+  [
+   15,
+   9
+  ],
+  [
+   15,
+   10
+  ],
+  [
+   15,
+   13
+  ],
+  [
+   15,
+   14
+  ],
+  [
+   16,
+   2
+  ],
+  [
+   16,
+   3
+  ],
+  [
+   16,
+   5
+  ],
+  [
+   16,
+   13
+  ],
+  [
+   16,
+   15
+  ],
+  [
+   17,
+   1
+  ],
+  [
+   17,
+   5
+  ],
+  [
+   17,
+   7
+  ],
+  [
+   17,
+   10
+  ],
+  [
+   18,
+   1
+  ],
+  [
+   18,
+   2
+  ],
+  [
+   18,
+   7
+  ],
+  [
+   18,
+   12
+  ],
+  [
+   18,
+   13
+  ],
+  [
+   18,
+   14
+  ],
+  [
+   19,
+   1
+  ],
+  [
+   19,
+   7
+  ],
+  [
+   19,
+   12
+  ],
+  [
+   19,
+   13
+  ],
+  [
+   19,
+   17
+  ],
+  [
+   19,
+   18
+  ],
+  [
+   20,
+   1
+  ],
+  [
+   20,
+   3
+  ],
+  [
+   20,
+   5
+  ],
+  [
+   20,
+   7
+  ],
+  [
+   20,
+   10
+  ],
+  [
+   20,
+   12
+  ],
+  [
+   20,
+   13
+  ],
+  [
+   20,
+   18
+  ],
+  [
+   21,
+   1
+  ],
+  [
+   21,
+   2
+  ],
+  [
+   21,
+   6
+  ],
+  [
+   21,
+   10
+  ],
+  [
+   21,
+   12
+  ],
+  [
+   21,
+   16
+  ],
+  [
+   21,
+   17
+  ],
+  [
+   21,
+   20
+  ],
+  [
+   22,
+   1
+  ],
+  [
+   22,
+   3
+  ],
+  [
+   22,
+   5
+  ],
+  [
+   22,
+   10
+  ],
+  [
+   22,
+   15
+  ],
+  [
+   22,
+   20
+  ],
+  [
+   22,
+   21
+  ],
+  [
+   23,
+   1
+  ],
+  [
+   23,
+   6
+  ],
+  [
+   23,
+   10
+  ],
+  [
+   23,
+   20
+  ],
+  [
+   23,
+   21
+  ],
+  [
+   23,
+   22
+  ],
+  [
+   24,
+   1
+  ],
+  [
+   24,
+   3
+  ],
+  [
+   24,
+   6
+  ],
+  [
+   24,
+   7
+  ],
+  [
+   24,
+   10
+  ],
+  [
+   24,
+   13
+  ],
+  [
+   24,
+   17
+  ],
+  [
+   24,
+   19
+  ],
+  [
+   24,
+   20
+  ],
+  [
+   25,
+   1
+  ],
+  [
+   25,
+   6
+  ],
+  [
+   25,
+   19
+  ],
+  [
+   25,
+   24
+  ],
+  [
+   26,
+   1
+  ],
+  [
+   26,
+   6
+  ],
+  [
+   26,
+   13
+  ],
+  [
+   26,
+   19
+  ],
+  [
+   26,
+   22
+  ],
+  [
+   26,
+   24
+  ],
+  [
+   27,
+   1
+  ],
+  [
+   27,
+   6
+  ],
+  [
+   27,
+   24
+  ],
+  [
+   27,
+   25
+  ],
+  [
+   28,
+   1
+  ],
+  [
+   28,
+   20
+  ],
+  [
+   28,
+   22
+  ],
+  [
+   28,
+   23
+  ],
+  [
+   28,
+   25
+  ],
+  [
+   29,
+   1
+  ],
+  [
+   29,
+   6
+  ],
+  [
+   29,
+   20
+  ],
+  [
+   29,
+   22
+  ],
+  [
+   29,
+   24
+  ],
+  [
+   29,
+   25
+  ],
+  [
+   30,
+   1
+  ],
+  [
+   30,
+   6
+  ],
+  [
+   30,
+   25
+  ],
+  [
+   30,
+   29
+  ],
+  [
+   31,
+   1
+  ],
+  [
+   31,
+   3
+  ],
+  [
+   31,
+   20
+  ],
+  [
+   31,
+   25
+  ],
+  [
+   31,
+   29
+  ],
+  [
+   31,
+   30
+  ],
+  [
+   32,
+   1
+  ],
+  [
+   32,
+   10
+  ],
+  [
+   32,
+   12
+  ],
+  [
+   32,
+   29
+  ],
+  [
+   32,
+   30
+  ],
+  [
+   32,
+   31
+  ],
+  [
+   33,
+   1
+  ],
+  [
+   33,
+   20
+  ],
+  [
+   33,
+   32
+  ],
+  [
+   34,
+   1
+  ],
+  [
+   34,
+   10
+  ],
+  [
+   34,
+   32
+  ],
+  [
+   35,
+   1
+  ],
+  [
+   35,
+   20
+  ],
+  [
+   35,
+   25
+  ],
+  [
+   35,
+   32
+  ],
+  [
+   35,
+   33
+  ],
+  [
+   35,
+   34
+  ],
+  [
+   36,
+   1
+  ],
+  [
+   36,
+   25
+  ],
+  [
+   36,
+   32
+  ],
+  [
+   36,
+   34
+  ],
+  [
+   37,
+   1
+  ],
+  [
+   37,
+   25
+  ],
+  [
+   37,
+   32
+  ],
+  [
+   37,
+   34
+  ],
+  [
+   37,
+   35
+  ],
+  [
+   38,
+   1
+  ],
+  [
+   38,
+   25
+  ],
+  [
+   38,
+   34
+  ],
+  [
+   38,
+   35
+  ],
+  [
+   39,
+   1
+  ],
+  [
+   39,
+   23
+  ],
+  [
+   39,
+   28
+  ],
+  [
+   39,
+   29
+  ],
+  [
+   39,
+   35
+  ],
+  [
+   40,
+   1
+  ],
+  [
+   40,
+   25
+  ],
+  [
+   40,
+   31
+  ],
+  [
+   40,
+   32
+  ],
+  [
+   40,
+   39
+  ],
+  [
+   41,
+   1
+  ],
+  [
+   41,
+   20
+  ],
+  [
+   41,
+   33
+  ],
+  [
+   42,
+   1
+  ],
+  [
+   42,
+   20
+  ],
+  [
+   42,
+   37
+  ],
+  [
+   42,
+   41
+  ],
+  [
+   43,
+   1
+  ],
+  [
+   43,
+   20
+  ],
+  [
+   43,
+   35
+  ],
+  [
+   44,
+   1
+  ],
+  [
+   44,
+   20
+  ],
+  [
+   44,
+   25
+  ],
+  [
+   44,
+   35
+  ],
+  [
+   44,
+   41
+  ],
+  [
+   45,
+   1
+  ],
+  [
+   45,
+   7
+  ],
+  [
+   45,
+   10
+  ],
+  [
+   45,
+   20
+  ],
+  [
+   45,
+   25
+  ],
+  [
+   45,
+   29
+  ],
+  [
+   45,
+   41
+  ],
+  [
+   46,
+   1
+  ],
+  [
+   46,
+   25
+  ],
+  [
+   46,
+   33
+  ],
+  [
+   46,
+   38
+  ],
+  [
+   46,
+   40
+  ],
+  [
+   47,
+   1
+  ],
+  [
+   47,
+   25
+  ],
+  [
+   47,
+   34
+  ],
+  [
+   47,
+   36
+  ],
+  [
+   48,
+   1
+  ],
+  [
+   48,
+   6
+  ],
+  [
+   48,
+   7
+  ],
+  [
+   48,
+   31
+  ],
+  [
+   48,
+   43
+  ],
+  [
+   49,
+   1
+  ],
+  [
+   49,
+   33
+  ],
+  [
+   49,
+   44
+  ],
+  [
+   50,
+   1
+  ],
+  [
+   50,
+   5
+  ],
+  [
+   50,
+   6
+  ],
+  [
+   50,
+   49
+  ],
+  [
+   51,
+   1
+  ],
+  [
+   51,
+   5
+  ],
+  [
+   51,
+   7
+  ],
+  [
+   51,
+   49
+  ],
+  [
+   52,
+   1
+  ],
+  [
+   52,
+   20
+  ],
+  [
+   52,
+   28
+  ],
+  [
+   52,
+   33
+  ],
+  [
+   52,
+   41
+  ],
+  [
+   52,
+   43
+  ],
+  [
+   53,
+   1
+  ],
+  [
+   53,
+   7
+  ],
+  [
+   53,
+   45
+  ],
+  [
+   54,
+   1
+  ],
+  [
+   54,
+   3
+  ],
+  [
+   54,
+   7
+  ],
+  [
+   55,
+   1
+  ],
+  [
+   55,
+   25
+  ],
+  [
+   55,
+   44
+  ],
+  [
+   55,
+   54
+  ],
+  [
+   56,
+   1
+  ],
+  [
+   56,
+   20
+  ],
+  [
+   56,
+   41
+  ],
+  [
+   56,
+   49
+  ],
+  [
+   56,
+   50
+  ],
+  [
+   57,
+   1
+  ],
+  [
+   57,
+   7
+  ],
+  [
+   57,
+   49
+  ],
+  [
+   57,
+   50
+  ],
+  [
+   58,
+   1
+  ],
+  [
+   58,
+   5
+  ],
+  [
+   58,
+   6
+  ],
+  [
+   58,
+   50
+  ],
+  [
+   59,
+   1
+  ],
+  [
+   59,
+   2
+  ],
+  [
+   59,
+   5
+  ],
+  [
+   59,
+   7
+  ],
+  [
+   59,
+   11
+  ],
+  [
+   59,
+   15
+  ],
+  [
+   59,
+   20
+  ],
+  [
+   59,
+   24
+  ],
+  [
+   59,
+   26
+  ],
+  [
+   59,
+   27
+  ],
+  [
+   59,
+   28
+  ],
+  [
+   59,
+   30
+  ],
+  [
+   59,
+   32
+  ],
+  [
+   59,
+   36
+  ],
+  [
+   59,
+   37
+  ],
+  [
+   59,
+   41
+  ],
+  [
+   59,
+   58
+  ],
+  [
+   60,
+   2
+  ],
+  [
+   60,
+   59
+  ]
+ ],
+ "hubs": [
+  {
+   "name": "Icosahedron",
+   "kind": "shape",
+   "regex": "(?i)icosahedr",
+   "note": "Stop 1's twenty-faced solid and its relatives",
+   "members": [
+    {
+     "stop": 10,
+     "count": 4,
+     "lines": [
+      "Icosahedron with opposite points identified: 6, 15, 10 cells; Z, Z2, 0 | held",
+      "binary_icosahedral (120 rows): the quaternions, their orders and the multiplication table."
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 12,
+     "count": 2,
+     "lines": [
+      "PSL(2, p) acts on a triangulated surface with (p^2 - 1)/2 vertices: tetrahedron (p = 3), icosahedron (5),",
+      "Stop 1: tetrahedron, octahedron and icosahedron surfaces; the cell counts of X(3) and X(5)."
+     ],
+     "names_earlier_member": [
+      10
+     ]
+    },
+    {
+     "stop": 13,
+     "count": 2,
+     "lines": [
+      "The degrees 12, 20, 30 are the icosahedron's vertices, faces and edges; 6, 8, 12 the octahedron's.",
+      "Stop 1: icosahedron and octahedron face counts; the order of E6; face counts of 20 fully ringed polytopes."
+     ],
+     "names_earlier_member": [
+      10,
+      12
+     ]
+    },
+    {
+     "stop": 14,
+     "count": 2,
+     "lines": [
+      "Betti numbers of face rings: simplex 1, 1; orthoplex binomial; n-gon by formula; icosahedron symmetric of length 10 starting 1, 36 | held (19 complexes)",
+      "tools. For the icosahedron: 1, 36, 160, 327, 412, 412, 327, 160, 36, 1."
+     ],
+     "names_earlier_member": [
+      10,
+      13
+     ]
+    },
+    {
+     "stop": 20,
+     "count": 2,
+     "lines": [
+      "cube's and icosahedron's defects and their 9 and 15 mirrors; counts of polynomials for the trivial group.",
+      "60 (the mirrors); everything 1. For the icosahedron on the 2-sphere: 45 fix nothing, and all 45 reverse"
+     ],
+     "names_earlier_member": [
+      10,
+      12,
+      13
+     ]
+    },
+    {
+     "stop": 21,
+     "count": 1,
+     "lines": [
+      "12 vertices of an icosahedron; along axes of order 3 and 2, over a dodecahedron (6 each) and an"
+     ],
+     "names_earlier_member": [
+      10,
+      12,
+      20
+     ]
+    },
+    {
+     "stop": 22,
+     "count": 4,
+     "lines": [
+      "60 rotations of stop 1's icosahedron, each twice. For the quarks' su(3), three triplets combine into",
+      "octahedron and cube, 5 for the icosahedron and dodecahedron. The 60 and 1,080 stabiliser states do so up"
+     ],
+     "names_earlier_member": [
+      10,
+      20,
+      21
+     ]
+    },
+    {
+     "stop": 23,
+     "count": 3,
+     "lines": [
+      "The Lorentz group from 2 x 2 matrices; composition of boosts; the sky (circles, cross-ratios of stop 1's icosahedron); spinors; the Lorentz algebra from Dirac's matrices; polarisations | held (19 rows)",
+      "icosahedron as stars, all 495 cross-ratios stay fixed while the angles between them change. A spinor is"
+     ],
+     "names_earlier_member": [
+      10,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "stop": 24,
+     "count": 5,
+     "lines": [
+      "cross-polytope, 27 for the 120-cell. The polynomial has whole-number coefficients: for the icosahedron",
+      "written down without any eigenvector, from stop 13's character table of the binary icosahedral group:"
+     ],
+     "names_earlier_member": [
+      10,
+      13,
+      20
+     ]
+    },
+    {
+     "stop": 25,
+     "count": 5,
+     "lines": [
+      "order tetrahedron, cube, octahedron, dodecahedron, icosahedron. It does not: the values are 0.9611,",
+      "icosahedron | 0.81587 | 1.0140 | 0.9828 | 0.9366 | 0.74"
+     ],
+     "names_earlier_member": [
+      24
+     ]
+    },
+    {
+     "stop": 26,
+     "count": 2,
+     "lines": [
+      "octahedron and icosahedron (24, 48, 120), and to stop 13 where it has the group; that clause (D2b) held.",
+      "Stop 1: the reflection groups of the tetrahedron, octahedron, icosahedron (orders 24, 48, 120)."
+     ],
+     "names_earlier_member": [
+      13,
+      22,
+      24
+     ]
+    },
+    {
+     "stop": 28,
+     "count": 4,
+     "lines": [
+      "icosahedron, the three Lagrange points and their Jacobi constants, the figure-eight's starting values",
+      "octahedron, dodecahedron and icosahedron. The hollow shells have exactly 5/3 of those. A body with"
+     ],
+     "names_earlier_member": [
+      20,
+      22,
+      23,
+      25
+     ]
+    },
+    {
+     "stop": 29,
+     "count": 4,
+     "lines": [
+      "dual polytope: the cube's is the cross-polytope, the dodecahedron's the icosahedron, and the simplex",
+      "volume at most. The other symmetric regular polytopes lie between: 14.08 for the icosahedron and"
+     ],
+     "names_earlier_member": [
+      20,
+      22,
+      24,
+      25
+     ]
+    },
+    {
+     "stop": 30,
+     "count": 4,
+     "lines": [
+      "triangle, square, tetrahedron, octahedron and cube; 0.3820 for the pentagon and the icosahedron; 1/3",
+      "the octahedron, 2.582 for the icosahedron, 2.330 for the dodecahedron. The cube and the square give"
+     ],
+     "names_earlier_member": [
+      25,
+      29
+     ]
+    },
+    {
+     "stop": 31,
+     "count": 2,
+     "lines": [
+      "dodecahedron, icosahedron.",
+      "Dodecahedron and icosahedron: V(A, A, B) = 6.545085 and V(A, B, B) = 4.045085, which are"
+     ],
+     "names_earlier_member": [
+      20,
+      25,
+      29,
+      30
+     ]
+    },
+    {
+     "stop": 32,
+     "count": 2,
+     "lines": [
+      "octahedron), 0.205 (dodecahedron and icosahedron).",
+      "Open sets of the larger shapes: 21,655,879,925 for the dodecahedron and the icosahedron alike,"
+     ],
+     "names_earlier_member": [
+      10,
+      12,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "stop": 33,
+     "count": 2,
+     "lines": [
+      "on the solids (to 20,352,865 for the icosahedron) and the lengths of their recurrences, the four",
+      "cube w(t+4) = 10 w(t+2) - 9 w(t); icosahedron w(t+4) = 4 w(t+3) + 10 w(t+2) - 20 w(t+1) - 25 w(t);"
+     ],
+     "names_earlier_member": [
+      20,
+      32
+     ]
+    },
+    {
+     "stop": 34,
+     "count": 2,
+     "lines": [
+      "25.00 (cube), 25.11 (icosahedron), 25.13 (dodecahedron), against 25.133 for the round sphere, which",
+      "together for the icosahedron (2.991 times) and the dodecahedron (2.9975 times). On a round sphere it"
+     ],
+     "names_earlier_member": [
+      10,
+      32
+     ]
+    },
+    {
+     "stop": 35,
+     "count": 7,
+     "lines": [
+      "(V - 1)/E: 1/2, 5/12, 7/12, 11/30, 19/30 for the tetrahedron, octahedron, cube, icosahedron,",
+      "takes on average 6, 10, 15, 35 steps (octahedron, cube, icosahedron, dodecahedron), and the chance of"
+     ],
+     "names_earlier_member": [
+      20,
+      25,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "stop": 36,
+     "count": 1,
+     "lines": [
+      "tetrahedron, cube, octahedron, dodecahedron, icosahedron, the same for every face."
+     ],
+     "names_earlier_member": [
+      25,
+      32,
+      34
+     ]
+    },
+    {
+     "stop": 37,
+     "count": 3,
+     "lines": [
+      "those of the tetrahedron, octahedron and icosahedron only tremble (they stay within 0.00003 of their",
+      "cube, icosahedron, dodecahedron): the same counts as for the charges of stop 35."
+     ],
+     "names_earlier_member": [
+      25,
+      32,
+      34,
+      35
+     ]
+    },
+    {
+     "stop": 38,
+     "count": 5,
+     "lines": [
+      "Geodesic grids from the icosahedron: counts, neighbours, areas | held (18)",
+      "Geodesic grids. Cutting each face of the icosahedron into nu^2 triangles and pushing the corners out"
+     ],
+     "names_earlier_member": [
+      25,
+      34,
+      35
+     ]
+    },
+    {
+     "stop": 39,
+     "count": 3,
+     "lines": [
+      "icosahedron). The planets' neighbouring ratios are 0.546, 0.293, 0.656, 0.723, 0.535 from Saturn",
+      "inwards. Kepler's order (cube, tetrahedron, dodecahedron, icosahedron, octahedron) is the best"
+     ],
+     "names_earlier_member": [
+      23,
+      28,
+      29,
+      35
+     ]
+    },
+    {
+     "stop": 41,
+     "count": 2,
+     "lines": [
+      "as the largest multiplicity: 3 for the tetrahedron, octahedron and cube, 5 for the icosahedron and",
+      "32 of 56 on the cube, 192 of 792 fives on the icosahedron, 4,224 of 15,504 on the dodecahedron. No"
+     ],
+     "names_earlier_member": [
+      20,
+      33
+     ]
+    },
+    {
+     "stop": 42,
+     "count": 1,
+     "lines": [
+      "certainly on a simplex, 1/2 on the cube and icosahedron, 1/5 on the dodecahedron, 13/120 on the"
+     ],
+     "names_earlier_member": [
+      20,
+      37,
+      41
+     ]
+    },
+    {
+     "stop": 43,
+     "count": 2,
+     "lines": [
+      "3 for every cross-polytope and cube, 5 for the icosahedron, dodecahedron and 24-cell, and 11 for the",
+      "0.556 (tetrahedron), 0.583 (octahedron), 0.259 (cube), 0.440 (icosahedron), 0.136 (dodecahedron),"
+     ],
+     "names_earlier_member": [
+      20,
+      35
+     ]
+    },
+    {
+     "stop": 44,
+     "count": 6,
+     "lines": [
+      "theorem; the half-jump limit was a sharper claim and the icosahedral die (20 faces) came within 2.6% of",
+      "icosahedron."
+     ],
+     "names_earlier_member": [
+      20,
+      25,
+      35,
+      41
+     ]
+    },
+    {
+     "stop": 45,
+     "count": 1,
+     "lines": [
+      "tetrahedron, octahedron, icosahedron and dodecahedron at least one edge of every face is unhappy. The"
+     ],
+     "names_earlier_member": [
+      10,
+      20,
+      25,
+      29,
+      41
+     ]
+    },
+    {
+     "stop": 46,
+     "count": 4,
+     "lines": [
+      "Caspar and Klug's capsids folded onto stop 1's icosahedron; stop 38's grids | held (14 rows)",
+      "What each check is worth. B1 builds each lattice from stop 1's icosahedron, including the six chiral"
+     ],
+     "names_earlier_member": [
+      25,
+      33,
+      38
+     ]
+    },
+    {
+     "stop": 47,
+     "count": 3,
+     "lines": [
+      "opposite faces of the icosahedron and dodecahedron into two groups (an unjudged table). After both fixes the",
+      "even shares 1/5 and 1/11. The octahedron (0.1369, 0.1488, 0.1428) spreads 8% about 1/7 and the icosahedron"
+     ],
+     "names_earlier_member": [
+      25,
+      34,
+      36
+     ]
+    },
+    {
+     "stop": 48,
+     "count": 1,
+     "lines": [
+      "icosahedron, dodecahedron, 600-cell or 120-cell (600-cell: 2.29 against a top of 6.55)."
+     ],
+     "names_earlier_member": [
+      31,
+      43
+     ]
+    },
+    {
+     "stop": 49,
+     "count": 3,
+     "lines": [
+      "tetrahedron 8, cuboctahedron 8, icosahedron 9, dodecahedron 12, truncated cube 16, truncated octahedron 12,",
+      "icosahedron 36, rhombicosidodecahedron 40. The largest ratio to V/2 is 52/28 = 1.86 on 7d-0007 (56 corners,"
+     ],
+     "names_earlier_member": [
+      33,
+      44
+     ]
+    },
+    {
+     "stop": 51,
+     "count": 1,
+     "lines": [
+      "Theta exceeds the independence number by 0.708 on the icosahedron and 0.541 on the dodecahedron; on the tetrahedron,"
+     ],
+     "names_earlier_member": [
+      49
+     ]
+    },
+    {
+     "stop": 56,
+     "count": 2,
+     "lines": [
+      "A SAT solver searches yes/no assignments; colouring a graph is such a search. It finds that the icosahedron needs 4",
+      "Distinct positive eigenvalues (Sturm at 0): tetrahedron 1, octahedron 1, cube 2, icosahedron 2, dodecahedron 3."
+     ],
+     "names_earlier_member": [
+      20,
+      41,
+      49
+     ]
+    }
+   ],
+   "first": 10,
+   "last": 56,
+   "linked": {
+    "n": 33,
+    "of": 33,
+    "random_mean_share": 0.945,
+    "random_share_at_least": 0.1817
+   },
+   "linked_without_stop1": {
+    "n": 33,
+    "of": 33,
+    "random_mean_share": 0.9,
+    "random_share_at_least": 0.0328
+   }
+  },
+  {
+   "name": "Cube and hypercube",
+   "kind": "shape",
+   "regex": "(?i)\\bcubes?\\b(?!'s? law| law| root)|tesseract|hypercube|\\d-cubes?\\b",
+   "note": "The cube in any dimension",
+   "members": [
+    {
+     "stop": 1,
+     "count": 1,
+     "lines": [
+      "5. Not in this slice: prisms and other products of shapes, snubs and other alternations (snub cube,"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 18,
+     "count": 1,
+     "lines": [
+      "are divisor sums (240, 2160, 6720, ... = 240 times the sum of cubes of divisors). The function j, evaluated"
+     ],
+     "names_earlier_member": [
+      1
+     ]
+    },
+    {
+     "stop": 20,
+     "count": 1,
+     "lines": [
+      "cube's and icosahedron's defects and their 9 and 15 mirrors; counts of polynomials for the trivial group."
+     ],
+     "names_earlier_member": [
+      1,
+      18
+     ]
+    },
+    {
+     "stop": 22,
+     "count": 1,
+     "lines": [
+      "octahedron and cube, 5 for the icosahedron and dodecahedron. The 60 and 1,080 stabiliser states do so up"
+     ],
+     "names_earlier_member": [
+      1,
+      20
+     ]
+    },
+    {
+     "stop": 24,
+     "count": 2,
+     "lines": [
+      "the cube it did (degree 3 where 4 is right). Replaced by one exact Newton step, and by the largest",
+      "Measured on the icosahedron: slopes -1.008 and -2.0000. On the tesseract the four directions of edges"
+     ],
+     "names_earlier_member": [
+      1,
+      20
+     ]
+    },
+    {
+     "stop": 25,
+     "count": 9,
+     "lines": [
+      "Capacity of the five regular solids: the cube's value, bounds, two orderings, face-centre density | **failed** (21): one ordering is wrong",
+      "order tetrahedron, cube, octahedron, dodecahedron, icosahedron. It does not: the values are 0.9611,"
+     ],
+     "names_earlier_member": [
+      1,
+      24
+     ]
+    },
+    {
+     "stop": 28,
+     "count": 3,
+     "lines": [
+      "its centre: 1/20, 1/6, 1/10, 0.6074, 0.2618 of mass times edge squared for the tetrahedron, cube,",
+      "(6 in three dimensions, 10 in four, up to 36 in eight). The cubes, the dodecahedron and the 120-cell"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      22,
+      25
+     ]
+    },
+    {
+     "stop": 29,
+     "count": 11,
+     "lines": [
+      "Khinchin's inequality by exact enumeration; central slices of the unit cube | held (18)",
+      "gives the cube; by the sum of the coordinates, the cross-polytope; by Pythagoras, the round ball."
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      22,
+      24,
+      25
+     ]
+    },
+    {
+     "stop": 30,
+     "count": 9,
+     "lines": [
+      "A coordinate on a high-dimensional sphere; shells of balls; the cube against balls | held (18)",
+      "classical fractals, Fubini's pi/4 and -pi/4. Statistical checks (the sampled sphere, cube and"
+     ],
+     "names_earlier_member": [
+      1,
+      25,
+      29
+     ]
+    },
+    {
+     "stop": 31,
+     "count": 3,
+     "lines": [
+      "0.9770 for the 12-gon; 0.3023, 0.5236, 0.6046, 0.7547, 0.8288 for the tetrahedron, cube, octahedron,",
+      "the mixed volumes. Brunn and Minkowski's inequality holds with gaps between 0.119 (cube and octahedron)"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      25,
+      29,
+      30
+     ]
+    },
+    {
+     "stop": 32,
+     "count": 3,
+     "lines": [
+      "tetrahedron one of 14 points with 166 open sets, the cube and the octahedron 26 points with 15,935",
+      "circle. Between the unit sphere and the solids inside it: 0.667 (tetrahedron), 0.423 (cube and"
+     ],
+     "names_earlier_member": [
+      1,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "stop": 33,
+     "count": 2,
+     "lines": [
+      "and the rule is fixed by the eigenvalues stop 20 found: for the cube 1, 0, 3, 0, 21, 0, 183, ... with",
+      "cube w(t+4) = 10 w(t+2) - 9 w(t); icosahedron w(t+4) = 4 w(t+3) + 10 w(t+2) - 20 w(t+1) - 25 w(t);"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      32
+     ]
+    },
+    {
+     "stop": 34,
+     "count": 2,
+     "lines": [
+      "25.00 (cube), 25.11 (icosahedron), 25.13 (dodecahedron), against 25.133 for the round sphere, which",
+      "for the octahedron (2.45 and 3.48 times); three then two for the cube (2.76 and 3.39 times); five"
+     ],
+     "names_earlier_member": [
+      1,
+      32
+     ]
+    },
+    {
+     "stop": 35,
+     "count": 14,
+     "lines": [
+      "are recalled numbers confirmed by a source; that the cube and the dodecahedron are saddles was less",
+      "(V - 1)/E: 1/2, 5/12, 7/12, 11/30, 19/30 for the tetrahedron, octahedron, cube, icosahedron,"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      25,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "stop": 36,
+     "count": 1,
+     "lines": [
+      "tetrahedron, cube, octahedron, dodecahedron, icosahedron, the same for every face."
+     ],
+     "names_earlier_member": [
+      1,
+      25,
+      32,
+      34
+     ]
+    },
+    {
+     "stop": 37,
+     "count": 3,
+     "lines": [
+      "b. Two thresholds had no derivation. Q3 (c) says the cube's vortices leave their corners by 0.1 before",
+      "corners); those of the cube and the dodecahedron run away, at rates 0.154 and 0.498, and are far"
+     ],
+     "names_earlier_member": [
+      1,
+      25,
+      32,
+      34,
+      35
+     ]
+    },
+    {
+     "stop": 38,
+     "count": 6,
+     "lines": [
+      "Gravity above a buried cube: Gauss's mean, weaker over faces, the 4th power | held (5)",
+      "A buried cube. From far off a cube pulls like a point. Closer in, it pulls a little less straight"
+     ],
+     "names_earlier_member": [
+      1,
+      25,
+      34,
+      35
+     ]
+    },
+    {
+     "stop": 39,
+     "count": 3,
+     "lines": [
+      "inner sphere over its outer is 1/3 (tetrahedron), 0.577 (cube, octahedron) and 0.795 (dodecahedron,",
+      "inwards. Kepler's order (cube, tetrahedron, dodecahedron, icosahedron, octahedron) is the best"
+     ],
+     "names_earlier_member": [
+      1,
+      28,
+      29,
+      35
+     ]
+    },
+    {
+     "stop": 40,
+     "count": 7,
+     "lines": [
+      "Steiner's shortest networks on the regular polygons and the cube | held (7)",
+      "hand values for n = 3, 4 and against the trees without extra points for n = 6, 7, 8; the cube's tree"
+     ],
+     "names_earlier_member": [
+      1,
+      25,
+      31,
+      32,
+      39
+     ]
+    },
+    {
+     "stop": 41,
+     "count": 5,
+     "lines": [
+      "20's second eigenvalue: 0.146 for the 120-cell, 0.764 for the dodecahedron, 2 for every hypercube, up",
+      "step on the 120-cell, 0.75 on the dodecahedron, 0.5 on the cube. On a simplex (every corner joined to"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      33
+     ]
+    },
+    {
+     "stop": 42,
+     "count": 2,
+     "lines": [
+      "certainly on a simplex, 1/2 on the cube and icosahedron, 1/5 on the dodecahedron, 13/120 on the",
+      "600-cell, 1/120 on the 120-cell, 9/256 on the 8-cube."
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      37,
+      41
+     ]
+    },
+    {
+     "stop": 43,
+     "count": 3,
+     "lines": [
+      "3 for every cross-polytope and cube, 5 for the icosahedron, dodecahedron and 24-cell, and 11 for the",
+      "0.556 (tetrahedron), 0.583 (octahedron), 0.259 (cube), 0.440 (icosahedron), 0.136 (dodecahedron),"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      35
+     ]
+    },
+    {
+     "stop": 44,
+     "count": 4,
+     "lines": [
+      "corner takes 5.5 steps on the tetrahedron, 11.8 on the octahedron, 21.0 on the cube, 37.7 on the",
+      "unit cube, 0.912 for the tetrahedron, 2.643 for the dodecahedron."
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      25,
+      35,
+      41
+     ]
+    },
+    {
+     "stop": 45,
+     "count": 7,
+     "lines": [
+      "its neighbours. On the cube that is possible. On a triangle it is not: one pair must agree. On the",
+      "6, 18, 72 and 250. The cube has 2."
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      25,
+      29,
+      41
+     ]
+    },
+    {
+     "stop": 47,
+     "count": 4,
+     "lines": [
+      "View factors: cube 0.199825 (opposite) and 0.200044 (adjacent), tetrahedron 1/3 | held (42)",
+      "Radiation inside a solid. Each face glows evenly; what share of its light lands on each other face? For a cube,"
+     ],
+     "names_earlier_member": [
+      1,
+      25,
+      34,
+      36
+     ]
+    },
+    {
+     "stop": 48,
+     "count": 8,
+     "lines": [
+      "Spring networks: swelling mode of 39 regular shapes, simplex and cube spectra | held (53)",
+      "design strengths (the 24-cell's 5 gives isotropy; the cube and cross-polytopes' 3 do not). E4 met 1e-6 with room"
+     ],
+     "names_earlier_member": [
+      1,
+      31,
+      43
+     ]
+    },
+    {
+     "stop": 49,
+     "count": 11,
+     "lines": [
+      "Diameters of 373 shapes within the Hirsch bound; tight for simplices and cubes; stop 44's diameters; permutohedra | held (377)",
+      "on simplices and cubes. O3: 600 linear programs, every one landing exactly on a permutation matrix, against 8!"
+     ],
+     "names_earlier_member": [
+      1,
+      33,
+      44
+     ]
+    },
+    {
+     "stop": 50,
+     "count": 10,
+     "lines": [
+      "Gray codes walk stop 1's d-cubes; Hamiltonian cycles 3, 16, 6, 1280, 30, 1344 | held (13)",
+      "Batcher's and bitonic networks: sizes, depths, sort every 0-1 corner of the cube | held (8)"
+     ],
+     "names_earlier_member": [
+      1,
+      49
+     ]
+    },
+    {
+     "stop": 51,
+     "count": 3,
+     "lines": [
+      "A binary code is a chosen set of corners of a high-dimensional cube; errors move a word to a nearby corner. Hamming's",
+      "codes pick corners so that the balls of radius 1 around them fill the cube exactly with no overlap (perfect). The 7"
+     ],
+     "names_earlier_member": [
+      1,
+      49
+     ]
+    },
+    {
+     "stop": 53,
+     "count": 2,
+     "lines": [
+      "Stop 1's polygons and polytopes (hexagon, cube, truncated octahedron, the cuboctahedron's polar, tesseract, 24-cell);"
+     ],
+     "names_earlier_member": [
+      1,
+      45
+     ]
+    },
+    {
+     "stop": 56,
+     "count": 1,
+     "lines": [
+      "Distinct positive eigenvalues (Sturm at 0): tetrahedron 1, octahedron 1, cube 2, icosahedron 2, dodecahedron 3."
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      41,
+      49,
+      50
+     ]
+    },
+    {
+     "stop": 57,
+     "count": 4,
+     "lines": [
+      "stop 50's permutohedra and Boolean cube (stop 50's Dedekind numbers count this cube's antichains).",
+      "other's upside-down); likewise the 16-cell and tesseract (707 each), and the 5-cross-polytope and 5-cube (3,369 each)."
+     ],
+     "names_earlier_member": [
+      1,
+      49,
+      50
+     ]
+    }
+   ],
+   "first": 1,
+   "last": 57,
+   "linked": {
+    "n": 31,
+    "of": 31,
+    "random_mean_share": 0.936,
+    "random_share_at_least": 0.1747
+   },
+   "linked_without_stop1": {
+    "n": 30,
+    "of": 31,
+    "random_mean_share": 0.885,
+    "random_share_at_least": 0.1375
+   }
+  },
+  {
+   "name": "Simplex",
+   "kind": "shape",
+   "regex": "(?i)simplex|simplices",
+   "note": "The triangle, tetrahedron and their higher kin",
+   "members": [
+    {
+     "stop": 10,
+     "count": 2,
+     "lines": [
+      "antipodal quotient, and whole-number homology of the quotient where every face is a simplex.",
+      "Among the 217 shapes, 134 are centrally symmetric; 19 of those have only simplices as faces (11 polygons,"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 12,
+     "count": 3,
+     "lines": [
+      "simplex has a natural order of its vertices that all rotations respect; it is the sum over tetrahedra of",
+      "Products of sphere boundaries of simplices, up to S3 x S3 (25 vertices, 500 top simplices)."
+     ],
+     "names_earlier_member": [
+      10
+     ]
+    },
+    {
+     "stop": 14,
+     "count": 1,
+     "lines": [
+      "Betti numbers of face rings: simplex 1, 1; orthoplex binomial; n-gon by formula; icosahedron symmetric of length 10 starting 1, 36 | held (19 complexes)"
+     ],
+     "names_earlier_member": [
+      10
+     ]
+    },
+    {
+     "stop": 21,
+     "count": 3,
+     "lines": [
+      "The moment map of projective space is uniform on the simplex; volumes pi^n/n! | held (212 statistics)",
+      "gives a point spread evenly over a simplex (for the ordinary sphere this is Archimedes's theorem that the"
+     ],
+     "names_earlier_member": [
+      10,
+      12
+     ]
+    },
+    {
+     "stop": 24,
+     "count": 1,
+     "lines": [
+      "degree is the number of distinct eigenvalues stop 20 found: 2 for every simplex, 3 for every"
+     ],
+     "names_earlier_member": [
+      10
+     ]
+    },
+    {
+     "stop": 28,
+     "count": 6,
+     "lines": [
+      "Masses and springs on stop 20's 23 regular polytopes: traces, motions without energy, the simplices' modes | held (41)",
+      "simplices' spectra, the 5/3 rule for hollow solids, the frequencies at the triangular points, the"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 29,
+     "count": 5,
+     "lines": [
+      "the build: the simplex's volume product, the facets through a corner, the best constants sqrt(x(1 - x))",
+      "dual polytope: the cube's is the cross-polytope, the dodecahedron's the icosahedron, and the simplex"
+     ],
+     "names_earlier_member": [
+      24
+     ]
+    },
+    {
+     "stop": 41,
+     "count": 4,
+     "lines": [
+      "cannot be measured for simplices (lambda_2 = lambda_max: one step already gives agreement) and that",
+      "I corrected a miscount (five simplices; there are six, with the tetrahedron and the 5-cell). All"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 42,
+     "count": 1,
+     "lines": [
+      "certainly on a simplex, 1/2 on the cube and icosahedron, 1/5 on the dodecahedron, 13/120 on the"
+     ],
+     "names_earlier_member": [
+      41
+     ]
+    },
+    {
+     "stop": 43,
+     "count": 2,
+     "lines": [
+      "average low-degree polynomials exactly as the whole sphere does. Up to degree 2 for every simplex,",
+      "3. Not found in a source (rows 888, 889, 891, 893): the strengths of the simplices, cubes,"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 48,
+     "count": 5,
+     "lines": [
+      "Spring networks: swelling mode of 39 regular shapes, simplex and cube spectra | held (53)",
+      "all simplices are rigid with spare bars: the 600-cell has 250 independent ways to pre-stress its bars."
+     ],
+     "names_earlier_member": [
+      43
+     ]
+    },
+    {
+     "stop": 49,
+     "count": 5,
+     "lines": [
+      "Diameters of 373 shapes within the Hirsch bound; tight for simplices and cubes; stop 44's diameters; permutohedra | held (377)",
+      "on simplices and cubes. O3: 600 linear programs, every one landing exactly on a permutation matrix, against 8!"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 56,
+     "count": 2,
+     "lines": [
+      "8-simplices and 7-, 8-cross-polytopes; caught before the judge), and a smoke test showed the 2-state busy beaver values",
+      "362,880 colourings of the 8-simplex, each found and counted. L3 runs every 2- and 3-state machine in tree normal form"
+     ],
+     "names_earlier_member": [
+      41,
+      49
+     ]
+    }
+   ],
+   "first": 10,
+   "last": 56,
+   "linked": {
+    "n": 8,
+    "of": 12,
+    "random_mean_share": 0.677,
+    "random_share_at_least": 0.5948
+   },
+   "linked_without_stop1": {
+    "n": 8,
+    "of": 12,
+    "random_mean_share": 0.591,
+    "random_share_at_least": 0.4382
+   }
+  },
+  {
+   "name": "24-, 120-, 600-cell",
+   "kind": "shape",
+   "regex": "24-cell|120-cell|600-cell",
+   "note": "The three exceptional regular shapes of 4 dimensions",
+   "members": [
+    {
+     "stop": 1,
+     "count": 1,
+     "lines": [
+      "snub dodecahedron, snub 24-cell), the grand antiprism, star (non-convex) shapes, tilings of flat and"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 10,
+     "count": 5,
+     "lines": [
+      "The 120 quaternions are closed under multiplication; hull = stop 1's 600-cell (120, 720, 1200, 600) | held; same mutual angles as stop 1's vertex table",
+      "The 600-cell's surface is a 3-sphere cut into 600 tetrahedra. Multiplying by a quaternion of the group"
+     ],
+     "names_earlier_member": [
+      1
+     ]
+    },
+    {
+     "stop": 11,
+     "count": 4,
+     "lines": [
+      "The category. Objects are the 12 kinds of subgroup H of the 600-cell's group G, each standing for the",
+      "\"H1 of the space\". The path rule (walk along edges of the 600-cell from 1 to h, then look at the loop this"
+     ],
+     "names_earlier_member": [
+      1,
+      10
+     ]
+    },
+    {
+     "stop": 12,
+     "count": 2,
+     "lines": [
+      "census (42 rows): one row for each class of freely acting subgroups of the 600-cell's 7,200 rotations:",
+      "order 120 have a single vertex: the group moves the 600-cell's vertices simply transitively."
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      11
+     ]
+    },
+    {
+     "stop": 13,
+     "count": 2,
+     "lines": [
+      "Singular points and diagrams. Each of the 12 kinds of subgroup of the 600-cell's group acts on the plane",
+      "2. The singularities are those of the 12 groups inside the 600-cell's group. The binary octahedral group"
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      12
+     ]
+    },
+    {
+     "stop": 14,
+     "count": 1,
+     "lines": [
+      "The 600-cell's face ring, divided by its 4 coordinate functions, has dimensions 1, 116, 366, 116 in"
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      13
+     ]
+    },
+    {
+     "stop": 15,
+     "count": 1,
+     "lines": [
+      "over R, C or the quaternions H, and a single number per representation says which. For the 600-cell's group:"
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      13,
+      14
+     ]
+    },
+    {
+     "stop": 20,
+     "count": 7,
+     "lines": [
+      "Vertex-graph spectra of 22 regular polytopes; the 600-cell's and its 42 quotients' from stop 13's character table; six smallest multiplicities = the smooth ones | held (22 + 42)",
+      "Spectra of graphs. The 600-cell's 120 vertices are a group, and its 12 neighbours of the identity a"
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      12,
+      13
+     ]
+    },
+    {
+     "stop": 21,
+     "count": 5,
+     "lines": [
+      "The Hopf map; the 600-cell's and 24-cell's vertices over polyhedra of stop 1; 72 great decagons | held",
+      "1/2, any two linked once. Along an axis of order 5 the 600-cell's 120 vertices lie 10 at a time over the"
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      12,
+      20
+     ]
+    },
+    {
+     "stop": 23,
+     "count": 2,
+     "lines": [
+      "same volume, always from above: 41% too much for the 5-cell, 2.0% for the 600-cell, 1.3% for the 120-cell."
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      20,
+      21
+     ]
+    },
+    {
+     "stop": 24,
+     "count": 11,
+     "lines": [
+      "23 graphs: minimal polynomial, spectral projections, the 600-cell's projections from characters, functions of the Laplace matrix, heat semigroup, product formulas | held (41 rows)",
+      "(L - m)/(e - m). For the 120-cell, with 27 eigenvalues some of them close together, that product is"
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      13,
+      20
+     ]
+    },
+    {
+     "stop": 28,
+     "count": 8,
+     "lines": [
+      "cross-polytopes, the icosahedron, the 24-cell and the 600-cell have only the rigid motions of space",
+      "(6 in three dimensions, 10 in four, up to 36 in eight). The cubes, the dodecahedron and the 120-cell"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      23
+     ]
+    },
+    {
+     "stop": 29,
+     "count": 9,
+     "lines": [
+      "2e-8, and for the 600-cell the polar of the polar came out with wrong points. Seen in the first",
+      "and the 24-cell are their own. Taking the polar twice gives the shape back (to 3e-14). The volume of"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      24
+     ]
+    },
+    {
+     "stop": 32,
+     "count": 1,
+     "lines": [
+      "59,757,702,069 for the tesseract and the 16-cell alike. The 24-cell's number was not reached."
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      12,
+      29
+     ]
+    },
+    {
+     "stop": 41,
+     "count": 3,
+     "lines": [
+      "20's second eigenvalue: 0.146 for the 120-cell, 0.764 for the dodecahedron, 2 for every hypercube, up",
+      "step on the 120-cell, 0.75 on the dodecahedron, 0.5 on the cube. On a simplex (every corner joined to"
+     ],
+     "names_earlier_member": [
+      1,
+      20
+     ]
+    },
+    {
+     "stop": 42,
+     "count": 2,
+     "lines": [
+      "600-cell, 1/120 on the 120-cell, 9/256 on the 8-cube."
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      41
+     ]
+    },
+    {
+     "stop": 43,
+     "count": 11,
+     "lines": [
+      "sum is below 8e-17, and the first one that is not zero is 0.0075 (120-cell) or larger; for the five",
+      "3 for every cross-polytope and cube, 5 for the icosahedron, dodecahedron and 24-cell, and 11 for the"
+     ],
+     "names_earlier_member": [
+      1,
+      20
+     ]
+    },
+    {
+     "stop": 44,
+     "count": 9,
+     "lines": [
+      "but the 24-cell's, 600-cell's and 120-cell's graphs are not: at distance 2 from a corner some corners",
+      "stop 20's eigenvalue products, up to 3.97e123 for the 600-cell); the connected edge sets. Independent"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      41
+     ]
+    },
+    {
+     "stop": 45,
+     "count": 2,
+     "lines": [
+      "24-cell for the four-dimensional D4. Each cell's volume is the square root of stop 7's determinant.",
+      "Stop 1: the five solids, the hexagon, cuboctahedron, truncated octahedron, 24-cell, the cube's"
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      20,
+      29,
+      41
+     ]
+    },
+    {
+     "stop": 48,
+     "count": 9,
+     "lines": [
+      "design strengths (the 24-cell's 5 gives isotropy; the cube and cross-polytopes' 3 do not). E4 met 1e-6 with room",
+      "all simplices are rigid with spare bars: the 600-cell has 250 independent ways to pre-stress its bars."
+     ],
+     "names_earlier_member": [
+      1,
+      43
+     ]
+    },
+    {
+     "stop": 49,
+     "count": 8,
+     "lines": [
+      "icosidodecahedron, the 600-cell, the 120-cell and the 720-corner permutohedron.",
+      "120-cell used its whole budget of 20 million steps. A published source says the 120-cell has such a cycle; I did"
+     ],
+     "names_earlier_member": [
+      1,
+      44
+     ]
+    },
+    {
+     "stop": 50,
+     "count": 3,
+     "lines": [
+      "600-cell and 120-cell). C5 pushes all 65,536 0-1 inputs through the 16-input networks and all 40,320 orders through",
+      "(14,400 for the 600-cell). The simple colour-refinement test is blind here: every corner looks the same to it."
+     ],
+     "names_earlier_member": [
+      1,
+      49
+     ]
+    },
+    {
+     "stop": 52,
+     "count": 3,
+     "lines": [
+      "2e-13), but I also said the residual one step earlier stays above 1e-4; on the 120-cell it was already 3.6e-6.",
+      "for the 120-cell's 27. N3 in 600-digit arithmetic: Newton's order 2.000000, the secant's 1.61811 against 1.61803. N4:"
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      28,
+      41,
+      43
+     ]
+    },
+    {
+     "stop": 53,
+     "count": 1,
+     "lines": [
+      "Stop 1's polygons and polytopes (hexagon, cube, truncated octahedron, the cuboctahedron's polar, tesseract, 24-cell);"
+     ],
+     "names_earlier_member": [
+      1,
+      45
+     ]
+    },
+    {
+     "stop": 56,
+     "count": 1,
+     "lines": [
+      "The rhombicuboctahedron, the rhombicosidodecahedron and the 24-cell are 3-colourable."
+     ],
+     "names_earlier_member": [
+      1,
+      20,
+      41,
+      49,
+      50
+     ]
+    },
+    {
+     "stop": 57,
+     "count": 6,
+     "lines": [
+      "about 4e-7, more than the 1e-7 tolerance, so facets of the truncated icosidodecahedron, the 600-cell and the 120-cell lost",
+      "corners and their lattices came out wrong (the 120-cell showed 148 corners). The 22 other lattices were already right"
+     ],
+     "names_earlier_member": [
+      1,
+      49,
+      50
+     ]
+    }
+   ],
+   "first": 1,
+   "last": 57,
+   "linked": {
+    "n": 25,
+    "of": 25,
+    "random_mean_share": 0.898,
+    "random_share_at_least": 0.1552
+   },
+   "linked_without_stop1": {
+    "n": 24,
+    "of": 25,
+    "random_mean_share": 0.832,
+    "random_share_at_least": 0.0935
+   }
+  },
+  {
+   "name": "E8 and its 240",
+   "kind": "shape",
+   "regex": "\\bE8\\b|\\bE_8\\b|240 roots|240 shortest|240-corner",
+   "note": "The 8-dimensional lattice and root system",
+   "members": [
+    {
+     "stop": 1,
+     "count": 1,
+     "lines": [
+      "11 known face-count lists, and 696,729,600 vertices for E8 fully ringed | held"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 3,
+     "count": 1,
+     "lines": [
+      "1. Missing groups on the finite side: B7, B8, D8, E7, E8 (too many elements for this method)."
+     ],
+     "names_earlier_member": [
+      1
+     ]
+    },
+    {
+     "stop": 7,
+     "count": 2,
+     "lines": [
+      "Densest in dimensions 1 to 8: A1, A2, A3, D4, D5, E6, E7, E8, with the predicted densities | held (among 62 lattices)",
+      "Points by distance: E8, D4, hexagonal, and sums of 2, 4, 8 squares | held"
+     ],
+     "names_earlier_member": [
+      3
+     ]
+    },
+    {
+     "stop": 10,
+     "count": 1,
+     "lines": [
+      "The largest Betti number of a Lie group in the table: 8 for A8 and E8, 10 for D8."
+     ],
+     "names_earlier_member": [
+      1
+     ]
+    },
+    {
+     "stop": 13,
+     "count": 1,
+     "lines": [
+      "Stop 2: 10 affine Cartan matrices with their marks; the Cartan matrices and root counts of A4, D5, E6, E7, E8."
+     ],
+     "names_earlier_member": [
+      1,
+      3,
+      7,
+      10
+     ]
+    },
+    {
+     "stop": 15,
+     "count": 5,
+     "lines": [
+      "Icosians: rank 8, closed, 120 of norm 1, trace form 625, the lattice E8; Hurwitz: rank 4, 24 of norm 1, trace form -4, the lattice D4 | held (see the correction)",
+      "is the E8 lattice: 240 shortest vectors (the 120 and their multiples by (1 - sqrt 5)/2), then 2,160, with"
+     ],
+     "names_earlier_member": [
+      1,
+      3,
+      7,
+      10,
+      13
+     ]
+    },
+    {
+     "stop": 16,
+     "count": 8,
+     "lines": [
+      "E6, E7, E8 from their lattices: dimensions 78, 133, 248; Jacobi identity; Killing form 24, 36, 60 times the Cartan matrix | held (Jacobi on every unordered triple, 2,970,878 in all)",
+      "Exactly 7 of 30 lattices of integral octonions are closed; Kirmse's is not; each has the 240 roots of E8 | held"
+     ],
+     "names_earlier_member": [
+      3,
+      13,
+      15
+     ]
+    },
+    {
+     "stop": 18,
+     "count": 4,
+     "lines": [
+      "Theta series of E8 and D4; j at the nine class-number-1 points; class polynomials; e^(pi sqrt 163) | held (12 shells, 62 discriminants)",
+      "the exponents of the reflection group of the same name minus 1. For E8: 0, 6, 10, 12, 16, 18, 22, 28"
+     ],
+     "names_earlier_member": [
+      1,
+      7,
+      13
+     ]
+    },
+    {
+     "stop": 20,
+     "count": 1,
+     "lines": [
+      "D6, D8, E8), 1 or 3 (D5, D7, E7), always 2 for x^2 y - y^3. The last is Thom's elliptic umbilic and"
+     ],
+     "names_earlier_member": [
+      1,
+      3,
+      7,
+      10,
+      13,
+      18
+     ]
+    },
+    {
+     "stop": 21,
+     "count": 3,
+     "lines": [
+      "the brackets alone, through the connection: every one of the 31 groups, from SU(2) (dimension 3) to E8",
+      "E8. Short-root planes have a half of that (a third for G2), in stop 2's numbers. Planes inside a torus"
+     ],
+     "names_earlier_member": [
+      1,
+      10,
+      16,
+      20
+     ]
+    },
+    {
+     "stop": 48,
+     "count": 4,
+     "lines": [
+      "Spring lattices on stop 7's lattices: isotropic exactly for A2, D4, E6, E7, E8; cubic constants | held (16)",
+      "directions than others; those whose neighbours are spread evenly enough (a 4-design: A2, D4, E6, E7, E8) respond"
+     ],
+     "names_earlier_member": [
+      1,
+      7
+     ]
+    },
+    {
+     "stop": 51,
+     "count": 6,
+     "lines": [
+      "E8 by Construction A: shells 240, 2160, 6720 = stop 7; the 240 = stop 1's 8d-0011 | held (4)",
+      "Construction A: integer vectors whose parities spell a codeword of the extended Hamming code, scaled, form the E8"
+     ],
+     "names_earlier_member": [
+      1,
+      7
+     ]
+    },
+    {
+     "stop": 53,
+     "count": 3,
+     "lines": [
+      "independent route through Conway and Sloane's decoders, agrees for all eight within 2.2 standard errors, including E8,",
+      "D4 0.0766, E8 0.0717. The cells are stop 1's polytopes, as stop 45 found."
+     ],
+     "names_earlier_member": [
+      1,
+      7
+     ]
+    },
+    {
+     "stop": 54,
+     "count": 4,
+     "lines": [
+      "Poisson summation on 14 lattices and their duals; stop 7's determinants and minimal vectors; E8 shells 240 sigma_3(m) | held (28)",
+      "stop 7. E8 is its own dual, and its points at each distance come in the numbers of a modular form: 240, 2,160, 6,720, ..."
+     ],
+     "names_earlier_member": [
+      1,
+      3,
+      7
+     ]
+    }
+   ],
+   "first": 1,
+   "last": 54,
+   "linked": {
+    "n": 13,
+    "of": 13,
+    "random_mean_share": 0.698,
+    "random_share_at_least": 0.094
+   },
+   "linked_without_stop1": {
+    "n": 11,
+    "of": 13,
+    "random_mean_share": 0.617,
+    "random_share_at_least": 0.122
+   }
+  },
+  {
+   "name": "Permutohedron",
+   "kind": "shape",
+   "regex": "(?i)permutohedr|permutahedr",
+   "note": "The shape whose corners are the orderings of n things",
+   "members": [
+    {
+     "stop": 49,
+     "count": 5,
+     "lines": [
+      "regular polytopes, the permutohedra). Plain depth-first search found 33; it gave up on the truncated",
+      "icosidodecahedron, the 600-cell, the 120-cell and the 720-corner permutohedron."
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 50,
+     "count": 6,
+     "lines": [
+      "Distance layers on stop 1's permutohedra = stop 6's q-factorials; worst-case comparisons of three sorts | held (31)",
+      "Sorting and the permutohedron: the corners of a permutohedron are the orderings of n things, and an edge swaps two"
+     ],
+     "names_earlier_member": [
+      49
+     ]
+    },
+    {
+     "stop": 57,
+     "count": 3,
+     "lines": [
+      "Permutations ordered by their inversions form a lattice whose diagram is the permutohedron of stops 49 and 50.",
+      "Stop 1's polytopes (f-vectors; the permutohedra as the weak order's diagram); stop 7's partition counts; stop 49's and"
+     ],
+     "names_earlier_member": [
+      49,
+      50
+     ]
+    }
+   ],
+   "first": 49,
+   "last": 57,
+   "linked": {
+    "n": 2,
+    "of": 2,
+    "random_mean_share": 0.232,
+    "random_share_at_least": 0.0882
+   },
+   "linked_without_stop1": {
+    "n": 2,
+    "of": 2,
+    "random_mean_share": 0.192,
+    "random_share_at_least": 0.0457
+   }
+  },
+  {
+   "name": "Golden ratio, Fibonacci",
+   "kind": "number",
+   "regex": "(?i)golden|Fibonacci",
+   "note": "(1 + sqrt 5)/2 and the sequence that tends to it",
+   "members": [
+    {
+     "stop": 15,
+     "count": 1,
+     "lines": [
+      "exactly the 120 vertices. They are the elements of norm 1; the golden ratio is in the ring and invertible."
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 24,
+     "count": 3,
+     "lines": [
+      "the golden ratio, -2.618. Looked at after the fact, not predicted: the ratios are -2.76, -2.72, -2.70,",
+      "(1 + 1.102/sqrt n + d(n)/n) times the power of the golden ratio fits with d(n) settling from 0.43 to"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 27,
+     "count": 5,
+     "lines": [
+      "Fibonacci and Lucas counts of words. Worked out by hand before the build: the midpoint path's length",
+      "Returns to a fixed arc of length 1/10 under the golden rotation come after 5, 8 or 13 steps, never"
+     ],
+     "names_earlier_member": [
+      24
+     ]
+    },
+    {
+     "stop": 28,
+     "count": 2,
+     "lines": [
+      "The golden ratio in the spectra: the dodecahedron's squared frequencies run from 3 - sqrt 5 = 0.7639",
+      "to 2.6180 (the golden ratio squared); the 120-cell's from 0.1459 to 2.6180; the icosahedron's from"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 31,
+     "count": 1,
+     "lines": [
+      "5 phi^2/2 and 5 phi/2 to 2e-14 (phi the golden ratio); the two ratios are 1.381966 and 1.145898."
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 33,
+     "count": 1,
+     "lines": [
+      "The largest number in any frieze of the 4-, 5-, 6-, 7-, 8-gon is 2, 3, 5, 8, 13: Fibonacci's numbers."
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 41,
+     "count": 4,
+     "lines": [
+      "Kalman's filter for a random walk: Fibonacci and the golden ratio | held (22)",
+      "Kalman's filter's uncertainty goes 1, 3/2, 8/5, 21/13, 55/34, ...: every other ratio of Fibonacci's"
+     ],
+     "names_earlier_member": [
+      33
+     ]
+    },
+    {
+     "stop": 46,
+     "count": 7,
+     "lines": [
+      "Vogel's sunflower: nearest neighbours a Fibonacci number apart | held (2,951)",
+      "Sunflowers. Place seeds one after another at the golden angle (137.5 degrees) and at distance sqrt n."
+     ],
+     "names_earlier_member": [
+      33
+     ]
+    },
+    {
+     "stop": 49,
+     "count": 3,
+     "lines": [
+      "d-cube's. Stop 44: the 23 regular graphs' diameters. Stop 33: Fibonacci numbers in Bland's rule (below).",
+      "2 F(d+1) - 1 with Fibonacci numbers (each count is the two before plus 1). A Fibonacci lower bound for Bland's rule"
+     ],
+     "names_earlier_member": [
+      33
+     ]
+    },
+    {
+     "stop": 52,
+     "count": 4,
+     "lines": [
+      "Newton order 2, secant order the golden ratio; Newton basins a third each | held (4)",
+      "Newton's method doubles the number of correct digits each step; the secant method multiplies them by the golden ratio."
+     ],
+     "names_earlier_member": [
+      28,
+      33,
+      41
+     ]
+    }
+   ],
+   "first": 15,
+   "last": 52,
+   "linked": {
+    "n": 5,
+    "of": 9,
+    "random_mean_share": 0.576,
+    "random_share_at_least": 0.5975
+   },
+   "linked_without_stop1": {
+    "n": 5,
+    "of": 9,
+    "random_mean_share": 0.498,
+    "random_share_at_least": 0.4983
+   }
+  },
+  {
+   "name": "Chebyshev",
+   "kind": "number",
+   "regex": "Chebyshev",
+   "note": "Chebyshev polynomials and points",
+   "members": [
+    {
+     "stop": 6,
+     "count": 1,
+     "lines": [
+      "Chebyshev on the circle, Legendre on the 2-sphere, SU(2) characters on the 3-sphere | held"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 19,
+     "count": 1,
+     "lines": [
+      "found for x^5 - x - 1 from its factors modulo primes. For the Chebyshev polynomials T5 and T7 the groups"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 24,
+     "count": 1,
+     "lines": [
+      "Chebyshev points gives the four predicted eigenvalues, but also a fifth, 0.021, that drifts with the"
+     ],
+     "names_earlier_member": [
+      6,
+      19
+     ]
+    },
+    {
+     "stop": 27,
+     "count": 3,
+     "lines": [
+      "The logistic map: Feigenbaum's constants, the map at r = 4 and Chebyshev's polynomials, the window of period 3 | held (49)",
+      "circle. The reason is exact: in other coordinates the map is Chebyshev's polynomial T_2, and those"
+     ],
+     "names_earlier_member": [
+      6,
+      24
+     ]
+    },
+    {
+     "stop": 29,
+     "count": 3,
+     "lines": [
+      "the Chebyshev constant 2.90. One recalled value was a little off: I remembered 10986.53 for 21 equally",
+      "spaced points: the bound is 10,987 for 21 points, against 2.90 at Chebyshev's points, and Runge's"
+     ],
+     "names_earlier_member": [
+      6,
+      24
+     ]
+    },
+    {
+     "stop": 33,
+     "count": 2,
+     "lines": [
+      "Schroeder, Chebyshev, Abel, the gamma function, Cauchy's equation and its stability | held (62)",
+      "Chebyshev's polynomials compose by multiplying their indices. For x - x^2 the iterates fall like 1/n,"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 52,
+     "count": 5,
+     "lines": [
+      "Chebyshev interpolation of Runge's function decays like rho^(-n); Lebesgue constants within Rivlin's bounds | held (254), after a judge fix",
+      "through Chebyshev points it converges, losing a factor 1.22 of error per degree, fixed by where the function's poles sit."
+     ],
+     "names_earlier_member": [
+      33
+     ]
+    },
+    {
+     "stop": 53,
+     "count": 3,
+     "lines": [
+      "clustered like t^2 near 0 and made the linear system singular at degree 62 (condition about 1e16; Chebyshev points in",
+      "What each check is worth. A1 converges to 5.5e-14 from a start that was deliberately not Chebyshev's points. A2: 64 E_64"
+     ],
+     "names_earlier_member": []
+    }
+   ],
+   "first": 6,
+   "last": 53,
+   "linked": {
+    "n": 4,
+    "of": 7,
+    "random_mean_share": 0.5,
+    "random_share_at_least": 0.453
+   },
+   "linked_without_stop1": {
+    "n": 4,
+    "of": 7,
+    "random_mean_share": 0.425,
+    "random_share_at_least": 0.3633
+   }
+  },
+  {
+   "name": "Mahonian, q-factorials",
+   "kind": "number",
+   "regex": "Mahonian|q-factorial|\\binversions\\b|Poincar[eé] polynomial",
+   "note": "Counting orderings by their inversions",
+   "members": [
+    {
+     "stop": 6,
+     "count": 3,
+     "lines": [
+      "q-factorial = stop 5's permutations by length | held (n = 2 to 9)",
+      "Matrix group sizes from the q-factorial; stop 5's 16 symmetry sizes follow | held (16 sizes also counted directly)"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 50,
+     "count": 4,
+     "lines": [
+      "Distance layers on stop 1's permutohedra = stop 6's q-factorials; worst-case comparisons of three sorts | held (31)",
+      "Counting corners by distance gives the same numbers as stop 6's q-factorials. Ford and Johnson's merge insertion sorts"
+     ],
+     "names_earlier_member": [
+      6
+     ]
+    },
+    {
+     "stop": 57,
+     "count": 1,
+     "lines": [
+      "Permutations ordered by their inversions form a lattice whose diagram is the permutohedron of stops 49 and 50."
+     ],
+     "names_earlier_member": [
+      50
+     ]
+    },
+    {
+     "stop": 58,
+     "count": 3,
+     "lines": [
+      "Elements by length = product over stop 1's degrees (Poincare polynomials), 19 groups | held (19)",
+      "stops 5 and 6 (length counts as q-factorials for type A, the special case n = 2 to 7 here)."
+     ],
+     "names_earlier_member": [
+      6,
+      50
+     ]
+    }
+   ],
+   "first": 6,
+   "last": 58,
+   "linked": {
+    "n": 3,
+    "of": 3,
+    "random_mean_share": 0.294,
+    "random_share_at_least": 0.0717
+   },
+   "linked_without_stop1": {
+    "n": 3,
+    "of": 3,
+    "random_mean_share": 0.245,
+    "random_share_at_least": 0.0238
+   }
+  },
+  {
+   "name": "Distinct eigenvalue counts",
+   "kind": "number",
+   "regex": "(?i)distinct eigenvalue",
+   "note": "How many different eigenvalues a shape's graph has",
+   "members": [
+    {
+     "stop": 24,
+     "count": 1,
+     "lines": [
+      "degree is the number of distinct eigenvalues stop 20 found: 2 for every simplex, 3 for every"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 33,
+     "count": 1,
+     "lines": [
+      "The rule is exactly as long as the list of distinct eigenvalues: 2, 3, 4, 4, 6."
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 41,
+     "count": 2,
+     "lines": [
+      "independent directions as the graph has distinct eigenvalues (2 for any simplex, 4 for the cube, 27",
+      "walks was the same count of distinct eigenvalues."
+     ],
+     "names_earlier_member": [
+      33
+     ]
+    },
+    {
+     "stop": 44,
+     "count": 1,
+     "lines": [
+      "layers. The class counts equal stop 20's number of distinct eigenvalues for all but the 120-cell (45"
+     ],
+     "names_earlier_member": [
+      41
+     ]
+    },
+    {
+     "stop": 52,
+     "count": 3,
+     "lines": [
+      "N2: conjugate gradients did stop after exactly stop 41's number of distinct eigenvalues on all 23 graphs (residual below",
+      "Conjugate gradients stop after stop 41's count of distinct eigenvalues, not one step before | FAILED (23)"
+     ],
+     "names_earlier_member": [
+      33,
+      41
+     ]
+    },
+    {
+     "stop": 56,
+     "count": 2,
+     "lines": [
+      "Sturm counts of exact characteristic polynomials = stop 41's distinct eigenvalues (18 graphs) | held after a reported fix (18)",
+      "Stop 41's (and stop 20's) distinct eigenvalue counts; stop 1's graphs; stop 49's bipartite graphs and colourings of two;"
+     ],
+     "names_earlier_member": [
+      41
+     ]
+    }
+   ],
+   "first": 24,
+   "last": 56,
+   "linked": {
+    "n": 4,
+    "of": 5,
+    "random_mean_share": 0.409,
+    "random_share_at_least": 0.1583
+   },
+   "linked_without_stop1": {
+    "n": 4,
+    "of": 5,
+    "random_mean_share": 0.343,
+    "random_share_at_least": 0.0775
+   }
+  },
+  {
+   "name": "Duality",
+   "kind": "idea",
+   "regex": "\\b[Dd]ual(?! Coxeter)",
+   "note": "Pairs that swap roles: polytope and dual, lattice and dual, primal and dual",
+   "members": [
+    {
+     "stop": 3,
+     "count": 3,
+     "lines": [
+      "All self-dual exactly when stop 1 says -1 is in the Weyl group | held",
+      "lie_irreps: 2,338 representations (highest weight of level up to 3): dimension, Casimir value, dual,"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 7,
+     "count": 7,
+     "lines": [
+      "Shortest vectors of the dual lattices | FAILED for the dual of A1: 2 vectors, I predicted 4. The other 16 cases held",
+      "The failure: I wrote \"the dual of A_n has 2(n+1) shortest vectors\". They are the weights of the"
+     ],
+     "names_earlier_member": [
+      3
+     ]
+    },
+    {
+     "stop": 13,
+     "count": 3,
+     "lines": [
+      "16 reflexive polygons; 12 with the dual; 5 smooth; the point-count identity for fully ringed polytopes | held (16 polygons, 20 polytopes)",
+      "Each has a dual; the two boundary counts always add to 12."
+     ],
+     "names_earlier_member": [
+      3,
+      7
+     ]
+    },
+    {
+     "stop": 20,
+     "count": 4,
+     "lines": [
+      "Angle defects of 16 shapes and their duals | held (16)",
+      "steps before it gave the same numbers on the rerun. A rounding in the construction of the duals, which"
+     ],
+     "names_earlier_member": [
+      3,
+      7,
+      13
+     ]
+    },
+    {
+     "stop": 29,
+     "count": 3,
+     "lines": [
+      "Duals. Every norm has a dual norm, whose unit ball is the polar body. For a polytope the polar is the",
+      "dual polytope: the cube's is the cross-polytope, the dodecahedron's the icosahedron, and the simplex"
+     ],
+     "names_earlier_member": [
+      20
+     ]
+    },
+    {
+     "stop": 31,
+     "count": 2,
+     "lines": [
+      "Convex duality. The Legendre transform of x^p/p is y^q/q with 1/p + 1/q = 1 (p = 1.5, 2, 3, 4, to",
+      "two duality statements for gauges, Gauss's constant as the capacity of the square, the rate of"
+     ],
+     "names_earlier_member": [
+      3,
+      20,
+      29
+     ]
+    },
+    {
+     "stop": 45,
+     "count": 6,
+     "lines": [
+      "Antiferromagnets on the five solids: ground states = twice the dual's perfect matchings | held (5 rows)",
+      "dual frame. The perfect matchings, counted afresh, are 3, 9, 36 and 125. M2's Onsager formula was"
+     ],
+     "names_earlier_member": [
+      7,
+      20,
+      29
+     ]
+    },
+    {
+     "stop": 49,
+     "count": 2,
+     "lines": [
+      "Assignment: the linear program lands on a permutation matrix; = brute force, Hungarian, dual | held (600)",
+      "4. Not found in a source (rows 993, 998, 1007, 1008): Hirsch tightness, strong duality, my independent-set argument,"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 54,
+     "count": 5,
+     "lines": [
+      "Poisson summation on 14 lattices and their duals; stop 7's determinants and minimal vectors; E8 shells 240 sigma_3(m) | held (28)",
+      "dual lattices' minimal vectors (A3* 8, E6* 54, E7* 56) equal stop 7's, which came from a different construction. H2's"
+     ],
+     "names_earlier_member": [
+      3,
+      7
+     ]
+    }
+   ],
+   "first": 3,
+   "last": 54,
+   "linked": {
+    "n": 7,
+    "of": 8,
+    "random_mean_share": 0.539,
+    "random_share_at_least": 0.1638
+   },
+   "linked_without_stop1": {
+    "n": 7,
+    "of": 8,
+    "random_mean_share": 0.465,
+    "random_share_at_least": 0.0535
+   }
+  },
+  {
+   "name": "Designs and cubature",
+   "kind": "idea",
+   "regex": "\\b\\d+-design|\\bt-design|spherical design|block design|design strength|cubature",
+   "note": "Point sets that average polynomials exactly",
+   "members": [
+    {
+     "stop": 5,
+     "count": 1,
+     "lines": [
+      "16 finite planes and 3-spaces are block designs with the predicted parameters | held"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 43,
+     "count": 1,
+     "lines": [
+      "The 23 polytopes' corners as spherical designs; the link to stop 35's gravity | held (23 rows)"
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 48,
+     "count": 3,
+     "lines": [
+      "design strengths (the 24-cell's 5 gives isotropy; the cube and cross-polytopes' 3 do not). E4 met 1e-6 with room",
+      "directions than others; those whose neighbours are spread evenly enough (a 4-design: A2, D4, E6, E7, E8) respond"
+     ],
+     "names_earlier_member": [
+      43
+     ]
+    },
+    {
+     "stop": 52,
+     "count": 2,
+     "lines": [
+      "What each check is worth. N1 (b) is a second, independent route to stop 43's design strengths (monomials instead of",
+      "Stop 43's design strengths (a second route), stop 41's and stop 20's distinct eigenvalue counts, stop 28's Kepler orbits,"
+     ],
+     "names_earlier_member": [
+      43
+     ]
+    }
+   ],
+   "first": 5,
+   "last": 52,
+   "linked": {
+    "n": 2,
+    "of": 3,
+    "random_mean_share": 0.293,
+    "random_share_at_least": 0.2265
+   },
+   "linked_without_stop1": {
+    "n": 2,
+    "of": 3,
+    "random_mean_share": 0.243,
+    "random_share_at_least": 0.1603
+   }
+  },
+  {
+   "name": "Coxeter groups",
+   "kind": "idea",
+   "regex": "Coxeter",
+   "note": "Groups generated by reflections",
+   "members": [
+    {
+     "stop": 1,
+     "count": 2,
+     "lines": [
+      "Coxeter number, degrees (eigenvalues of a Coxeter element); circumradius; all of geomcheck."
+     ],
+     "names_earlier_member": []
+    },
+    {
+     "stop": 2,
+     "count": 3,
+     "lines": [
+      "Coxeter and dual Coxeter numbers | held",
+      "Reflection counts, exponents, group orders, polytope vertex counts, Coxeter diagrams."
+     ],
+     "names_earlier_member": [
+      1
+     ]
+    },
+    {
+     "stop": 3,
+     "count": 4,
+     "lines": [
+      "Reflection count; Coxeter element of order h with | /h conjugates | held",
+      "2,338 representations; Casimir of the adjoint = twice stop 2's dual Coxeter number | held"
+     ],
+     "names_earlier_member": [
+      1,
+      2
+     ]
+    },
+    {
+     "stop": 8,
+     "count": 2,
+     "lines": [
+      "Cartan eigenvalues from stop 1's exponents and Coxeter number | held (31; largest difference 6e-15)",
+      "Stop 1: exponents and Coxeter numbers (eigenvalues); all 125 Gram matrices (signatures)."
+     ],
+     "names_earlier_member": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "stop": 15,
+     "count": 1,
+     "lines": [
+      "Stop 1: the Coxeter matrices of 9 groups; stop 5: the counts by length (the Hecke table stores them again)."
+     ],
+     "names_earlier_member": [
+      1,
+      2,
+      3,
+      8
+     ]
+    },
+    {
+     "stop": 16,
+     "count": 2,
+     "lines": [
+      "that multiple is stop 2's dual Coxeter number (doubled for two of the four families).",
+      "Stop 2: dimension, rank, number of roots, Cartan matrix and dual Coxeter number of all 31 algebras; the"
+     ],
+     "names_earlier_member": [
+      2,
+      3,
+      15
+     ]
+    },
+    {
+     "stop": 18,
+     "count": 2,
+     "lines": [
+      "the equation has degree 1, the degrees of a basis of the algebra, multiplied by the Coxeter number, are",
+      "Stop 1: exponents and Coxeter numbers of 16 groups. Stops 13 and 14: the equations, Groebner bases."
+     ],
+     "names_earlier_member": [
+      1,
+      2
+     ]
+    },
+    {
+     "stop": 21,
+     "count": 3,
+     "lines": [
+      "constructions (and, for V1 (b), stop 2's dual Coxeter numbers and root counts by a different route).",
+      "of the long roots, with curvature 1/(4h), h being stop 2's dual Coxeter number: 1/8 for SU(2), 1/120 for"
+     ],
+     "names_earlier_member": [
+      1,
+      2,
+      16
+     ]
+    },
+    {
+     "stop": 33,
+     "count": 2,
+     "lines": [
+      "Conway and Coxeter's friezes: every triangulation, the converse, the regular polygons | held (208)",
+      "Maclaurin's formula. Recalled and met: Conway and Coxeter's theorem with its counts (and 1, 1, 3, 4,"
+     ],
+     "names_earlier_member": [
+      1
+     ]
+    },
+    {
+     "stop": 58,
+     "count": 6,
+     "lines": [
+      "Todd-Coxeter from Coxeter presentations: 25 orders of stop 1's groups (chain of indices), 19 also by the trivial subgroup | held (25)",
+      "What each check is worth. G1 rebuilds every finite Coxeter group of rank 2 to 6 from its presentation alone, up to E6's"
+     ],
+     "names_earlier_member": [
+      1
+     ]
+    },
+    {
+     "stop": 60,
+     "count": 3,
+     "lines": [
+      "Riemann and Coxeter, whose dates sit on the line after \"Born\" or in nested brackets. Fixed to read the infobox's \"Born\"",
+      "The most borrowed is Euler, Gauss, Cauchy, Coxeter or Riemann | held: Gauss (12 stops), then Euler (10)"
+     ],
+     "names_earlier_member": [
+      2
+     ]
+    }
+   ],
+   "first": 1,
+   "last": 60,
+   "linked": {
+    "n": 10,
+    "of": 10,
+    "random_mean_share": 0.615,
+    "random_share_at_least": 0.0865
+   },
+   "linked_without_stop1": {
+    "n": 7,
+    "of": 10,
+    "random_mean_share": 0.529,
+    "random_share_at_least": 0.2715
+   }
+  }
+ ],
+ "longest_chain": [
+  60,
+  59,
+  58,
+  50,
+  49,
+  44,
+  35,
+  33,
+  32,
+  31,
+  30,
+  29,
+  22,
+  21,
+  16,
+  15,
+  14,
+  13,
+  12,
+  11,
+  9,
+  8,
+  7,
+  6,
+  4,
+  3,
+  2,
+  1
+ ],
+ "totals": {
+  "stops": 61,
+  "edges": 294,
+  "verdicts": 424,
+  "held": 394,
+  "direct_to_stop1": 53,
+  "two_steps_to_stop1": 6
+ }
+}

@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hubs in the geometry atlas</title>
+<style>
+.viz-root{
+  --page:#f9f9f9; --surface:#ffffff; --text:#191919; --text2:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2;
+  --blue:#257de0; --orange:#f47230; --aqua:#00b894;
+  --wash:rgba(37,125,224,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+    --grid:#303030; --axis:#474747;
+    --blue:#338ced; --orange:#e76624; --aqua:#00a888;
+    --wash:rgba(51,140,237,.16);
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+  --grid:#303030; --axis:#474747;
+  --blue:#338ced; --orange:#e76624; --aqua:#00a888;
+  --wash:rgba(51,140,237,.16);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);
+  font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px;font-weight:650}
+h2{font-size:19px;margin:0 0 4px;font-weight:620}
+h3{font-size:16px;margin:0 0 6px;font-weight:620}
+p{margin:0 0 10px}
+.lede{color:var(--text2);max-width:840px;margin-bottom:18px}
+.sub{color:var(--text2);font-size:13.5px;margin:0 0 12px;max-width:900px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.card{background:var(--surface);border-radius:10px;padding:18px 20px;margin:0 0 18px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 18px}
+.tile{background:var(--surface);border-radius:10px;padding:14px 16px}
+.tile .label{color:var(--text2);font-size:13px}
+.tile .value{font-size:28px;font-weight:620;line-height:1.2}
+.tile .of{color:var(--text2);font-size:15px;font-weight:400}
+.tile .note{color:var(--text2);font-size:12.5px}
+button{font:inherit;color:inherit}
+.theme{background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer;white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:0 0 14px}
+.group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.group .gl{color:var(--text2);font-size:12.5px;margin-right:2px}
+.chip{background:transparent;border:1px solid var(--axis);border-radius:999px;padding:3px 10px;font-size:13px;cursor:pointer}
+.chip:hover{background:var(--wash)}
+.chip[aria-pressed="true"]{border-color:var(--blue);background:var(--wash);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:12.5px;color:var(--text2);margin:0 0 8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.key-line{display:inline-block;width:16px;height:2px;border-radius:1px}
+.key-dot{display:inline-block;width:9px;height:9px;border-radius:50%}
+.key-ring{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid var(--text2)}
+.scroll{overflow-x:auto;position:relative}
+svg text{fill:var(--text2);font-size:11px}
+svg .rowlabel{fill:var(--text);font-size:12px;cursor:pointer}
+svg .rowlabel.on{font-weight:650}
+svg .rowlabel:focus{outline:none;text-decoration:underline}
+svg .sec{fill:var(--text2);font-size:11.5px;font-weight:600}
+.hit{fill:transparent;cursor:pointer}
+.hit:focus{outline:none}
+.tip{position:absolute;pointer-events:none;background:var(--surface);color:var(--text);
+  border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.4;
+  box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:300px;display:none;z-index:5}
+.tip .t1{color:var(--text2);margin-bottom:3px}
+.tip .v{font-weight:650}
+.tip .row{display:flex;gap:6px;align-items:center}
+.panels{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}
+@media (max-width:900px){.panels{grid-template-columns:1fr}}
+.muted{color:var(--text2)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:14px;margin:6px 0 10px}
+.kv dt{color:var(--text2)}
+.kv dd{margin:0;font-variant-numeric:tabular-nums}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--page);padding:1px 4px;border-radius:4px;word-break:break-all}
+.members{list-style:none;margin:8px 0 0;padding:0;max-height:560px;overflow-y:auto}
+.members li{padding:8px 0;border-top:1px solid var(--grid)}
+.members .head{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.linkbtn{background:none;border:none;padding:0;color:var(--text);text-decoration:underline;text-decoration-color:var(--axis);text-underline-offset:3px;cursor:pointer;font-weight:600}
+.linkbtn:hover{text-decoration-color:var(--blue)}
+.quote{color:var(--text2);font-size:13px;margin:4px 0 0;padding-left:10px;border-left:2px solid var(--grid)}
+.small{font-size:12.5px;color:var(--text2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.cols3{grid-template-columns:1fr}}
+.cols3 ul{margin:6px 0 0;padding-left:18px}
+.cols3 li{margin-bottom:8px}
+details{background:var(--surface);border-radius:10px;padding:12px 18px;margin:0 0 12px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{max-height:520px;overflow:auto}
+.foot{color:var(--text2);font-size:12.5px;margin-top:24px}
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <div class="top">
+    <div>
+      <h1>Hubs in the geometry atlas</h1>
+      <p class="lede">Sixty-one stops, one for each MSC2020 area, each entered through a geometric object.
+      Every report says which earlier stops it used, and a few objects keep coming back.
+      This page shows both: the joins between stops, and where thirteen recurring objects and ideas are mentioned.
+      Facts first, then what I read into them, then what the data cannot show.</p>
+    </div>
+    <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Theme: system</button>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card" aria-labelledby="f1">
+    <h2 id="f1">Joins and mentions, in route order</h2>
+    <p class="sub">Top: each arc is a later stop's report naming an earlier stop; a dot's size is how many later reports name it.
+    Bottom: a dot where a stop's report mentions the hub. Hover or focus a column for that stop; click to pin it (Esc clears).
+    Choose a hub to colour its stops and the joins among them.</p>
+    <div class="filters" id="filters" role="group" aria-label="Choose a hub"></div>
+    <div class="legend" id="legend1">
+      <span><i class="key-line" style="background:var(--axis)"></i>a later report names an earlier stop</span>
+      <span><i class="key-dot" style="background:var(--blue)"></i>stops mentioning the chosen hub, and joins between them</span>
+      <span><i class="key-line" style="background:var(--aqua)"></i>earlier stops the chosen stop names</span>
+      <span><i class="key-line" style="background:var(--orange)"></i>later stops that name the chosen stop</span>
+    </div>
+    <div class="scroll" id="wrap1">
+      <svg id="fig1" role="img" aria-label="Arc diagram of the joins between the 61 stops, with a matrix of hub mentions below; the table view at the foot of the page has every value."></svg>
+      <div class="tip" id="tip" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <div class="panels">
+    <section class="card" aria-labelledby="hubh" id="hubpanel"></section>
+    <section class="card" aria-labelledby="stoph" id="stoppanel"></section>
+  </div>
+
+  <section class="card" aria-labelledby="f2">
+    <h2 id="f2">Which stops the later reports name most</h2>
+    <p class="sub">Number of later reports whose Joins section names the stop (the fifteen most named). Stop 1 is the trunk; the tooltip adds how many later stops need it through chains of joins.</p>
+    <div class="scroll"><svg id="fig2" role="img" aria-label="Ranked bars: how many later reports name each stop, top fifteen."></svg></div>
+  </section>
+
+  <section class="card" aria-labelledby="f3">
+    <h2 id="f3">Do the mentions follow the joins?</h2>
+    <p class="sub">For each hub: of the stops after its first mention, the share whose report names an earlier mentioning stop directly.
+    Joins to stop 1 are left out, since 53 reports name it and it would link almost anything.
+    The ring is the same share for random sets of stops of the same size (mean of 4,000 draws).</p>
+    <div class="legend">
+      <span><i class="key-dot" style="background:var(--blue)"></i>hub's own stops</span>
+      <span><i class="key-ring"></i>random stops, same number</span>
+    </div>
+    <div class="scroll"><svg id="fig3" role="img" aria-label="Dot plot: share of later mentions linked to an earlier mention, for each hub, beside the share for random stops."></svg></div>
+    <p class="sub" id="f3note"></p>
+  </section>
+
+  <section class="card" aria-labelledby="read">
+    <h2 id="read">Reading it</h2>
+    <div class="cols3">
+      <div>
+        <h3>What the counts show</h3>
+        <ul id="facts"></ul>
+      </div>
+      <div>
+        <h3>What I read into them</h3>
+        <ul>
+          <li>The atlas has a trunk-and-hubs shape. One trunk (stop 1's symmetric shapes) and a handful of objects that field after field ends up computing with. Seen this way, mathematics looks less like a tree of separate subjects and more like many tools pointed at the same small stock of highly symmetric objects.</li>
+          <li>Where a number recurs across fields, the reports trace it to one object or one invariant seen through different tools. The distinct-eigenvalue count is the clearest case: one fact about a matrix, met as a polynomial's degree, a recurrence's length, a control rank, a count of classes, a solver's step count and a count of roots. A recurring number is then a sign of a shared object, not a coincidence.</li>
+          <li>The exceptional objects (E8; the 24-, 120- and 600-cells) work like junctions: few in number, reached from algebra, analysis, geometry and applied areas alike.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What it cannot show</h3>
+        <ul>
+          <li>The atlas was built to be geometric: the route starts at geometry, every stop was entered through a geometric object, and stop 1's catalogue was the shared test set. Shapes recurring is partly how the atlas was made, not only a finding about mathematics.</li>
+          <li>A mention is a word matched by a regular expression. Some are absences (stop 3: E8 has "too many elements for this method"), some another sense (Coxeter the person at stop 60, the simplex method at stop 49). Every matched line is listed under its hub so each can be judged.</li>
+          <li>First mention is not first use: stop 1's report names few shapes by name, though it built them all.</li>
+          <li>The joins are my own prose in each report; one author, one route, one atlas. The join graph is dense, so the test above has little power.</li>
+          <li>The independent test would be the literature: whether these objects sit where fields meet in zbMATH co-classifications or OpenAlex citations. Not run here.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <details>
+    <summary>Table view: the 61 stops</summary>
+    <div class="tablewrap"><table id="tstops"></table></div>
+  </details>
+  <details>
+    <summary>Table view: the 13 hubs</summary>
+    <div class="tablewrap"><table id="thubs"></table></div>
+  </details>
+
+  <p class="foot">Made by <code>scripts/hubs_data.py</code> from files in the repository: stop names from README.md, areas from docs/route.md,
+  joins from data/education/prerequisite_edges.parquet (stop 61's table, built from reports 2 to 60), reuse through chains from
+  data/education/stops.parquet, verdicts from each stop's judge.json, mentions by regular expression over docs/stop-NN-report.md.
+  Area groups are mine, by MSC number range, not an official grouping. Random draws use a fixed seed.</p>
+</main>
+
+<script id="data" type="application/json">/*DATA*/null</script>
+<script>
+(function(){
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const S = D.stops, H = D.hubs, E = D.edges, N = S.length;
+const byStop = {}; S.forEach(s => byStop[s.stop] = s);
+const SVGNS = "http://www.w3.org/2000/svg";
+const fmt = n => n.toLocaleString("en-GB");
+const pct = x => Math.round(x * 100) + "%";
+const pctP = x => (x < 0.1 ? (x * 100).toFixed(1) : String(Math.round(x * 100))) + "%";  // chance-style shares: one decimal below 10%
+
+function el(tag, attrs, parent, text){
+  const e = document.createElementNS(SVGNS, tag);
+  if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function h(tag, attrs, parent, text){
+  const e = document.createElement(tag);
+  if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function group(code){
+  const a = parseInt(code, 10);
+  if (a <= 8) return "00-08 general, logic, combinatorics";
+  if (a <= 22) return "11-22 algebra and number theory";
+  if (a <= 49) return "26-49 analysis";
+  if (a <= 58) return "51-58 geometry and topology";
+  return "60-97 applied and other";
+}
+const shortName = s => s.name.split(/[:;]/)[0];
+const stopLabel = s => "Stop " + s.stop + " · " + s.area + " " + s.area_name;
+
+// hubs mentioned per stop
+const hubsOf = {}; S.forEach(s => hubsOf[s.stop] = []);
+H.forEach((hb, i) => hb.members.forEach(m => hubsOf[m.stop].push(i)));
+
+const state = {hub: null, hover: null, pin: null};
+
+/* ---------- theme ---------- */
+const themeBtn = document.getElementById("theme");
+const modes = ["system", "light", "dark"]; let mode = 0;
+themeBtn.addEventListener("click", () => {
+  mode = (mode + 1) % 3;
+  if (modes[mode] === "system") document.documentElement.removeAttribute("data-theme");
+  else document.documentElement.setAttribute("data-theme", modes[mode]);
+  themeBtn.textContent = "Theme: " + modes[mode];
+});
+
+/* ---------- tiles ---------- */
+(function tiles(){
+  const T = D.totals, box = document.getElementById("tiles");
+  const later = S.filter(s => s.steps_to_stop1 != null && s.stop !== 1).length;
+  const items = [
+    ["Stops", fmt(T.stops), "", "one per MSC2020 area (52 folded into stop 1)"],
+    ["Joins named in the reports", fmt(T.edges), "", "a later report naming an earlier stop"],
+    ["Later reports that name stop 1", fmt(T.direct_to_stop1), " of " + later, "the other " + T.two_steps_to_stop1 + " reach it in two steps"],
+    ["Predictions held", fmt(T.held), " of " + fmt(T.verdicts), "judged by code, failures kept"],
+  ];
+  items.forEach(([l, v, of, n]) => {
+    const t = h("div", {class: "tile"}, box);
+    h("div", {class: "label"}, t, l);
+    const vv = h("div", {class: "value"}, t, v);
+    if (of) h("span", {class: "of"}, vv, of);
+    h("div", {class: "note"}, t, n);
+  });
+})();
+
+/* ---------- filters ---------- */
+const filters = document.getElementById("filters");
+const chips = [];
+(function buildFilters(){
+  const kinds = [["shape", "Shapes"], ["number", "Numbers"], ["idea", "Ideas"]];
+  const none = h("button", {class: "chip", type: "button", "aria-pressed": "true"}, filters, "None");
+  none.addEventListener("click", () => selectHub(null));
+  chips.push([null, none]);
+  kinds.forEach(([k, label]) => {
+    const g = h("div", {class: "group"}, filters);
+    h("span", {class: "gl"}, g, label);
+    H.forEach((hb, i) => {
+      if (hb.kind !== k) return;
+      const b = h("button", {class: "chip", type: "button", "aria-pressed": "false"}, g, hb.name);
+      b.addEventListener("click", () => selectHub(i));
+      chips.push([i, b]);
+    });
+  });
+})();
+
+/* ---------- figure 1 ---------- */
+const STEP = 15, LEFT = 172, RIGHT = 40;
+const W = LEFT + N * STEP + RIGHT;
+const maxSpan = Math.max(...E.map(([a, b]) => Math.abs(a - b))) * STEP / 2, RY = 0.5;
+const BASE = 22 + maxSpan * RY + 8;
+const MAT = BASE + 62, ROW = 21;
+const HT = MAT + H.length * ROW + 14;
+const X = k => LEFT + (k - 1) * STEP + STEP / 2;
+const maxNamed = Math.max(...S.map(s => s.named_by));
+const R = s => 4 + 8 * Math.sqrt(s.named_by / maxNamed);
+
+const svg = document.getElementById("fig1");
+svg.setAttribute("viewBox", "0 0 " + W + " " + HT);
+svg.setAttribute("width", W); svg.setAttribute("height", HT);
+svg.style.display = "block"; svg.style.maxWidth = "none";
+
+el("text", {x: LEFT - 12, y: BASE - 6, "text-anchor": "end", class: "sec"}, svg, "Joins");
+el("text", {x: LEFT - 12, y: BASE + 22, "text-anchor": "end"}, svg, "MSC area");
+el("text", {x: LEFT - 12, y: BASE + 40, "text-anchor": "end"}, svg, "stop");
+el("text", {x: LEFT - 12, y: MAT - 8, "text-anchor": "end", class: "sec"}, svg, "Mentioned in the report");
+el("text", {x: W - RIGHT + 8, y: MAT - 8, "text-anchor": "start", class: "sec"}, svg, "n");
+
+const cross = el("line", {x1: 0, x2: 0, y1: 14, y2: HT - 6, stroke: "var(--axis)", "stroke-width": 1, visibility: "hidden"}, svg);
+el("line", {x1: LEFT, x2: LEFT + N * STEP, y1: BASE, y2: BASE, stroke: "var(--axis)", "stroke-width": 1}, svg);
+
+const gArcs = el("g", {fill: "none"}, svg);
+const arcs = E.map(([later, earlier]) => {
+  const x1 = X(earlier), x2 = X(later), rx = (x2 - x1) / 2;
+  const p = el("path", {d: "M" + x1 + " " + BASE + " A" + rx + " " + (rx * RY) + " 0 0 1 " + x2 + " " + BASE, "stroke-linecap": "round"}, gArcs);
+  return {later, earlier, p};
+});
+
+S.forEach(s => {
+  el("text", {x: X(s.stop), y: BASE + 22, "text-anchor": "middle", "font-size": 9.5}, svg, s.area);
+  if (s.stop === 1 || s.stop % 5 === 0) el("text", {x: X(s.stop), y: BASE + 40, "text-anchor": "middle"}, svg, String(s.stop));
+});
+
+const gNodes = el("g", {}, svg);
+const nodes = S.map(s => el("circle", {cx: X(s.stop), cy: BASE, r: R(s), stroke: "var(--surface)", "stroke-width": 2}, gNodes));
+
+const gRows = el("g", {}, svg);
+const rowLabels = [], rowDots = [];
+H.forEach((hb, i) => {
+  const y = MAT + i * ROW + ROW / 2;
+  el("line", {x1: LEFT, x2: LEFT + N * STEP, y1: y, y2: y, stroke: "var(--grid)", "stroke-width": 1}, gRows);
+  const t = el("text", {x: LEFT - 12, y: y + 4, "text-anchor": "end", class: "rowlabel", tabindex: 0, role: "button", "aria-label": "Choose hub " + hb.name}, gRows, hb.name);
+  t.addEventListener("click", () => selectHub(state.hub === i ? null : i));
+  t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); selectHub(state.hub === i ? null : i); } });
+  rowLabels.push(t);
+  el("text", {x: W - RIGHT + 8, y: y + 4, "text-anchor": "start"}, gRows, String(hb.members.length));
+  rowDots.push(hb.members.map(m => el("circle", {cx: X(m.stop), cy: y, r: 4, stroke: "var(--surface)", "stroke-width": 2}, gRows)));
+});
+
+// column hit areas: the pointer only has to be in the column
+const gHit = el("g", {}, svg);
+S.forEach(s => {
+  const r = el("rect", {x: X(s.stop) - STEP / 2, y: 10, width: STEP, height: HT - 14, class: "hit", tabindex: 0,
+    "aria-label": stopLabel(s) + ". Named by " + s.named_by + " later reports. Press Enter to pin."}, gHit);
+  r.addEventListener("pointerenter", ev => { state.hover = s.stop; render(); showTip(s.stop, ev); });
+  r.addEventListener("pointermove", ev => moveTip(ev));
+  r.addEventListener("pointerleave", () => { state.hover = null; render(); hideTip(); });
+  r.addEventListener("focus", () => { state.hover = s.stop; render(); showTip(s.stop, null); });
+  r.addEventListener("blur", () => { state.hover = null; render(); hideTip(); });
+  r.addEventListener("click", () => pinStop(state.pin === s.stop ? null : s.stop));
+  r.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pinStop(state.pin === s.stop ? null : s.stop); } });
+});
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") { pinStop(null); } });
+
+/* ---------- tooltip ---------- */
+const tip = document.getElementById("tip"), wrap = document.getElementById("wrap1");
+function tipRow(parent, value, label, color){
+  const r = h("div", {class: "row"}, parent);
+  if (color) { const k = h("i", {class: "key-line"}, r); k.style.background = color; }
+  h("span", {class: "v"}, r, value);
+  h("span", {class: "muted"}, r, label);
+}
+function showTip(k, ev){
+  const s = byStop[k];
+  tip.textContent = "";
+  h("div", {class: "t1"}, tip, stopLabel(s));
+  h("div", {}, tip, shortName(s));
+  tipRow(tip, String(s.named_by), "later reports name it", "var(--orange)");
+  if (s.names_earlier != null) tipRow(tip, String(s.names_earlier), "earlier stops it names", "var(--aqua)");
+  if (s.needed_by != null) tipRow(tip, String(s.needed_by), "later stops need it through chains");
+  tipRow(tip, s.held + " of " + s.verdicts, "predictions held");
+  const hs = hubsOf[k].map(i => H[i].name);
+  h("div", {class: "muted", style: "margin-top:4px"}, tip, hs.length ? "Mentions: " + hs.join(", ") : "Mentions none of the 13 hubs");
+  tip.style.display = "block";
+  if (ev) moveTip(ev); else {
+    const x = X(k) - wrap.scrollLeft;
+    tip.style.left = Math.min(x + 14, wrap.clientWidth - 310) + "px"; tip.style.top = (BASE - 40) + "px";
+  }
+}
+function moveTip(ev){
+  const b = wrap.getBoundingClientRect();
+  let x = ev.clientX - b.left + 16, y = ev.clientY - b.top + 12;
+  if (x + 300 > b.width) x = ev.clientX - b.left - 316;
+  if (y + tip.offsetHeight > b.height) y = b.height - tip.offsetHeight - 4;
+  tip.style.left = x + "px"; tip.style.top = Math.max(0, y) + "px";
+}
+function hideTip(){ tip.style.display = "none"; }
+
+/* ---------- render figure 1 ---------- */
+function render(){
+  const active = state.hover != null ? state.hover : state.pin;
+  const mem = state.hub != null ? new Set(H[state.hub].members.map(m => m.stop)) : null;
+  arcs.forEach(a => {
+    let c = "var(--axis)", w = 1, o = 0.55, top = false;
+    if (active != null) {
+      if (a.later === active) { c = "var(--aqua)"; w = 2; o = 1; top = true; }
+      else if (a.earlier === active) { c = "var(--orange)"; w = 2; o = 1; top = true; }
+      else { o = mem ? 0.08 : 0.14; }
+    } else if (mem) {
+      if (mem.has(a.later) && mem.has(a.earlier)) { c = "var(--blue)"; w = 1.5; o = 0.85; top = true; }
+      else o = 0.1;
+    }
+    a.p.setAttribute("stroke", c); a.p.setAttribute("stroke-width", w); a.p.setAttribute("stroke-opacity", o);
+    if (top) gArcs.appendChild(a.p);
+  });
+  S.forEach((s, i) => {
+    const n = nodes[i];
+    let f = "var(--text2)", o = 1;
+    if (mem) { if (mem.has(s.stop)) f = "var(--blue)"; else o = 0.3; }
+    n.setAttribute("fill", f); n.setAttribute("fill-opacity", o);
+    if (s.stop === active) { n.setAttribute("stroke", "var(--text)"); n.setAttribute("stroke-width", 2); }
+    else { n.setAttribute("stroke", "var(--surface)"); n.setAttribute("stroke-width", 2); }
+  });
+  H.forEach((hb, i) => {
+    const on = state.hub === i;
+    rowLabels[i].classList.toggle("on", on);
+    rowDots[i].forEach(d => {
+      d.setAttribute("fill", on ? "var(--blue)" : "var(--text2)");
+      d.setAttribute("fill-opacity", state.hub == null || on ? 1 : 0.35);
+    });
+  });
+  if (active != null) { cross.setAttribute("x1", X(active)); cross.setAttribute("x2", X(active)); cross.setAttribute("visibility", "visible"); }
+  else cross.setAttribute("visibility", "hidden");
+}
+
+/* ---------- panels ---------- */
+const hubPanel = document.getElementById("hubpanel"), stopPanel = document.getElementById("stoppanel");
+function selectHub(i){
+  state.hub = i;
+  chips.forEach(([k, b]) => b.setAttribute("aria-pressed", String(k === i)));
+  render(); drawHubPanel(); drawFig3();
+}
+function pinStop(k){
+  state.pin = k; render(); drawStopPanel(); drawFig2();
+}
+function kv(parent, pairs){
+  const dl = h("dl", {class: "kv"}, parent);
+  pairs.forEach(([a, b]) => { h("dt", {}, dl, a); h("dd", {}, dl, b); });
+}
+function drawHubPanel(){
+  hubPanel.textContent = "";
+  if (state.hub == null) {
+    h("h2", {id: "hubh"}, hubPanel, "Hub");
+    h("p", {class: "muted"}, hubPanel, "Choose a hub above, or click a row label in the chart. Its panel lists every report line that mentions it, so each mention can be judged.");
+    return;
+  }
+  const hb = H[state.hub];
+  h("h2", {id: "hubh"}, hubPanel, hb.name);
+  h("p", {class: "muted"}, hubPanel, hb.note + ".");
+  const p = h("p", {class: "small"}, hubPanel, "Counted by the regular expression ");
+  h("code", {}, p, hb.regex);
+  p.appendChild(document.createTextNode(" over the 61 reports."));
+  const areas = new Set(hb.members.map(m => byStop[m.stop].area));
+  const groups = new Set(hb.members.map(m => group(byStop[m.stop].area)));
+  const L = hb.linked_without_stop1, A = hb.linked;
+  kv(hubPanel, [
+    ["Reports mentioning it", String(hb.members.length) + " of 61"],
+    ["First and last mention", "stop " + hb.first + " and stop " + hb.last],
+    ["MSC areas reached", areas.size + " areas, in " + groups.size + " of 5 number-range groups"],
+    ["Later mentions naming an earlier one", L.n + " of " + L.of + " without the joins to stop 1 (random stops: " + pct(L.random_mean_share) + "; as high or higher in " + pctP(L.random_share_at_least) + " of draws)"],
+    ["With the joins to stop 1", A.n + " of " + A.of + " (random stops: " + pct(A.random_mean_share) + ")"],
+  ]);
+  const ul = h("ul", {class: "members"}, hubPanel);
+  hb.members.forEach(m => {
+    const s = byStop[m.stop], li = h("li", {}, ul);
+    const head = h("div", {class: "head"}, li);
+    const b = h("button", {class: "linkbtn", type: "button"}, head, stopLabel(s));
+    b.addEventListener("click", () => pinStop(m.stop));
+    h("span", {class: "small"}, head, m.count + (m.count === 1 ? " match" : " matches"));
+    m.lines.forEach(t => h("div", {class: "quote"}, li, t));
+    if (m.names_earlier_member.length) h("div", {class: "small", style: "margin-top:3px"}, li, "Names earlier mentions: stops " + m.names_earlier_member.join(", "));
+  });
+}
+function drawStopPanel(){
+  stopPanel.textContent = "";
+  if (state.pin == null) {
+    h("h2", {id: "stoph"}, stopPanel, "Stop");
+    h("p", {class: "muted"}, stopPanel, "Click a column in the chart, a bar below, or a stop in the hub list to pin it here.");
+    return;
+  }
+  const s = byStop[state.pin];
+  h("h2", {id: "stoph"}, stopPanel, "Stop " + s.stop + ": " + s.area + " " + s.area_name);
+  h("p", {}, stopPanel, s.name.charAt(0).toUpperCase() + s.name.slice(1) + ".");
+  const named = E.filter(e => e[0] === s.stop).map(e => e[1]).sort((a, b) => a - b);
+  const by = E.filter(e => e[1] === s.stop).map(e => e[0]).sort((a, b) => a - b);
+  kv(stopPanel, [
+    ["Predictions held", s.held + " of " + s.verdicts],
+    ["Names earlier stops", named.length ? named.join(", ") : (s.stop === 61 ? "not in the table (stop 61 built it)" : "none")],
+    ["Named by later reports", by.length ? by.length + ": " + by.join(", ") : "none"],
+    ["Later stops needing it through chains", s.needed_by == null ? "not in the table" : String(s.needed_by)],
+    ["Steps back to stop 1", s.steps_to_stop1 == null ? "not in the table" : String(s.steps_to_stop1)],
+    ["Longest chain of joins ending here", s.longest_chain == null ? "not in the table" : s.longest_chain + " stops"],
+    ["Report", "docs/stop-" + String(s.stop).padStart(2, "0") + "-report.md"],
+  ]);
+  h("div", {class: "small"}, stopPanel, "Hubs its report mentions:");
+  const tags = h("div", {class: "tags"}, stopPanel);
+  if (!hubsOf[s.stop].length) h("span", {class: "muted"}, tags, "none of the 13");
+  hubsOf[s.stop].forEach(i => {
+    const b = h("button", {class: "chip", type: "button", "aria-pressed": String(state.hub === i)}, tags, H[i].name);
+    b.addEventListener("click", () => selectHub(i));
+  });
+}
+
+/* ---------- figure 2: ranked bars ---------- */
+function drawFig2(){
+  const svg2 = document.getElementById("fig2");
+  svg2.textContent = "";
+  const top = S.slice().sort((a, b) => b.named_by - a.named_by || a.stop - b.stop).slice(0, 15);
+  const LW = 330, BW = 560, RH = 26, BH = 16, W2 = LW + BW + 50, H2 = top.length * RH + 30;
+  svg2.setAttribute("viewBox", "0 0 " + W2 + " " + H2); svg2.setAttribute("width", W2); svg2.setAttribute("height", H2);
+  const xs = v => BW * v / maxNamed;
+  [0, 10, 20, 30, 40, 50].forEach(v => {
+    el("line", {x1: LW + xs(v), x2: LW + xs(v), y1: 0, y2: top.length * RH, stroke: "var(--grid)", "stroke-width": 1}, svg2);
+    el("text", {x: LW + xs(v), y: top.length * RH + 16, "text-anchor": "middle"}, svg2, String(v));
+  });
+  top.forEach((s, i) => {
+    const y = i * RH + (RH - BH) / 2, w = Math.max(1, xs(s.named_by));
+    const lab = stopLabel(s);
+    el("text", {x: LW - 10, y: y + BH / 2 + 4, "text-anchor": "end", fill: "var(--text)", style: "fill:var(--text);font-size:12px"}, svg2, lab.length > 46 ? lab.slice(0, 45) + "…" : lab);
+    const r = 4;
+    el("path", {d: "M" + LW + " " + y + " H" + (LW + w - r) + " Q" + (LW + w) + " " + y + " " + (LW + w) + " " + (y + r) +
+      " V" + (y + BH - r) + " Q" + (LW + w) + " " + (y + BH) + " " + (LW + w - r) + " " + (y + BH) + " H" + LW + " Z",
+      fill: "var(--blue)", "fill-opacity": state.pin == null || state.pin === s.stop ? 1 : 0.45}, svg2);
+    el("text", {x: LW + w + 6, y: y + BH / 2 + 4, style: "fill:var(--text);font-size:12px"}, svg2, String(s.named_by));
+    const hit = el("rect", {x: 0, y: i * RH, width: W2, height: RH, class: "hit", tabindex: 0, "aria-label": lab + ": named by " + s.named_by + " later reports"}, svg2);
+    const show = ev => {
+      tip2.textContent = "";
+      h("div", {class: "t1"}, tip2, lab);
+      tipRow(tip2, String(s.named_by), "later reports name it");
+      if (s.needed_by != null) tipRow(tip2, String(s.needed_by), "later stops need it through chains");
+      tip2.style.display = "block";
+      const b = svg2.parentNode.getBoundingClientRect();
+      const cx = ev && ev.clientX != null ? ev.clientX - b.left : LW + w;
+      tip2.style.left = Math.min(cx + 14, b.width - 300) + "px"; tip2.style.top = (i * RH + 22) + "px";
+    };
+    hit.addEventListener("pointermove", show); hit.addEventListener("focus", () => show(null));
+    hit.addEventListener("pointerleave", () => tip2.style.display = "none"); hit.addEventListener("blur", () => tip2.style.display = "none");
+    hit.addEventListener("click", () => pinStop(state.pin === s.stop ? null : s.stop));
+  });
+}
+const tip2 = h("div", {class: "tip"}, document.getElementById("fig2").parentNode);
+
+/* ---------- figure 3: linked shares ---------- */
+const tip3 = h("div", {class: "tip"}, document.getElementById("fig3").parentNode);
+function drawFig3(){
+  const svg3 = document.getElementById("fig3");
+  svg3.textContent = "";
+  const rows = H.map((hb, i) => ({hb, i})).filter(r => r.hb.linked_without_stop1.of > 0);
+  const LW = 200, PW = 560, RH = 24, W3 = LW + PW + 40, H3 = rows.length * RH + 34;
+  svg3.setAttribute("viewBox", "0 0 " + W3 + " " + H3); svg3.setAttribute("width", W3); svg3.setAttribute("height", H3);
+  const xs = v => LW + PW * v;
+  [0, 0.25, 0.5, 0.75, 1].forEach(v => {
+    el("line", {x1: xs(v), x2: xs(v), y1: 0, y2: rows.length * RH, stroke: "var(--grid)", "stroke-width": 1}, svg3);
+    el("text", {x: xs(v), y: rows.length * RH + 16, "text-anchor": "middle"}, svg3, pct(v));
+  });
+  rows.forEach((r, j) => {
+    const y = j * RH + RH / 2, L = r.hb.linked_without_stop1, obs = L.n / L.of;
+    const on = state.hub === r.i;
+    el("text", {x: LW - 12, y: y + 4, "text-anchor": "end", style: "fill:var(--text);font-size:12px;" + (on ? "font-weight:650" : "")}, svg3, r.hb.name);
+    el("line", {x1: xs(Math.min(obs, L.random_mean_share)), x2: xs(Math.max(obs, L.random_mean_share)), y1: y, y2: y, stroke: "var(--axis)", "stroke-width": 2}, svg3);
+    el("circle", {cx: xs(L.random_mean_share), cy: y, r: 5, fill: "var(--surface)", stroke: "var(--text2)", "stroke-width": 2}, svg3);
+    el("circle", {cx: xs(obs), cy: y, r: 5, fill: "var(--blue)", stroke: "var(--surface)", "stroke-width": 2, "fill-opacity": state.hub == null || on ? 1 : 0.45}, svg3);
+    const hit = el("rect", {x: 0, y: j * RH, width: W3, height: RH, class: "hit", tabindex: 0,
+      "aria-label": r.hb.name + ": " + L.n + " of " + L.of + " later mentions name an earlier one; random stops " + pct(L.random_mean_share)}, svg3);
+    const show = ev => {
+      tip3.textContent = "";
+      h("div", {class: "t1"}, tip3, r.hb.name + " (joins to stop 1 left out)");
+      tipRow(tip3, L.n + " of " + L.of, "later mentions name an earlier one", "var(--blue)");
+      tipRow(tip3, pct(L.random_mean_share), "random stops, same number");
+      tipRow(tip3, pctP(L.random_share_at_least), "of random draws as high or higher");
+      const A = r.hb.linked;
+      h("div", {class: "muted", style: "margin-top:4px"}, tip3, "With stop 1's joins: " + A.n + " of " + A.of + ", random " + pct(A.random_mean_share));
+      tip3.style.display = "block";
+      const b = svg3.parentNode.getBoundingClientRect();
+      const cx = ev && ev.clientX != null ? ev.clientX - b.left : xs(obs);
+      tip3.style.left = Math.min(cx + 14, b.width - 300) + "px"; tip3.style.top = (j * RH + 22) + "px";
+    };
+    hit.addEventListener("pointermove", show); hit.addEventListener("focus", () => show(null));
+    hit.addEventListener("pointerleave", () => tip3.style.display = "none"); hit.addEventListener("blur", () => tip3.style.display = "none");
+    hit.addEventListener("click", () => selectHub(state.hub === r.i ? null : r.i));
+  });
+  const low = rows.filter(r => r.hb.linked_without_stop1.random_share_at_least < 0.05).map(r => r.hb.name + " (" + r.hb.linked_without_stop1.n + " of " + r.hb.linked_without_stop1.of + ", " + pctP(r.hb.linked_without_stop1.random_share_at_least) + " of draws)");
+  const above = rows.filter(r => r.hb.linked_without_stop1.n / r.hb.linked_without_stop1.of >= r.hb.linked_without_stop1.random_mean_share).length;
+  document.getElementById("f3note").textContent =
+    (above === rows.length ? "Every hub's own stops are" : above + " of " + rows.length + " hubs' own stops are") +
+    " linked at least as often as random stops, but for the large hubs the gap is small because the join graph is dense. " +
+    (low.length ? "Below 5% of random draws: " + low.join("; ") + ". " : "No hub is below 5% of random draws. ") +
+    "These are " + rows.length + " separate tests with no correction for doing many, so a value near 5% is weak evidence.";
+}
+
+/* ---------- facts (computed here, so they match the data) ---------- */
+(function facts(){
+  const ul = document.getElementById("facts");
+  const T = D.totals;
+  // the next five most named, keeping ties together
+  const rest = S.filter(s => s.stop !== 1).sort((a, b) => b.named_by - a.named_by || a.stop - b.stop);
+  const cutoff = rest[4].named_by;
+  const counts = [...new Set(rest.filter(s => s.named_by >= cutoff).map(s => s.named_by))];
+  const rankText = counts.map(c => {
+    const ks = rest.filter(s => s.named_by === c).map(s => s.stop);
+    return ks.length === 1 ? "stop " + ks[0] + " (" + c + ")" :
+      "stops " + ks.slice(0, -1).join(", ") + " and " + ks[ks.length - 1] + " (" + c + " each)";
+  }).join(", ");
+  const hb = name => H.find(x => x.name === name);
+  const add = t => h("li", {}, ul, t);
+  add("Stop 1 (reflection groups and their shapes) is the trunk: " + T.direct_to_stop1 + " of the later reports in the table name it directly, and the other " +
+      T.two_steps_to_stop1 + " reach it in two steps. Next most named: " + rankText + ".");
+  const ico = hb("Icosahedron"), cube = hb("Cube and hypercube"), cells = hb("24-, 120-, 600-cell");
+  add("The most mentioned objects are shapes from stop 1's catalogue: the icosahedron in " + ico.members.length + " reports, the cube in " +
+      cube.members.length + ", the 24-, 120- and 600-cells in " + cells.members.length + ".");
+  const e8 = hb("E8 and its 240");
+  const e8areas = new Set(e8.members.map(m => byStop[m.stop].area));
+  const e8groups = new Set(e8.members.map(m => group(byStop[m.stop].area)));
+  add("E8 is mentioned in " + e8.members.length + " reports, from stop " + e8.first + " to stop " + e8.last + ", in " + e8areas.size +
+      " MSC areas and " + e8groups.size + " of the 5 number-range groups.");
+  add("Six reports meet one count under six names: the number of distinct eigenvalues of a shape's graph (stop 20). It is a polynomial's degree (stop 24), a recurrence's length (33), a control rank (41), a count of corner classes for all but the 120-cell (44), the steps conjugate gradients takes (52, where a further clause of mine failed) and a Sturm count (56).");
+  add("A test of whether mentions follow the joins finds little: a hub's later stops name an earlier mentioning stop about as often as random stops do (chart above).");
+})();
+
+/* ---------- tables ---------- */
+(function tables(){
+  const t1 = document.getElementById("tstops");
+  const cols = [["Stop", "n"], ["Area", ""], ["Area name", ""], ["Named by", "n"], ["Needed by (chains)", "n"], ["Names earlier", "n"],
+    ["Steps to stop 1", "n"], ["Held", "n"], ["Verdicts", "n"], ["Hubs mentioned", ""]];
+  const hr = h("tr", {}, h("thead", {}, t1));
+  cols.forEach(([c, k]) => h("th", {class: k, scope: "col"}, hr, c));
+  const tb = h("tbody", {}, t1);
+  S.forEach(s => {
+    const r = h("tr", {}, tb);
+    [[s.stop, "n"], [s.area, ""], [s.area_name, ""], [s.named_by, "n"], [s.needed_by == null ? "" : s.needed_by, "n"],
+     [s.names_earlier == null ? "" : s.names_earlier, "n"], [s.steps_to_stop1 == null ? "" : s.steps_to_stop1, "n"],
+     [s.held, "n"], [s.verdicts, "n"], [hubsOf[s.stop].map(i => H[i].name).join(", "), ""]]
+      .forEach(([v, k]) => h("td", {class: k}, r, String(v)));
+  });
+  const t2 = document.getElementById("thubs");
+  const c2 = [["Hub", ""], ["Kind", ""], ["Reports", "n"], ["First", "n"], ["Last", "n"], ["Areas", "n"],
+    ["Linked, no stop 1", "n"], ["Random", "n"], ["Draws as high", "n"], ["Linked, all joins", "n"], ["Random", "n"], ["Regular expression", ""]];
+  const hr2 = h("tr", {}, h("thead", {}, t2));
+  c2.forEach(([c, k]) => h("th", {class: k, scope: "col"}, hr2, c));
+  const tb2 = h("tbody", {}, t2);
+  H.forEach(hb => {
+    const r = h("tr", {}, tb2), L = hb.linked_without_stop1, A = hb.linked;
+    [[hb.name, ""], [hb.kind, ""], [hb.members.length, "n"], [hb.first, "n"], [hb.last, "n"],
+     [new Set(hb.members.map(m => byStop[m.stop].area)).size, "n"],
+     [L.n + " of " + L.of, "n"], [pct(L.random_mean_share), "n"], [pctP(L.random_share_at_least), "n"],
+     [A.n + " of " + A.of, "n"], [pct(A.random_mean_share), "n"]]
+      .forEach(([v, k]) => h("td", {class: k}, r, String(v)));
+    h("code", {}, h("td", {}, r), hb.regex);
+  });
+})();
+
+render(); drawHubPanel(); drawStopPanel(); drawFig2(); drawFig3();
+const params = new URLSearchParams(location.search);
+if (params.has("hub")) { const i = H.findIndex(x => x.name === params.get("hub")); if (i >= 0) selectHub(i); }
+if (params.has("stop")) { const k = parseInt(params.get("stop"), 10); if (byStop[k]) pinStop(k); }
+})();
+</script>
+</body>
+</html>
