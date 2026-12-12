@@ -1,0 +1,187 @@
+{
+ "L1": {
+  "graphs_stop41": {
+   "tetrahedron": {
+    "shape": "3d-0001",
+    "corners": 4,
+    "distinct": 2
+   },
+   "octahedron": {
+    "shape": "3d-0002",
+    "corners": 6,
+    "distinct": 3
+   },
+   "cube": {
+    "shape": "3d-0003",
+    "corners": 8,
+    "distinct": 4
+   },
+   "icosahedron": {
+    "shape": "3d-0006",
+    "corners": 12,
+    "distinct": 4
+   },
+   "dodecahedron": {
+    "shape": "3d-0007",
+    "corners": 20,
+    "distinct": 6
+   },
+   "5-cell": {
+    "shape": "4d-0001",
+    "corners": 5,
+    "distinct": 2
+   },
+   "16-cell": {
+    "shape": "4d-0002",
+    "corners": 8,
+    "distinct": 3
+   },
+   "tesseract": {
+    "shape": "4d-0004",
+    "corners": 16,
+    "distinct": 5
+   },
+   "24-cell": {
+    "shape": "4d-0007",
+    "corners": 24,
+    "distinct": 5
+   },
+   "5-simplex": {
+    "shape": "5d-0001",
+    "corners": 6,
+    "distinct": 2
+   },
+   "5-orthoplex": {
+    "shape": "5d-0002",
+    "corners": 10,
+    "distinct": 3
+   },
+   "5-cube": {
+    "shape": "5d-0008",
+    "corners": 32,
+    "distinct": 6
+   },
+   "6-simplex": {
+    "shape": "6d-0001",
+    "corners": 7,
+    "distinct": 2
+   },
+   "6-orthoplex": {
+    "shape": "6d-0002",
+    "corners": 12,
+    "distinct": 3
+   },
+   "7-simplex": {
+    "shape": "7d-0001",
+    "corners": 8,
+    "distinct": 2
+   },
+   "7-orthoplex": {
+    "shape": "7d-0002",
+    "corners": 14,
+    "distinct": 3
+   },
+   "8-simplex": {
+    "shape": "8d-0001",
+    "corners": 9,
+    "distinct": 2
+   },
+   "8-orthoplex": {
+    "shape": "8d-0002",
+    "corners": 16,
+    "distinct": 3
+   }
+  }
+ },
+ "L2": {
+  "chromatic": {
+   "tetrahedron": 4,
+   "octahedron": 3,
+   "cube": 2,
+   "icosahedron": 4,
+   "dodecahedron": 3,
+   "truncated tetrahedron": 3,
+   "cuboctahedron": 3,
+   "truncated cube": 3,
+   "truncated octahedron": 2,
+   "icosidodecahedron": 3,
+   "truncated cuboctahedron": 2,
+   "truncated dodecahedron": 3,
+   "truncated icosahedron": 3,
+   "truncated icosidodecahedron": 2,
+   "5-cell": 5,
+   "16-cell": 4,
+   "tesseract": 2,
+   "5-simplex": 6,
+   "5-orthoplex": 5,
+   "5-cube": 2,
+   "6-simplex": 7,
+   "6-orthoplex": 6,
+   "6-cube": 2,
+   "7-simplex": 8,
+   "7-orthoplex": 7,
+   "7-cube": 2,
+   "8-simplex": 9,
+   "8-orthoplex": 8,
+   "8-cube": 2
+  },
+  "colourings_at_chi": {
+   "tetrahedron": 24,
+   "octahedron": 6,
+   "cube": 2,
+   "truncated octahedron": 2,
+   "truncated cuboctahedron": 2,
+   "truncated icosidodecahedron": 2,
+   "5-cell": 120,
+   "16-cell": 24,
+   "tesseract": 2,
+   "5-simplex": 720,
+   "5-orthoplex": 120,
+   "5-cube": 2,
+   "6-simplex": 5040,
+   "6-orthoplex": 720,
+   "6-cube": 2,
+   "7-simplex": 40320,
+   "7-orthoplex": 5040,
+   "7-cube": 2,
+   "8-simplex": 362880,
+   "8-orthoplex": 40320,
+   "8-cube": 2
+  }
+ },
+ "L3": {
+  "S": {
+   "2": 6,
+   "3": 21
+  },
+  "Sigma": {
+   "2": 4,
+   "3": 6
+  },
+  "cap": 1000
+ },
+ "L4": {
+  "threshold_size": {
+   "1": 1,
+   "2": 3,
+   "3": 7
+  },
+  "max_size": 8
+ },
+ "L5": {
+  "n": 40,
+  "half_point_range": [
+   4.0,
+   4.6
+  ],
+  "recalled_threshold": 4.267
+ },
+ "L6": {
+  "union_bound": {
+   "30": 0.2762069661296228,
+   "40": 0.027890262848274654,
+   "60": 0.00020070423603626509
+  },
+  "samples": 2000
+ }
+}
