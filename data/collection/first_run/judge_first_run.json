@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "C1",
+  "held": true,
+  "rows_checked": 58,
+  "detail": "predictions committed before the build code and with the expected numbers on 58 of 58"
+ },
+ {
+  "prediction": "C2",
+  "held": true,
+  "rows_checked": 58,
+  "detail": "58 judges re-run: verdicts the same on 58, files byte for byte on 58"
+ },
+ {
+  "prediction": "C3",
+  "held": false,
+  "rows_checked": 1149,
+  "detail": "1149 rows (numbers 1 to 1146, 1146 distinct); {'CONFIRMED': 645, 'PARTLY': 242, 'NOT FOUND': 259, 'OTHER': 3}; imprecisions 1 to 48 (48)"
+ },
+ {
+  "prediction": "C4",
+  "held": false,
+  "rows_checked": 278,
+  "detail": "stops without an earlier join: []; later names: [(26, 27), (28, 30), (42, 90)] (3); most named [(1, 52), (7, 18), (5, 16)]"
+ },
+ {
+  "prediction": "C5",
+  "held": true,
+  "rows_checked": 560,
+  "detail": "560 tables, 722,532 rows; empty or unreadable []; folders without README []"
+ },
+ {
+  "prediction": "C6",
+  "held": true,
+  "rows_checked": 647,
+  "detail": "NOT FOUND share: stops 1-20 0.108 of 361 rows, stops 41-58 0.311 of 286 rows"
+ }
+]

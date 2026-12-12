@@ -44,8 +44,9 @@ rows 1085 to 1095 cover stop 54 (3, 3, 5; section BD);
 rows 1096 to 1111 cover stop 55 (6, 1, 9; section BE);
 rows 1112 to 1124 cover stop 56 (6, 2, 5; section BF);
 rows 1125 to 1138 cover stop 57 (9, 3, 2; section BG);
-rows 1139 to 1146 cover stop 58 (5, 1, 2; section BH).
-Forty-eight imprecisions or errors of mine are listed at the end.
+rows 1139 to 1146 cover stop 58 (5, 1, 2; section BH);
+stop 59 adds no rows (section BI).
+Forty-nine imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1540,6 +1541,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 1145 | The free distributive lattice on n generators has D(n) - 2 elements | Dedekind number (local Wikipedia): with the constants, D(n) elements (2, 3, 6, 20 for n = 0 to 3); dropping the two constants is my step | PARTLY. 1, 4, 18, 166 (and 7579 at n = 5) |
 | 1146 | Steiner triple systems are idempotent commutative quasigroups with ab = c implying bc = a | Steiner system (local Wikipedia) | CONFIRMED. 30 and 840 = stop 5's |
 
+## BI. Stop 59 (general and overarching topics; collections)
+
+No rows. This stop's claims were about the repository itself (its git history, judges, documents and tables) and were
+checked against it directly; no fact from memory about mathematics or the world was used.
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1780,6 +1786,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    table kept in data/order/first_run/.
 48. Stop 58: a smoke test of the coset enumerator, run before the build, computed A2's order 6, one of G1's 25
    predicted orders.
+49. Stop 59: two reports name later stops (stop 26: "that is stop 27"; stop 28: "that is stop 30 and after"),
+   so C4 failed (kept). My parses also slipped twice: the source-record check counted three rows of a separate
+   comparison table (dimensions 6, 7, 8) as items, and the join parse read "stop 37 and 90 degrees" as naming stop 90;
+   both were narrowed, C3 then held. Re-running the build after the first judge made C5 fail on this stop's own folder,
+   whose README I had not yet written; with it written, C5 held. All three judges are kept.
 
 ## What this check does not do
 
