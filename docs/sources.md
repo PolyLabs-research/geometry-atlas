@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 1030 items: 588 confirmed, 223 partly, 219 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1050 items: 598 confirmed, 227 partly, 225 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -36,8 +36,9 @@ rows 929 to 940 cover stop 46 (6, 4, 2; section AV; no new imprecision);
 rows 941 to 961 cover stop 47 (12, 5, 4; section AW);
 rows 962 to 989 cover stop 48 (13, 5, 10; section AX);
 rows 990 to 1008 cover stop 49 (12, 3, 4; section AY);
-rows 1009 to 1030 cover stop 50 (10, 6, 6; section AZ).
-Forty imprecisions or errors of mine are listed at the end.
+rows 1009 to 1030 cover stop 50 (10, 6, 6; section AZ);
+rows 1031 to 1050 cover stop 51 (10, 4, 6; section BA).
+Forty-one imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1376,6 +1377,31 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 1029 | Huang: some corner of 2^(n-1) + 1 cube corners has at least sqrt n neighbours among them | Sensitivity theorem (local Wikipedia): s(f) >= sqrt(deg f), sets of more than 2^(n-1) corners | CONFIRMED |
 | 1030 | The bound is reached: 2 for n = 2, 3, 4 (constructions of Chung, Furedi, Graham and Seymour) | not looked up | NOT FOUND. Exhaustive search gives 2, 2, 2 |
 
+## BA. Stop 51 (information and communication, circuits), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 1031 | Hamming codes are perfect; [7,4,3] and the extended [8,4,4] | Hamming code (local Wikipedia) | CONFIRMED |
+| 1032 | Hamming weight counts by MacWilliams from the simplex code (all nonzero weights 2^(r-1)) | MacWilliams identity (local Wikipedia): nothing on the lines read | NOT FOUND. Enumeration agrees for n = 3, 7, 15 |
+| 1033 | The 7 weight-3 words of the [7,4] code are the Fano plane's lines; its symmetries number 168 | Fano plane (local Wikipedia): 168 = GL(3,2); the link to the Hamming code was not on the lines read | PARTLY. Relabelling to stop 5's PG(2,2) is the identity |
+| 1034 | The 35 weight-3 words of length 15 are PG(3,2)'s lines (each pair once) | not looked up | NOT FOUND. Held; 35 = stop 5's count |
+| 1035 | Golay generator x^11 + x^10 + x^6 + x^5 + x^4 + x^2 + 1 divides x^23 + 1 | Binary Golay code (local Wikipedia) | CONFIRMED |
+| 1036 | G23 is perfect; G24 has 759 octads and 2576 dodecads; the octads form S(5,8,24) | Binary Golay code (local Wikipedia) | CONFIRMED |
+| 1037 | G23's weights 253, 506, 1288; its weight-7 words form S(4,7,23) | Binary Golay code (local Wikipedia): not on the lines read | PARTLY. Held by enumeration |
+| 1038 | E8 by Construction A from the extended Hamming code | E8 lattice (local Wikipedia) | CONFIRMED |
+| 1039 | E8 shells 240, 2160, 6720 at norms 2, 4, 6 | E8 lattice (local Wikipedia): 240 and 2160 seen, 6720 not; stop 7 has all three | PARTLY |
+| 1040 | Sphere-packing bound; Tietavainen: nontrivial perfect codes have Hamming or Golay parameters | Hamming bound (local Wikipedia) | CONFIRMED |
+| 1041 | Length 90, radius 2: ball volume 2^12, yet no perfect code (Lloyd) | web search: Elkies, notes on Lloyd's theorem (Harvard) | CONFIRMED |
+| 1042 | Binary symmetric channel capacity 1 - H(p) | Binary symmetric channel (local Wikipedia) | CONFIRMED |
+| 1043 | Erasure channel capacity 1 - e | not looked up | NOT FOUND. Blahut-Arimoto agrees |
+| 1044 | Z-channel capacity log2(1 + (1-p) p^(p/(1-p))) and its best input | Z-channel (information theory) (local Wikipedia) | CONFIRMED |
+| 1045 | Blahut-Arimoto computes channel capacity | Blahut-Arimoto algorithm (local Wikipedia) | CONFIRMED |
+| 1046 | Hamming [7,4] block error 1 - (1-p)^7 - 7p(1-p)^6 | not looked up | NOT FOUND. All 128 error patterns agree |
+| 1047 | Lovasz: theta(C_n) = n cos(pi/n)/(1 + cos(pi/n)) for odd n; theta(C5) = sqrt 5 | Lovasz number (local Wikipedia) | CONFIRMED |
+| 1048 | For edge-transitive regular graphs theta = least largest eigenvalue of J + x A = n(-l_min)/(k - l_min) | not looked up | NOT FOUND. Held to 5e-15 by ternary search |
+| 1049 | alpha(C5 x C5) = 5, so the pentagon's Shannon capacity is sqrt 5 | Shannon capacity of a graph (local Wikipedia): the pentagon is the example; the five-word code was not on the lines read | PARTLY. Exhaustive search gives 5 |
+| 1050 | theta of the icosahedron 3 sqrt 5 - 3, of the dodecahedron 15 sqrt 5 - 25 | not looked up | NOT FOUND. Held to 1e-14 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1581,6 +1607,8 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    hours; it had already finished. The build was rerun in full, unchanged.
 40. Stop 50: a smoke test of the sorting tools, run before the build, already computed the worst cases for n = 1 to 7
    (all as predicted), so those seven of the 27 judged sorting numbers were seen before the judged run.
+41. Stop 51: I6 promised Lovasz's theta to 1e-9 but minimised a function with a kink at its minimum by Brent's
+   method, which stopped 1e-9 to 2.6e-8 away; I6 failed (kept). Amendment 1 (ternary search) held to 5e-15.
 
 ## What this check does not do
 

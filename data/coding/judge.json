@@ -1,0 +1,44 @@
+[
+ {
+  "prediction": "I1",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "Hamming n = 3, 7, 15 perfect with the MacWilliams weights; extended {'0': 1, '4': 14, '8': 1}; Fano plane = stop 5's PG(2,2) (relabelling [0, 1, 2, 3, 4, 5, 6]), 168 symmetries; 35 triples cover each pair once"
+ },
+ {
+  "prediction": "I2",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "g divides x^23 - 1; weights as predicted; 2048 patterns, 2048 syndromes; 759 octads = S(5,8,24); 253 heptads = S(4,7,23)"
+ },
+ {
+  "prediction": "I3",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "shells {'0': 1, '2': 240, '4': 2160, '6': 6720}, covolume 0.9999999999999996; inner products {'-2': 1, '-1': 56, '0': 126, '1': 56, '2': 1} = stop 1's 8d-0011"
+ },
+ {
+  "prediction": "I4",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "power-of-two balls only at [(90, 2, '4096'), (23, 3, '2048')]; t = 1 at n = [3, 7, 15, 31, 63, 127, 255, 511]"
+ },
+ {
+  "prediction": "I5",
+  "held": true,
+  "rows_checked": 13,
+  "detail": "largest capacity error 5.6e-17 (symmetric), Z inputs [0.456298, 0.421001, 0.4]; block errors {'0.01': 0.0020310416349399985, '0.1': 0.14969439999999995}"
+ },
+ {
+  "prediction": "I6",
+  "held": false,
+  "rows_checked": 10,
+  "detail": "theta: cycle 5 2.236067991, cycle 7 3.317667228, cycle 9 4.360089588, cycle 11 5.386302964, tetrahedron 1.000000008, octahedron 2.000000026, cube 4.000000001, icosahedron 3.708203966, dodecahedron 8.541019708; alpha(C5 x C5) = 5"
+ },
+ {
+  "prediction": "I6b",
+  "held": true,
+  "rows_checked": 9,
+  "detail": "theta by ternary search: cycle 5 2.236067977500, cycle 7 3.317667207394, cycle 9 4.360089581434, cycle 11 5.386302911967, tetrahedron 1.000000000000, octahedron 2.000000000000, cube 4.000000000000, icosahedron 3.708203932499, dodecahedron 8.541019662497; largest error 5.3e-15"
+ }
+]
