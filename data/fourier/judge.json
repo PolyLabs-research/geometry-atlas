@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "H1",
+  "held": true,
+  "rows_checked": 28,
+  "detail": "Poisson on 14 lattices at t = 1, 1.3: largest difference 9.6e-15; dets and minimal vectors = stop 7 (lattice and dual); E8 shells [240, 2160, 6720, 17520, 30240, 60480, 82560, 140400]"
+ },
+ {
+  "prediction": "H2",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "N = {'10': 317, '100': 31417, '1000': 3141549}; RMS of the error [19.62, 63.41, 191.78, 629.04], slope 0.4998"
+ },
+ {
+  "prediction": "H3",
+  "held": false,
+  "rows_checked": 16,
+  "detail": "closed form = quadrature to 6.2e-15; slopes along edge normals -1.004 to -0.996, generic -2.001 to -1.913"
+ },
+ {
+  "prediction": "H4",
+  "held": true,
+  "rows_checked": 11,
+  "detail": "eigen errors up to 1.6e-13; dx dxi errors up to 4.4e-16"
+ },
+ {
+  "prediction": "H5",
+  "held": true,
+  "rows_checked": 2000,
+  "detail": "2000 Gauss sums, largest relative difference 7.0e-15"
+ },
+ {
+  "prediction": "H6",
+  "held": true,
+  "rows_checked": 16,
+  "detail": "differences from the disk at n = 12, 16, 20, 24: ['2.85e-02', '1.68e-02', '1.10e-02', '7.71e-03'], slope -1.8854"
+ }
+]
