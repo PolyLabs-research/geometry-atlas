@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 940 items: 541 confirmed, 204 partly, 195 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 961 items: 553 confirmed, 209 partly, 199 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -32,8 +32,9 @@ rows 873 to 885 cover stop 42 (7, 1, 5; section AR; no new imprecision);
 rows 886 to 897 cover stop 43 (4, 4, 4; section AS; no new imprecision);
 rows 898 to 913 cover stop 44 (6, 3, 7; section AT);
 rows 914 to 928 cover stop 45 (8, 4, 3; section AU);
-rows 929 to 940 cover stop 46 (6, 4, 2; section AV; no new imprecision).
-Thirty-six imprecisions or errors of mine are listed at the end.
+rows 929 to 940 cover stop 46 (6, 4, 2; section AV; no new imprecision);
+rows 941 to 961 cover stop 47 (12, 5, 4; section AW).
+Thirty-seven imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1262,6 +1263,32 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 939 | The branching angle cos(theta_1) = (r_0^4 + r_1^4 - r_2^4)/(2 r_0^2 r_1^2), 37.47 degrees each for equal daughters | Murray's law (local Wikipedia): no angle on the lines read | NOT FOUND. Computed by minimising the cost: 37.46731 degrees |
 | 940 | Unrooted binary trees on n labelled leaves: (2n - 5)!! | Phylogenetic tree (local Wikipedia) | CONFIRMED. Their equality with stop 40's Steiner topologies is my observation, computed |
 
+## AW. Stop 47 (classical thermodynamics, heat transfer), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 941 | Otto cycle efficiency 1 - 1/r^(gamma - 1) | Otto cycle (local Wikipedia) | CONFIRMED |
+| 942 | Diesel cycle efficiency 1 - (1/gamma) r^(1 - gamma) (rho^gamma - 1)/(rho - 1), rho the cut-off ratio | Diesel cycle (local Wikipedia): 1 - r^(1-gamma) (alpha^gamma - 1)/(gamma (alpha - 1)) | CONFIRMED |
+| 943 | Carnot: no engine between two reservoirs beats 1 - T_C/T_H | Carnot's theorem (thermodynamics) (local Wikipedia), with q_C/q_H = T_C/T_H | CONFIRMED |
+| 944 | No cycle whose temperatures stay between T_C and T_H beats Carnot (the T-S polygons) | Clausius theorem (local Wikipedia) for the inequality; the step heat in <= T_H dS, heat out >= T_C dS is my own | PARTLY. Held on 10,000 polygons |
+| 945 | Clausius: the integral of dQ/T round a reversible cycle is 0 | Clausius theorem (local Wikipedia): the inequality was on the lines read, the equality case was not | PARTLY. 4.5e-16 and less on the three cycles |
+| 946 | Stefan problem: Neumann's similarity solution, front at 2 lambda sqrt(alpha t) | Stefan problem (local Wikipedia) | CONFIRMED |
+| 947 | lambda exp(lambda^2) erf(lambda) = St/sqrt(pi), St = sensible over latent heat | Stefan problem (local Wikipedia): beta lambda = exp(-lambda^2)/(sqrt(pi) erf lambda), beta = latent over sensible = 1/St | CONFIRMED. Same equation; the page's number is the reciprocal of mine, so St = 1 is the same either way |
+| 948 | lambda = 0.620063 at Stefan number 1 | not found in a source | NOT FOUND. Computed by bisection and by Brent, which agree to 1e-15 |
+| 949 | Enthalpy method: fixed grid, enthalpy = c T + L times the melted share | web search: arXiv 2301.06256 and NSF PAR 10493945 credit the fixed-grid enthalpy method with a liquid fraction to Voller and colleagues | PARTLY. Method and origin confirmed; my discretisation was not compared with a text |
+| 950 | Crank-Nicolson: second order in time, unconditionally stable for diffusion, oscillations decay slowly | Crank-Nicolson method (local Wikipedia) | CONFIRMED |
+| 951 | Crank-Nicolson's decay rate is lambda (1 + (lambda dt)^2/12 + ...) | not looked up (series of -log((1 - x/2)/(1 + x/2)), by hand) | NOT FOUND. The run measured 2.1e-6 against 0.005^2/12 = 2.08e-6 on all five solids |
+| 952 | Lambert's cosine law: a diffuse surface sends out in proportion to the cosine | Lambert's cosine law (local Wikipedia) | CONFIRMED |
+| 953 | View factors from one face of a closed solid add to 1 | View factor (local Wikipedia): summation rule; reciprocity also stated | CONFIRMED |
+| 954 | Hottel's formula for identical, parallel, directly opposed rectangles (X = a/c, Y = b/c) | Howell's catalog C-11, thermalradiation.net (saved in data/sources/stop47): names Hottel 1931 and these variables; the equation is an image I did not read | PARTLY. Formula written from memory; the ray tracing agrees (0.19998 +- 0.00016) |
+| 955 | Opposite faces of a cube: 0.199825 | web search: no source with the number | NOT FOUND. Ray tracing 0.19998 +- 0.00016 |
+| 956 | Adjacent faces of a cube: (1 - 0.199825)/4 = 0.200044 | web search: no source with the number | NOT FOUND. Follows from the summation rule and symmetry; ray tracing 0.20001 +- 0.00008 |
+| 957 | Each face of the regular tetrahedron sends 1/3 to each other face | View factor (local Wikipedia): summation rule; the rest is symmetry | PARTLY. Ray tracing 0.33333 +- 0.00014 |
+| 958 | Reduced van der Waals equation p = 8T/(3V - 1) - 3/V^2 | Van der Waals equation (local Wikipedia) | CONFIRMED |
+| 959 | Critical compressibility p_c V_c/(R T_c) = 3/8 | Van der Waals equation (local Wikipedia): Z_c = 3/8 = 0.375 | CONFIRMED |
+| 960 | Maxwell's equal areas give the van der Waals liquid-vapour transition | Van der Waals equation (local Wikipedia) | CONFIRMED |
+| 961 | Saturation pressure 0.647 at reduced temperature 0.9 | Johnston, Thermodynamic Properties of the van der Waals Fluid, arXiv 1402.1205 (table excerpt saved in data/sources/stop47): p = 0.6470, volumes 0.6034 and 2.3488 at 0.90 | CONFIRMED. Mine 0.646998, 0.603402, 2.348842; all 9 temperatures shared with its table agree to its 4 figures |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1446,6 +1473,13 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    temperature. That coefficient is for C/(N k); over 3 N k it is (4 pi^4/5). I recalled the coefficient right and
    attached it to the wrong normalisation; the computed ratio is exactly 1/3. M5 failed and is kept. Also, before
    the judge, I added a check I had left as a placeholder: the whole ice transfer matrix against its half-filled block.
+37. Stop 47: three slips in my tool code, none in a prediction and none reaching a judged number. The first
+   critical-point solver drifted to ever larger volumes, where both residuals fade to 0 (caught in a test before
+   the build; residuals now multiplied by powers of V/b and V/b - 1). The spinodal helper returned its two
+   pressures in swapped order, which crashed the first build in its last section. The view-factor summary grouped
+   face pairs by the angle between normals rounded to 6 decimals, and arccos near -1 is good only to about 1e-6
+   degrees, so opposite faces of the icosahedron and dodecahedron fell into two groups (an unjudged table). After
+   both fixes the build was rerun from the same seeds and the judge's output was byte for byte the same.
 
 ## What this check does not do
 

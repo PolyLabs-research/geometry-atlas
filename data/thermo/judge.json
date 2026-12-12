@@ -1,0 +1,32 @@
+[
+ {
+  "prediction": "H1",
+  "held": true,
+  "rows_checked": 10004,
+  "detail": "Carnot 0.7000000000, Otto 0.5647247184, Diesel 0.6315775314; best of 10000 T-S polygons 0.533925; rectangle 0.700000000000000"
+ },
+ {
+  "prediction": "H2",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "tetrahedron rate 13.201833, +2.1e-06 to mesh, +3.2e-03 to stop 34; octahedron rate 7.167612, +2.1e-06 to mesh, +1.7e-03 to stop 34; cube rate 4.169035, +2.1e-06 to mesh, +7.0e-04 to stop 34; icosahedron rate 2.900941, +2.1e-06 to mesh, +5.7e-04 to stop 34; dodecahedron rate 1.217193, +2.1e-06 to mesh, +1.7e-04 to stop 34"
+ },
+ {
+  "prediction": "H3",
+  "held": true,
+  "rows_checked": 3,
+  "detail": "lambda 0.620062633; t = 0.25: front 0.620067 vs 0.620063 (+7.4e-06), t = 0.5: front 0.876894 vs 0.876901 (-8.3e-06), t = 1.0: front 1.240125 vs 1.240125 (-4.3e-08)"
+ },
+ {
+  "prediction": "H4",
+  "held": true,
+  "rows_checked": 42,
+  "detail": "Hottel 0.199825; 30 cube and 12 tetrahedron face pairs, largest distance 2.95 standard errors"
+ },
+ {
+  "prediction": "H5",
+  "held": true,
+  "rows_checked": 12,
+  "detail": "reduced critical point (1.0000000000000, 1.0000000000000, 1.0000000000000); Z_c within 8.9e-16 of 3/8 for 11 gases; T = 0.9: p_sat 0.646998"
+ }
+]
