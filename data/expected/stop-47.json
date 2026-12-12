@@ -1,0 +1,29 @@
+{
+ "H1": {
+  "otto": 0.5647247183519378,
+  "diesel": 0.6315775314437779,
+  "carnot": 0.7
+ },
+ "H2": {
+  "stop34_first_note": {
+   "tetrahedron": 13.159459018550486,
+   "octahedron": 7.155378844555284,
+   "cube": 4.166113375116574,
+   "icosahedron": 2.8992782689301024,
+   "dodecahedron": 1.21698716618561
+  }
+ },
+ "H3": {
+  "lambda": 0.6200626333135955,
+  "front_over_sqrt_t": 1.240125266627191
+ },
+ "H4": {
+  "cube_opposite": 0.19982489569838746,
+  "cube_adjacent": 0.20004377607540313,
+  "tetrahedron": 0.3333333333333333
+ },
+ "H5": {
+  "critical_compressibility": 0.375,
+  "saturation_pressure_at_0_9_recalled": 0.647
+ }
+}
