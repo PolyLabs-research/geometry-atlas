@@ -42,6 +42,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 36 (optics and electromagnetic theory: kaleidoscopes of the reflection groups, diffraction by polygonal openings, waveguides with polygonal cross-section, Fresnel's surface and thin films, polarisation and the geometric phase round the faces of the solids, rainbows and resonators): docs/stop-36-report.md, data/optics/.
 - Stop 37 (fluid mechanics: flow in pipes of polygonal section, the added mass of a moving polygon, point vortices on a sphere at the solids' corners, water waves and Kelvin's wake, boundary layers, Karman's vortex street): docs/stop-37-report.md, data/fluids/.
 - Stop 38 (geophysics: Maclaurin's spheroids and Jacobi's branch from direct potentials, the pull of a buried cube, geodesic grids from the icosahedron, four map projections, the shadow of a planet's core, equilibrium tides): docs/stop-38-report.md, data/geophysics/.
+- Stop 39 (astronomy and astrophysics: Kepler's equation and Laplace's limit, stars as polytropes and Chandrasekhar's mass, Roche lobes and Hill's sphere, Kepler's nested solids against the planets, black-body light, the equation of time): docs/stop-39-report.md, data/astro/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

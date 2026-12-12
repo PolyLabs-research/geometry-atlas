@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "A1",
+  "held": true,
+  "rows_checked": 310,
+  "detail": "(a) residuals below 9e-16: True; (b) Bessel's series within 4e-15, Kapteyn's bound (largest |J|/q^n 0.419; checked to n = [334, 725, 1000, 1000]): True; (c) nearest singular e at pi/2 0.6627434193, the branch's smallest there: True"
+ },
+ {
+  "prediction": "A2",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "(a) first zeros [2.44949, 3.14159, 3.65375, 4.35287, 6.89685, 14.97155], omegas [4.89898, 3.14159, 2.71406, 2.41105, 2.01824, 1.79723]: True; (b) density ratios: True; (c) n = 5: 1.7320430 at 1000: True; (d) energies -3/(5 - n): True; (e) Chandrasekhar 1.45630 solar masses: True"
+ },
+ {
+  "prediction": "A3",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "(a) L1 0.8369151288 against stop 28's 0.8369151288: True; (b) lobes against Eggleton [-0.0065, -0.0027, 0.0025, 0.005, 0.0037]: True; (c) Hill's second-order remainders over r_H^3: [-0.062, -0.088, -0.1, -0.106], [-0.068, -0.091, -0.102, -0.107]: True"
+ },
+ {
+  "prediction": "A4",
+  "held": true,
+  "rows_checked": 131,
+  "detail": "(a) stop 1's ratios: True; (b) the four best of 120 are Kepler's and its three swaps, tied at 0.071161, fifth 0.189223: True; (c) a^3/T^2 [0.99997, 0.99998, 0.99997, 1.0, 1.00086, 1.00022]: True"
+ },
+ {
+  "prediction": "A5",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "(a) Planck's integral and peaks, Wien 2.8977720e-03, sigma 5.670374e-08: True; (b) Sun 5772.0 K: True"
+ },
+ {
+  "prediction": "A6",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "extremes [(16.42, 306.5), (3.68, 133.3), (-14.25, 41.5), (-6.51, 206.4)], zeros [104.8, 163.5, 243.6, 358.5]"
+ }
+]

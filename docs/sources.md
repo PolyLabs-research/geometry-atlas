@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 821 items: 486 confirmed, 176 partly, 159 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 844 items: 496 confirmed, 182 partly, 166 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -24,8 +24,9 @@ rows 732 to 752 cover stop 34 (8, 3, 10; section AJ);
 rows 753 to 768 cover stop 35 (5, 3, 8; section AK);
 rows 769 to 788 cover stop 36 (6, 7, 7; section AL);
 rows 789 to 805 cover stop 37 (5, 4, 8; section AM);
-rows 806 to 821 cover stop 38 (7, 2, 7; section AN).
-Thirty-one imprecisions or errors of mine are listed at the end.
+rows 806 to 821 cover stop 38 (7, 2, 7; section AN);
+rows 822 to 844 cover stop 39 (10, 6, 7; section AO).
+Thirty-two imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1095,6 +1096,34 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 820 | The core throws a shadow because waves bend at its surface; total angle 2(i - arcsin(q sin i)) + pi - 2 arcsin(v sin i) for two uniform shells | Shadow zone (local Wikipedia): the core's shadow; the two-shell formula is mine, by hand | PARTLY. Computed by tracing 100,001 rays: shadow from 113.783 to 137.676 degrees |
 | 821 | Equilibrium tide: ranges 0.535 m (Moon) and 0.246 m (Sun) | Theory of tides (local Wikipedia): the equilibrium theory; the numbers were not on the lines read | NOT FOUND. Computed from the bodies' exact potentials: 0.5412 and 0.2458 |
 
+## AO. Stop 39 (astronomy and astrophysics), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 822 | Kepler's equation M = E - e sin E | Kepler's equation (local Wikipedia) | CONFIRMED |
+| 823 | Bessel's series E = M + sum of (2/n) J_n(n e) sin(n M) | Kepler's equation (local Wikipedia): 'using Bessel functions is' (the formula line was cut) | PARTLY. Computed: agrees with Newton's solution to 4e-15 |
+| 824 | Kapteyn's bound: the size of J_n(n e) is at most q(e)^n with q = e exp(sqrt(1 - e^2))/(1 + sqrt(1 - e^2)) | not looked up | NOT FOUND. Computed: largest ratio 0.42, checked to n = 334, 725, 1000, 1000 for e = 0.1, 0.3, 0.6, 0.9 |
+| 825 | Laplace's limit 0.6627434193, the root of x exp(sqrt(1 + x^2))/(1 + sqrt(1 + x^2)) = 1 | Laplace limit (local Wikipedia): 0.66274 34193 49181 and the same equation | CONFIRMED |
+| 826 | At M = pi/2 the singularity is at E = pi/2 + iy with y = coth y, e = i/sinh y | not looked up (hand reasoning) | NOT FOUND. Computed: the size of e is 0.6627434193491817, the nearest along its branch |
+| 827 | Lane-Emden first zeros 3.65375 (n = 1.5) and 4.35287 (n = 2) | web search: arXiv astro-ph/0107395 (3.6537537362, citing Jabbar and Horedt) and a Pade study (4.35287035336) | CONFIRMED |
+| 828 | First zeros 6.89685 (n = 3), 14.97155 (n = 4); omega 2.71406, 2.41105, 1.79723 (n = 1.5, 2, 4) | web search: not in the results (Horedt's tables cited, not read) | NOT FOUND. Computed to 1e-6 |
+| 829 | omega_3 = 2.018236 | Chandrasekhar limit (local Wikipedia) | CONFIRMED |
+| 830 | n = 5 has the solution (1 + xi^2/3)^(-1/2) | Lane-Emden equation (local Wikipedia): a section 'For n = 5' (the formula was not on the lines read) | PARTLY. Computed to 2e-15 |
+| 831 | The gravitational energy of a polytrope is -(3/(5 - n)) G M^2/R | no match on the lines read (Polytrope, local Wikipedia) | NOT FOUND. Computed to 1e-8 for n = 0, 1, 1.5, 2, 3, 4 |
+| 832 | Chandrasekhar's mass omega_3 sqrt(3 pi)/2 (hbar c/G)^(3/2)/(mu_e m_H)^2 | Chandrasekhar limit (local Wikipedia): the formula; 'about 1.44 solar masses' | CONFIRMED. With CODATA 2018 constants and the atomic mass unit it is 1.4563 |
+| 833 | Eggleton's formula for the Roche lobe, accurate to 1% | Roche lobe (local Wikipedia): 0.49 ...; 'up to 1% accuracy over the entire range of the mass ratio' | CONFIRMED. Computed lobes within 0.65% |
+| 834 | Hill's radius a (m/3M)^(1/3) | Hill sphere (local Wikipedia) | CONFIRMED |
+| 835 | L1 and L2 at r_H (1 -+ r_H/3) to second order, the next term about -r_H^3/9 | not looked up | NOT FOUND. Computed: the remainders over r_H^3 tend to -0.106 and -0.107 at mu = 1e-6 |
+| 836 | Kepler's order: octahedron, icosahedron, dodecahedron, tetrahedron, cube from Mercury outwards | Mysterium Cosmographicum (local Wikipedia) | CONFIRMED |
+| 837 | That order (with the three swaps of equal solids) is the best of the 120 by a log measure | not looked up (my reasoning) | NOT FOUND. Computed: tied best four, next worse by a factor 2.7 |
+| 838 | The planets' mean distances (J2000 mean elements), Saturn 9.53667594 AU | web search: JPL's approximate positions page and Standish (values not read); Saturn (local Wikipedia): 9.5826 AU, Jupiter: 5.2038 AU (other averages) | PARTLY. The J2000 values make a^3/T^2 = 1 + the planet's mass; Wikipedia's Saturn would miss by 1.5% |
+| 839 | Sidereal periods 11.862615 and 29.447498 years | Jupiter and Saturn (local Wikipedia): 11.862 and 29.4475 years | PARTLY (to the digits given) |
+| 840 | Planck's peaks 2.821439372 and 4.965114231; Wien's constant | Wien's displacement law (local Wikipedia) | CONFIRMED |
+| 841 | Stefan and Boltzmann's constant 5.670374e-8 | Stefan-Boltzmann law (local Wikipedia) | CONFIRMED |
+| 842 | The Sun: L = 3.828e26 W, R = 6.957e8 m, T = 5772 K | Sun (local Wikipedia): the luminosity; the radius line read gives 695,500 km; 5772 K not on the lines read | PARTLY |
+| 843 | Equation of time: largest +16.4 min (3 Nov), smallest -14.2 min (11 Feb); zeros near 15 Apr, 13 Jun, 1 Sep, 25 Dec | Equation of time (local Wikipedia): 16 min 33 s around 3 November, 14 min 6 s around 11 February; the four zeros as I had them | PARTLY. Zeros confirmed; my recalled extremes are 0.15 and 0.1 min from the source, my computed 16.42 and -14.25 are 0.13 and 0.15 from it |
+| 844 | Second extremes +3.7 min (mid-May) and -6.4 min (late July) | not on the lines read | NOT FOUND. Computed 3.68 and -6.51 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1249,6 +1278,13 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    spaced evenly in the incidence at the core, not evenly in themselves: evenly spaced ones miss the
    grazing rays and put the edge of the shadow at 138.82 degrees instead of 137.67. The prediction did
    not say which spacing; it should have.
+32. Stop 39: (a) my first prediction script computed Laplace's limit from the wrong formula (the factor of
+   Bessel's series, with sqrt(1 - e^2), which never reaches 1) and printed 0.8; I saw it in the output before
+   committing and rewrote the clause from y = coth y. (b) Three faults of my build: an overflow in Planck's
+   integral, a Newton stopping test below rounding, and an underflow in the check of Kapteyn's bound, which
+   therefore covers n only to 334 and 725 for e = 0.1 and 0.3 (the prediction says 1,000). (c) My recalled
+   extremes of the equation of time (16.4 and -14.2 min) are 0.15 and 0.1 min from Wikipedia's 16 min 33 s and
+   14 min 6 s; they held within my 0.3 min.
 
 ## What this check does not do
 
