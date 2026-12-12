@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "Q1",
+  "held": true,
+  "rows_checked": 10,
+  "detail": "(a) friction times Reynolds [13.3333, 14.2271, 14.7374, 15.0546, 15.2654, 15.4127, 15.5197, 15.5998, 15.6615, 15.7099]: True; (b) largest over mean speed [2.2222, 2.0963, 2.0518, 2.0313, 2.0205, 2.0141, 2.0102, 2.0076, 2.0058, 2.0046]: True; (c) rate of approach over stop 34's lowest note [1.000079, 1.000057, 1.000045]: True"
+ },
+ {
+  "prediction": "Q2",
+  "held": true,
+  "rows_checked": 11,
+  "detail": "(a) from stop 25's capacities [1.5811, 1.1884, 1.0878, 1.0486, 1.0298, 1.0197, 1.0137, 1.0099, 1.0074, 1.0057]: True; (b) boundary elements [1.58224, 1.18881, 1.04871, 1.0057], off by at most 0.0007, the same both ways: True"
+ },
+ {
+  "prediction": "Q3",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "(a) all five at rest: True; (b) largest real part of a rate [0.0, 0.0, 0.154101, 0.0, 0.497856]: True; (c) farthest from the corners to t = 100 [8.3e-06, 2.5e-05, 0.57, 2.9e-05, 1.9]: True"
+ },
+ {
+  "prediction": "Q4",
+  "held": true,
+  "rows_checked": 11,
+  "detail": "(a) group over phase speed: True; (b) wake angles [19.4712, 19.4752, 24.3186, 46.1025, 41.8103, 30.0]: True; (c) slowest ripple 0.23119 m/s, 1.7116 cm: True"
+ },
+ {
+  "prediction": "Q5",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "(a) Blasius 0.3320573, 1.720788, 0.6641147, 4.9100: True; (b) stagnation 1.2325877, separation at b = -0.1988377: True"
+ },
+ {
+  "prediction": "Q6",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "(a) every vortex moves at tanh(pi h/a)/(2a): True; (b) fastest growth [0.298247, 0.109852, 0.0, 0.066325, 0.220766] at h/a = [0.2, 0.25, 0.2805, 0.3, 0.35]: True"
+ }
+]

@@ -40,6 +40,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 34 (partial differential equations: drums with exact notes and what their notes tell, the lowest note and the torsion of the regular polygons against the disc, the Laplacian on the surfaces of the five solids, waves in two and three dimensions, Burgers's shock): docs/stop-34-report.md, data/pde/.
 - Stop 35 (potential theory: the solids' graphs as resistor networks and random walks, Brownian motion leaving the regular polygons, the gravity of the five solids, charges on a sphere at their corners): docs/stop-35-report.md, data/potential/.
 - Stop 36 (optics and electromagnetic theory: kaleidoscopes of the reflection groups, diffraction by polygonal openings, waveguides with polygonal cross-section, Fresnel's surface and thin films, polarisation and the geometric phase round the faces of the solids, rainbows and resonators): docs/stop-36-report.md, data/optics/.
+- Stop 37 (fluid mechanics: flow in pipes of polygonal section, the added mass of a moving polygon, point vortices on a sphere at the solids' corners, water waves and Kelvin's wake, boundary layers, Karman's vortex street): docs/stop-37-report.md, data/fluids/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

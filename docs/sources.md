@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 788 items: 474 confirmed, 170 partly, 144 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 805 items: 479 confirmed, 174 partly, 152 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -22,8 +22,9 @@ rows 674 to 702 cover stop 32 (17, 6, 6; section AH);
 rows 703 to 731 cover stop 33 (14, 6, 9; section AI);
 rows 732 to 752 cover stop 34 (8, 3, 10; section AJ);
 rows 753 to 768 cover stop 35 (5, 3, 8; section AK);
-rows 769 to 788 cover stop 36 (6, 7, 7; section AL).
-Twenty-nine imprecisions or errors of mine are listed at the end.
+rows 769 to 788 cover stop 36 (6, 7, 7; section AL);
+rows 789 to 805 cover stop 37 (5, 4, 8; section AM).
+Thirty imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1050,6 +1051,28 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 787 | The second rainbow at 50.98 degrees; the rules cos^2 i = (n^2 - 1)/3 and (n^2 - 1)/8 | not on the lines read | NOT FOUND. Computed by tracing rays: 50.9781 |
 | 788 | A resonator of two mirrors is stable when 0 < g_1 g_2 < 1 | Optical cavity (local Wikipedia): a stability diagram (the rule was not on the lines read) | PARTLY. Computed for 142 pairs |
 
+## AM. Stop 37 (fluid mechanics), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 789 | Flow along a pipe solves the torsion problem: speed = half the torsion function, flow rate = P/4 | not looked up (the same equation, by hand) | NOT FOUND. The round pipe's pi R^4/8 follows from it |
+| 790 | Fanning's friction factor times Reynolds number is 16 for a round pipe | Fanning friction factor (local Wikipedia) | CONFIRMED |
+| 791 | The same product is 40/3 for the triangle, 14.227 for the square, 15.05 for the hexagon | web search: not in the results; Hagen-Poiseuille equation (local Wikipedia) has Boussinesq's flows for the triangle and rectangle, without these numbers | NOT FOUND. Computed from stop 34's torsion: 13.3333, 14.2271, 15.0546 |
+| 792 | A starting flow approaches the steady one at the rate of the section's lowest drum note | not looked up (hand reasoning) | NOT FOUND. Computed in time: the rate is stop 34's note to 8 parts in 100,000 |
+| 793 | Added mass of a cylinder with n-fold symmetry: displaced mass times 2 pi c^2/A - 1, c the capacity | not looked up (recalled, Polya and Szego) | NOT FOUND. Computed by boundary elements: within 0.07% for 3, 4, 6, 12 sides |
+| 794 | The square's added-mass coefficient is 1.188 | web search and Added mass (local Wikipedia): not found | NOT FOUND. Computed 1.18844 (capacity) and 1.18881 (boundary elements) |
+| 795 | Kurakin: vortices at the corners of the tetrahedron, octahedron, icosahedron are stable, of the cube and dodecahedron unstable | web search: Laurent-Polz, Montaldi and Roberts, Point vortices on the sphere: stability of relative equilibria (arXiv math/0402430), reporting Kurakin | CONFIRMED |
+| 796 | The motion of point vortices on a sphere: dx_i/dt = (1/4 pi) sum of x_j cross x_i/(1 - x_i.x_j) | not looked up (recalled) | NOT FOUND. With it the five solids are at rest and Kurakin's stability comes out |
+| 797 | Kelvin's wake angle arcsin(1/3) = 19.47 degrees | Kelvin wake pattern (local Wikipedia) | CONFIRMED. Computed 19.4712206 |
+| 798 | Faster than sqrt(g h) the wake's half-angle is arcsin(sqrt(g h)/U) | Kelvin wake pattern (local Wikipedia): 'theta = arcsin(c/v)' for a wave front | PARTLY. Computed 41.8103 and 30.0000 degrees |
+| 799 | Group speed over phase speed is (1/2)(1 + 2kh/sinh 2kh), 1/2 in deep water | Dispersion (water waves) (local Wikipedia): a figure of both speeds; the formula was not on the lines read | PARTLY. Computed by numerical derivative |
+| 800 | The slowest ripple on water: 23.1 cm/s at 1.71 cm | Capillary wave (local Wikipedia): the minimum exists; the values were cut | PARTLY. Computed by minimisation |
+| 801 | Blasius: f''(0) = 0.332057 and displacement thickness 1.72079 | Blasius boundary layer (local Wikipedia): 0.332057336215196 and 1.7207876575205 | CONFIRMED. Computed 0.3320573362153 and 1.7207876575187 |
+| 802 | Momentum thickness 0.664115 = 2 f''(0); f' = 0.99 at 4.910 | not on the lines read | NOT FOUND. Computed 0.6641147 and 4.90999 |
+| 803 | Stagnation-point flow: f''(0) = 1.232588 | Falkner-Skan boundary layer (local Wikipedia): Hiemenz flow named; the number was not on the lines read | PARTLY. Computed 1.2325877 |
+| 804 | The wall shear vanishes at b = -0.198838 | Falkner-Skan boundary layer (local Wikipedia) | CONFIRMED. Computed -0.1988377 |
+| 805 | Karman's street: speed tanh(pi h/a)/(2a); not unstable to small disturbances only at h/a = arcsinh(1)/pi = 0.2806 | no match on the lines read (Karman vortex street, local Wikipedia) | NOT FOUND. Computed: growth 0.30, 0.11, 2e-8, 0.07, 0.22 at h/a = 0.2, 0.25, 0.2806, 0.3, 0.35 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1193,6 +1216,12 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    judge a criterion the prediction does not have (|F| below 1e-9 at the zero) and my minimiser could not
    meet it; replaced by an exact root. (f) My one starting ray lay exactly along a shrinking direction of
    two unstable resonators; two rays are used now. (c) to (f) were faults of checks, not of predictions.
+30. Stop 37: two tools that stopped the build before any judged result, and two thresholds without a
+   derivation. (a) My bracket for the wave number did not hold a root for waves nearly across the track.
+   (b) I shot at the stagnation-point profile from a bracket whose two ends miss on the same side; that
+   problem is too sensitive for it, and the tool now bisects on whether the profile overshoots. (c) Q3 (c)
+   says the cube's vortices leave by 0.1 before t = 100, which needs a growth rate above 0.115; I had not
+   worked out the rate (it is 0.154). Q6's '0.01' was likewise a guess. Both held.
 
 ## What this check does not do
 
