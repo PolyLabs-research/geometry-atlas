@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 989 items: 566 confirmed, 214 partly, 209 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 1008 items: 578 confirmed, 217 partly, 213 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -34,8 +34,9 @@ rows 898 to 913 cover stop 44 (6, 3, 7; section AT);
 rows 914 to 928 cover stop 45 (8, 4, 3; section AU);
 rows 929 to 940 cover stop 46 (6, 4, 2; section AV; no new imprecision);
 rows 941 to 961 cover stop 47 (12, 5, 4; section AW);
-rows 962 to 989 cover stop 48 (13, 5, 10; section AX).
-Thirty-eight imprecisions or errors of mine are listed at the end.
+rows 962 to 989 cover stop 48 (13, 5, 10; section AX);
+rows 990 to 1008 cover stop 49 (12, 3, 4; section AY).
+Thirty-nine imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1323,6 +1324,30 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 988 | Michell: with no net force on a hole, the stresses do not depend on the elastic constants | not looked up | NOT FOUND |
 | 989 | Lame's ring under outer tension: hoop stress R^2/(R^2 - 1) at the hole | not looked up | NOT FOUND. The exact ring built on it agrees with the elements to 0.0045 |
 
+## AY. Stop 49 (operations research, mathematical programming), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 990 | Klee-Minty: from the origin Dantzig's rule visits all 2^d corners (2^d - 1 pivots) | Klee-Minty cube (local Wikipedia), in the form with 2^(i-j) and 5^i | CONFIRMED |
+| 991 | The decimal form: maximise sum 10^(d-j) x_j, rows 2 sum 10^(i-j) x_j + x_i <= 100^(i-1) (Chvatal, recalled) | web search: UVic course notes use the decimal objective (100 x1 + 10 x2 + x3); the right-hand sides were not seen | PARTLY. Held exactly in the build, d = 2 to 8 |
+| 992 | Hirsch bound: diameter <= facets - d; false in general (Santos 2010) | Hirsch conjecture (local Wikipedia) | CONFIRMED |
+| 993 | The bound is met by simplices (1) and cubes (d) | not looked up (facets d + 1 and 2d) | NOT FOUND. Held; no other swept shape meets it |
+| 994 | Permutohedron: its graph joins permutations differing by an adjacent swap, and is Hamiltonian (Steinhaus-Johnson-Trotter) | Permutohedron (local Wikipedia) | CONFIRMED |
+| 995 | Permutohedron diameter n(n-1)/2, the inversions of the longest permutation | Permutohedron (local Wikipedia): the adjacent-swap graph was on the lines read, the diameter was not | PARTLY. Held for n = 3 to 6 |
+| 996 | Birkhoff and von Neumann: the doubly stochastic matrices' corners are the n! permutation matrices | Birkhoff polytope (local Wikipedia) | CONFIRMED |
+| 997 | Kuhn's Hungarian method solves the assignment problem | Hungarian algorithm (local Wikipedia) | CONFIRMED |
+| 998 | Strong duality: the dual linear program has the same value | not looked up | NOT FOUND. Held to 0 on 600 programs |
+| 999 | Maximum flow = minimum cut | Max-flow min-cut theorem (local Wikipedia) | CONFIRMED |
+| 1000 | Mader: a connected vertex-transitive graph's edge connectivity is its degree | web search: SFU lecture notes (DeVos) and arXiv 2111.07050 | CONFIRMED |
+| 1001 | Balinski: the graph of a d-polytope is d-connected | web search: Wikipedia, Balinski's theorem; arXiv 0801.0939 | CONFIRMED |
+| 1002 | Held and Karp: exact shortest tour by dynamic programming over subsets | Held-Karp algorithm (local Wikipedia) | CONFIRMED |
+| 1003 | All Archimedean solids have Hamiltonian graphs | Archimedean solid (local Wikipedia) | CONFIRMED |
+| 1004 | The 600-cell and 120-cell have Hamiltonian cycles | web search: Sequin, Banff 2005 (cycles found for all regular 4-polytopes); MathWorld, 120-cell graph | CONFIRMED. My searches found the 600-cell's but not the 120-cell's |
+| 1005 | Vertex cover: the linear relaxation is half-integral; for a d-regular graph its optimum is V/2 | Vertex cover (local Wikipedia): half-integral; the V/2 step is my arithmetic | PARTLY. Held on 223 shapes |
+| 1006 | Konig: in a bipartite graph maximum matching = minimum vertex cover | Konig's theorem (graph theory) (local Wikipedia) | CONFIRMED |
+| 1007 | An independent set of a d-regular graph has at most V/2 corners, equality only if bipartite | not looked up (my argument) | NOT FOUND. Held on 63 shapes |
+| 1008 | Independence numbers: icosahedron 3, dodecahedron 8 | Icosahedral graph, Dodecahedral graph (local Wikipedia): not on the lines read | NOT FOUND. The integer programs give 3 and 8 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1520,6 +1545,12 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    from the displacements on the hole) held. I also wrote that the finite rim moves the answer about 0.1%; the
    exact ring gives 0.19% at 90 degrees and 0.44% at 0. And my proposal for the stop named stop 6's elliptic
    integrals, which stop 6 does not have; stop 31's arithmetic-geometric mean was used instead.
+39. Stop 49: O5 predicted that my search would find a cycle through all corners of 37 shapes; plain depth-first
+   search found 33 and O5 failed. Amendment 1's pruned search found 35 but also failed: my rule (3), "a neighbour
+   of the path's end left with two usable neighbours is taken next", is wrong at the starting corner, where one such
+   neighbour can be the last corner instead, so the hexagon was rejected at once; and the 120-cell used its whole
+   budget of 20 million steps. Also, I stopped the first amended build early, thinking the 120-cell would take
+   hours; it had already finished. The build was rerun in full, unchanged.
 
 ## What this check does not do
 

@@ -1,0 +1,44 @@
+[
+ {
+  "prediction": "O1",
+  "held": true,
+  "rows_checked": 7,
+  "detail": "Dantzig pivots [3, 7, 15, 31, 63, 127, 255], corners visited [4, 8, 16, 32, 64, 128, 256], optimum 100^(d-1) at (0, ..., 0, 100^(d-1))"
+ },
+ {
+  "prediction": "O2",
+  "held": true,
+  "rows_checked": 377,
+  "detail": "373 shapes within the Hirsch bound (least slack 0, tight on 12); simplices and cubes tight; 23 regular diameters = stop 44's; permutohedra [3, 6, 10, 15]"
+ },
+ {
+  "prediction": "O3",
+  "held": true,
+  "rows_checked": 600,
+  "detail": "600 instances: every LP optimum a permutation matrix (largest distance from 0/1 0.0e+00), equal to brute force, Hungarian and the dual (largest dual gap 0.0e+00)"
+ },
+ {
+  "prediction": "O4",
+  "held": true,
+  "rows_checked": 286,
+  "detail": "286 shapes: edge flow = degree; corner-disjoint paths >= d (equal to the degree on 286)"
+ },
+ {
+  "prediction": "O5",
+  "held": false,
+  "rows_checked": 62,
+  "detail": "Held-Karp: 25 of 25 tours = V; cycles along edges found for 33 of 37; not found: [('3d-0016', 'truncated icosidodecahedron', 120), ('4d-0020', '600-cell', 120), ('4d-0031', '120-cell', 600), ('5d-0045', None, 720)]"
+ },
+ {
+  "prediction": "O6",
+  "held": true,
+  "rows_checked": 223,
+  "detail": "LP = V/2 on 223; integer optimum = V/2 exactly on the 6 bipartite of 63; Platonic [3.0, 4.0, 4.0, 9.0, 12.0]"
+ },
+ {
+  "prediction": "O5b",
+  "held": false,
+  "rows_checked": 37,
+  "detail": "pruned search found cycles for 35 of 37, each tour V long; not found: [('2d-0004', 'regular 6-gon', 6, 0), ('4d-0031', '120-cell', 600, 20000000)]"
+ }
+]
