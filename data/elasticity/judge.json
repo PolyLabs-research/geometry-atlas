@@ -1,0 +1,44 @@
+[
+ {
+  "prediction": "E1",
+  "held": true,
+  "rows_checked": 71,
+  "detail": "16 solids, 14 simplicial (600-cell 250 stresses), 41 simple shapes as predicted; kept singular values >= 1.4e-01, dropped <= 4.8e-16 of the largest"
+ },
+ {
+  "prediction": "E2",
+  "held": true,
+  "rows_checked": 53,
+  "detail": "breathing modes of 39 regular shapes (largest residual 3.2e-15); simplex spectra (e.g. 8-simplex [(-0.0, 36), (1.0, 27), (4.5, 8), (9.0, 1)]); cube spectra all 2 and 0"
+ },
+ {
+  "prediction": "E3",
+  "held": true,
+  "rows_checked": 16,
+  "detail": "isotropic A2 0.433013, D4 0.500000, E6 0.866025, E7 1.414214, E8 3.000000; least anisotropy of the rest 0.1429; cubic A3 (1.0000, 0.5000, 0.5000), A3* (0.6667, 0.6667, 0.6667), B3 (0.7071, 0.0000, 0.0000); shells = kissing numbers; stop 43 strengths agree"
+ },
+ {
+  "prediction": "E4",
+  "held": true,
+  "rows_checked": 6,
+  "detail": "pinned-pinned 9.86960438 (-2.1e-09); pinned-pinned 2nd 39.47841764 (+1.0e-09); pinned-pinned 3rd 88.82644021 (+6.8e-09); clamped-clamped 39.47841759 (-3.7e-10); clamped-free 2.46740100 (-4.2e-08); clamped-pinned 20.19072848 (-3.7e-09)"
+ },
+ {
+  "prediction": "E5",
+  "held": true,
+  "rows_checked": 8,
+  "detail": "largest load error 8.8e-15, chord 1.3e-14; ends touch at 130.709910708 deg, load 2.183379046; 90 deg 1.3932039297 vs AGM 1.3932039297"
+ },
+ {
+  "prediction": "E6",
+  "held": false,
+  "rows_checked": 2,
+  "detail": "hoop stress at the hole: 2.99658 at 89.625 deg (3 +- 0.03), -1.01368 at 0.375 deg (-1 +- 0.01)"
+ },
+ {
+  "prediction": "E6b",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "from the displacements on the hole: 3.00112 at 90 deg, -1.00860 at 0 deg (exact ring 3.00563, -1.00438)"
+ }
+]

@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 961 items: 553 confirmed, 209 partly, 199 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 989 items: 566 confirmed, 214 partly, 209 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -33,8 +33,9 @@ rows 886 to 897 cover stop 43 (4, 4, 4; section AS; no new imprecision);
 rows 898 to 913 cover stop 44 (6, 3, 7; section AT);
 rows 914 to 928 cover stop 45 (8, 4, 3; section AU);
 rows 929 to 940 cover stop 46 (6, 4, 2; section AV; no new imprecision);
-rows 941 to 961 cover stop 47 (12, 5, 4; section AW).
-Thirty-seven imprecisions or errors of mine are listed at the end.
+rows 941 to 961 cover stop 47 (12, 5, 4; section AW);
+rows 962 to 989 cover stop 48 (13, 5, 10; section AX).
+Thirty-eight imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1289,6 +1290,39 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 960 | Maxwell's equal areas give the van der Waals liquid-vapour transition | Van der Waals equation (local Wikipedia) | CONFIRMED |
 | 961 | Saturation pressure 0.647 at reduced temperature 0.9 | Johnston, Thermodynamic Properties of the van der Waals Fluid, arXiv 1402.1205 (table excerpt saved in data/sources/stop47): p = 0.6470, volumes 0.6034 and 2.3488 at 0.90 | CONFIRMED. Mine 0.646998, 0.603402, 2.348842; all 9 temperatures shared with its table agree to its 4 figures |
 
+## AX. Stop 48 (mechanics of deformable solids), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 962 | Maxwell's count: mechanisms - self-stresses = dV - d(d+1)/2 - E | Structural rigidity (local Wikipedia): Maxwell 1864 credited as a founder; the count was not on the lines read | PARTLY. Equal to rank arithmetic on all 170 frames |
+| 963 | Cauchy: a convex polyhedron with rigid faces cannot flex | Cauchy's theorem (geometry) (local Wikipedia) | CONFIRMED |
+| 964 | Dehn 1916: the extension to infinitesimal rigidity | Cauchy's theorem (geometry) (local Wikipedia) | CONFIRMED |
+| 965 | Frames on convex polyhedra: no self-stress, 3V - 6 - E mechanisms (a subset of the rows of a triangulated, isostatic solid) | not looked up (my argument from Dehn and Euler) | NOT FOUND. Held on all 16 solids of stop 1 |
+| 966 | Whiteley: a simplicial d-polytope's edge frame is infinitesimally rigid in R^d, d >= 3 | web search: arXiv 1706.03447 and Kalai's Rigidity and the lower bound theorem (HUJI record) quote it | CONFIRMED |
+| 967 | Kalai: the stresses of that frame have dimension g2 = f1 - d f0 + d(d+1)/2 | web search: the same sources | CONFIRMED. 600-cell 250, cross-polytopes 2 to 20 |
+| 968 | Simple polytopes carry no self-stress (d independent bars at each corner) | not looked up (my argument) | NOT FOUND. Held on 41 shapes |
+| 969 | Triangular graph J(n,2): eigenvalues 2(n-2), n-4, -2 with multiplicities 1, n-1, n(n-3)/2 | Johnson graph (local Wikipedia): an expression with theta(J(n,2)) = n - 2; the spectrum was not on the lines read | PARTLY. The simplex spectra built on it held for d = 2 to 8 |
+| 970 | Uniform swelling of a regular polytope's spring frame has omega^2 = degree e^2/(2R^2) | not looked up (my derivation from the vertex stabiliser) | NOT FOUND. Held on 39 shapes, residual 3e-15 |
+| 971 | Circumradius over edge: 120-cell phi^2 sqrt 2, 600-cell phi | 120-cell and 600-cell (local Wikipedia): edge 1/(phi^2 sqrt 2) and about 0.618 of the radius | CONFIRMED. Also equal to stop 1's to 4e-14 |
+| 972 | Spherical t-design: every polynomial of degree <= t averages as on the sphere | Spherical design (local Wikipedia) | CONFIRMED |
+| 973 | Root systems A2, D4, E6, E7 are 5-designs and E8 a 7-design | web search: Kyushu and Kyoto repository papers and arXiv math/0607447 (D4 a 5-design) | CONFIRMED |
+| 974 | A spring lattice is elastically isotropic exactly when its neighbour shell is a 4-design | not looked up (degree-4 case of row 972) | PARTLY. Held on 16 lattices; stop 43's strengths agree |
+| 975 | Central forces give the Cauchy relation C12 = C44 | web search: Bazant's thesis pages (MIT) and the 1963 Physical Review paper on fcc and bcc | CONFIRMED |
+| 976 | Face-centred lattice with nearest-neighbour springs: C11 : C12 : C44 = 2 : 1 : 1 | web search: no source with these numbers | NOT FOUND. Computed 1, 1/2, 1/2 |
+| 977 | Isotropic spring lattice: lambda = mu = N r^2/(2 V d (d+2)); A2 sqrt(3)/4 | not looked up | NOT FOUND. Held to 1e-12 for A2, D4, E6, E7, E8 |
+| 978 | Euler's load pi^2 EI/(K L)^2 with K = 1, 0.5, 2 for pinned, clamped, clamped-free ends | Buckling (local Wikipedia): K = 1.0, 0.50, 2.0 | CONFIRMED |
+| 979 | Clamped-pinned load x^2 with tan x = x, 20.19 | Buckling (local Wikipedia): that row was not on the lines read | NOT FOUND. Beam elements 20.19072848 |
+| 980 | Hermite beam element stiffness and geometric stiffness matrices | not looked up | NOT FOUND. Loads to 4e-8 |
+| 981 | Pinned elastica: chord over length 2E(k)/K(k) - 1 | web search: Yoshizawa, arXiv 2103.11607 (2E(p)/K(p) - 1 = l/L) | CONFIRMED |
+| 982 | Pinned elastica: load over Euler's (2K(k)/pi)^2, k = sin(alpha/2) | Elastica theory (local Wikipedia): solved by elliptic functions; the formula was not on the lines read | PARTLY. Shooting agrees to 9e-15 |
+| 983 | The ends touch at alpha = 130.7 degrees (2E = K), load 2.18 times Euler's | web search: no source with these numbers | NOT FOUND. Shooting 130.709910708 degrees, 2.183379046 |
+| 984 | K(k) = pi / (2 agm(1, sqrt(1 - k^2))) | Elliptic integral (local Wikipedia) | CONFIRMED. Joins stop 31's mean |
+| 985 | Kirsch: hoop stress (s/2)(1 + a^2/r^2) - (s/2)(1 + 3a^4/r^4) cos 2theta; 3s at 90 degrees, -s at 0 | Kirsch equations (local Wikipedia) | CONFIRMED |
+| 986 | Stress concentration 1 + 2a/b, so 3 for a round hole | Stress concentration (local Wikipedia) | CONFIRMED |
+| 987 | Michell's solution: the cos 2theta terms r^2, r^4, r^-2, 1 of the Airy function | Michell solution (local Wikipedia): general Fourier solution; r^-2 entries seen, the table not read in full | PARTLY |
+| 988 | Michell: with no net force on a hole, the stresses do not depend on the elastic constants | not looked up | NOT FOUND |
+| 989 | Lame's ring under outer tension: hoop stress R^2/(R^2 - 1) at the hole | not looked up | NOT FOUND. The exact ring built on it agrees with the elements to 0.0045 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1480,6 +1514,12 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    face pairs by the angle between normals rounded to 6 decimals, and arccos near -1 is good only to about 1e-6
    degrees, so opposite faces of the icosahedron and dodecahedron fell into two groups (an unjudged table). After
    both fixes the build was rerun from the same seeds and the judge's output was byte for byte the same.
+38. Stop 48: E6 read the hoop stress at the hole by a quadratic through the three innermost cells of the sectors
+   touching the symmetry axes, where the innermost cell carries a local mesh error at the corner of hole and
+   axis; at 0 degrees it gave -1.0137 against -1 +- 0.01 and failed (kept). Amendment 1 (E6b, the hoop strain
+   from the displacements on the hole) held. I also wrote that the finite rim moves the answer about 0.1%; the
+   exact ring gives 0.19% at 90 degrees and 0.44% at 0. And my proposal for the stop named stop 6's elliptic
+   integrals, which stop 6 does not have; stop 31's arithmetic-geometric mean was used instead.
 
 ## What this check does not do
 

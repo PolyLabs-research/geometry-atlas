@@ -1,0 +1,12 @@
+{
+ "ends_touch_alpha_degrees": 130.70991070790035,
+ "ends_touch_load_over_euler": 2.1833790461895113,
+ "kirsch_stress_near_r10_largest_departure_from_formula": 0.0013917629702312473,
+ "kirsch_nodes": 29161,
+ "E6b_hoop_at_0": -1.0086015181648307,
+ "E6b_hoop_at_90": 3.0011223883847844,
+ "exact_ring_hoop_at_0": -1.0043800827674887,
+ "exact_ring_hoop_at_90": 3.005630864506075,
+ "innermost_cells_largest_departure_from_exact_ring": 0.04823517265399113,
+ "seconds": 23.37016248703003
+}
