@@ -1,0 +1,41 @@
+{
+ "morra": {
+  "value": 0.0,
+  "optimal_x_from": 0.5714285714285715,
+  "optimal_x_to": 0.6000000000000001,
+  "matrix": [
+   [
+    0.0,
+    2.0,
+    -3.0,
+    0.0
+   ],
+   [
+    -2.0,
+    0.0,
+    0.0,
+    3.0
+   ],
+   [
+    3.0,
+    0.0,
+    0.0,
+    -4.0
+   ],
+   [
+    0.0,
+    -3.0,
+    4.0,
+    0.0
+   ]
+  ]
+ },
+ "condorcet": {
+  "monte_carlo_standard_error": 0.00028217034138796373,
+  "tetrahedron_dihedral_from_stop1": 70.5287793655093,
+  "kelvin_from_stop37": 19.471220634490706,
+  "arcsin_one_third": 19.47122063449069
+ },
+ "council_sum": "1",
+ "seconds": 39.0
+}

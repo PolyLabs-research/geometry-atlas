@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "G1",
+  "held": true,
+  "rows_checked": 864,
+  "detail": "(a) hide and seek: 23 values equal (degree + 1)/corners from both sides: True; (b) Morra value 0e+00, optimal x from 0.571429 to 0.600000: True"
+ },
+ {
+  "prediction": "G2",
+  "held": true,
+  "rows_checked": 2004,
+  "detail": "(a) named games: True; (b) counts [(3, 1, 730), (3, 3, 253), (3, 5, 13), (3, 7, 4), (4, 1, 569), (4, 3, 355), (4, 5, 58), (4, 7, 16), (4, 9, 2)], all odd: True"
+ },
+ {
+  "prediction": "G3",
+  "held": true,
+  "rows_checked": 26,
+  "detail": "(a) 1/18 at 3, rising to 0.086074 at 51; 0.087229 at 1,001 against 0.087740: True; (b) arcsin(1/3) = Kelvin's angle = 90 less the tetrahedron's dihedral: True"
+ },
+ {
+  "prediction": "G4",
+  "held": true,
+  "rows_checked": 15,
+  "detail": "indices 421/2145 and 4/2145, adding to 1"
+ },
+ {
+  "prediction": "G5",
+  "held": true,
+  "rows_checked": 2,
+  "detail": "tree less Black-Scholes: -0.0200 at 100 steps, -0.00200 at 1,000; American put 6.0896 against European 5.5715"
+ },
+ {
+  "prediction": "G6",
+  "held": true,
+  "rows_checked": 4,
+  "detail": "growth at 0.2: 0.020089 (formula 0.020136); at 0.4: -0.002544 (-0.002447)"
+ }
+]

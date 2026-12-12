@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 872 items: 510 confirmed, 188 partly, 174 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 885 items: 517 confirmed, 189 partly, 179 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -27,7 +27,8 @@ rows 789 to 805 cover stop 37 (5, 4, 8; section AM);
 rows 806 to 821 cover stop 38 (7, 2, 7; section AN);
 rows 822 to 844 cover stop 39 (10, 6, 7; section AO);
 rows 845 to 860 cover stop 40 (10, 2, 4; section AP);
-rows 861 to 872 cover stop 41 (4, 4, 4; section AQ).
+rows 861 to 872 cover stop 41 (4, 4, 4; section AQ);
+rows 873 to 885 cover stop 42 (7, 1, 5; section AR; no new imprecision).
 Thirty-four imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -1163,6 +1164,24 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 870 | Nyquist: count encirclements of -1 | Nyquist stability criterion (local Wikipedia) | CONFIRMED |
 | 871 | K/(s + 1)^3 is stable for K < 8, crossing the negative axis at w = sqrt 3 | not looked up (hand calculation) | NOT FOUND. Computed |
 | 872 | Kalman's filter for a random walk with unit variances: steady prior variance phi, gain 1/phi; Riccati iterates are Fibonacci ratios | web search: Adam, Assimakis and Farina (2015) relate the golden section and Fibonacci's numbers to steady-state Kalman filters (summary only) | PARTLY. Computed exactly to k = 20 |
+
+## AR. Stop 42 (game theory, economics, finance), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 873 | Von Neumann's minimax theorem; the value by linear programming | Minimax theorem (local Wikipedia) | CONFIRMED |
+| 874 | Hide and seek on a graph whose corners look alike has value (degree + 1)/corners, both playing uniformly | not looked up (hand reasoning) | NOT FOUND. Computed for 23 graphs from both sides to 1e-9 |
+| 875 | Two-finger Morra (whoever alone guesses right wins the total shown): value 0, optimal weight of 'show 1, guess 2' from 4/7 to 3/5 | web search: other rule sets only (a 2 by 2 version with value -1/12 and weights 7/12); Morra (local Wikipedia): no analysis | NOT FOUND. Computed for the rules as stated |
+| 876 | Battle of the sexes: two pure equilibria and one mixed | Battle of the sexes (game theory) (local Wikipedia) | CONFIRMED. The weights 2/3, 1/3 worked out by hand |
+| 877 | Prisoner's dilemma one equilibrium; matching pennies one, mixed; Shapley's 3 by 3 game one, uniform | not looked up | NOT FOUND. Computed |
+| 878 | Wilson: almost every finite game has an odd number of equilibria | web search: Harsanyi's new proof (Springer BF01737572), Bich and Fixary (2024) | CONFIRMED. Computed: all 2,000 random games odd |
+| 879 | Condorcet's paradox with three candidates under impartial culture: limit 1/4 - (3/(2 pi)) arcsin(1/3) = 8.77% | Condorcet paradox (local Wikipedia): 3 arccos(1/3)/(2 pi) - 1/2, 'which gives the value 8.77%' (the same number) | CONFIRMED |
+| 880 | 1/18 with three voters, rising with odd n | not looked up | NOT FOUND. Computed exactly to n = 51: 1/18, 5/72, 875/11664, ... 0.086074 |
+| 881 | arcsin(1/3) is Kelvin's wake angle and 90 degrees less the tetrahedron's dihedral angle | my observation, from stop 37's table and stop 1's coordinates | NOT FOUND (as a statement). Computed to 1e-13 |
+| 882 | Shapley and Shubik's index in the Security Council: 421/2145 and 4/2145 | Shapley-Shubik power index (local Wikipedia) | CONFIRMED |
+| 883 | Black and Scholes's formula | Black-Scholes model (local Wikipedia) | CONFIRMED. 10.450584 and 5.573526 computed |
+| 884 | Cox, Ross and Rubinstein's tree tends to Black and Scholes's price | Binomial options pricing model (local Wikipedia): Cox, Ross and Rubinstein 1979; convergence not on the lines read | PARTLY. Computed: -0.020 at 100 steps, -0.0020 at 1,000 |
+| 885 | Kelly's fraction p - q, growth 0.020136 per bet at p = 0.6; betting more risks ruin | Kelly criterion (local Wikipedia): the same example, 'a 2.034% average gain each round' (exp(0.020136) - 1) | CONFIRMED |
 
 ## My imprecisions
 
