@@ -45,7 +45,7 @@ counts are exact integers; the RMS slope 0.4998 over three decades. H4 to 1.6e-1
 ## Joins to earlier stops
 
 - Stop 7's lattices (determinants, kissing numbers of lattices and duals, E8's shells); stop 1's regular polygons. Stop 3
-  and stop 22 studied harmonic analysis on groups and spheres; this stop is the flat-space version.
+  studied harmonic analysis on groups and spheres; this stop is the flat-space version.
 
 ## Not predicted, read from the data
 
