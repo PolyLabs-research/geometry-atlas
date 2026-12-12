@@ -1,0 +1,85 @@
+{
+ "T1": {
+  "strength": {
+   "tetrahedron": 2,
+   "octahedron": 3,
+   "cube": 3,
+   "icosahedron": 5,
+   "dodecahedron": 5,
+   "5-cell": 2,
+   "16-cell": 3,
+   "tesseract": 3,
+   "24-cell": 5,
+   "600-cell": 11,
+   "120-cell": 11,
+   "5-simplex": 2,
+   "5-orthoplex": 3,
+   "5-cube": 3,
+   "6-simplex": 2,
+   "6-orthoplex": 3,
+   "6-cube": 3,
+   "7-simplex": 2,
+   "7-orthoplex": 3,
+   "7-cube": 3,
+   "8-simplex": 2,
+   "8-orthoplex": 3,
+   "8-cube": 3
+  },
+  "stop35_exponent_less_one": {
+   "tetrahedron": 2,
+   "octahedron": 3,
+   "cube": 3,
+   "icosahedron": 5,
+   "dodecahedron": 5
+  }
+ },
+ "T2": {
+  "normal_mean_variance": 0.1,
+  "exponential_unbiased_variance": 0.125,
+  "exponential_cramer_rao": 0.1,
+  "cauchy_median_efficiency": 0.8105694691387022
+ },
+ "T3": {
+  "coverage_below": 0.935
+ },
+ "T4": {
+  "chi_square": {
+   "tetrahedron": {
+    "mean": 3,
+    "variance": 5.8999999999999995
+   },
+   "cube": {
+    "mean": 5,
+    "variance": 9.833333333333332
+   },
+   "octahedron": {
+    "mean": 7,
+    "variance": 13.766666666666666
+   },
+   "dodecahedron": {
+    "mean": 11,
+    "variance": 21.633333333333333
+   },
+   "icosahedron": {
+    "mean": 19,
+    "variance": 37.36666666666667
+   }
+  }
+ },
+ "T5": {
+  "N": 1000,
+  "k": 15,
+  "variance": 3866.607843137255
+ },
+ "T6": {
+  "edges": [
+   0.25,
+   2.25
+  ],
+  "allowed": [
+   0.23,
+   2.3
+  ],
+  "second_moment": 1.25
+ }
+}
