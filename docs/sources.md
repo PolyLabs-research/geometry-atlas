@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 928 items: 535 confirmed, 200 partly, 193 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 940 items: 541 confirmed, 204 partly, 195 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -31,7 +31,8 @@ rows 861 to 872 cover stop 41 (4, 4, 4; section AQ);
 rows 873 to 885 cover stop 42 (7, 1, 5; section AR; no new imprecision);
 rows 886 to 897 cover stop 43 (4, 4, 4; section AS; no new imprecision);
 rows 898 to 913 cover stop 44 (6, 3, 7; section AT);
-rows 914 to 928 cover stop 45 (8, 4, 3; section AU).
+rows 914 to 928 cover stop 45 (8, 4, 3; section AU);
+rows 929 to 940 cover stop 46 (6, 4, 2; section AV; no new imprecision).
 Thirty-six imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
@@ -1243,6 +1244,23 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 926 | Debye's heat capacity at T = Theta is 0.952 of Dulong and Petit's | not on the lines read | NOT FOUND. Computed 0.951732 |
 | 927 | Einstein's heat capacity tends to Dulong and Petit's at high temperature | Einstein solid (local Wikipedia) | CONFIRMED |
 | 928 | Square ice: Lieb's (4/3)^(3/2) = 1.5396 per vertex, above Pauling's 3/2 | web search: MathWorld, Lieb's square ice constant; Gangloff's complete proof; Ice-type model (local Wikipedia) for Pauling and Lieb | CONFIRMED |
+
+## AV. Stop 46 (biology and other natural sciences), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 929 | Caspar and Klug: T = h^2 + hk + k^2; 12 pentamers and 10(T - 1) hexamers | Capsid (local Wikipedia) | CONFIRMED |
+| 930 | The folded lattice has 10T + 2 corners, 30T edges, 20T triangles, 12 five-fold corners | not looked up (Euler's formula, by hand) | NOT FOUND. Computed for 14 lattices, chiral ones included |
+| 931 | The possible T are the Loeschian numbers: 36 up to 100 | Loeschian number (local Wikipedia): the page exists (the list was not on the lines read) | PARTLY. Listed by computation |
+| 932 | The golden angle 360(2 - phi) = 137.5077640500 degrees | Golden angle (local Wikipedia) | CONFIRMED |
+| 933 | In Vogel's sunflower the nearest neighbours are a Fibonacci number of seeds apart | Phyllotaxis (local Wikipedia): the golden angle and the Fibonacci ratios of leaves (Vogel's model not on the lines read) | PARTLY. Computed: all 2,951 seeds |
+| 934 | Lotka and Volterra keep x - ln x + y - ln y (with unit constants); small orbits take 2 pi | Lotka-Volterra equations (local Wikipedia): V = delta x - gamma ln x + beta y - alpha ln y | CONFIRMED for the invariant; the period computed |
+| 935 | SIR: the peak when S = 1/R0, at 1 - 1/R0 - ln(R0)/R0; the final size from z = 1 - exp(-R0 z) | Compartmental models in epidemiology (local Wikipedia): s_inf = s_0 exp(-R0 (r_inf - r_0)), with Lambert's W | PARTLY. The final-size equation confirmed; the peak formula worked out by hand |
+| 936 | Moran: one mutant of fitness r fixes with chance (1 - 1/r)/(1 - r^-N) | Moran process (local Wikipedia): the neutral i/N on the lines read; the formula with selection was not | PARTLY. Equal to an exact solve of the chain |
+| 937 | Kimura: fixation (1 - exp(-2s))/(1 - exp(-2Ns)) for haploids; 1/N for a neutral mutant | Fixation (population genetics) (local Wikipedia): 1/N_e and (1 - e^-2s)/(1 - e^-4 N_e s) for diploids | CONFIRMED (the haploid form by N_e -> N/2). Exact chain within 0.3% |
+| 938 | Murray's law r^3 = r_1^3 + r_2^3 | Murray's law (local Wikipedia) | CONFIRMED |
+| 939 | The branching angle cos(theta_1) = (r_0^4 + r_1^4 - r_2^4)/(2 r_0^2 r_1^2), 37.47 degrees each for equal daughters | Murray's law (local Wikipedia): no angle on the lines read | NOT FOUND. Computed by minimising the cost: 37.46731 degrees |
+| 940 | Unrooted binary trees on n labelled leaves: (2n - 5)!! | Phylogenetic tree (local Wikipedia) | CONFIRMED. Their equality with stop 40's Steiner topologies is my observation, computed |
 
 ## My imprecisions
 

@@ -49,6 +49,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 43 (statistics: the polytopes' corners as spherical designs and their link to stop 35's gravity, Cramer and Rao, the bootstrap, dice shaped as the solids, the German tank problem, Marchenko and Pastur): docs/stop-43-report.md, data/statistics/.
 - Stop 44 (probability theory: random walks on the polytopes' graphs, the ballot problem and Polya's walk, Buffon and Crofton on the polygons and the solids' mean widths, Berry and Esseen for dice, Polya's urn, spanning trees and connected frames): docs/stop-44-report.md, data/probability/.
 - Stop 45 (statistical mechanics and the structure of matter: frustrated magnets on the solids and the dual's perfect matchings, the square-lattice Ising model by transfer matrices, Voronoi cells of stop 7's lattices as stop 1's polytopes, the 32 crystal classes, Einstein and Debye, square ice): docs/stop-45-report.md, data/matter/.
+- Stop 46 (biology: virus capsids folded onto the icosahedron, Vogel's sunflower and Fibonacci, predators and prey, an epidemic, fixation of a gene, Murray's law for vessels, phylogenetic trees as stop 40's Steiner topologies): docs/stop-46-report.md, data/biology/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.
