@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 897 items: 521 confirmed, 193 partly, 183 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 913 items: 527 confirmed, 196 partly, 190 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -29,8 +29,9 @@ rows 822 to 844 cover stop 39 (10, 6, 7; section AO);
 rows 845 to 860 cover stop 40 (10, 2, 4; section AP);
 rows 861 to 872 cover stop 41 (4, 4, 4; section AQ);
 rows 873 to 885 cover stop 42 (7, 1, 5; section AR; no new imprecision);
-rows 886 to 897 cover stop 43 (4, 4, 4; section AS; no new imprecision).
-Thirty-four imprecisions or errors of mine are listed at the end.
+rows 886 to 897 cover stop 43 (4, 4, 4; section AS; no new imprecision);
+rows 898 to 913 cover stop 44 (6, 3, 7; section AT).
+Thirty-five imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1201,6 +1202,27 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 896 | German tank: m + m/k - 1 is the minimum-variance unbiased estimator, variance (N - k)(N + 1)/(k(k + 2)) | German tank problem (local Wikipedia): the estimator and 'this has a variance' named; the formulas were cut | PARTLY. Sampled 3,867.6 against 3,866.6 |
 | 897 | Marchenko and Pastur's edges (1 +- sqrt(y))^2 | Marchenko-Pastur distribution (local Wikipedia) | CONFIRMED |
 
+## AT. Stop 44 (probability theory), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 898 | Kac: the mean time to return to a corner of a regular graph is the number of corners | not looked up | NOT FOUND. Computed exactly for 23 graphs |
+| 899 | The mean there-and-back time between two corners is 2E times the resistance between them | Resistance distance (local Wikipedia), as for stop 35 | CONFIRMED. Computed exactly for the five solids |
+| 900 | Matthews's bounds on the cover time | no match on the lines read (Cover time, local Wikipedia) | NOT FOUND. Computed cover times lie between them |
+| 901 | The tetrahedron's cover time is 3(1 + 1/2 + 1/3) = 11/2 (coupon collecting) | not looked up (hand reasoning) | NOT FOUND. Computed 5.5 exactly |
+| 902 | Bertrand's ballot theorem: (a - b)/(a + b) | Bertrand's ballot theorem (local Wikipedia) | CONFIRMED |
+| 903 | Polya: a walk in three dimensions returns with chance 0.3405 | Random walk (local Wikipedia): Polya 1921, and MathWorld's 'Polya's random walk constants' cited; the value was not on the lines read | PARTLY |
+| 904 | Watson's u = (sqrt 6/(32 pi^3)) Gamma(1/24) Gamma(5/24) Gamma(7/24) Gamma(11/24), equal to the integral of exp(-t) I_0(t/3)^3 | not looked up | NOT FOUND. The two agree to 3e-11 |
+| 905 | Buffon's needle: 2l/(pi t) | Buffon's needle problem (local Wikipedia) | CONFIRMED |
+| 906 | Cauchy and Crofton: a convex body narrower than the spacing meets a line with chance perimeter/pi | Crofton formula (local Wikipedia): a convex curve meets almost every line twice or not at all (the probability not on the lines read) | PARTLY. Sampled for ten polygons |
+| 907 | The mean width of a polyhedron is the sum over edges of length times (pi - dihedral angle), over 4 pi; the cube's is 3/2 | no match on the lines read (Mean width, local Wikipedia) | NOT FOUND. Sampled; equal to twice stop 25's radius |
+| 908 | Berry and Esseen's bound with C < 0.4748 (Shevtsova) | Berry-Esseen theorem (local Wikipedia) | CONFIRMED |
+| 909 | For a lattice law sqrt(n) times the distance tends to half a jump, 1/(2 sigma sqrt(2 pi)) | not looked up | NOT FOUND. Computed for five dice to 2.6% |
+| 910 | Polya's urn: draws from (1, 1) give a uniform count; the limit share is Beta | Polya urn model (local Wikipedia): the beta-binomial law named | PARTLY. The uniform count computed exactly to n = 30 |
+| 911 | Kirchhoff: spanning trees = product of the non-zero Laplacian eigenvalues over the number of corners | Kirchhoff's theorem (local Wikipedia) | CONFIRMED |
+| 912 | The icosahedron and the dodecahedron both have 5,184,000 spanning trees | web search: Butler's page (dodecahedron, 5,184,000 labelled); a kirigami study lists 43,200 per symmetry for the icosahedron, times its 120 symmetries | CONFIRMED. Computed by exact determinants |
+| 913 | The tetrahedron's frame stays connected with chance 16 p^3 q^3 + 15 p^4 q^2 + 6 p^5 q + p^6 | not looked up (hand counting) | NOT FOUND. Counted over all 64 edge sets: 19/32 at one half |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1376,6 +1398,11 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    cannot be measured for simplices and that a fixed window would underflow; the clause was reworded, and a
    miscount (five simplices for six) corrected, before anything was computed. (c) A crash of my own in the build:
    a search on a phase that wraps at -pi.
+35. Stop 44: my build first reduced the walks to their distance layers, assuming every graph distance-regular.
+   The 24-cell's, 600-cell's and 120-cell's are not (at distance 2 some corners have other neighbour counts), so
+   the first build gave no return time for them. Replaced, before the judge existed, by an equitable refinement
+   with the target alone, which is exact for every graph; it agrees with a full solve on all graphs up to 30
+   corners.
 
 ## What this check does not do
 

@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "P1",
+  "held": true,
+  "rows_checked": 27,
+  "detail": "(a) return times equal the corners for all 23: True; (b) farthest {'tetrahedron': ['3'], 'octahedron': ['6'], 'cube': ['10'], 'icosahedron': ['15'], 'dodecahedron': ['35']}, commute = 2E R: True; (c) cover times [('tetrahedron', 5.5), ('octahedron', 11.809524), ('cube', 21.010526), ('icosahedron', 37.714211)] within Matthews's bounds: True"
+ },
+ {
+  "prediction": "P2",
+  "held": true,
+  "rows_checked": 111,
+  "detail": "(a) 110 ballots: True; (b) u 1.5163860591 against Watson's 1.5163860592; return chance 0.340537330: True"
+ },
+ {
+  "prediction": "P3",
+  "held": true,
+  "rows_checked": 16,
+  "detail": "(a) needle and polygons within 1.91 standard errors: True; (b) mean widths within 1.21 standard errors of twice stop 25's radius: True"
+ },
+ {
+  "prediction": "P4",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "largest distance over the bound [0.3, 0.236, 0.194, 0.161, 0.134]; sqrt n distance at 50 over the half jump [0.9981, 1.0009, 1.0029, 1.0087, 1.0263]"
+ },
+ {
+  "prediction": "P5",
+  "held": true,
+  "rows_checked": 31,
+  "detail": "uniform for n = 1 to 30; share 0.66568 (standard error 0.00075), variance 0.05561 against 1/18"
+ },
+ {
+  "prediction": "P6",
+  "held": true,
+  "rows_checked": 30,
+  "detail": "(a) 21 determinants against stop 20's eigenvalues, largest relative difference 2e-13; 5,184,000 twice: True; (b) tetrahedron 19/32, lowest coefficients [16, 384, 384]: True; (c) [(('icosahedron', 0.3), 0.076), (('icosahedron', 0.5), 0.6484), (('icosahedron', 0.7), 0.9689), (('dodecahedron', 0.3), 0.0), (('dodecahedron', 0.5), 0.0248), (('dodecahedron', 0.7), 0.4668)]: True"
+ }
+]

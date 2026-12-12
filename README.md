@@ -47,6 +47,7 @@ builds its tables, checks them a second way, and is judged against the predictio
 - Stop 41 (systems theory and control: consensus on the polytopes' graphs, steering a network from its corners, Routh and Kharitonov, the inverted pendulum, a Nyquist loop, Kalman's filter and Fibonacci's numbers): docs/stop-41-report.md, data/control/.
 - Stop 42 (game theory, economics, finance: hide and seek on the polytopes' graphs, Morra, Nash equilibria and Wilson's oddness, Condorcet's paradox and its angle, power in the Security Council, the binomial tree and Black and Scholes, Kelly's bet): docs/stop-42-report.md, data/games/.
 - Stop 43 (statistics: the polytopes' corners as spherical designs and their link to stop 35's gravity, Cramer and Rao, the bootstrap, dice shaped as the solids, the German tank problem, Marchenko and Pastur): docs/stop-43-report.md, data/statistics/.
+- Stop 44 (probability theory: random walks on the polytopes' graphs, the ballot problem and Polya's walk, Buffon and Crofton on the polygons and the solids' mean widths, Berry and Esseen for dice, Polya's urn, spanning trees and connected frames): docs/stop-44-report.md, data/probability/.
 - docs/sources.md: every item taken from memory, with the source it was checked against.
 
 Run with `uv sync`, then the commands in each report. One process at a time.
