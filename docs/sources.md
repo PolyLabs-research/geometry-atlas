@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 860 items: 506 confirmed, 184 partly, 170 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 872 items: 510 confirmed, 188 partly, 174 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -26,8 +26,9 @@ rows 769 to 788 cover stop 36 (6, 7, 7; section AL);
 rows 789 to 805 cover stop 37 (5, 4, 8; section AM);
 rows 806 to 821 cover stop 38 (7, 2, 7; section AN);
 rows 822 to 844 cover stop 39 (10, 6, 7; section AO);
-rows 845 to 860 cover stop 40 (10, 2, 4; section AP).
-Thirty-three imprecisions or errors of mine are listed at the end.
+rows 845 to 860 cover stop 40 (10, 2, 4; section AP);
+rows 861 to 872 cover stop 41 (4, 4, 4; section AQ).
+Thirty-four imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1146,6 +1147,23 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 859 | Time-optimal control of x'' = u with bounded u is bang-bang with one switch | Bang-bang control (local Wikipedia): bang-bang optimal controls in general; the double integrator not on the lines read | PARTLY. Computed by linear programs: at most one step off the bounds |
 | 860 | The linear-quadratic regulator from the algebraic Riccati equation | Linear-quadratic regulator (local Wikipedia) | CONFIRMED. P and K worked out by hand |
 
+## AQ. Stop 41 (systems theory and control), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 861 | The second-smallest Laplacian eigenvalue (Fiedler's algebraic connectivity) sets how fast consensus is reached | Algebraic connectivity (local Wikipedia): the definition; the rate of consensus was not on the lines read | PARTLY. Computed: the rate for 23 graphs, after enough time |
+| 862 | The best uniform step is 2/(lambda_2 + lambda_max), contracting by (lambda_max - lambda_2)/(lambda_max + lambda_2) | not looked up (hand reasoning) | NOT FOUND. Computed to 3e-5 for 17 graphs |
+| 863 | Kalman's rank condition; the eigenvector test (Popov, Belevitch, Hautus) | Controllability and Hautus lemma (local Wikipedia) | CONFIRMED |
+| 864 | From one corner of a graph that looks the same from every corner the reachable part has as many dimensions as there are distinct eigenvalues | not looked up (hand reasoning) | NOT FOUND. Computed exactly for 23 graphs |
+| 865 | A repeated eigenvalue of multiplicity m needs at least m input corners | web search: Aguilar and Gharesifard (a repeated eigenvalue makes a single leader useless; graph symmetry and leaders); the bound itself not in the summaries | PARTLY. Computed: 3, 3, 3, 5, 5 corners suffice for the five solids, none fewer |
+| 866 | Routh's table: stable when the first column is positive | Routh-Hurwitz stability criterion (local Wikipedia) | CONFIRMED |
+| 867 | Kharitonov: an interval family is stable when its four Kharitonov polynomials are | Kharitonov's theorem (local Wikipedia): interval polynomials (the four were cut from the lines read) | PARTLY. Tested on 83 stable families |
+| 868 | Shares of stable monic polynomials with coefficients in [0, 1]: 1, 1/4, 1/48 | not looked up (hand integration) | NOT FOUND. Sampled: 1, 0.2494, 0.0206; degree 5: 0.00048 |
+| 869 | The inverted pendulum stabilised by feedback | Inverted pendulum (local Wikipedia) | CONFIRMED. The regulator's P and K worked out by hand |
+| 870 | Nyquist: count encirclements of -1 | Nyquist stability criterion (local Wikipedia) | CONFIRMED |
+| 871 | K/(s + 1)^3 is stable for K < 8, crossing the negative axis at w = sqrt 3 | not looked up (hand calculation) | NOT FOUND. Computed |
+| 872 | Kalman's filter for a random walk with unit variances: steady prior variance phi, gain 1/phi; Riccati iterates are Fibonacci ratios | web search: Adam, Assimakis and Farina (2015) relate the golden section and Fibonacci's numbers to steady-state Kalman filters (summary only) | PARTLY. Computed exactly to k = 20 |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1314,6 +1332,13 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    x^2 + u^2 (so sqrt 3 for sqrt 2); fixed before the judge existed. (c) My check of the 120-degree rule first
    looked at the hexagon's best full topology (5.000000017), which is not the shortest network (5, with no
    extra points); replaced, the first value kept in the table.
+34. Stop 41: (a) S1 (a) measured the consensus rate between t = 10/lambda_2 and 20/lambda_2 'to 1e-3'. I chose the
+   window thinking the next eigenvalue would be about twice lambda_2; for the orthoplexes it is 8/7 to 4/3 of it
+   (14 and 16 for the 8-orthoplex), so the next mode is still there and the rates for the 7- and 8-orthoplex miss
+   by 1.2e-3 and 6.3e-3. S1 failed. (b) Before committing, reading the script's output showed that the best step
+   cannot be measured for simplices and that a fixed window would underflow; the clause was reworded, and a
+   miscount (five simplices for six) corrected, before anything was computed. (c) A crash of my own in the build:
+   a search on a phase that wraps at -pi.
 
 ## What this check does not do
 

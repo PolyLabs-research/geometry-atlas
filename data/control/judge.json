@@ -1,0 +1,38 @@
+[
+ {
+  "prediction": "S1",
+  "held": false,
+  "rows_checked": 23,
+  "detail": "(a) decay rates against stop 20's lambda_2: largest relative differences [('8-orthoplex', 0.0063), ('7-orthoplex', 0.0012), ('6-orthoplex', 0.00067), ('5-orthoplex', 0.0002)] (the tolerance is 1e-3): False; (b) best steps within 3.0e-05, simplices in one step, too long steps grow: True"
+ },
+ {
+  "prediction": "S2",
+  "held": true,
+  "rows_checked": 28,
+  "detail": "(a) single-corner ranks equal the distinct eigenvalues for all 23: True; (b) fewest corners [('tetrahedron', 3, 4), ('octahedron', 3, 8), ('cube', 3, 32), ('icosahedron', 5, 192), ('dodecahedron', 5, 4224)], none smaller: True"
+ },
+ {
+  "prediction": "S3",
+  "held": true,
+  "rows_checked": 10203,
+  "detail": "(a) Routh against roots: 10000 agree, 0 disagree: True; (b) 83 families with four stable Kharitonov polynomials, 0 with an unstable member: True; (c) shares [(2, 1.0), (3, 0.249425), (4, 0.020569)]: True"
+ },
+ {
+  "prediction": "S4",
+  "held": true,
+  "rows_checked": 5,
+  "detail": "(a) P, K, roots: True; (b) angles at t = 20 [3.3e-09, 5.8e-09, 7e-09, 4.6e-09]: True"
+ },
+ {
+  "prediction": "S5",
+  "held": true,
+  "rows_checked": 1,
+  "detail": "critical gain 8.0000000000, crossing at 1.732050808; windings 0.000, -2.000; phase margin 27.141631, gain margin 2.000000"
+ },
+ {
+  "prediction": "S6",
+  "held": true,
+  "rows_checked": 22,
+  "detail": "Riccati iterates as Fibonacci ratios to k = 20; gain 0.618033988750; mean squared error 0.6222 against 0.6180"
+ }
+]

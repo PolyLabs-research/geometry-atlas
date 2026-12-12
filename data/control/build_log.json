@@ -1,0 +1,49 @@
+{
+ "routh": {
+  "agree": 10000,
+  "disagree": 0,
+  "skipped_near_the_axis": 0,
+  "kharitonov_families_with_four_stable": 83,
+  "kharitonov_counterexamples": 0
+ },
+ "pendulum": {
+  "P": [
+   [
+    3.4142135623730945,
+    2.414213562373094
+   ],
+   [
+    2.414213562373094,
+    2.4142135623730936
+   ]
+  ],
+  "K": [
+   2.414213562373094,
+   2.4142135623730936
+  ],
+  "poles": [
+   -1.4142135623730923,
+   -1.0000000000000013
+  ]
+ },
+ "loop": {
+  "critical_gain": 7.999999999999995,
+  "phase_crossover_frequency": 1.7320508075688774,
+  "real_part_there_over_K": -0.12499999999999997,
+  "winding_K4": 1.2732394683407934e-12,
+  "winding_K12": -1.9999999999961802,
+  "right_half_plane_roots_K4": 0,
+  "right_half_plane_roots_K12": 2,
+  "gain_crossover_K4": 1.2328187619393802,
+  "phase_margin_K4": 27.141630595376228,
+  "gain_margin_K4": 2.0000000000000004
+ },
+ "kalman": {
+  "mean_squared_error_after_update": 0.6221565936438828,
+  "standard_error": 0.002780107240962098,
+  "one_over_phi": 0.6180339887498948,
+  "gain_after_60_steps": 0.6180339887498949,
+  "gain_error_after_50": 1.1102230246251565e-16
+ },
+ "seconds": 1.9
+}
