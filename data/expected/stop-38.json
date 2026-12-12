@@ -1,0 +1,37 @@
+{
+ "T1": {
+  "largest_rate": {
+   "e": 0.9299556871695509,
+   "omega2_over_pi_G_rho": 0.4493314121239139
+  },
+  "jacobi_recalled": {
+   "e": 0.81267,
+   "omega2_over_pi_G_rho": 0.37423
+  },
+  "triaxial_c_over_a_at_b_0.999": 0.5824327460135634,
+  "earth": {
+   "m": 0.00346139189851305,
+   "homogeneous_flattening": 0.00431209001542654,
+   "radau_darwin_flattening": 0.0033446178886450354,
+   "observed": 0.0033528106647474805
+  }
+ },
+ "T2": {
+  "exponent": -4
+ },
+ "T3": {
+  "limit_of_area_ratio": 1.992805917815094
+ },
+ "T5": {
+  "shadow_from_degrees": 113.78315741576981,
+  "shadow_to_degrees": 137.6733515011236,
+  "least_total_angle_degrees": 174.2954187935891,
+  "at_incidence_degrees": 32.5701,
+  "grazing_total_degrees": 222.3266484988764
+ },
+ "T6": {
+  "moon_range_m": 0.5351567366815383,
+  "sun_range_m": 0.24575405949124413,
+  "sun_over_moon": 0.4592188468282101
+ }
+}
