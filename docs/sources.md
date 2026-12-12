@@ -13,7 +13,7 @@ Verdicts: CONFIRMED; PARTLY (only part of the statement was found in a source); 
 
 One claim taken from memory was wrong (stop 7, a formula at its smallest case: see section I and
 imprecision 5); one prediction about the atlas's own tables failed (stop 11, C8: see imprecision 6); no other
-number or claim was found to be wrong. Of 913 items: 527 confirmed, 196 partly, 190 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
+number or claim was found to be wrong. Of 928 items: 535 confirmed, 200 partly, 193 not found. Rows 1 to 45 cover the framing and stops 1 and 2 (40, 4, 1 after the second
 pass with the local Wikipedia, section D); rows 46 to 69 cover stop 3 (18, 3, 3; section E);
 rows 70 to 80 cover stop 4 (5, 2, 4; section F); rows 81 to 96 cover stop 5 (13, 3, 0; section G);
 rows 97 to 107 cover stop 6 (8, 2, 1; section H); rows 108 to 126 cover stop 7 (12, 4, 3; section I); rows 127 to 138 cover stop 8 (9, 1, 2; section J); rows 139 to 151 cover stop 9 (7, 5, 1; section K); rows 152 to 175 cover stop 10 (21, 3, 0; section L); rows 176 to 192 cover stop 11 (10, 6, 1; section M); rows 193 to 210 cover stop 12 (14, 3, 1; section N); rows 211 to 230 cover stop 13 (12, 5, 3; section O); rows 231 to 243 cover stop 14 (6, 5, 2; section P); rows 244 to 259 cover stop 15 (9, 5, 2; section Q); rows 260 to 271 cover stop 16 (6, 3, 3; section R); rows 272 to 286 cover stop 17 (11, 2, 2; section S); rows 287 to 302 cover stop 18 (7, 5, 4; section T); rows 303 to 329 cover stop 19 (23, 4, 0; section U); rows 330 to 358 cover stop 20 (18, 5, 6; section V); rows 359 to 390 cover stop 21 (18, 9, 5; section W); rows 391 to 421 cover stop 22 (20, 6, 5; section X); rows 422 to 447 cover stop 23 (11, 10, 5; section Y); rows 448 to 472 cover stop 24 (14, 7, 4; section Z); rows 473 to 511 cover stop 25 (20, 9, 10; section AA); rows 512 to 540 cover stop 26 (14, 11, 4; section AB); rows 541 to 568 cover stop 27 (17, 4, 7; section AC); rows 569 to 591 cover stop 28 (16, 2, 5; section AD); rows 592 to 614 cover stop 29 (12, 6, 5; section AE); rows 615 to 636 cover stop 30 (11, 5, 6; section AF);
@@ -30,8 +30,9 @@ rows 845 to 860 cover stop 40 (10, 2, 4; section AP);
 rows 861 to 872 cover stop 41 (4, 4, 4; section AQ);
 rows 873 to 885 cover stop 42 (7, 1, 5; section AR; no new imprecision);
 rows 886 to 897 cover stop 43 (4, 4, 4; section AS; no new imprecision);
-rows 898 to 913 cover stop 44 (6, 3, 7; section AT).
-Thirty-five imprecisions or errors of mine are listed at the end.
+rows 898 to 913 cover stop 44 (6, 3, 7; section AT);
+rows 914 to 928 cover stop 45 (8, 4, 3; section AU).
+Thirty-six imprecisions or errors of mine are listed at the end.
 
 ## A. First reply (the framing)
 
@@ -1223,6 +1224,26 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
 | 912 | The icosahedron and the dodecahedron both have 5,184,000 spanning trees | web search: Butler's page (dodecahedron, 5,184,000 labelled); a kirigami study lists 43,200 per symmetry for the icosahedron, times its 120 symmetries | CONFIRMED. Computed by exact determinants |
 | 913 | The tetrahedron's frame stays connected with chance 16 p^3 q^3 + 15 p^4 q^2 + 6 p^5 q + p^6 | not looked up (hand counting) | NOT FOUND. Counted over all 64 edge sets: 19/32 at one half |
 
+## AU. Stop 45 (statistical mechanics, structure of matter), checked the same day it was built
+
+| # | From memory | Source | Verdict |
+|---|---|---|---|
+| 914 | Antiferromagnets on frames: every odd face leaves an unsatisfied edge (frustration) | Geometrical frustration (local Wikipedia): the triangle and the tetrahedron | CONFIRMED |
+| 915 | The ground states number twice the perfect matchings of the dual frame (frustration as a matching problem) | not looked up (my reasoning; Toulouse and Barahona as I recall) | NOT FOUND. Computed for the five solids: 6, 18, 2, 72, 250 |
+| 916 | Perfect matchings: icosahedron 125, dodecahedron 36, cube 9 | web search: Kuperberg, An exploration of the permanent-determinant method (arXiv math/9810091): 125 = 5^3 for the icosahedron, a Pfaffian 36 for the dodecahedron; the cube not in the results | PARTLY. Counted afresh: 9, 36, 125 |
+| 917 | Kramers and Wannier: K_c = ln(1 + sqrt 2)/2 | Square-lattice Ising model (local Wikipedia): the duality relation (the critical value not on the lines read) | PARTLY. Computed: the self-dual point to 1e-16 |
+| 918 | Onsager's free energy with k = 2 sinh 2K/cosh^2 2K | Square-lattice Ising model (local Wikipedia): sinh terms (the formula was cut) | PARTLY. At K_c it equals 2G/pi + (1/2) ln 2 (G Catalan's constant), and transfer matrices agree to 6e-10 |
+| 919 | Cardy: a cylinder of width L adds pi c/(6 L^2) per site; c = 1/2 for Ising | Two-dimensional critical Ising model (local Wikipedia): a conformal field theory with a central charge (the value not on the lines read) | PARTLY. Computed: 0.26258 against pi/12 at L = 14 |
+| 920 | The Voronoi cell of the face-centred cubic lattice is the rhombic dodecahedron | Rhombic dodecahedron (local Wikipedia) | CONFIRMED |
+| 921 | That of the body-centred cubic lattice is the truncated octahedron | Truncated octahedron (local Wikipedia) | CONFIRMED |
+| 922 | That of D4 is the 24-cell | 24-cell honeycomb (local Wikipedia) | CONFIRMED |
+| 923 | There are 32 crystal classes | Crystallographic point group (local Wikipedia) | CONFIRMED |
+| 924 | Their numbers by order: 1, 3, 1, 5, 5, 5, 6, 1, 4, 1 for orders 1, 2, 3, 4, 6, 8, 12, 16, 24, 48 | not on the lines read | NOT FOUND. Computed from the subgroups of the cube's and the hexagonal prism's groups |
+| 925 | Debye's cube law with coefficient 12 pi^4/5 | Debye model (local Wikipedia): C_V/(N k) ~ (12 pi^4/5)(T/T_D)^3 | CONFIRMED for C/(N k). My prediction applied it to C/(3 N k), a factor 3 too large: M5 failed (imprecision 36) |
+| 926 | Debye's heat capacity at T = Theta is 0.952 of Dulong and Petit's | not on the lines read | NOT FOUND. Computed 0.951732 |
+| 927 | Einstein's heat capacity tends to Dulong and Petit's at high temperature | Einstein solid (local Wikipedia) | CONFIRMED |
+| 928 | Square ice: Lieb's (4/3)^(3/2) = 1.5396 per vertex, above Pauling's 3/2 | web search: MathWorld, Lieb's square ice constant; Gangloff's complete proof; Ice-type model (local Wikipedia) for Pauling and Lieb | CONFIRMED |
+
 ## My imprecisions
 
 1. Crystal groups. 230 and 4,894 count a shape and its mirror image as two groups. On the other
@@ -1403,6 +1424,10 @@ lists of discriminants with class number 1, 2, 3, 5, 7 up to 1000.
    the first build gave no return time for them. Replaced, before the judge existed, by an equitable refinement
    with the target alone, which is exact for every graph; it agrees with a full solve on all graphs up to 30
    corners.
+36. Stop 45: M5 says the heat capacity per atom over 3k follows the cube law (12 pi^4/5)(T/Theta)^3 at low
+   temperature. That coefficient is for C/(N k); over 3 N k it is (4 pi^4/5). I recalled the coefficient right and
+   attached it to the wrong normalisation; the computed ratio is exactly 1/3. M5 failed and is kept. Also, before
+   the judge, I added a check I had left as a placeholder: the whole ice transfer matrix against its half-filled block.
 
 ## What this check does not do
 

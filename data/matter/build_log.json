@@ -1,0 +1,27 @@
+{
+ "kramers_wannier": {
+  "Kc": 0.44068679350977147,
+  "tanh_Kc_less_exp_minus_2Kc": -1.1102230246251565e-16
+ },
+ "subgroups": {
+  "cube's group": {
+   "order": 48,
+   "subgroups": 98
+  },
+  "hexagonal prism's group": {
+   "order": 24,
+   "subgroups": 54
+  }
+ },
+ "crystal_classes": {
+  "total": 32,
+  "orders_of_rotations_allowed": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ]
+ },
+ "seconds": 4.5
+}
