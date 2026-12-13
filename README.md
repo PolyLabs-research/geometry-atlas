@@ -80,4 +80,27 @@ builds its tables, checks them a second way, and is judged against the predictio
 - docs/symmetry/izmestiev-high-report.md: the argument's last step in dimensions 5-8 (317 shapes, one corner by symmetry): Izmestiev's matrix of every slowest drawing is lambda_2 I - L, one positive eigenvalue and corank d everywhere, uniform shapes equal only under the one-orbit rule (4 of 4 held; I2's first run failed on eigenvalue counting, fixed by a registered deflation test).
 - docs/symmetry/note/wythoff-theta2.pdf (source .tex beside it): the careful write-up. Theorem A (every Wythoffian polytope of an irreducible reflection group is combinatorially equivalent to a theta2-spectral polytope; any edge weights; answers Winter's Question 3.20 for Wythoffian polytopes), Theorem B (Perron-Frobenius for cones on rotation-subgroup orbits; snub polyhedra under stated hypotheses), Proposition C (computer-assisted: Winter's Question 3.19 answered in the negative), and the computational evidence. Draft for checking; author line to be completed.
 
-Run with `uv sync`, then the commands in each report. One process at a time.
+## Running
+
+`uv sync`, then the commands in each report, one process at a time.
+
+Three scripts read large files that are not in the repository. Put them (or links to them) under `data/external/`, or
+point to them with environment variables:
+- `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
+  `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
+  `data/external/primes`.
+- `WIKIPEDIA_ZIM`: a Kiwix file of English Wikipedia; the checks used `wikipedia_en_all_maxi_2026-08.zim`
+  (scripts/zim.py, stop 60, scripts/check_fvectors_wikipedia.py). Default
+  `data/external/wikipedia_en_all_maxi_2026-08.zim`.
+
+## Licence
+
+Copyright 2026 PolyLabs Research.
+
+- **Code** is under the [Apache License 2.0](LICENSE): `atlas/`, `scripts/` (the page templates included) and the
+  JavaScript in the pages under `docs/`.
+- **Everything else** is under [Creative Commons Attribution 4.0](LICENSE-CC-BY-4.0): the route, the predictions and
+  reports, the pages, the note, and the data in `data/` and `out/`. Credit "PolyLabs Research, geometry-atlas" with a
+  link to this repository.
+- **Material from other sources** keeps its own licence: the MSC2020 classification (CC BY-NC-SA), the OEIS entries
+  (CC BY-SA 4.0) and the pi-base extract (CC BY 4.0). [NOTICE](NOTICE) lists the files.

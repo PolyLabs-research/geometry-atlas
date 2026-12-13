@@ -8,6 +8,7 @@ Reads data/coxeter, data/fields, and Michael's table of primes (read-only). Writ
 import cmath
 import json
 import math
+import os
 import time
 from pathlib import Path
 
@@ -21,7 +22,7 @@ from atlas.complexvar import (Z, exact_branch_polynomial, in_convex_hull, log_de
 from atlas.fieldtheory import closure, cycle_type
 
 OUT = Path("data/complex")
-PRIMES = Path("/home/michael/Documents/dev/Primes research/primes/data/primes-0000.parquet")
+PRIMES = Path(os.environ.get("PRIMES_DATA", "data/external/primes")) / "primes-0000.parquet"  # not in the repository (README, Running)
 LEHMER = [1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1]
 CURVES = {"y^2 = x^3 - x": ({(0, 2): 1, (3, 0): -1, (1, 0): 1}, 2), "y^2 = x^5 - x": ({(0, 2): 1, (5, 0): -1, (1, 0): 1}, 2),
           "y^2 = x^6 - 1": ({(0, 2): 1, (6, 0): -1, (0, 0): 1}, 2), "y^2 = x^7 - 1": ({(0, 2): 1, (7, 0): -1, (0, 0): 1}, 2),

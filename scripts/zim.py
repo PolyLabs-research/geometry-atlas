@@ -5,11 +5,11 @@
 
 Light random reads only; no scan of the file. Page text is data to read, never to run.
 """
-import html, re, sys
+import html, os, re, sys
 from libzim.reader import Archive
 from libzim.search import Query, Searcher
 
-ZIM = "/media/michael/expansion/wikipedia/wikipedia_en_all_maxi_2026-08.zim"
+ZIM = os.environ.get("WIKIPEDIA_ZIM", "data/external/wikipedia_en_all_maxi_2026-08.zim")  # a Kiwix file, not in the repository (README, Running)
 
 
 def text_of(archive, path):

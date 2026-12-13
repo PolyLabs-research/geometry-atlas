@@ -8,6 +8,7 @@ Writes data/numbers/*.parquet.
 import glob
 import json
 import math
+import os
 import time
 from fractions import Fraction
 from pathlib import Path
@@ -23,7 +24,7 @@ from atlas.numtheory import (adjugate, count_with_parts, difference_counts, eule
                              short_vectors, singer_difference_set)
 
 OUT = Path("data/numbers")
-PRIMES = "/home/michael/Documents/dev/Primes research/primes/data"
+PRIMES = os.environ.get("PRIMES_DATA", "data/external/primes")  # table of primes below 10^10, not in the repository (README, Running)
 NORM_BOUND, DUAL_BOUND = 12, 4
 
 
@@ -157,7 +158,7 @@ def partitions(log):
 def primes(log):
     t0 = time.time()
     files = sorted(glob.glob(PRIMES + "/primes-*.parquet"))
-    assert len(files) == 10
+    assert len(files) == 10, f"need the 10 files primes-*.parquet in {PRIMES}: set PRIMES_DATA (README, Running)"
     first = pq.read_table(files[0], columns=["p"]).column("p").to_numpy()
     small = first[: np.searchsorted(first, 1_000_000)]
     LIMIT = 1_000_000

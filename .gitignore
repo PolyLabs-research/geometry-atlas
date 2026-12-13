@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 data/sources/wikipedia/
 data/sources/*.log
+data/external/
+# saved copies of copyrighted sources, kept locally only (data/sources/stop47/README.md)
+data/sources/stop47/*.html
+data/sources/stop47/*.txt

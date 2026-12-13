@@ -1,0 +1,18 @@
+geometry-atlas
+Copyright 2026 PolyLabs Research
+
+The code is licensed under the Apache License, Version 2.0 (LICENSE). Everything else (the route, the predictions and
+reports, the pages, the note in docs/symmetry/note/, and the data in data/ and out/) is licensed under the Creative
+Commons Attribution 4.0 International licence (LICENSE-CC-BY-4.0). README.md, under "Licence", says which is which.
+
+Material from other sources keeps its own licence:
+- data/msc/MSC_2020.csv, and the area names and descriptions quoted from it elsewhere: the Mathematics Subject
+  Classification 2020, published jointly by Mathematical Reviews and zbMATH Open under a Creative Commons CC BY-NC-SA
+  licence (https://msc2020.org).
+- data/sources/oeis/: entries of The On-Line Encyclopedia of Integer Sequences (https://oeis.org), under the Creative
+  Commons Attribution Share-Alike 4.0 licence (CC BY-SA 4.0).
+- data/sources/pibase/extract.json: an extract of the pi-base database (https://github.com/pi-base/data), under the
+  Creative Commons Attribution 4.0 licence; credit to the pi-base contributors.
+
+Not in this repository: the copy of English Wikipedia (a Kiwix file) that scripts/zim.py reads, the table of primes
+that stops 7 and 19 read, and the two sources of stop 47 listed in data/sources/stop47/README.md.
