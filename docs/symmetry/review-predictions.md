@@ -60,3 +60,14 @@ by Lemma 3.3. Consequences:
 - The edge-entry ratios of named uniform shapes. The review gives 0.6 for the truncated tetrahedron, and 1.218951 and 0.747547
   for the truncated cuboctahedron.
 - The smallest spread of S m among the shapes where the one-orbit rule fails.
+
+## Amendment 1 (written after the first run, before the rerun)
+
+- What the first run gave: RV1, RV2 and RV4 held. RV3 FAILED in 8 of 224 cases: the tetrahedron and the 5-cell, all four
+  settings each. In those cases the multiplicity came out as d - 1.
+- The cause is the check, not the claim. For these simplices (d + 1 corners) the dense branch kept only the first
+  min(d + 2, V - 1) = d eigenvalues, so one copy of lambda_2 = 2 was cut off. The same slip happened in the 5D-8D run's first
+  attempt. Residuals (below 1e-15) and lambda_2 = 2 were right in all 8 cases.
+- The rerun keeps every eigenvalue in the dense branch. As registered, the gap condition is vacuous for the simplices, which
+  have no eigenvalue after lambda_2.
+- Both runs are kept: data/symmetry/review_checks_firstrun.json and review_closed_form_firstrun.parquet.
