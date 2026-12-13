@@ -1,0 +1,290 @@
+{
+ "checks": [
+  {
+   "check": "K1",
+   "statement": "projection coefficients of fundamental weights onto face spans are >= 0 (all groups rank 3-8)",
+   "cases_checked": 23,
+   "held": true,
+   "failures": [],
+   "control_random_matrices_with_negative": 200
+  },
+  {
+   "check": "K2",
+   "statement": "omnisnub: top eigenvector of N = sum c_ij Q_ij lies inside the chamber, every weighting",
+   "cases_checked": 50600,
+   "held": false,
+   "failures": [
+    [
+     "A4",
+     2175,
+     5.080962535758314e-16
+    ],
+    [
+     "A5",
+     2141,
+     5.4488270278003146e-14
+    ],
+    [
+     "B4",
+     2035,
+     8.524613942126037e-15
+    ],
+    [
+     "B4",
+     2076,
+     9.020068896633587e-13
+    ],
+    [
+     "B5",
+     2136,
+     7.745142881537569e-13
+    ],
+    [
+     "E6",
+     2078,
+     5.009592387732076e-16
+    ],
+    [
+     "F4",
+     2114,
+     3.4775019689496196e-13
+    ],
+    [
+     "F4",
+     2171,
+     2.6201263381153704e-14
+    ]
+   ],
+   "control_fastest_outside": 50600
+  },
+  {
+   "check": "K3",
+   "statement": "omnisnub orbits: the drawing lies in the chamber and has exactly the network; reflected seed does not",
+   "cases_checked": 53,
+   "held": true,
+   "failures": []
+  },
+  {
+   "check": "K4",
+   "statement": "2-dimensional field spaces: drawings stay on the single-kind arc, and the arc is convex",
+   "cases_checked": 2,
+   "held": false,
+   "failures": [
+    [
+     "grand antiprism",
+     "arc leaves the convex range",
+     true
+    ]
+   ]
+  },
+  {
+   "check": "K5",
+   "statement": "Catalans: edges subtend < 90 degrees, per-kind scalars positive at every weighting",
+   "cases_checked": 11,
+   "held": false,
+   "failures": [
+    [
+     "dual of truncated tetrahedron",
+     true,
+     -0.3333333333333337,
+     0
+    ],
+    [
+     "dual of truncated cube",
+     true,
+     -2.731355204975964e-16,
+     0
+    ]
+   ]
+  },
+  {
+   "check": "K6",
+   "statement": "random T_h orbit: convex copy at every weighting (less sure)",
+   "cases_checked": 200,
+   "held": true,
+   "failures": []
+  }
+ ],
+ "k3": [
+  {
+   "shape": "A3+ omnisnub",
+   "corners": 12,
+   "edges": 30,
+   "kinds": 3,
+   "weightings": 10,
+   "inside_chamber": 10,
+   "convex_copy": 10,
+   "control_differs": true
+  },
+  {
+   "shape": "B3+ omnisnub",
+   "corners": 24,
+   "edges": 60,
+   "kinds": 3,
+   "weightings": 10,
+   "inside_chamber": 10,
+   "convex_copy": 10,
+   "control_differs": true
+  },
+  {
+   "shape": "H3+ omnisnub",
+   "corners": 60,
+   "edges": 150,
+   "kinds": 3,
+   "weightings": 10,
+   "inside_chamber": 10,
+   "convex_copy": 10,
+   "control_differs": true
+  },
+  {
+   "shape": "A4+ omnisnub",
+   "corners": 60,
+   "edges": 270,
+   "kinds": 6,
+   "weightings": 10,
+   "inside_chamber": 10,
+   "convex_copy": 10,
+   "control_differs": true
+  },
+  {
+   "shape": "D4+ omnisnub",
+   "corners": 96,
+   "edges": 432,
+   "kinds": 6,
+   "weightings": 10,
+   "inside_chamber": 10,
+   "convex_copy": 10,
+   "control_differs": true
+  },
+  {
+   "shape": "A5+ omnisnub",
+   "corners": 360,
+   "edges": 2520,
+   "kinds": 10,
+   "weightings": 3,
+   "inside_chamber": 3,
+   "convex_copy": 3,
+   "control_differs": true
+  }
+ ],
+ "k4": [
+  {
+   "shape": "grand antiprism",
+   "kinds": 3,
+   "arc_deg": [
+    20.434019982851282,
+    91.05519709224781
+   ],
+   "arc_width_deg": 70.62117710939651,
+   "pointed": true,
+   "grid_in_arc": 142,
+   "convex_directions": 90,
+   "arc_convex": false,
+   "random_outside_arc": 0
+  },
+  {
+   "shape": "snub 24-cell",
+   "kinds": 2,
+   "arc_deg": [
+    5.795591883452373,
+    35.795591883452325
+   ],
+   "arc_width_deg": 29.999999999999954,
+   "pointed": true,
+   "grid_in_arc": 60,
+   "convex_directions": 60,
+   "arc_convex": true,
+   "random_outside_arc": 0
+  }
+ ],
+ "k5": [
+  {
+   "shape": "dual of truncated tetrahedron",
+   "corner_kinds": 2,
+   "one_dim": true,
+   "min_edge_cosine": -0.3333333333333337,
+   "max_edge_angle_deg": 109.4712206344907,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of cuboctahedron",
+   "corner_kinds": 2,
+   "one_dim": true,
+   "min_edge_cosine": 0.5773502691896254,
+   "max_edge_angle_deg": 54.735610317245374,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of truncated cube",
+   "corner_kinds": 2,
+   "one_dim": true,
+   "min_edge_cosine": -2.731355204975964e-16,
+   "max_edge_angle_deg": 90.00000000000003,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of truncated octahedron",
+   "corner_kinds": 2,
+   "one_dim": true,
+   "min_edge_cosine": 0.33333333333333315,
+   "max_edge_angle_deg": 70.52877936550931,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of rhombicuboctahedron",
+   "corner_kinds": 3,
+   "one_dim": true,
+   "min_edge_cosine": 0.7071067811865469,
+   "max_edge_angle_deg": 45.00000000000005,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of icosidodecahedron",
+   "corner_kinds": 2,
+   "one_dim": true,
+   "min_edge_cosine": 0.7946544722917657,
+   "max_edge_angle_deg": 37.37736814064974,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of truncated cuboctahedron",
+   "corner_kinds": 3,
+   "one_dim": true,
+   "min_edge_cosine": 0.5773502691896253,
+   "max_edge_angle_deg": 54.73561031724538,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of truncated dodecahedron",
+   "corner_kinds": 2,
+   "one_dim": true,
+   "min_edge_cosine": 0.4472135954999575,
+   "max_edge_angle_deg": 63.434948822922046,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of truncated icosahedron",
+   "corner_kinds": 2,
+   "one_dim": true,
+   "min_edge_cosine": 0.7453559924999289,
+   "max_edge_angle_deg": 41.81031489577869,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of rhombicosidodecahedron",
+   "corner_kinds": 3,
+   "one_dim": true,
+   "min_edge_cosine": 0.8506508083520397,
+   "max_edge_angle_deg": 31.717474411461037,
+   "weightings_with_a_sign_change": 0
+  },
+  {
+   "shape": "dual of truncated icosidodecahedron",
+   "corner_kinds": 3,
+   "one_dim": true,
+   "min_edge_cosine": 0.7946544722917657,
+   "max_edge_angle_deg": 37.37736814064974,
+   "weightings_with_a_sign_change": 0
+  }
+ ]
+}

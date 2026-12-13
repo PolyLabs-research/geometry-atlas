@@ -1,0 +1,678 @@
+{
+ "checks": [
+  {
+   "check": "KB1",
+   "statement": "grand antiprism: convex range = arc between the two directional kinds' drawings",
+   "cases_checked": 102,
+   "held": true,
+   "failures": []
+  },
+  {
+   "check": "KB2",
+   "statement": "log-scale weight map: every drawing a convex copy (exact hulls)",
+   "cases_checked": 2401,
+   "held": true,
+   "failures": []
+  }
+ ],
+ "arc_ends_deg": [
+  20.434019982851282,
+  65.43401998285124
+ ],
+ "single_kind": [
+  {
+   "kind": 0,
+   "isotropic": true,
+   "block": [
+    [
+     0.7639320225002109,
+     3.2729368782462126e-17
+    ],
+    [
+     3.2729368782462126e-17,
+     0.7639320225002091
+    ]
+   ]
+  },
+  {
+   "kind": 1,
+   "isotropic": false,
+   "angle_deg": 20.434019982851282,
+   "distinct_points": 100,
+   "symmetries": 800,
+   "shortest_edge_by_kind": [
+    0.6180339887498276,
+    0.43701602444873194,
+    0.8312538755548727
+   ],
+   "convex_copy": false
+  },
+  {
+   "kind": 2,
+   "isotropic": false,
+   "angle_deg": 65.43401998285124,
+   "distinct_points": 20,
+   "symmetries": null,
+   "shortest_edge_by_kind": [
+    0.6180339887496435,
+    1.4142135623728753,
+    1.2089633167246308e-13
+   ],
+   "convex_copy": false
+  }
+ ],
+ "scan": [
+  {
+   "end": 20.434019982851282,
+   "deg": 19.934019982851282,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 19.954019982851282,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 19.97401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 19.99401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.01401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.034019982851284,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.054019982851283,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.074019982851283,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.094019982851282,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.114019982851282,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.13401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.15401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.17401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.194019982851284,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.214019982851283,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.234019982851283,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.254019982851283,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.274019982851282,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.29401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.31401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.33401998285128,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.354019982851284,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.374019982851284,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.394019982851283,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.414019982851283,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.434019982851282,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.454019982851282,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.47401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.49401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.51401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.534019982851284,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.554019982851283,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.574019982851283,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.594019982851282,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.614019982851282,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.63401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.65401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.67401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.694019982851284,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.714019982851283,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.734019982851283,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.754019982851283,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.774019982851282,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.79401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.81401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.83401998285128,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.854019982851284,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.874019982851284,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.894019982851283,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.914019982851283,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 20.434019982851282,
+   "deg": 20.934019982851282,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 64.93401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 64.95401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 64.97401998285125,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 64.99401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.01401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.03401998285123,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.05401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.07401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.09401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.11401998285125,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.13401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.15401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.17401998285123,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.19401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.21401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.23401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.25401998285123,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.27401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.29401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.31401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.33401998285125,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.35401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.37401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.39401998285123,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.41401998285124,
+   "inside_arc": true,
+   "convex_copy": true
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.43401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.45401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.47401998285125,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.49401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.51401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.53401998285123,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.55401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.57401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.59401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.61401998285125,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.63401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.65401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.67401998285123,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.69401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.71401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.73401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.75401998285123,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.77401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.79401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.81401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.83401998285125,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.85401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.87401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.89401998285123,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.91401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  },
+  {
+   "end": 65.43401998285124,
+   "deg": 65.93401998285124,
+   "inside_arc": false,
+   "convex_copy": false
+  }
+ ]
+}

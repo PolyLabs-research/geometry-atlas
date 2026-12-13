@@ -54,3 +54,15 @@ Predictions and amendment: docs/symmetry/spectral-predictions.md. Report: docs/s
 - drawings.json: 34 shapes shown on docs/symmetry/slowest-drawing.html: corners of the shape (X) and of its slowest drawing (D), edges and
   edge kinds, lambda_2, multiplicity, P, drawing status, edge lengths per kind, Izmestiev max/min weight ratios, symmetry counts; and
   checks G1-G3 (all held).
+
+## Why the slowest symmetric drawing stays convex without mirrors (scripts/convexity_data.py, convexity_amendment.py, convexity_amendment2.py)
+
+Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: docs/symmetry/convexity-report.md.
+- convexity_groups.parquet: per Coxeter group (23, rank 3-8): the regression lemma's worst coefficient and zero count, and the omnisnub test
+  (2,200 weightings: failures, smallest margin inside the chamber, how often the fastest drawing left it).
+- convexity_checks.json: K1-K6 after the K4 fix, with K3 (omnisnub orbits), K4 (arcs) and K5 (Catalans) details;
+  convexity_checks_firstrun.json: the first run, with the buggy K4.
+- convexity_amendment.json: KA1 (failed, premised on the K4 bug), KA3 (held), the walk to the phantom arc end.
+- convexity_logmap.parquet: grand antiprism, 2,401 weightings on a log scale (the end kind fixed at 1): drawing angle, P, lambda_2,
+  multiplicity, and convexity by exact hulls (KB2).
+- convexity_amendment2.json: KB1 (convex range = arc, 0.02-degree scan) and KB2, and the single-kind drawings.

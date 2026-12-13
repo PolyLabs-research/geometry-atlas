@@ -1,0 +1,172 @@
+{
+ "checks": [
+  {
+   "check": "KA1",
+   "statement": "grand antiprism: the drawing leaves the convex range at the end of its arc (not a convex copy)",
+   "held": false,
+   "failures": [
+    [
+     "walk does not approach the arc end",
+     [
+      25.840178464637205,
+      25.84017846463766,
+      25.840178464642662,
+      25.840178464685607
+     ],
+     90.0
+    ],
+    [
+     "no non-convex drawing found on the walk"
+    ]
+   ]
+  },
+  {
+   "check": "KA3",
+   "statement": "Catalans: edges between different corner kinds subtend < 90 degrees",
+   "cases_checked": 11,
+   "held": true,
+   "failures": []
+  }
+ ],
+ "convex_range_deg": [
+  20.5,
+  65.25
+ ],
+ "single_kind_angles_deg": [
+  90.0,
+  20.434019982851282,
+  65.43401998285124
+ ],
+ "end_kind": 0,
+ "join_kind": 1,
+ "walk": [
+  {
+   "eps": 0.1,
+   "w": [
+    1.0,
+    0.1,
+    0.1
+   ],
+   "angle_deg": 25.840178464637205,
+   "in_convex_range": true,
+   "convex_copy": true,
+   "P": false,
+   "lambda_2": 0.8000000000000028,
+   "mult": 1,
+   "mu_sym": 0.8646877181713982,
+   "slowest_on_ring_pattern": 1.0000000000000013
+  },
+  {
+   "eps": 0.01,
+   "w": [
+    1.0,
+    0.01,
+    0.01
+   ],
+   "angle_deg": 25.84017846463766,
+   "in_convex_range": true,
+   "convex_copy": true,
+   "P": false,
+   "lambda_2": 0.0800000000000025,
+   "mult": 1,
+   "mu_sym": 0.7740075920673294,
+   "slowest_on_ring_pattern": 0.9999999999999991
+  },
+  {
+   "eps": 0.001,
+   "w": [
+    1.0,
+    0.001,
+    0.001
+   ],
+   "angle_deg": 25.840178464642662,
+   "in_convex_range": true,
+   "convex_copy": true,
+   "P": false,
+   "lambda_2": 0.007999999999999147,
+   "mult": 1,
+   "mu_sym": 0.7649395794569225,
+   "slowest_on_ring_pattern": 1.0000000000000009
+  },
+  {
+   "eps": 0.0001,
+   "w": [
+    1.0,
+    0.0001,
+    0.0001
+   ],
+   "angle_deg": 25.840178464685607,
+   "in_convex_range": true,
+   "convex_copy": true,
+   "P": false,
+   "lambda_2": 0.0008000000000000678,
+   "mult": 1,
+   "mu_sym": 0.7640327781958817,
+   "slowest_on_ring_pattern": 1.0000000000000013
+  }
+ ],
+ "ka3": [
+  {
+   "shape": "dual of truncated tetrahedron",
+   "max_between_kinds_deg": 70.52877936550931,
+   "max_within_kind_deg": 109.4712206344907
+  },
+  {
+   "shape": "dual of cuboctahedron",
+   "max_between_kinds_deg": 54.735610317245374,
+   "max_within_kind_deg": null
+  },
+  {
+   "shape": "dual of truncated cube",
+   "max_between_kinds_deg": 54.735610317245374,
+   "max_within_kind_deg": 90.00000000000003
+  },
+  {
+   "shape": "dual of truncated octahedron",
+   "max_between_kinds_deg": 54.73561031724537,
+   "max_within_kind_deg": 70.52877936550931
+  },
+  {
+   "shape": "dual of rhombicuboctahedron",
+   "max_between_kinds_deg": 45.00000000000005,
+   "max_within_kind_deg": null
+  },
+  {
+   "shape": "dual of icosidodecahedron",
+   "max_between_kinds_deg": 37.37736814064974,
+   "max_within_kind_deg": null
+  },
+  {
+   "shape": "dual of truncated cuboctahedron",
+   "max_between_kinds_deg": 54.73561031724538,
+   "max_within_kind_deg": null
+  },
+  {
+   "shape": "dual of truncated dodecahedron",
+   "max_between_kinds_deg": 37.37736814064974,
+   "max_within_kind_deg": 63.434948822922046
+  },
+  {
+   "shape": "dual of truncated icosahedron",
+   "max_between_kinds_deg": 37.37736814064975,
+   "max_within_kind_deg": 41.81031489577869
+  },
+  {
+   "shape": "dual of rhombicosidodecahedron",
+   "max_between_kinds_deg": 31.717474411461037,
+   "max_within_kind_deg": null
+  },
+  {
+   "shape": "dual of truncated icosidodecahedron",
+   "max_between_kinds_deg": 37.37736814064974,
+   "max_within_kind_deg": null
+  }
+ ],
+ "logmap_summary": {
+  "weightings": 2401,
+  "non_convex": 886,
+  "P_with_non_convex_drawing": 516,
+  "convex_but_not_P": 883,
+  "exact_hull_mismatches_of_40": 0
+ }
+}
