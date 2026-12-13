@@ -40,3 +40,25 @@ Holds if exactly those four have a non-whole eigenvalue.
 The passport counts (how many stops and values per shape) and the pictures are description, not tests.
 Any comparison of the regular shapes with the other catalogue shapes ("are they special or only my picks?") is not
 run here; it would get its own predictions.
+
+## Amendment 1 (2026-12-13, written after S1-S3 ran and before any code for S4)
+
+Seen in the passport while building it (not predicted): for the icosahedron, dodecahedron, 600-cell and 120-cell,
+the same non-whole number is stop 41's consensus decay rate (lambda_2), stop 48's breathing frequency squared and,
+for three of them, stop 28's slowest vibration: 2.76393, 0.763932, 2.2918, 0.145898.
+
+Derivation (mine, a few lines): if a shape's corners v_i all have length R, edges have length a, every corner has d
+neighbours, and the sum of a corner's neighbours points along the corner itself (true when the symmetries fixing a
+corner fix no other direction), then that sum is d (1 - a^2/(2R^2)) v_i, so each coordinate function is an eigenvector
+of the graph Laplace matrix with eigenvalue lambda = d a^2 / (2 R^2). The breathing mode of unit springs has the same
+frequency squared. So the three fields meet because the shape's coordinates are its graph's eigenvectors.
+
+S4. Expected:
+(a) for all 23 regular shapes and for E8's 240-corner shape, L X = lambda X for every coordinate column, with
+    lambda = d a^2/(2R^2), to 1e-9 relative;
+(b) for those 24, lambda is the smallest nonzero Laplace eigenvalue and its multiplicity is the dimension
+    (8 for E8's shape). Part (b) is not implied by the derivation; I expect it from stop 20's spectra of the 23
+    and, for E8's shape, from memory (lambda 28, multiplicity 8);
+(c) for the three permutohedra of 4, 5, 6 things (3d-0009, 4d-0019, 5d-0045), the coordinates are NOT eigenvectors:
+    the neighbour sum of a corner is not along the corner (worked by hand for 4 things: it is e_pos(1) - e_pos(4)).
+Holds if (a), (b) and (c) all hold for every shape named.
