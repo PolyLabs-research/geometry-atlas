@@ -33,3 +33,21 @@ Each holds only if every case holds.
 ## Not predicted, read
 
 The full curve of share times p against distance; rows above p (n >= p); how far the earlier M7 excess is accounted for.
+
+## Amendment 1 (2026-12-13, after E1-E4 ran; written before any code for X1-X2). E2 FAILED and stays failed.
+
+Seen: at distances 1-5 the middle's share times p is 3.17 (allowed up to 1.25); the other bins held (0.94 to 1.07). E1, E3, E4
+held. The rows 10-40 excess of M7 is about half in the ends and half in the middle (primes 29, 31, 37, 41).
+
+Derivation (mine). Past degree n the product prod_{j<=n} (1 - q^j) equals Euler's product times sum over partitions into parts
+larger than n; for degrees below 2(n + 1) that adds a partial sum of Euler's coefficients (always -1, 0 or 1). So its coefficients
+stay small whole numbers well past degree n and grow only gradually, and the folded value G_i = sum_m F_(i - m p), computed in whole
+numbers, is often exactly zero there too. Prediction: the excess near p fades gradually from the ends of a row toward its centre.
+
+Bands: for i in the lower half of a row, band = floor(i / n); the upper half mirrors it (rows are palindromes).
+
+X1 (less sure). Pooled over primes 17 to 199 and rows 10 to 60 at distance d = 1-5: share times p does not increase from band 0
+through band 4, and is below 1.5 in every band from 8 on that has at least 1,000 entries.
+
+X2 (less sure). In bands 0 to 3 at distance 1-5, at least 70% of the excess is entries where G_i, computed in whole numbers, is
+exactly zero.
