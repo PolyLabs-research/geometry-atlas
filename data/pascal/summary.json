@@ -1,0 +1,299 @@
+{
+ "rows": 600,
+ "primes": [
+  2,
+  3,
+  5,
+  7,
+  11,
+  13
+ ],
+ "entries": 180901,
+ "extremes": {
+  "2": {
+   "rows_with_every_inner_entry_divisible": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512
+   ],
+   "rows_with_no_entry_divisible": [
+    1,
+    3,
+    7,
+    15,
+    31,
+    63,
+    127,
+    255,
+    511
+   ],
+   "largest_power": 9,
+   "first_row_with_it": 512
+  },
+  "3": {
+   "rows_with_every_inner_entry_divisible": [
+    3,
+    9,
+    27,
+    81,
+    243
+   ],
+   "rows_with_no_entry_divisible": [
+    1,
+    2,
+    5,
+    8,
+    17,
+    26,
+    53,
+    80,
+    161,
+    242,
+    485
+   ],
+   "largest_power": 5,
+   "first_row_with_it": 243
+  },
+  "5": {
+   "rows_with_every_inner_entry_divisible": [
+    5,
+    25,
+    125
+   ],
+   "rows_with_no_entry_divisible": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    14,
+    19,
+    24,
+    49,
+    74,
+    99,
+    124,
+    249,
+    374,
+    499
+   ],
+   "largest_power": 3,
+   "first_row_with_it": 125
+  },
+  "7": {
+   "rows_with_every_inner_entry_divisible": [
+    7,
+    49,
+    343
+   ],
+   "rows_with_no_entry_divisible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    13,
+    20,
+    27,
+    34,
+    41,
+    48,
+    97,
+    146,
+    195,
+    244,
+    293,
+    342
+   ],
+   "largest_power": 3,
+   "first_row_with_it": 343
+  },
+  "11": {
+   "rows_with_every_inner_entry_divisible": [
+    11,
+    121
+   ],
+   "rows_with_no_entry_divisible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    21,
+    32,
+    43,
+    54,
+    65,
+    76,
+    87,
+    98,
+    109,
+    120,
+    241,
+    362,
+    483
+   ],
+   "largest_power": 2,
+   "first_row_with_it": 121
+  },
+  "13": {
+   "rows_with_every_inner_entry_divisible": [
+    13,
+    169
+   ],
+   "rows_with_no_entry_divisible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    25,
+    38,
+    51,
+    64,
+    77,
+    90,
+    103,
+    116,
+    129,
+    142,
+    155,
+    168,
+    337,
+    506
+   ],
+   "largest_power": 2,
+   "first_row_with_it": 169
+  }
+ },
+ "presets": {
+  "2:64": {
+   "not_divisible": 729,
+   "sum_of_powers": 3216
+  },
+  "2:128": {
+   "not_divisible": 2187,
+   "sum_of_powers": 16704
+  },
+  "2:256": {
+   "not_divisible": 6561,
+   "sum_of_powers": 82624
+  },
+  "2:512": {
+   "not_divisible": 19683,
+   "sum_of_powers": 394752
+  },
+  "3:64": {
+   "not_divisible": 762,
+   "sum_of_powers": 2265
+  },
+  "3:128": {
+   "not_divisible": 2196,
+   "sum_of_powers": 12300
+  },
+  "3:256": {
+   "not_divisible": 7880,
+   "sum_of_powers": 55866
+  },
+  "3:512": {
+   "not_divisible": 23895,
+   "sum_of_powers": 261549
+  },
+  "5:64": {
+   "not_divisible": 900,
+   "sum_of_powers": 1570
+  },
+  "5:128": {
+   "not_divisible": 3387,
+   "sum_of_powers": 6939
+  },
+  "5:256": {
+   "not_divisible": 10176,
+   "sum_of_powers": 36952
+  },
+  "5:512": {
+   "not_divisible": 34020,
+   "sum_of_powers": 165852
+  },
+  "7:64": {
+   "not_divisible": 958,
+   "sum_of_powers": 1425
+  },
+  "7:128": {
+   "not_divisible": 3237,
+   "sum_of_powers": 6597
+  },
+  "7:256": {
+   "not_divisible": 12048,
+   "sum_of_powers": 28003
+  },
+  "7:512": {
+   "not_divisible": 32736,
+   "sum_of_powers": 160398
+  },
+  "11:64": {
+   "not_divisible": 1260,
+   "sum_of_powers": 820
+  },
+  "11:128": {
+   "not_divisible": 4412,
+   "sum_of_powers": 4383
+  },
+  "11:256": {
+   "not_divisible": 13302,
+   "sum_of_powers": 24974
+  },
+  "11:512": {
+   "not_divisible": 44865,
+   "sum_of_powers": 114483
+  },
+  "13:64": {
+   "not_divisible": 1300,
+   "sum_of_powers": 780
+  },
+  "13:128": {
+   "not_divisible": 4755,
+   "sum_of_powers": 3501
+  },
+  "13:256": {
+   "not_divisible": 12733,
+   "sum_of_powers": 25581
+  },
+  "13:512": {
+   "not_divisible": 49746,
+   "sum_of_powers": 104826
+  }
+ },
+ "corners_enumerated": 8388436,
+ "orbit_primes": [
+  2,
+  3,
+  5,
+  7
+ ],
+ "orbit_max_n": 20,
+ "square_free_central": [
+  1,
+  2,
+  4
+ ]
+}

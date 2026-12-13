@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A prime looks at the cube</title>
+<style>
+.viz-root{
+  --page:#f9f9f9; --surface:#ffffff; --text:#191919; --text2:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2; --blue:#257de0; --blue2:#84b9f3; --orange:#f47230;
+  --wash:rgba(37,125,224,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --blue:#338ced; --blue2:#1757ac; --orange:#e76624;
+    --wash:rgba(51,140,237,.16);
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+  --grid:#303030; --axis:#474747; --blue:#338ced; --blue2:#1757ac; --orange:#e76624;
+  --wash:rgba(51,140,237,.16);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:26px 18px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px;font-weight:650}
+h2{font-size:19px;margin:0 0 4px;font-weight:620}
+h3{font-size:15px;margin:14px 0 4px;font-weight:620}
+p{margin:0 0 10px}
+.lede{color:var(--text2);max-width:880px;margin-bottom:16px}
+.sub{color:var(--text2);font-size:13.5px;margin:0 0 10px;max-width:940px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.card{background:var(--surface);border-radius:10px;padding:16px 18px;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 16px}
+.tile{background:var(--surface);border-radius:10px;padding:12px 16px}
+.tile .label{color:var(--text2);font-size:13px}
+.tile .value{font-size:28px;font-weight:620;line-height:1.2}
+.tile .of{color:var(--text2);font-size:15px;font-weight:400}
+.tile .note{color:var(--text2);font-size:12.5px}
+button,input{font:inherit;color:inherit}
+.btn{background:transparent;border:1px solid var(--axis);border-radius:999px;padding:3px 11px;font-size:13px;cursor:pointer}
+.btn:hover{background:var(--wash)}
+.btn[aria-pressed="true"]{border-color:var(--blue);background:var(--wash);font-weight:600}
+.theme{border-radius:8px;background:var(--surface);white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 14px;position:sticky;top:0;background:var(--page);padding:8px 0;z-index:4}
+.fg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fg .lab{color:var(--text2);font-size:12.5px}
+.num{width:64px;background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:3px 8px;font-size:13px}
+.two{display:grid;grid-template-columns:minmax(320px,1.35fr) minmax(280px,1fr);gap:22px}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+.tri{position:relative}
+.tri canvas{display:block;width:100%;cursor:crosshair}
+.tip{position:absolute;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--axis);border-radius:8px;padding:7px 10px;font-size:12.5px;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:300px;display:none;z-index:5}
+.tip .t1{color:var(--text2)}
+.tip .v{font-weight:650}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--text2);margin:6px 0 8px;align-items:center}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.sw{display:inline-block;width:11px;height:11px;border-radius:2px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:14px;margin:6px 0 8px}
+.kv dt{color:var(--text2)}
+.kv dd{margin:0;font-variant-numeric:tabular-nums;word-break:break-all}
+.add{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;border-collapse:collapse;margin:4px 0 6px}
+.add td{padding:1px 6px;text-align:right;border:none}
+.add td.l{color:var(--text2);text-align:left;font-family:system-ui,sans-serif;font-size:13px;padding-left:0}
+.add tr.sum td{border-top:1px solid var(--axis)}
+.add td.c{color:var(--text);font-weight:700}
+.small{font-size:12.5px;color:var(--text2)}
+.muted{color:var(--text2)}
+.scroll{overflow-x:auto;position:relative}
+svg text{fill:var(--text2);font-size:11px}
+svg .kl{fill:var(--text);font-size:11.5px;font-weight:600}
+.orb{cursor:default}
+.orb:focus{outline:none;stroke:var(--text);stroke-width:1.5}
+.checks{list-style:none;padding:0;margin:6px 0 0}
+.checks li{padding:6px 0;border-top:1px solid var(--grid);font-size:14px}
+.checks .st{font-weight:650;margin-right:6px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.cols3{grid-template-columns:1fr}}
+.cols3 ul{margin:6px 0 0;padding-left:18px}
+.cols3 li{margin-bottom:8px}
+details{background:var(--surface);border-radius:10px;padding:12px 18px;margin:0 0 12px}
+summary{cursor:pointer;font-weight:600}
+table.t{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+table.t th,table.t td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+table.t th{color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
+table.t td.n,table.t th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{max-height:480px;overflow:auto}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.foot{color:var(--text2);font-size:12.5px;margin-top:24px}
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <div class="top">
+    <div>
+      <h1>A prime looks at the cube</h1>
+      <p class="lede">An n-dimensional cube has its corners in layers, and the layer sizes are row n of Pascal's triangle.
+      Choose a prime and see which layers it divides, how often, and why: rotations of the cube that move the corners
+      round in groups of p. Ten checks were written down before their code ran (nine at the start, one as an amendment); all ten held.</p>
+    </div>
+    <button class="btn theme" id="theme" type="button" aria-label="Switch colour theme">Theme: system</button>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="filters" role="group" aria-label="Choices for the whole page">
+    <div class="fg" id="primes"><span class="lab">Prime</span></div>
+    <div class="fg" id="rows"><span class="lab">Rows</span></div>
+    <div class="fg" id="modes"><span class="lab">Colour</span></div>
+  </div>
+
+  <section class="card" aria-labelledby="t1">
+    <h2 id="t1">Pascal's triangle through one prime</h2>
+    <p class="sub" id="t1sub"></p>
+    <div class="two">
+      <div>
+        <div class="legend" id="legend"></div>
+        <div class="tri" id="triwrap">
+          <canvas id="tri" role="img" aria-label="Pascal's triangle with each entry coloured by the power of the chosen prime dividing it; the row table at the foot of the page gives the values."></canvas>
+          <div class="tip" id="tip"></div>
+        </div>
+        <p class="small" id="selfcheck"></p>
+      </div>
+      <div>
+        <h3 style="margin-top:0">One entry</h3>
+        <div class="fg" style="margin-bottom:6px">
+          <label class="lab" for="in-n">row n</label><input class="num" id="in-n" type="number" min="0" inputmode="numeric">
+          <label class="lab" for="in-k">place k</label><input class="num" id="in-k" type="number" min="0" inputmode="numeric">
+        </div>
+        <dl class="kv" id="entry"></dl>
+        <h3>Adding k and n &minus; k in base <span class="pp"></span></h3>
+        <p class="small">Kummer: the power of the prime dividing the entry is the number of carries.</p>
+        <table class="add" id="addition"></table>
+        <h3>Digit by digit</h3>
+        <p class="small" id="lucas"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="c1">
+    <h2 id="c1">Why: one row as a cube, turned by the prime</h2>
+    <p class="sub" id="c1sub"></p>
+    <div class="fg" style="margin-bottom:8px">
+      <label class="lab" for="cube-n">Cube of dimension</label>
+      <input id="cube-n" type="range" min="1" max="12" step="1" style="width:220px">
+      <span id="cube-nv" style="font-weight:600"></span>
+    </div>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--blue);width:22px"></i>group of <span class="pp"></span> corners moved by the first turn (blocks of <span class="pp"></span>)</span>
+      <span><i class="sw" style="background:var(--blue2);width:22px"></i>group moved by a later turn (blocks of blocks)</span>
+      <span><i class="sw" style="background:var(--orange)"></i>corner no turn moves</span>
+    </div>
+    <div class="scroll" id="cubewrap"><svg id="cube" role="img" aria-label="Each layer of the cube drawn as groups of corners moved by the rotation and corners left in place."></svg><div class="tip" id="tip2"></div></div>
+    <p class="small" id="cubenote"></p>
+  </section>
+
+  <section class="card" aria-labelledby="ck">
+    <h2 id="ck">Checks written down before the code ran</h2>
+    <p class="sub">docs/pascal/predictions.md. Exact whole-number arithmetic on rows 0 to 600 for the primes 2, 3, 5, 7, 11, 13; every corner of the cubes of dimension up to 20 for 2, 3, 5, 7. P10 is amendment 1, written before its code after the first build showed my wording of the rule was wrong.</p>
+    <ul class="checks" id="checks"></ul>
+  </section>
+
+  <section class="card" aria-labelledby="rd">
+    <h2 id="rd">Reading it</h2>
+    <div class="cols3">
+      <div><h3>What the data shows</h3><ul id="facts"></ul></div>
+      <div><h3>What I read into it</h3>
+        <ul>
+          <li>"p divides this number" is a statement about symmetry. Turn the cube's coordinates in blocks of p, then in blocks of blocks, and so on. Each turn moves corners round in groups of exactly p. A layer's size is divisible by p exactly when the whole tower of turns leaves none of its corners unmoved (P10).</li>
+          <li>The digits of n in base p are the shape the prime sees. They say how many blocks of p, of p times p, and so on the cube's coordinates cut into; a carry is a level at which a layer has to be shuffled. Each prime reads the same cube through its own base.</li>
+          <li>A prime needs room. A cube of fewer than p dimensions has no block of p coordinates to turn, and none of its layers is divisible by p. This is the same theme as the earlier finding that five-fold symmetry needs four dimensions to sit on a whole-number grid.</li>
+        </ul>
+      </div>
+      <div><h3>What it cannot show</h3>
+        <ul>
+          <li>Nothing here is new. Lucas (1878) and Kummer (1852) are confirmed in the local Wikipedia copy, and its page on Lucas's theorem gives this same proof by a rotation and its fixed points. The reading is the textbook's, checked on real cubes.</li>
+          <li>Rows to 600 and six primes; cubes to dimension 20 and four primes. The turns explain whether p divides a layer. How many times it divides (the carries) is checked here by arithmetic only, with no picture of its own.</li>
+          <li>My first wording of the rule was wrong: one turn is not enough (in the 4-cube, layer 2 has 6 corners, 2 stay in place under the first turn, and 6 is even). Amendment 1 records this and P10 tests the corrected rule.</li>
+          <li>This is about primes dividing the counts of one symmetric shape. It says nothing about where the primes fall on the number line.</li>
+          <li>The names behind the square-free result (P8) are from memory; the local copy confirms only "proved in 1996".</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <details><summary>Table view: the chosen row</summary><div class="tablewrap"><table class="t" id="trow"></table></div></details>
+
+  <p class="foot">Made by <code>scripts/pascal_data.py</code> (the checks) and <code>scripts/pascal_page.py</code>. The page computes its own pictures in the browser by
+  exact arithmetic (Pascal's rule modulo a power of the prime; exact whole numbers for the chosen entry; every corner of the cube) and compares its
+  counts with the Python build where both exist. Data: data/pascal/. Predictions: docs/pascal/predictions.md. Report: docs/pascal/report.md.</p>
+</main>
+
+<script id="data" type="application/json">{"summary":{"rows":600,"primes":[2,3,5,7,11,13],"entries":180901,"extremes":{"2":{"rows_with_every_inner_entry_divisible":[2,4,8,16,32,64,128,256,512],"rows_with_no_entry_divisible":[1,3,7,15,31,63,127,255,511],"largest_power":9,"first_row_with_it":512},"3":{"rows_with_every_inner_entry_divisible":[3,9,27,81,243],"rows_with_no_entry_divisible":[1,2,5,8,17,26,53,80,161,242,485],"largest_power":5,"first_row_with_it":243},"5":{"rows_with_every_inner_entry_divisible":[5,25,125],"rows_with_no_entry_divisible":[1,2,3,4,9,14,19,24,49,74,99,124,249,374,499],"largest_power":3,"first_row_with_it":125},"7":{"rows_with_every_inner_entry_divisible":[7,49,343],"rows_with_no_entry_divisible":[1,2,3,4,5,6,13,20,27,34,41,48,97,146,195,244,293,342],"largest_power":3,"first_row_with_it":343},"11":{"rows_with_every_inner_entry_divisible":[11,121],"rows_with_no_entry_divisible":[1,2,3,4,5,6,7,8,9,10,21,32,43,54,65,76,87,98,109,120,241,362,483],"largest_power":2,"first_row_with_it":121},"13":{"rows_with_every_inner_entry_divisible":[13,169],"rows_with_no_entry_divisible":[1,2,3,4,5,6,7,8,9,10,11,12,25,38,51,64,77,90,103,116,129,142,155,168,337,506],"largest_power":2,"first_row_with_it":169}},"presets":{"2:64":{"not_divisible":729,"sum_of_powers":3216},"2:128":{"not_divisible":2187,"sum_of_powers":16704},"2:256":{"not_divisible":6561,"sum_of_powers":82624},"2:512":{"not_divisible":19683,"sum_of_powers":394752},"3:64":{"not_divisible":762,"sum_of_powers":2265},"3:128":{"not_divisible":2196,"sum_of_powers":12300},"3:256":{"not_divisible":7880,"sum_of_powers":55866},"3:512":{"not_divisible":23895,"sum_of_powers":261549},"5:64":{"not_divisible":900,"sum_of_powers":1570},"5:128":{"not_divisible":3387,"sum_of_powers":6939},"5:256":{"not_divisible":10176,"sum_of_powers":36952},"5:512":{"not_divisible":34020,"sum_of_powers":165852},"7:64":{"not_divisible":958,"sum_of_powers":1425},"7:128":{"not_divisible":3237,"sum_of_powers":6597},"7:256":{"not_divisible":12048,"sum_of_powers":28003},"7:512":{"not_divisible":32736,"sum_of_powers":160398},"11:64":{"not_divisible":1260,"sum_of_powers":820},"11:128":{"not_divisible":4412,"sum_of_powers":4383},"11:256":{"not_divisible":13302,"sum_of_powers":24974},"11:512":{"not_divisible":44865,"sum_of_powers":114483},"13:64":{"not_divisible":1300,"sum_of_powers":780},"13:128":{"not_divisible":4755,"sum_of_powers":3501},"13:256":{"not_divisible":12733,"sum_of_powers":25581},"13:512":{"not_divisible":49746,"sum_of_powers":104826}},"corners_enumerated":8388436,"orbit_primes":[2,3,5,7],"orbit_max_n":20,"square_free_central":[1,2,4]},"checks":[{"check":"P1","statement":"Lucas: C(n,k) mod p = product of C(n_i,k_i) mod p","cases_checked":1085406,"held":true,"failure_count":0},{"check":"P2","statement":"Kummer: power of p in C(n,k) = carries adding k and n-k in base p","cases_checked":1085406,"held":true,"failure_count":0},{"check":"P3","statement":"entries of row n not divisible by p = product of (digit + 1)","cases_checked":3606,"held":true,"failure_count":0},{"check":"P4","statement":"every inner entry divisible iff n is a power of p; none divisible iff n = a p^m - 1","cases_checked":3600,"held":true,"failure_count":0},{"check":"P5","statement":"rows below p^m hold (p(p+1)/2)^m entries not divisible by p","cases_checked":24,"held":true,"failure_count":0},{"check":"P6","statement":"block rotation of order p: layers kept, orbits of exactly p or fixed, fixed count = C(q,k div p) C(r,k mod p)","cases_checked":872,"held":true,"failure_count":0,"corners_enumerated":8388436},{"check":"P7","statement":"no entry of rows below p divisible by p; inner entries of row p divisible exactly once","cases_checked":6,"held":true,"failure_count":0},{"check":"P8","statement":"C(2n,n) square-free only for n = 1, 2, 4 (1 <= n <= 300)","cases_checked":300,"held":true,"failure_count":0,"square_free_n":[1,2,4],"smallest_squared_prime_counts":{"2":291,"3":4,"5":1,"7":1}},{"check":"P9","statement":"largest power of p in rows 0..600 is floor(log_p 600), first in row p^e","cases_checked":6,"held":true,"failure_count":0},{"check":"P10","statement":"tower of rotations: each level moves corners in orbits of exactly p; never-moved corners in layer k = product of C(n_i,k_i); p divides C(n,k) iff none is left (amendment 1)","cases_checked":872,"held":true,"failure_count":0}]}</script>
+<script>
+(function(){
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const NS = "http://www.w3.org/2000/svg";
+const fmt = n => n.toLocaleString("en-GB");
+function h(tag, attrs, parent, text){ const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+function sv(tag, attrs, parent, text){ const e = document.createElementNS(NS, tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
+const isDark = () => css("--surface").toLowerCase() === "#191919";
+const RAMP_L = ["#84b9f3", "#6aabf1", "#519ced", "#338ced", "#257de0", "#2370cd", "#1b64be", "#1757ac", "#0e3d7e"];
+const RAMP_D = ["#1757ac", "#1b64be", "#2370cd", "#257de0", "#338ced", "#519ced", "#6aabf1", "#84b9f3", "#cce3fd"];
+const isPrime = m => { if (m < 2) return false; for (let d = 2; d * d <= m; d++) if (m % d === 0) return false; return true; };
+const state = {p: 2, N: 128, mode: "gasket", n: 12, k: 4, cubeN: 6, hover: null};
+let val = null, maxE = 0, stats = null;
+
+/* ---------- arithmetic ---------- */
+function digits(n, p){ const o = []; do { o.push(n % p); n = Math.floor(n / p); } while (n > 0); return o; }
+function addCarries(a, b, p){ const da = digits(a, p), db = digits(b, p), L = Math.max(da.length, db.length) + 1; const car = [], sum = []; let c = 0;
+  for (let i = 0; i < L; i++) { const s = (da[i] || 0) + (db[i] || 0) + c; sum.push(s % p); c = s >= p ? 1 : 0; car.push(c); }
+  return {da, db, sum, car, count: car.reduce((x, y) => x + y, 0)}; }
+function small(n, k){ let c = 1; for (let i = 1; i <= k; i++) c = c * (n - k + i) / i; return Math.round(c); }
+function exact(n, k){ let c = 1n; k = Math.min(k, n - k); for (let i = 1; i <= k; i++) c = c * BigInt(n - k + i) / BigInt(i); return c; }
+function powerOf(c, p){ const P = BigInt(p); let e = 0; while (c % P === 0n) { c /= P; e++; } return e; }
+function buildTriangle(){
+  const p = state.p, N = state.N;
+  let M = p; while (M * p <= 67108864) M *= p;          // Pascal's rule modulo a power of p: exact, no theorem used
+  val = new Uint8Array(N * (N + 1) / 2);
+  let row = [1], nd = 0, sum = 0; maxE = 0;
+  for (let n = 0; n < N; n++) {
+    if (n > 0) { const nx = new Array(n + 1); nx[0] = 1; nx[n] = 1; for (let k = 1; k < n; k++) nx[k] = (row[k - 1] + row[k]) % M; row = nx; }
+    const base = n * (n + 1) / 2;
+    for (let k = 0; k <= n; k++) { let x = row[k], e = 0; if (x === 0) e = 255; else while (x % p === 0) { x /= p; e++; }
+      val[base + k] = e; if (e === 0) nd++; else if (e < 255) { sum += e; if (e > maxE) maxE = e; } }
+  }
+  stats = {not_divisible: nd, sum_of_powers: sum, total: N * (N + 1) / 2};
+}
+const V = (n, k) => val[n * (n + 1) / 2 + k];
+
+/* ---------- theme ---------- */
+const themeBtn = document.getElementById("theme"); const modes = ["system", "light", "dark"]; let mode = 0;
+themeBtn.addEventListener("click", () => { mode = (mode + 1) % 3;
+  if (modes[mode] === "system") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", modes[mode]);
+  themeBtn.textContent = "Theme: " + modes[mode]; drawTriangle(); drawLegend(); });
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { drawTriangle(); drawLegend(); });
+
+/* ---------- tiles ---------- */
+(function(){
+  const box = document.getElementById("tiles"), S = D.summary, held = D.checks.filter(c => c.held).length;
+  const e2 = S.extremes["2"];
+  [["Checks held", String(held), " of " + D.checks.length, "written down before the code ran"],
+   ["Entries checked exactly", fmt(S.entries), "", "rows 0 to " + S.rows + ", against " + S.primes.length + " primes each"],
+   ["Cube corners enumerated", fmt(S.corners_enumerated), "", "dimensions up to " + S.orbit_max_n + ", primes " + S.orbit_primes.join(", ")],
+   ["Largest power met", "2", "^" + e2.largest_power, "divides an entry of row " + e2.first_row_with_it + " first"]].forEach(([l, v, of, n]) => {
+    const t = h("div", {class: "tile"}, box); h("div", {class: "label"}, t, l);
+    const vv = h("div", {class: "value"}, t, v); if (of) h("span", {class: "of"}, vv, of); h("div", {class: "note"}, t, n);
+  });
+})();
+
+/* ---------- controls ---------- */
+const pbox = document.getElementById("primes"), pbtns = {};
+[2, 3, 5, 7, 11, 13].forEach(p => { const b = h("button", {class: "btn", type: "button"}, pbox, String(p)); b.addEventListener("click", () => setPrime(p)); pbtns[p] = b; });
+const pin = h("input", {class: "num", type: "number", min: 2, max: 97, "aria-label": "Another prime up to 97", placeholder: "other"}, pbox);
+const pmsg = h("span", {class: "small"}, pbox, "");
+pin.addEventListener("change", () => { const m = parseInt(pin.value, 10);
+  if (!isPrime(m) || m > 97) { pmsg.textContent = isNaN(m) ? "" : m + " is not a prime up to 97"; return; } pmsg.textContent = ""; setPrime(m); });
+const rbox = document.getElementById("rows"), rbtns = {};
+[64, 128, 256, 512].forEach(N => { const b = h("button", {class: "btn", type: "button"}, rbox, String(N)); b.addEventListener("click", () => { state.N = N; if (state.n >= N) { state.n = N - 1; state.k = Math.min(state.k, state.n); } refresh(); }); rbtns[N] = b; });
+const mbox = document.getElementById("modes"), mbtns = {};
+[["gasket", "Not divisible by the prime"], ["power", "Power of the prime"]].forEach(([m, label]) => { const b = h("button", {class: "btn", type: "button"}, mbox, label); b.addEventListener("click", () => { state.mode = m; refresh(false); }); mbtns[m] = b; });
+function setPrime(p){ state.p = p; if (!(p in pbtns)) pin.value = p; else pin.value = ""; refresh(); }
+
+/* ---------- triangle ---------- */
+const canvas = document.getElementById("tri"), triwrap = document.getElementById("triwrap"), tip = document.getElementById("tip");
+let geo = null;
+function colourFor(e){
+  if (state.mode === "gasket") return e === 0 ? css("--blue") : null;
+  if (e === 0) return null;
+  const R = isDark() ? RAMP_D : RAMP_L, E = Math.max(maxE, 1);
+  return R[E === 1 ? 4 : Math.round((Math.min(e, E) - 1) / (E - 1) * 8)];
+}
+function drawTriangle(){
+  const N = state.N, W = triwrap.clientWidth || 700, cw = W / N, ch = cw * 0.9, H = Math.ceil(N * ch) + 2;
+  const dpr = window.devicePixelRatio || 1;
+  canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); canvas.style.height = H + "px";
+  const ctx = canvas.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+  const gap = cw >= 5 ? 1 : 0;
+  geo = {W, cw, ch};
+  const groups = {};
+  for (let n = 0; n < N; n++) for (let k = 0; k <= n; k++) { const c = colourFor(V(n, k)); if (c) (groups[c] = groups[c] || []).push(n, k); }
+  if (state.mode === "gasket" && cw >= 5) {             // faint cells for the divisible entries, so the triangle's outline shows
+    ctx.fillStyle = css("--grid");
+    for (let n = 0; n < N; n++) for (let k = 0; k <= n; k++) if (V(n, k) !== 0) ctx.fillRect(W / 2 + (k - n / 2 - 0.5) * cw, n * ch, cw - gap, ch - gap);
+  }
+  for (const c in groups) { ctx.fillStyle = c; const g = groups[c];
+    for (let i = 0; i < g.length; i += 2) { const n = g[i], k = g[i + 1]; ctx.fillRect(W / 2 + (k - n / 2 - 0.5) * cw, n * ch, Math.max(cw - gap, 0.6), Math.max(ch - gap, 0.6)); } }
+  const mark = (n, k, w) => { ctx.strokeStyle = css("--text"); ctx.lineWidth = w; const s = Math.max(cw, 6);
+    ctx.strokeRect(W / 2 + (k - n / 2) * cw - s / 2, n * ch + ch / 2 - s / 2, s - gap, s - gap); };
+  if (state.n < N) mark(state.n, state.k, 2);
+  if (state.hover) mark(state.hover[0], state.hover[1], 1);
+}
+function cellAt(ev){
+  const b = canvas.getBoundingClientRect(), x = ev.clientX - b.left, y = ev.clientY - b.top;
+  const n = Math.floor(y / geo.ch); if (n < 0 || n >= state.N) return null;
+  const k = Math.round((x - geo.W / 2) / geo.cw + n / 2); if (k < 0 || k > n) return null; return [n, k];
+}
+canvas.addEventListener("pointermove", ev => { const c = cellAt(ev); state.hover = c; drawTriangle();
+  if (!c) { tip.style.display = "none"; return; }
+  const e = V(c[0], c[1]); tip.textContent = "";
+  h("div", {class: "t1"}, tip, "row " + c[0] + ", place " + c[1]);
+  h("div", {class: "v"}, tip, e === 0 ? "not divisible by " + state.p : "divisible by " + state.p + (e > 1 ? "^" + e : ""));
+  if (c[0] <= 40) h("div", {}, tip, fmt(small(c[0], c[1])));
+  h("div", {class: "t1"}, tip, "click to open");
+  tip.style.display = "block"; const b = triwrap.getBoundingClientRect(); let x = ev.clientX - b.left + 14; if (x + 200 > b.width) x -= 220;
+  tip.style.left = x + "px"; tip.style.top = (ev.clientY - b.top + 12) + "px"; });
+canvas.addEventListener("pointerleave", () => { state.hover = null; tip.style.display = "none"; drawTriangle(); });
+canvas.addEventListener("click", ev => { const c = cellAt(ev); if (c) select(c[0], c[1]); });
+function drawLegend(){
+  const box = document.getElementById("legend"); box.textContent = "";
+  const sw = (c, t) => { const s = h("span", {}, box); const i = h("i", {class: "sw"}, s); i.style.background = c; s.appendChild(document.createTextNode(t)); };
+  if (state.mode === "gasket") { sw(css("--blue"), "not divisible by " + state.p); h("span", {}, box, "blank: divisible"); }
+  else { for (let e = 1; e <= maxE; e++) sw(colourFor(e), state.p + (e > 1 ? "^" + e : "") + (e === 1 ? " divides it once" : "")); h("span", {}, box, "blank: not divisible"); }
+}
+
+/* ---------- one entry ---------- */
+const inN = document.getElementById("in-n"), inK = document.getElementById("in-k");
+inN.addEventListener("change", () => { const n = Math.max(0, Math.min(state.N - 1, parseInt(inN.value, 10) || 0)); select(n, Math.min(state.k, n)); });
+inK.addEventListener("change", () => { const k = Math.max(0, Math.min(state.n, parseInt(inK.value, 10) || 0)); select(state.n, k); });
+function select(n, k){ state.n = n; state.k = k; if (n >= 1 && n <= 12) { state.cubeN = n; drawCube(); } drawTriangle(); fillEntry(); fillRowTable(); }
+function showBig(c){ const s = c.toString(); if (s.length <= 48) return s.replace(/\B(?=(\d{3})+(?!\d))/g, ","); return s.slice(0, 18) + "…" + s.slice(-10) + " (" + s.length + " digits)"; }
+function fillEntry(){
+  const p = state.p, n = state.n, k = state.k; inN.value = n; inK.value = k; inN.max = state.N - 1; inK.max = n;
+  const c = exact(n, k), e = powerOf(c, p), A = addCarries(k, n - k, p);
+  const kv = document.getElementById("entry"); kv.textContent = "";
+  const add = (a, b) => { h("dt", {}, kv, a); h("dd", {}, kv, b); };
+  add("Entry C(" + n + ", " + k + ")", showBig(c));
+  add("As the cube", "corners of the " + n + "-cube with " + k + " ones");
+  add("Power of " + p + " dividing it", e === 0 ? "none (not divisible)" : p + "^" + e + " (found by division)");
+  add("Carries below", A.count + (A.count === e ? " — agrees" : " — DISAGREES"));
+  document.querySelectorAll(".pp").forEach(x => x.textContent = p);
+  const t = document.getElementById("addition"); t.textContent = "";
+  const L = A.sum.length, dn = digits(n, p);
+  const rowOf = (label, ds, cls) => { const tr = h("tr", cls ? {class: cls} : {}, t); h("td", {class: "l"}, tr, label);
+    for (let i = L - 1; i >= 0; i--) h("td", {}, tr, i < ds.length ? String(ds[i]) : ""); return tr; };
+  const cr = h("tr", {}, t); h("td", {class: "l"}, cr, "carry");
+  for (let i = L - 1; i >= 0; i--) h("td", {class: "c"}, cr, i > 0 && A.car[i - 1] ? "1" : "");
+  rowOf("k = " + k, A.da);
+  rowOf("n \u2212 k = " + (n - k), A.db);
+  rowOf("n = " + n, dn, "sum");
+  const dk = digits(k, p), parts = dn.map((d, i) => "C(" + d + ", " + (dk[i] || 0) + ")").reverse();
+  const blocked = dn.some((d, i) => (dk[i] || 0) > d);
+  const prod = blocked ? 0n : dn.reduce((acc, d, i) => acc * exact(d, dk[i] || 0), 1n);
+  document.getElementById("lucas").textContent = "Lucas: the entry leaves the same remainder as " + parts.join(" × ") + " = " + showBig(prod) +
+    ", that is " + (prod % BigInt(p)).toString() + " (mod " + p + "). " + (blocked ? "A digit of k is larger than the digit of n above it, so the product is 0 and the prime divides the entry." : "No digit of k exceeds the digit of n, so the prime does not divide the entry.") +
+    " By division: remainder " + (c % BigInt(p)).toString() + ".";
+}
+function fillRowTable(){
+  const t = document.getElementById("trow"), p = state.p, n = state.n; t.textContent = "";
+  const hr = h("tr", {}, h("thead", {}, t)); [["k", "n"], ["C(" + n + ", k)", "n"], ["Power of " + p, "n"], ["Carries", "n"], ["k in base " + p, ""]].forEach(([c, k]) => h("th", {class: k, scope: "col"}, hr, c));
+  const tb = h("tbody", {}, t);
+  for (let k = 0; k <= n; k++) { const c = exact(n, k), tr = h("tr", {}, tb);
+    [[k, "n"], [showBig(c), "n"], [powerOf(c, p), "n"], [addCarries(k, n - k, p).count, "n"], [digits(k, p).reverse().join(p > 10 ? "," : ""), ""]].forEach(([v, cl]) => h("td", {class: cl}, tr, String(v))); }
+}
+
+/* ---------- cube ---------- */
+const cubeN = document.getElementById("cube-n"), tip2 = document.getElementById("tip2");
+cubeN.addEventListener("input", () => { state.cubeN = parseInt(cubeN.value, 10); drawCube(); });
+function drawCube(){
+  const p = state.p, n = state.cubeN, q = Math.floor(n / p), r = n - p * q;
+  cubeN.value = n; document.getElementById("cube-nv").textContent = n;
+  const total = 1 << n;
+  const levels = []; for (let size = p; size <= n; size *= p) levels.push({size, chunks: Math.floor(n / size), shift: size / p});
+  const rot = (x, L) => { const m = L.size >= 31 ? -1 : (1 << L.size) - 1; let out = x & ~((1 << (L.size * L.chunks)) - 1);
+    for (let c = 0; c < L.chunks; c++) { let blk = (x >>> (c * L.size)) & m; blk = ((blk << L.shift) | (blk >>> (L.size - L.shift))) & m; out |= blk << (c * L.size); } return out; };
+  const pop = x => { let c = 0; while (x) { c += x & 1; x >>>= 1; } return c; };
+  const done = new Uint8Array(total), layers = []; for (let k = 0; k <= n; k++) layers.push({orbits: [], fixed: []});
+  levels.forEach((L, li) => { for (let x = 0; x < total; x++) { if (done[x]) continue; let y = rot(x, L); if (y === x) continue;
+    const o = [x]; done[x] = 1; while (y !== x) { o.push(y); done[y] = 1; y = rot(y, L); } layers[pop(x)].orbits.push({level: li + 1, corners: o}); } });
+  for (let x = 0; x < total; x++) if (!done[x]) layers[pop(x)].fixed.push(x);
+  const bits = x => { let s = ""; for (let i = 0; i < n; i++) { if (i > 0 && i <= p * q && i % p === 0) s += i === p * q ? " | " : " "; s += (x >> i) & 1; } return s; };
+  const tallest = Math.max(...layers.map(L => L.orbits.length + L.fixed.length));
+  const cell = n <= 5 ? 12 : n <= 7 ? 9 : n <= 9 ? 6 : n <= 10 ? 5 : 4, pitch = cell + 1, Rmax = Math.min(Math.floor(300 / pitch), tallest), colW = p * cell + 3, gapL = 14;
+  const svg = document.getElementById("cube"); svg.textContent = "";
+  let x0 = 8; const top = 6, base = top + Rmax * pitch;
+  const wrap = document.getElementById("cubewrap");
+  const show = (ev, lines) => { tip2.textContent = ""; lines.forEach(([t, c]) => h("div", {class: c || ""}, tip2, t)); tip2.style.display = "block";
+    const b = wrap.getBoundingClientRect(); let x = (ev.clientX != null ? ev.clientX - b.left : 20) + wrap.scrollLeft + 14; if (ev.clientX != null && ev.clientX - b.left + 240 > b.width) x -= 250;
+    tip2.style.left = x + "px"; tip2.style.top = ((ev.clientY != null ? ev.clientY - b.top : 20) + 12) + "px"; };
+  const turnName = l => l === 1 ? "the first turn (blocks of " + p + ")" : "turn " + l + " (chunks of " + Math.pow(p, l) + ")";
+  layers.forEach((L, k) => {
+    const items = L.orbits.length + L.fixed.length, cols = Math.max(1, Math.ceil(items / Rmax)), w = Math.max(cols * colW, 26);
+    let i = 0;
+    const place = () => { const c = Math.floor(i / Rmax), rr = i % Rmax; i++; return [x0 + c * colW, base - (rr + 1) * pitch]; };
+    L.orbits.forEach(o => { const [x, y] = place();
+      const e = sv("rect", {x, y, width: p * cell, height: cell, rx: 1.5, fill: o.level === 1 ? "var(--blue)" : "var(--blue2)", class: "orb"}, svg);
+      e.addEventListener("pointermove", ev => show(ev, [["layer " + k + ": a group of " + p + " moved by " + turnName(o.level), "t1"]].concat(o.corners.map(v => [bits(v), "v"])))); e.addEventListener("pointerleave", () => tip2.style.display = "none"); });
+    L.fixed.forEach(v => { const [x, y] = place();
+      const e = sv("rect", {x, y, width: cell, height: cell, rx: 1.5, fill: "var(--orange)", class: "orb"}, svg);
+      e.addEventListener("pointermove", ev => show(ev, [["layer " + k + ": no turn moves it", "t1"], [bits(v), "v"]])); e.addEventListener("pointerleave", () => tip2.style.display = "none"); });
+    const size = L.orbits.length * p + L.fixed.length, cxm = x0 + w / 2;
+    sv("line", {x1: x0, x2: x0 + w - 3, y1: base + 2, y2: base + 2, stroke: "var(--axis)"}, svg);
+    sv("text", {x: cxm, y: base + 16, "text-anchor": "middle", class: "kl"}, svg, String(k));
+    sv("text", {x: cxm, y: base + 30, "text-anchor": "middle"}, svg, fmt(size));
+    const hit = sv("rect", {x: x0 - 2, y: base + 4, width: w + 2, height: 30, fill: "transparent", tabindex: 0, class: "orb",
+      "aria-label": "layer " + k + ": " + size + " corners = " + p + " times " + L.orbits.length + " plus " + L.fixed.length + " never moved"}, svg);
+    const info = ev => show(ev, [["layer " + k + " of the " + n + "-cube", "t1"], [fmt(size) + " corners", "v"], ["= " + p + " × " + fmt(L.orbits.length) + " groups + " + L.fixed.length + " never moved"],
+      [L.fixed.length === 0 ? "none left unmoved: divisible by " + p : L.fixed.length + " left unmoved: not divisible by " + p, "t1"]]);
+    hit.addEventListener("pointermove", info); hit.addEventListener("focus", info); hit.addEventListener("pointerleave", () => tip2.style.display = "none"); hit.addEventListener("blur", () => tip2.style.display = "none");
+    x0 += w + gapL;
+  });
+  sv("text", {x: 8, y: base + 46}, svg, "layer (number of ones), with its size beneath");
+  const Wd = Math.max(x0 + 8, 300), Hd = base + 54; svg.setAttribute("viewBox", "0 0 " + Wd + " " + Hd); svg.setAttribute("width", Wd); svg.setAttribute("height", Hd);
+  const clear = layers.map((L, k) => L.fixed.length === 0 ? k : null).filter(k => k != null);
+  document.getElementById("c1sub").textContent = "The " + n + "-cube's corners are strings of " + n + " zeros and ones. " +
+    (levels.length === 0 ? "The prime " + p + " needs " + p + " coordinates to turn and this cube has only " + n + ": there is no turn, every corner stays in place, and no layer is divisible by " + p + "."
+      : "First turn: cut the first " + (p * q) + " coordinates into " + q + " block" + (q > 1 ? "s" : "") + " of " + p + " and turn every block one place" + (r ? " (the last " + r + " stay" + (r === 1 ? "s" : "") + " put)" : "") + ". " +
+        (levels.length > 1 ? "Then, on the corners that stayed in place, turn the blocks themselves in groups of " + p + (levels.length > 2 ? ", and so on for " + levels.length + " turns in all" : "") + ". " : "") +
+        "Every turn moves corners round in groups of exactly " + p + ". A layer's size is divisible by " + p + " exactly when no corner in it is left unmoved.");
+  document.getElementById("cubenote").textContent = (levels.length === 0 ? "" : "Layers with no corner left unmoved (the ones " + p + " divides): " + (clear.length ? clear.join(", ") : "none") + ". ") +
+    "Corners never moved in layer k: the product of C(digit of n, digit of k) over the base-" + p + " digits (Lucas's rule). Hover a bar to see its corners.";
+}
+
+/* ---------- checks, facts ---------- */
+(function(){
+  const ul = document.getElementById("checks");
+  D.checks.forEach(c => { const li = h("li", {}, ul); h("span", {class: "st"}, li, c.check + (c.held ? " held" : " FAILED")); li.appendChild(document.createTextNode(c.statement + " "));
+    h("span", {class: "small"}, li, "(" + fmt(c.cases_checked) + " cases" + (c.corners_enumerated ? ", " + fmt(c.corners_enumerated) + " corners" : "") + ")"); });
+  const f = document.getElementById("facts"), add = t => h("li", {}, f, t), S = D.summary, P8 = D.checks.find(c => c.check === "P8");
+  add("Lucas's and Kummer's rules held on every one of " + fmt(S.entries) + " entries for each of the six primes, against values found by plain division.");
+  add("On real cubes: for the primes 2, 3, 5, 7 and every dimension up to " + S.orbit_max_n + ", every corner either stays put under the block rotation or moves in a group of exactly p, and the corners left in place number exactly what Lucas's rule says.");
+  add("Turning blocks, then blocks of blocks: the corners no turn moves number exactly the product of the digit binomials, and the prime divides a layer exactly when none is left (P10, every layer of every cube up to dimension " + S.orbit_max_n + ").");
+  add("Rows where the prime divides every inner entry are exactly the powers of the prime (for 5: " + S.extremes["5"].rows_with_every_inner_entry_divisible.join(", ") + "). Rows it does not touch at all, for 5: " + S.extremes["5"].rows_with_no_entry_divisible.join(", ") + ".");
+  add("Below row p the prime divides nothing; in row p it divides every inner entry exactly once.");
+  add("The middle entry C(2n, n) has no squared prime factor only for n = " + P8.square_free_n.join(", ") + " (to n = 300). In " + P8.smallest_squared_prime_counts["2"] + " of the other 297 cases it is already divisible by 4.");
+})();
+
+/* ---------- refresh ---------- */
+function refresh(rebuild){
+  if (rebuild !== false) buildTriangle();
+  for (const p in pbtns) pbtns[p].setAttribute("aria-pressed", String(+p === state.p));
+  for (const N in rbtns) rbtns[N].setAttribute("aria-pressed", String(+N === state.N));
+  for (const m in mbtns) mbtns[m].setAttribute("aria-pressed", String(m === state.mode));
+  const p = state.p, pre = D.summary.presets[p + ":" + state.N];
+  document.getElementById("t1sub").textContent = "Rows 0 to " + (state.N - 1) + ". " + fmt(stats.not_divisible) + " of " + fmt(stats.total) + " entries (" +
+    (100 * stats.not_divisible / stats.total).toFixed(1) + "%) are not divisible by " + p + ". Hover an entry; click to open it on the right.";
+  document.getElementById("selfcheck").textContent = pre ? (pre.not_divisible === stats.not_divisible && pre.sum_of_powers === stats.sum_of_powers
+    ? "Browser counts match the Python build: " + fmt(pre.not_divisible) + " entries not divisible, powers summing to " + fmt(pre.sum_of_powers) + "."
+    : "BROWSER AND PYTHON DISAGREE: " + stats.not_divisible + " / " + pre.not_divisible + ", " + stats.sum_of_powers + " / " + pre.sum_of_powers)
+    : "No Python figure for this prime; computed here by Pascal's rule modulo a power of " + p + ".";
+  drawLegend(); drawTriangle(); fillEntry(); fillRowTable(); drawCube();
+}
+const q = new URLSearchParams(location.search);
+if (q.has("p") && isPrime(+q.get("p")) && +q.get("p") <= 97) state.p = +q.get("p");
+if (q.has("rows") && [64, 128, 256, 512].includes(+q.get("rows"))) state.N = +q.get("rows");
+if (q.get("mode") === "power") state.mode = "power";
+if (q.has("n")) { state.n = Math.min(state.N - 1, Math.max(0, +q.get("n"))); state.k = Math.min(state.n, Math.max(0, +(q.get("k") || 0))); if (state.n >= 1 && state.n <= 12) state.cubeN = state.n; }
+if (q.has("cube")) state.cubeN = Math.min(12, Math.max(1, +q.get("cube")));
+if (!(state.p in pbtns)) pin.value = state.p;
+refresh();
+window.addEventListener("resize", () => drawTriangle());
+window.__stats = () => stats;
+})();
+</script>
+</body>
+</html>

@@ -69,5 +69,6 @@ builds its tables, checks them a second way, and is judged against the predictio
 - docs/hubs/hub-structure.html: an interactive page on the hubs (the joins between stops, where 13 recurring objects and ideas are mentioned, and whether the mentions follow the joins); made by scripts/hubs_data.py, data in docs/hubs/hub-data.json.
 - docs/shapes/hub-shapes.html: the 27 hub shapes drawn in their Coxeter planes, a passport of every value the stops stored about each, and four checks (S1 to S4, all held; predictions in docs/shapes/predictions.md); data in data/shapes/.
 - docs/shapes/shape-explorer.html: an explorer of how 31 shapes relate (facets, duals, corners inside, shared groups), drawing one shape inside another; 7 checks, 5 held (docs/shapes/relations-report.md); data in data/shapes/relations.json.
+- docs/pascal/pascal-cube.html: a prime looks at the cube (the layers of the n-cube are Pascal's triangle; which primes divide them and why, as rotations of the cube); 10 checks, all held (docs/pascal/report.md); data in data/pascal/.
 
 Run with `uv sync`, then the commands in each report. One process at a time.

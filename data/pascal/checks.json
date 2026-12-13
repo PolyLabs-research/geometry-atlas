@@ -1,0 +1,94 @@
+[
+ {
+  "check": "P1",
+  "statement": "Lucas: C(n,k) mod p = product of C(n_i,k_i) mod p",
+  "cases_checked": 1085406,
+  "held": true,
+  "failures": [],
+  "failure_count": 0
+ },
+ {
+  "check": "P2",
+  "statement": "Kummer: power of p in C(n,k) = carries adding k and n-k in base p",
+  "cases_checked": 1085406,
+  "held": true,
+  "failures": [],
+  "failure_count": 0
+ },
+ {
+  "check": "P3",
+  "statement": "entries of row n not divisible by p = product of (digit + 1)",
+  "cases_checked": 3606,
+  "held": true,
+  "failures": [],
+  "failure_count": 0
+ },
+ {
+  "check": "P4",
+  "statement": "every inner entry divisible iff n is a power of p; none divisible iff n = a p^m - 1",
+  "cases_checked": 3600,
+  "held": true,
+  "failures": [],
+  "failure_count": 0
+ },
+ {
+  "check": "P5",
+  "statement": "rows below p^m hold (p(p+1)/2)^m entries not divisible by p",
+  "cases_checked": 24,
+  "held": true,
+  "failures": [],
+  "failure_count": 0
+ },
+ {
+  "check": "P6",
+  "statement": "block rotation of order p: layers kept, orbits of exactly p or fixed, fixed count = C(q,k div p) C(r,k mod p)",
+  "cases_checked": 872,
+  "held": true,
+  "failures": [],
+  "failure_count": 0,
+  "corners_enumerated": 8388436
+ },
+ {
+  "check": "P7",
+  "statement": "no entry of rows below p divisible by p; inner entries of row p divisible exactly once",
+  "cases_checked": 6,
+  "held": true,
+  "failures": [],
+  "failure_count": 0
+ },
+ {
+  "check": "P8",
+  "statement": "C(2n,n) square-free only for n = 1, 2, 4 (1 <= n <= 300)",
+  "cases_checked": 300,
+  "held": true,
+  "failures": [],
+  "failure_count": 0,
+  "square_free_n": [
+   1,
+   2,
+   4
+  ],
+  "smallest_squared_prime_counts": {
+   "2": 291,
+   "3": 4,
+   "5": 1,
+   "7": 1
+  }
+ },
+ {
+  "check": "P9",
+  "statement": "largest power of p in rows 0..600 is floor(log_p 600), first in row p^e",
+  "cases_checked": 6,
+  "held": true,
+  "failures": [],
+  "failure_count": 0
+ },
+ {
+  "check": "P10",
+  "statement": "tower of rotations: each level moves corners in orbits of exactly p; never-moved corners in layer k = product of C(n_i,k_i); p divides C(n,k) iff none is left (amendment 1)",
+  "cases_checked": 872,
+  "held": true,
+  "failures": [],
+  "failure_count": 0
+ }
+]

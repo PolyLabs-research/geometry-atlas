@@ -1,0 +1,11 @@
+# data/pascal: a prime looks at the cube
+
+Made by scripts/pascal_data.py. Predictions and amendment 1: docs/pascal/predictions.md. Report: docs/pascal/report.md.
+Page: docs/pascal/pascal-cube.html (scripts/pascal_page.py, scripts/pascal_template.html).
+
+- powers.parquet: for every entry C(n, k), 0 <= k <= n <= 600, the exact power of 2, 3, 5, 7, 11, 13 dividing it (by division).
+- row_counts.parquet: per prime and row: entries not divisible, the product of (digit + 1), the largest power in the row.
+- cube_orbits.parquet: per prime (2, 3, 5, 7), dimension (p to 20) and layer: size, corners left in place by the block rotation,
+  the number Lucas's rule expects, and the number of orbits of p. From enumerating every corner.
+- cube_tower.parquet: the same for the whole tower of rotations: corners no level moves, the product of digit binomials, levels.
+- checks.json: P1 to P10 with case counts; all held. summary.json: figures the page compares its own counts with.
