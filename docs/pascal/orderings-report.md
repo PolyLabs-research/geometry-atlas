@@ -20,7 +20,7 @@ Verdicts: data/pascal/orderings_checks.json. Page: docs/pascal/orderings.html.
 | A2 | amendment 1: for n < p and i < p, M(n,i) = coefficient of (1-q)^(p-n) prod_{j<=n} (1-q^j) mod p (p <= 97) | 31,557 | held |
 | A3 | amendment 1: p divides M(p,i), i < p, exactly when i is not pentagonal; else M(p,i) = (-1)^k mod p | 197 | held |
 
-What each check is worth. M1 counts the inversions of every ordering for n up to 9 (409,114 orderings in all) and compares with stop 50's breadth-first layers. M3 uses the same orderings. M4 to M7 and A1 to A3 use exact whole numbers for rows 0 to 40 (n! up to about 8 x 10^47). M6 and A1 to A3 compare polynomial identities coefficient by coefficient, over the whole numbers and mod p. Controls: putting square numbers where A3 has pentagonal numbers gives 71 disagreements; leaving out the factor (1 - q)^(p - n) in A2 gives 296 disagreements in 476 places (rows within 4 below p, five primes). So these checks can fail.
+What each check is worth. M1 counts the inversions of every ordering for n up to 9 (409,113 orderings in all) and compares with stop 50's breadth-first layers. M3 uses the same orderings. M4 to M7 and A1 to A3 use exact whole numbers for rows 0 to 40 (n! up to about 8 x 10^47). M6 and A1 to A3 compare polynomial identities coefficient by coefficient, over the whole numbers and mod p. Controls: putting square numbers where A3 has pentagonal numbers gives 71 disagreements; leaving out the factor (1 - q)^(p - n) in A2 gives 296 disagreements in 476 places (rows within 4 below p, five primes). So these checks can fail.
 
 ## M7, the failure
 
