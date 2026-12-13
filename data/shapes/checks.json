@@ -1,0 +1,795 @@
+[
+ {
+  "check": "S1",
+  "statement": "flags = symmetry order for all 23 regular shapes",
+  "held": true,
+  "rows_checked": 23,
+  "rows": [
+   {
+    "shape": "3d-0001",
+    "name": "tetrahedron",
+    "flags": 24,
+    "symmetry_order": 24,
+    "equal": true
+   },
+   {
+    "shape": "3d-0002",
+    "name": "octahedron",
+    "flags": 48,
+    "symmetry_order": 48,
+    "equal": true
+   },
+   {
+    "shape": "3d-0003",
+    "name": "cube",
+    "flags": 48,
+    "symmetry_order": 48,
+    "equal": true
+   },
+   {
+    "shape": "3d-0006",
+    "name": "icosahedron",
+    "flags": 120,
+    "symmetry_order": 120,
+    "equal": true
+   },
+   {
+    "shape": "3d-0007",
+    "name": "dodecahedron",
+    "flags": 120,
+    "symmetry_order": 120,
+    "equal": true
+   },
+   {
+    "shape": "4d-0001",
+    "name": "5-cell",
+    "flags": 120,
+    "symmetry_order": 120,
+    "equal": true
+   },
+   {
+    "shape": "4d-0002",
+    "name": "16-cell",
+    "flags": 384,
+    "symmetry_order": 384,
+    "equal": true
+   },
+   {
+    "shape": "4d-0004",
+    "name": "tesseract",
+    "flags": 384,
+    "symmetry_order": 384,
+    "equal": true
+   },
+   {
+    "shape": "4d-0007",
+    "name": "24-cell",
+    "flags": 1152,
+    "symmetry_order": 1152,
+    "equal": true
+   },
+   {
+    "shape": "4d-0020",
+    "name": "600-cell",
+    "flags": 14400,
+    "symmetry_order": 14400,
+    "equal": true
+   },
+   {
+    "shape": "4d-0031",
+    "name": "120-cell",
+    "flags": 14400,
+    "symmetry_order": 14400,
+    "equal": true
+   },
+   {
+    "shape": "5d-0001",
+    "name": "5-simplex",
+    "flags": 720,
+    "symmetry_order": 720,
+    "equal": true
+   },
+   {
+    "shape": "5d-0002",
+    "name": "5-orthoplex",
+    "flags": 3840,
+    "symmetry_order": 3840,
+    "equal": true
+   },
+   {
+    "shape": "5d-0008",
+    "name": "5-cube",
+    "flags": 3840,
+    "symmetry_order": 3840,
+    "equal": true
+   },
+   {
+    "shape": "6d-0001",
+    "name": "6-simplex",
+    "flags": 5040,
+    "symmetry_order": 5040,
+    "equal": true
+   },
+   {
+    "shape": "6d-0002",
+    "name": "6-orthoplex",
+    "flags": 46080,
+    "symmetry_order": 46080,
+    "equal": true
+   },
+   {
+    "shape": "6d-0010",
+    "name": "6-cube",
+    "flags": 46080,
+    "symmetry_order": 46080,
+    "equal": true
+   },
+   {
+    "shape": "7d-0001",
+    "name": "7-simplex",
+    "flags": 40320,
+    "symmetry_order": 40320,
+    "equal": true
+   },
+   {
+    "shape": "7d-0002",
+    "name": "7-orthoplex",
+    "flags": 645120,
+    "symmetry_order": 645120,
+    "equal": true
+   },
+   {
+    "shape": "7d-0012",
+    "name": "7-cube",
+    "flags": 645120,
+    "symmetry_order": 645120,
+    "equal": true
+   },
+   {
+    "shape": "8d-0001",
+    "name": "8-simplex",
+    "flags": 362880,
+    "symmetry_order": 362880,
+    "equal": true
+   },
+   {
+    "shape": "8d-0002",
+    "name": "8-orthoplex",
+    "flags": 10321920,
+    "symmetry_order": 10321920,
+    "equal": true
+   },
+   {
+    "shape": "8d-0015",
+    "name": "8-cube",
+    "flags": 10321920,
+    "symmetry_order": 10321920,
+    "equal": true
+   }
+  ]
+ },
+ {
+  "check": "S2",
+  "statement": "distinct eigenvalues = diameter + 1 for exactly the 20 other than the 24-, 600-, 120-cell; those three at 5/4, 9/6, 27/16",
+  "held": true,
+  "split_held": true,
+  "counts_held": true,
+  "all_at_least_diameter_plus_1": true,
+  "recomputed_counts_agree_with_stop20": true,
+  "rows_checked": 23,
+  "rows": [
+   {
+    "shape": "3d-0001",
+    "name": "tetrahedron",
+    "diameter": 1,
+    "distinct": 2,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "3d-0002",
+    "name": "octahedron",
+    "diameter": 2,
+    "distinct": 3,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "3d-0003",
+    "name": "cube",
+    "diameter": 3,
+    "distinct": 4,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "3d-0006",
+    "name": "icosahedron",
+    "diameter": 3,
+    "distinct": 4,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "3d-0007",
+    "name": "dodecahedron",
+    "diameter": 5,
+    "distinct": 6,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "4d-0001",
+    "name": "5-cell",
+    "diameter": 1,
+    "distinct": 2,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "4d-0002",
+    "name": "16-cell",
+    "diameter": 2,
+    "distinct": 3,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "4d-0004",
+    "name": "tesseract",
+    "diameter": 4,
+    "distinct": 5,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "4d-0007",
+    "name": "24-cell",
+    "diameter": 3,
+    "distinct": 5,
+    "equal": false,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "4d-0020",
+    "name": "600-cell",
+    "diameter": 5,
+    "distinct": 9,
+    "equal": false,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "4d-0031",
+    "name": "120-cell",
+    "diameter": 15,
+    "distinct": 27,
+    "equal": false,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "5d-0001",
+    "name": "5-simplex",
+    "diameter": 1,
+    "distinct": 2,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "5d-0002",
+    "name": "5-orthoplex",
+    "diameter": 2,
+    "distinct": 3,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "5d-0008",
+    "name": "5-cube",
+    "diameter": 5,
+    "distinct": 6,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "6d-0001",
+    "name": "6-simplex",
+    "diameter": 1,
+    "distinct": 2,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "6d-0002",
+    "name": "6-orthoplex",
+    "diameter": 2,
+    "distinct": 3,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "6d-0010",
+    "name": "6-cube",
+    "diameter": 6,
+    "distinct": 7,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "7d-0001",
+    "name": "7-simplex",
+    "diameter": 1,
+    "distinct": 2,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "7d-0002",
+    "name": "7-orthoplex",
+    "diameter": 2,
+    "distinct": 3,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "7d-0012",
+    "name": "7-cube",
+    "diameter": 7,
+    "distinct": 8,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "8d-0001",
+    "name": "8-simplex",
+    "diameter": 1,
+    "distinct": 2,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "8d-0002",
+    "name": "8-orthoplex",
+    "diameter": 2,
+    "distinct": 3,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   },
+   {
+    "shape": "8d-0015",
+    "name": "8-cube",
+    "diameter": 8,
+    "distinct": 9,
+    "equal": true,
+    "recomputed_distinct_agrees": true
+   }
+  ]
+ },
+ {
+  "check": "S3",
+  "statement": "whole-number Laplace spectra for all but icosahedron, dodecahedron, 600-cell, 120-cell",
+  "held": true,
+  "rows_checked": 23,
+  "rows": [
+   {
+    "shape": "3d-0001",
+    "name": "tetrahedron",
+    "all_whole": true
+   },
+   {
+    "shape": "3d-0002",
+    "name": "octahedron",
+    "all_whole": true
+   },
+   {
+    "shape": "3d-0003",
+    "name": "cube",
+    "all_whole": true
+   },
+   {
+    "shape": "3d-0006",
+    "name": "icosahedron",
+    "all_whole": false
+   },
+   {
+    "shape": "3d-0007",
+    "name": "dodecahedron",
+    "all_whole": false
+   },
+   {
+    "shape": "4d-0001",
+    "name": "5-cell",
+    "all_whole": true
+   },
+   {
+    "shape": "4d-0002",
+    "name": "16-cell",
+    "all_whole": true
+   },
+   {
+    "shape": "4d-0004",
+    "name": "tesseract",
+    "all_whole": true
+   },
+   {
+    "shape": "4d-0007",
+    "name": "24-cell",
+    "all_whole": true
+   },
+   {
+    "shape": "4d-0020",
+    "name": "600-cell",
+    "all_whole": false
+   },
+   {
+    "shape": "4d-0031",
+    "name": "120-cell",
+    "all_whole": false
+   },
+   {
+    "shape": "5d-0001",
+    "name": "5-simplex",
+    "all_whole": true
+   },
+   {
+    "shape": "5d-0002",
+    "name": "5-orthoplex",
+    "all_whole": true
+   },
+   {
+    "shape": "5d-0008",
+    "name": "5-cube",
+    "all_whole": true
+   },
+   {
+    "shape": "6d-0001",
+    "name": "6-simplex",
+    "all_whole": true
+   },
+   {
+    "shape": "6d-0002",
+    "name": "6-orthoplex",
+    "all_whole": true
+   },
+   {
+    "shape": "6d-0010",
+    "name": "6-cube",
+    "all_whole": true
+   },
+   {
+    "shape": "7d-0001",
+    "name": "7-simplex",
+    "all_whole": true
+   },
+   {
+    "shape": "7d-0002",
+    "name": "7-orthoplex",
+    "all_whole": true
+   },
+   {
+    "shape": "7d-0012",
+    "name": "7-cube",
+    "all_whole": true
+   },
+   {
+    "shape": "8d-0001",
+    "name": "8-simplex",
+    "all_whole": true
+   },
+   {
+    "shape": "8d-0002",
+    "name": "8-orthoplex",
+    "all_whole": true
+   },
+   {
+    "shape": "8d-0015",
+    "name": "8-cube",
+    "all_whole": true
+   }
+  ]
+ },
+ {
+  "check": "S4",
+  "statement": "coordinates are Laplace eigenvectors at d a^2/(2R^2) = lambda_2 with multiplicity = dim for the 23 regular shapes and E8's; not eigenvectors for the three permutohedra (amendment 1)",
+  "held": true,
+  "rows_checked": 27,
+  "rows": [
+   {
+    "shape": "3d-0001",
+    "name": "tetrahedron",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 4.000000000000001,
+    "residual": 1.8129866073473573e-16,
+    "lambda_2": 3.9999999999999982,
+    "lambda_2_multiplicity": 3,
+    "dim": 3,
+    "as_predicted": true
+   },
+   {
+    "shape": "3d-0002",
+    "name": "octahedron",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 3.999999999999999,
+    "residual": 1.570092458683775e-16,
+    "lambda_2": 3.9999999999999987,
+    "lambda_2_multiplicity": 3,
+    "dim": 3,
+    "as_predicted": true
+   },
+   {
+    "shape": "3d-0003",
+    "name": "cube",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 1.9999999999999991,
+    "residual": 6.661338147750938e-16,
+    "lambda_2": 1.9999999999999996,
+    "lambda_2_multiplicity": 3,
+    "dim": 3,
+    "as_predicted": true
+   },
+   {
+    "shape": "3d-0006",
+    "name": "icosahedron",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 2.7639320225002098,
+    "residual": 2.5341236210656073e-16,
+    "lambda_2": 2.763932022500209,
+    "lambda_2_multiplicity": 3,
+    "dim": 3,
+    "as_predicted": true
+   },
+   {
+    "shape": "3d-0007",
+    "name": "dodecahedron",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 0.7639320225002094,
+    "residual": 1.4782387789549391e-15,
+    "lambda_2": 0.7639320225002089,
+    "lambda_2_multiplicity": 3,
+    "dim": 3,
+    "as_predicted": true
+   },
+   {
+    "shape": "4d-0001",
+    "name": "5-cell",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 4.999999999999998,
+    "residual": 4.213000162292042e-16,
+    "lambda_2": 5.0,
+    "lambda_2_multiplicity": 4,
+    "dim": 4,
+    "as_predicted": true
+   },
+   {
+    "shape": "4d-0002",
+    "name": "16-cell",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 5.999999999999997,
+    "residual": 6.280369834735101e-16,
+    "lambda_2": 5.999999999999998,
+    "lambda_2_multiplicity": 4,
+    "dim": 4,
+    "as_predicted": true
+   },
+   {
+    "shape": "4d-0004",
+    "name": "tesseract",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 2.0,
+    "residual": 4.44089209850062e-16,
+    "lambda_2": 2.0,
+    "lambda_2_multiplicity": 4,
+    "dim": 4,
+    "as_predicted": true
+   },
+   {
+    "shape": "4d-0007",
+    "name": "24-cell",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 3.9999999999999947,
+    "residual": 1.3322676295501896e-15,
+    "lambda_2": 3.9999999999999942,
+    "lambda_2_multiplicity": 4,
+    "dim": 4,
+    "as_predicted": true
+   },
+   {
+    "shape": "4d-0020",
+    "name": "600-cell",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 2.291796067500622,
+    "residual": 4.670584331234147e-15,
+    "lambda_2": 2.2917960675006266,
+    "lambda_2_multiplicity": 4,
+    "dim": 4,
+    "as_predicted": true
+   },
+   {
+    "shape": "4d-0031",
+    "name": "120-cell",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 0.14589803375031488,
+    "residual": 1.235385265269488e-14,
+    "lambda_2": 0.1458980337503095,
+    "lambda_2_multiplicity": 4,
+    "dim": 4,
+    "as_predicted": true
+   },
+   {
+    "shape": "5d-0001",
+    "name": "5-simplex",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 5.999999999999998,
+    "residual": 3.4399002279594067e-16,
+    "lambda_2": 5.999999999999999,
+    "lambda_2_multiplicity": 5,
+    "dim": 5,
+    "as_predicted": true
+   },
+   {
+    "shape": "5d-0002",
+    "name": "5-orthoplex",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 7.9999999999999964,
+    "residual": 4.710277376051325e-16,
+    "lambda_2": 7.999999999999998,
+    "lambda_2_multiplicity": 5,
+    "dim": 5,
+    "as_predicted": true
+   },
+   {
+    "shape": "5d-0008",
+    "name": "5-cube",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 1.9999999999999996,
+    "residual": 8.881784197001233e-16,
+    "lambda_2": 1.9999999999999987,
+    "lambda_2_multiplicity": 5,
+    "dim": 5,
+    "as_predicted": true
+   },
+   {
+    "shape": "6d-0001",
+    "name": "6-simplex",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 6.999999999999998,
+    "residual": 3.876328418001981e-16,
+    "lambda_2": 6.9999999999999964,
+    "lambda_2_multiplicity": 6,
+    "dim": 6,
+    "as_predicted": true
+   },
+   {
+    "shape": "6d-0002",
+    "name": "6-orthoplex",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 9.999999999999993,
+    "residual": 7.53644380168212e-16,
+    "lambda_2": 9.999999999999998,
+    "lambda_2_multiplicity": 6,
+    "dim": 6,
+    "as_predicted": true
+   },
+   {
+    "shape": "6d-0010",
+    "name": "6-cube",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 1.999999999999998,
+    "residual": 2.2204460492503068e-15,
+    "lambda_2": 1.9999999999999978,
+    "lambda_2_multiplicity": 6,
+    "dim": 6,
+    "as_predicted": true
+   },
+   {
+    "shape": "7d-0001",
+    "name": "7-simplex",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 7.999999999999995,
+    "residual": 6.713997766802523e-16,
+    "lambda_2": 7.9999999999999964,
+    "lambda_2_multiplicity": 7,
+    "dim": 7,
+    "as_predicted": true
+   },
+   {
+    "shape": "7d-0002",
+    "name": "7-orthoplex",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 11.999999999999988,
+    "residual": 1.0467283057891834e-15,
+    "lambda_2": 11.999999999999996,
+    "lambda_2_multiplicity": 7,
+    "dim": 7,
+    "as_predicted": true
+   },
+   {
+    "shape": "7d-0012",
+    "name": "7-cube",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 1.9999999999999976,
+    "residual": 2.7755575615628795e-15,
+    "lambda_2": 1.9999999999999931,
+    "lambda_2_multiplicity": 7,
+    "dim": 7,
+    "as_predicted": true
+   },
+   {
+    "shape": "8d-0001",
+    "name": "8-simplex",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 8.999999999999996,
+    "residual": 4.440892098500626e-16,
+    "lambda_2": 8.999999999999991,
+    "lambda_2_multiplicity": 8,
+    "dim": 8,
+    "as_predicted": true
+   },
+   {
+    "shape": "8d-0002",
+    "name": "8-orthoplex",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 13.999999999999984,
+    "residual": 1.2560739669470203e-15,
+    "lambda_2": 13.999999999999996,
+    "lambda_2_multiplicity": 8,
+    "dim": 8,
+    "as_predicted": true
+   },
+   {
+    "shape": "8d-0015",
+    "name": "8-cube",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 1.9999999999999973,
+    "residual": 2.8865798640253885e-15,
+    "lambda_2": 1.9999999999999947,
+    "lambda_2_multiplicity": 8,
+    "dim": 8,
+    "as_predicted": true
+   },
+   {
+    "shape": "3d-0009",
+    "name": "truncated octahedron",
+    "coordinates_are_eigenvectors": false,
+    "coordinate_lambda": 0.5999999999999998,
+    "residual": 0.3333333333333341,
+    "lambda_2": 0.5857864376269022,
+    "lambda_2_multiplicity": 3,
+    "dim": 3,
+    "as_predicted": true
+   },
+   {
+    "shape": "4d-0019",
+    "name": "permutohedron of 5 things",
+    "coordinates_are_eigenvectors": false,
+    "coordinate_lambda": 0.39999999999999963,
+    "residual": 0.5000000000000006,
+    "lambda_2": 0.3819660112501022,
+    "lambda_2_multiplicity": 4,
+    "dim": 4,
+    "as_predicted": true
+   },
+   {
+    "shape": "5d-0045",
+    "name": "permutohedron of 6 things",
+    "coordinates_are_eigenvectors": false,
+    "coordinate_lambda": 0.2857142857142854,
+    "residual": 0.6111111111111118,
+    "lambda_2": 0.2679491924311059,
+    "lambda_2_multiplicity": 5,
+    "dim": 5,
+    "as_predicted": true
+   },
+   {
+    "shape": "8d-0011",
+    "name": "E8's 240-corner shape (Gosset 4_21)",
+    "coordinates_are_eigenvectors": true,
+    "coordinate_lambda": 27.999999999999883,
+    "residual": 4.821539992657843e-15,
+    "lambda_2": 27.999999999999964,
+    "lambda_2_multiplicity": 8,
+    "dim": 8,
+    "as_predicted": true
+   }
+  ]
+ }
+]

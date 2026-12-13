@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The hub shapes of the geometry atlas</title>
+<style>
+.viz-root{
+  --page:#f9f9f9; --surface:#ffffff; --text:#191919; --text2:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2; --blue:#257de0; --orange:#f47230;
+  --wash:rgba(37,125,224,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --blue:#338ced; --orange:#e76624;
+    --wash:rgba(51,140,237,.16);
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+  --grid:#303030; --axis:#474747; --blue:#338ced; --orange:#e76624;
+  --wash:rgba(51,140,237,.16);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px;font-weight:650}
+h2{font-size:19px;margin:0 0 4px;font-weight:620}
+h3{font-size:15.5px;margin:14px 0 6px;font-weight:620}
+p{margin:0 0 10px}
+.lede{color:var(--text2);max-width:860px;margin-bottom:18px}
+.sub{color:var(--text2);font-size:13.5px;margin:0 0 12px;max-width:920px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.card{background:var(--surface);border-radius:10px;padding:18px 20px;margin:0 0 18px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 18px}
+.tile{background:var(--surface);border-radius:10px;padding:14px 16px}
+.tile .label{color:var(--text2);font-size:13px}
+.tile .value{font-size:28px;font-weight:620;line-height:1.2}
+.tile .of{color:var(--text2);font-size:15px;font-weight:400}
+.tile .note{color:var(--text2);font-size:12.5px}
+button{font:inherit;color:inherit}
+.btn{background:transparent;border:1px solid var(--axis);border-radius:999px;padding:3px 11px;font-size:13px;cursor:pointer}
+.btn:hover{background:var(--wash)}
+.btn[aria-pressed="true"]{border-color:var(--blue);background:var(--wash);font-weight:600}
+.theme{border-radius:8px;background:var(--surface);white-space:nowrap}
+.row{margin:0 0 16px}
+.row .rt{font-weight:620;font-size:14px}
+.row .rn{color:var(--text2);font-size:12.5px;margin-left:8px}
+.cards{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.sc{background:transparent;border:1px solid var(--grid);border-radius:10px;padding:6px 6px 8px;width:150px;cursor:pointer;text-align:left}
+.sc:hover{border-color:var(--axis)}
+.sc[aria-pressed="true"]{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.sc canvas{display:block;width:136px;height:136px;margin:0 auto 4px}
+.sc .nm{font-size:13px;font-weight:600;line-height:1.25}
+.sc .mt{font-size:11.5px;color:var(--text2)}
+.detail{display:grid;grid-template-columns:minmax(300px,480px) 1fr;gap:22px}
+@media (max-width:900px){.detail{grid-template-columns:1fr}}
+.big{width:100%;aspect-ratio:1/1;display:block;border-radius:8px}
+.ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px;align-items:center}
+.ctrl .lab{color:var(--text2);font-size:12.5px;margin-right:2px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:14px;margin:6px 0 8px}
+.kv dt{color:var(--text2)}
+.kv dd{margin:0;font-variant-numeric:tabular-nums}
+.small{font-size:12.5px;color:var(--text2)}
+.muted{color:var(--text2)}
+.rec{list-style:none;margin:4px 0 0;padding:0}
+.rec li{padding:6px 0;border-top:1px solid var(--grid);font-size:13.5px}
+.rec .v{font-weight:650;font-variant-numeric:tabular-nums;margin-right:6px}
+.pass{max-height:520px;overflow:auto;border-top:1px solid var(--grid);margin-top:6px}
+.pstop{padding:7px 0;border-bottom:1px solid var(--grid)}
+.pstop .ph{font-size:13.5px;font-weight:600}
+.pstop .pt{font-size:12.5px;color:var(--text2);margin:2px 0 0}
+.pstop .pv{font-size:12.5px;margin:1px 0 0 10px;font-variant-numeric:tabular-nums;word-break:break-word}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:900px){.charts{grid-template-columns:1fr}}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:12.5px;color:var(--text2);margin:0 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.kd{display:inline-block;width:9px;height:9px;border-radius:50%}
+.kl{display:inline-block;width:16px;height:0;border-top:1px solid var(--axis)}
+.chartwrap{position:relative}
+svg text{fill:var(--text2);font-size:11px}
+svg .lbl{fill:var(--text);font-size:11.5px}
+.hit{fill:transparent;cursor:default}
+.hit:focus{outline:none}
+.tip{position:absolute;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--axis);border-radius:8px;padding:7px 10px;font-size:12.5px;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:280px;display:none;z-index:5}
+.tip .t1{color:var(--text2)}
+.tip .v{font-weight:650}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.cols3{grid-template-columns:1fr}}
+.cols3 ul{margin:6px 0 0;padding-left:18px}
+.cols3 li{margin-bottom:8px}
+details{background:var(--surface);border-radius:10px;padding:12px 18px;margin:0 0 12px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{max-height:560px;overflow:auto}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.foot{color:var(--text2);font-size:12.5px;margin-top:24px}
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <div class="top">
+    <div>
+      <h1>The hub shapes</h1>
+      <p class="lede">The shapes that kept coming back across the atlas's 61 stops, each drawn from stop 1's own corner
+      coordinates in its most symmetric view (the Coxeter plane), with every value the stops stored about it.
+      Four checks were written down before they were run; all four held.</p>
+    </div>
+    <button class="btn theme" id="theme" type="button" aria-label="Switch colour theme">Theme: system</button>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card" aria-labelledby="g1">
+    <h2 id="g1">The 27 shapes</h2>
+    <p class="sub">Each drawing projects the corners onto the plane where the group's Coxeter element turns by one step:
+    the cube shows a hexagon, the 600-cell and E8's shape rings of 30. Click a shape to open it below.</p>
+    <div id="gallery"></div>
+  </section>
+
+  <section class="card" aria-labelledby="dh" id="detailcard">
+    <div class="detail">
+      <div>
+        <canvas class="big" id="big" role="img" aria-label="Projection of the chosen shape"></canvas>
+        <div class="ctrl" id="planes"></div>
+        <div class="ctrl"><span class="lab">Motion</span><button class="btn" id="turn" type="button" aria-pressed="false">Turn through other dimensions</button></div>
+        <p class="small" id="planenote"></p>
+      </div>
+      <div>
+        <h2 id="dh"></h2>
+        <p class="muted" id="dsub"></p>
+        <dl class="kv" id="dkv"></dl>
+        <h3>Numbers that several stops reached</h3>
+        <p class="small">Same value (6 significant figures) at two or more stops for a non-whole number, three or more for a whole one; from tables with one row for the shape; columns that copy, bound or check another stop's value left out.</p>
+        <ul class="rec" id="drec"></ul>
+        <h3 id="passh">What the stops stored</h3>
+        <div class="pass" id="dpass"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="charts">
+    <section class="card" aria-labelledby="c1">
+      <h2 id="c1">Distinct eigenvalues against distance</h2>
+      <p class="sub">A connected graph has at least diameter + 1 distinct eigenvalues; a distance-regular one has exactly that.
+      On the line: 20 of the 23 regular shapes. Above it: the 24-cell, 600-cell, 120-cell, E8's shape and the permutohedra. Both axes doubling.</p>
+      <div class="legend"><span><i class="kd" style="background:var(--blue)"></i>regular</span><span><i class="kd" style="background:var(--orange)"></i>not regular</span><span><i class="kl"></i>equal</span></div>
+      <div class="chartwrap"><svg id="ch1" role="img" aria-label="Scatter of diameter plus one against the number of distinct eigenvalues for the 27 shapes"></svg><div class="tip" id="tip1"></div></div>
+    </section>
+    <section class="card" aria-labelledby="c2">
+      <h2 id="c2">Are the corners the graph's own vibrations?</h2>
+      <p class="sub">How far the corner coordinates X are from solving L X = &lambda; X, with &lambda; = d a&sup2;/(2R&sup2;) (relative size, log scale).
+      The 23 regular shapes and E8's sit at rounding error; the permutohedra miss by a third to two thirds.</p>
+      <div class="legend"><span><i class="kd" style="background:var(--blue)"></i>regular</span><span><i class="kd" style="background:var(--orange)"></i>not regular</span></div>
+      <div class="chartwrap"><svg id="ch2" role="img" aria-label="Strip of relative residuals on a log scale"></svg><div class="tip" id="tip2"></div></div>
+    </section>
+  </div>
+
+  <section class="card" aria-labelledby="rd">
+    <h2 id="rd">Reading it</h2>
+    <div class="cols3">
+      <div>
+        <h3>What the data shows</h3>
+        <ul id="facts"></ul>
+      </div>
+      <div>
+        <h3>What I read into it</h3>
+        <ul>
+          <li>Why these shapes keep coming back: for the 23 regular shapes and E8's, the corner coordinates are the corner graph's own slowest non-constant vibrations. Geometry and spectrum are the same data. Any field that builds a diffusion, vibration, network or random-walk operator on the corners reads the shape's geometry back in its first mode. That is why control (stop 41), mechanics (28) and elasticity (48) met at the same number.</li>
+          <li>The reason is one line of symmetry: a corner fixed by n &minus; 1 independent mirrors (a shape made by ringing one node of a reflection group) has its neighbours summing along itself. So the same should hold for every single-ring shape, not only the regular ones. Not tested yet.</li>
+          <li>The permutohedra are hubs for another reason: their corners are orderings, so counting by inversions (stops 6, 50, 57, 58) lands on them. Their coordinates are not eigenvectors, yet their spectral gap equals a path's.</li>
+          <li>The exceptional shapes are where whole-number answers stop (the golden ratio enters with five-fold symmetry) and where distance-regularity fails. That is where fields got their less obvious numbers.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What it cannot show</h3>
+        <ul>
+          <li>The 27 shapes come from the hub page's text patterns. The 3D solids are measured by more stops partly because they are cheap to compute: my choice of test set, not only their importance.</li>
+          <li>S4's idea came from looking at the passport. It was written down before its code ran, but after the numbers that suggested it.</li>
+          <li>The passport holds only what the stops chose to store. Repeats are matched at 6 significant figures, so unrelated numbers can merge; the filter for copied values works by column name and is imperfect.</li>
+          <li>From memory, not checked here: that regular shapes' symmetries act freely and transitively on flags (Coxeter); the eigenvalue count of distance-regular graphs; that edge-transitive polytopes are drawn by their second eigenvalue (Winter); the spectral gap of adjacent transpositions (Bacher).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <details>
+    <summary>Table view: the 27 shapes and the four checks</summary>
+    <div class="tablewrap"><table id="tshapes"></table></div>
+  </details>
+
+  <p class="foot">Made by <code>scripts/shapes_data.py</code> and <code>scripts/shapes_page.py</code> from files in the repository:
+  coordinates and groups from stop 1 (data/coxeter), spectra from stop 20, every other value from the stop that stored it.
+  Data in data/shapes/ (passport, recurring, checks, pictures). Predictions and amendment: docs/shapes/predictions.md.</p>
+</main>
+
+<script id="data" type="application/json">/*DATA*/null</script>
+<script>
+(function(){
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const SH = {}; D.shapes.forEach(s => SH[s.shape] = s);
+const NS = "http://www.w3.org/2000/svg";
+const fmt = n => n.toLocaleString("en-GB");
+function h(tag, attrs, parent, text){ const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+function sv(tag, attrs, parent, text){ const e = document.createElementNS(NS, tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+const css = name => getComputedStyle(document.body).getPropertyValue(name).trim();
+function num(v, kind){
+  if (kind === "bool") return v ? "yes" : "no";
+  if (Number.isInteger(v) && Math.abs(v) < 1e15) return fmt(v);
+  const a = Math.abs(v);
+  if (a !== 0 && (a < 1e-4 || a >= 1e7)) return v.toExponential(3);
+  return String(+v.toPrecision(6));
+}
+const isRegular = s => s.regular;
+const stopName = k => "Stop " + k + " · " + D.areas[k][0] + " " + D.areas[k][1];
+
+/* ---------- theme ---------- */
+const themeBtn = document.getElementById("theme"); const modes = ["system", "light", "dark"]; let mode = 0;
+themeBtn.addEventListener("click", () => {
+  mode = (mode + 1) % 3;
+  if (modes[mode] === "system") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", modes[mode]);
+  themeBtn.textContent = "Theme: " + modes[mode]; redrawAll();
+});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => redrawAll());
+
+/* ---------- tiles ---------- */
+(function(){
+  const box = document.getElementById("tiles"), T = D.totals;
+  const held = D.checks.filter(c => c.held).length;
+  const most = D.shapes.slice().sort((a, b) => b.stops - a.stops)[0];
+  const tied = D.shapes.filter(s => s.stops === most.stops).map(s => s.name);
+  [["Hub shapes", "27", "", "23 regular (dimensions 3 to 8), E8's 240-corner shape, 3 permutohedra"],
+   ["Values the stops stored about them", fmt(T.values), "", "from " + T.tables + " tables at " + T.stops + " stops"],
+   ["Checks held", String(held), " of " + D.checks.length, "written down before they ran"],
+   ["Measured by the most stops", String(most.stops), " stops", tied.join(", ")]].forEach(([l, v, of, n]) => {
+    const t = h("div", {class: "tile"}, box); h("div", {class: "label"}, t, l);
+    const vv = h("div", {class: "value"}, t, v); if (of) h("span", {class: "of"}, vv, of); h("div", {class: "note"}, t, n);
+  });
+})();
+
+/* ---------- projection ---------- */
+function col(p, j){ const n = p.n, out = new Array(n); for (let i = 0; i < n; i++) out[i] = p.basis[i * n + j]; return out; }
+function frameFor(p, plane, t){
+  const n = p.n, a0 = 2 * plane, a1 = 2 * plane + 1;
+  const c0 = col(p, a0), c1 = col(p, a1);
+  if (!t) return [c0, c1];
+  const others = []; for (let j = 0; j < n; j++) if (j !== a0 && j !== a1) others.push(j);
+  const b0 = col(p, others[0]);
+  const f0 = c0.map((x, i) => Math.cos(t) * x + Math.sin(t) * b0[i]);
+  if (others.length < 2) return [f0, c1];
+  const b1 = col(p, others[1]), t2 = t * 0.61;
+  const f1 = c1.map((x, i) => Math.cos(t2) * x + Math.sin(t2) * b1[i]);
+  return [f0, f1];
+}
+function draw(canvas, sid, plane, t, cssSize){
+  const p = D.pics[sid], n = p.n, V = p.X.length / n, E = p.edges.length / 2;
+  const dpr = window.devicePixelRatio || 1;
+  const W = cssSize || canvas.clientWidth || 136;
+  if (canvas.width !== Math.round(W * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(W * dpr); }
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, W);
+  const [f0, f1] = frameFor(p, plane, t);
+  const xs = new Float64Array(V), ys = new Float64Array(V);
+  for (let i = 0; i < V; i++) { let x = 0, y = 0; for (let k = 0; k < n; k++) { const c = p.X[i * n + k]; x += c * f0[k]; y += c * f1[k]; } xs[i] = x; ys[i] = y; }
+  const R = W / 2 - 6, cx = W / 2, cy = W / 2;
+  ctx.strokeStyle = css("--text2");
+  ctx.globalAlpha = Math.max(0.12, Math.min(0.85, 0.85 * Math.sqrt(40 / E)));
+  ctx.lineWidth = W > 200 ? 1 : 0.8;
+  ctx.beginPath();
+  for (let e = 0; e < E; e++) { const a = p.edges[2 * e], b = p.edges[2 * e + 1]; ctx.moveTo(cx + xs[a] * R, cy - ys[a] * R); ctx.lineTo(cx + xs[b] * R, cy - ys[b] * R); }
+  ctx.stroke();
+  ctx.globalAlpha = 1; ctx.fillStyle = css("--text");
+  const r = (V > 200 ? 1.1 : V > 50 ? 1.6 : 2.4) * (W > 200 ? 1.5 : 1);
+  for (let i = 0; i < V; i++) { ctx.beginPath(); ctx.arc(cx + xs[i] * R, cy - ys[i] * R, r, 0, 2 * Math.PI); ctx.fill(); }
+}
+
+/* ---------- gallery ---------- */
+const state = {sid: "3d-0006", plane: 0, t: 0, turning: false};
+const cardBtns = {};
+const gallery = document.getElementById("gallery");
+D.rows.forEach(row => {
+  const r = h("div", {class: "row"}, gallery);
+  const head = h("div", {}, r); h("span", {class: "rt"}, head, row.title); h("span", {class: "rn"}, head, row.note);
+  const cards = h("div", {class: "cards"}, r);
+  row.shapes.forEach(sid => {
+    const s = SH[sid];
+    const b = h("button", {class: "sc", type: "button", "aria-pressed": "false", "aria-label": s.name + ", open"}, cards);
+    const c = h("canvas", {width: 136, height: 136, "aria-hidden": "true"}, b);
+    h("div", {class: "nm"}, b, s.name.replace(" (Gosset 4_21)", ""));
+    h("div", {class: "mt"}, b, s.dim + "D · " + s.group + " · " + fmt(s.vertices) + " corners · " + s.stops + " stops");
+    b.addEventListener("click", () => { select(sid); document.getElementById("detailcard").scrollIntoView({behavior: "smooth", block: "start"}); });
+    cardBtns[sid] = [b, c];
+  });
+});
+function drawGallery(){ for (const sid in cardBtns) draw(cardBtns[sid][1], sid, 0, 0, 136); }
+
+/* ---------- detail ---------- */
+const big = document.getElementById("big");
+function select(sid){
+  state.sid = sid; state.plane = 0; state.t = 0;
+  for (const k in cardBtns) cardBtns[k][0].setAttribute("aria-pressed", String(k === sid));
+  drawDetail(); fillDetail();
+}
+function drawDetail(){ draw(big, state.sid, state.plane, state.t); }
+function fillDetail(){
+  const s = SH[state.sid], p = D.pics[state.sid], ck = D.per_check[state.sid] || {};
+  document.getElementById("dh").textContent = s.name;
+  document.getElementById("dsub").textContent = (s.regular ? "Regular, Schläfli symbol " + s.schlafli : "Not regular") +
+    "; drawn from stop 1's construction " + s.construction + " (group " + s.group + ", Coxeter number " + s.coxeter_number + ").";
+  const kv = document.getElementById("dkv"); kv.textContent = "";
+  const add = (a, b) => { h("dt", {}, kv, a); h("dd", {}, kv, b); };
+  add("Faces by dimension", s.f_vector.map(fmt).join(", "));
+  add("Symmetries", fmt(s.symmetry_order) + (s.flags != null ? " = flags " + fmt(s.flags) : ""));
+  add("Corner graph", fmt(s.vertices) + " corners, " + fmt(s.edges) + " edges, " + s.degree + " at each corner, diameter " + s.diameter);
+  add("Distinct eigenvalues", s.distinct_laplace_eigenvalues + (s.distinct_laplace_eigenvalues === s.diameter + 1 ? " = diameter + 1" : " (diameter + 1 is " + (s.diameter + 1) + ")"));
+  add("Smallest nonzero eigenvalue", num(s.lambda_2) + ", " + s.lambda_2_multiplicity + " times");
+  add("Corners are eigenvectors?", ck.S4 && ck.S4.coordinates_are_eigenvectors ? "yes, at d a²/(2R²) = " + num(s.coordinate_lambda) : "no (they would be at " + num(s.coordinate_lambda) + "; miss " + num(s.coordinate_residual) + ")");
+  if (ck.S3) add("Whole-number spectrum?", ck.S3.all_whole ? "yes" : "no");
+  add("Stops that stored values", s.stops + " stops, " + s.tables + " tables, " + fmt(s.values_total) + " values");
+
+  const rl = document.getElementById("drec"); rl.textContent = "";
+  const recs = D.recurring.filter(r => r.shape === state.sid);
+  const item = (parent, r) => { const li = h("li", {}, parent); h("span", {class: "v"}, li, num(r.value)); h("span", {class: "muted"}, li, r.stops + " stops"); h("div", {class: "small"}, li, r.quantities); };
+  const frac = recs.filter(r => !r.whole), whole = recs.filter(r => r.whole);
+  if (!frac.length) h("li", {class: "muted"}, rl, "No non-whole number at two or more stops.");
+  frac.forEach(r => item(rl, r));
+  if (whole.length) {
+    const li = h("li", {}, rl), d = h("details", {style: "padding:0;margin:0;background:none"}, li);
+    h("summary", {style: "font-weight:400;font-size:13px"}, d, whole.length + " whole numbers at three or more stops (small ones repeat by chance)");
+    const ul2 = h("ul", {class: "rec"}, d); whole.forEach(r => item(ul2, r));
+  }
+
+  const pl = document.getElementById("planes"); pl.textContent = ""; h("span", {class: "lab"}, pl, "View");
+  p.planes.forEach((m, i) => {
+    const b = h("button", {class: "btn", type: "button", "aria-pressed": String(i === state.plane)}, pl, i === 0 ? "Coxeter plane" : "turn by " + m + " steps");
+    b.addEventListener("click", () => { state.plane = i; state.t = 0; [...pl.querySelectorAll("button")].forEach((x, j) => x.setAttribute("aria-pressed", String(j === i))); drawDetail(); });
+  });
+  document.getElementById("planenote").textContent = p.planes.length > 1
+    ? "Each view is a plane where the Coxeter element (one reflection in each mirror, applied in turn) rotates by m/" + s.coxeter_number + " of a turn; m = " + p.planes.join(", ") + "."
+    : "One such plane in " + s.dim + " dimensions.";
+
+  const box = document.getElementById("dpass"); box.textContent = "";
+  const entries = D.passport[state.sid] || [];
+  document.getElementById("passh").textContent = "What the stops stored (" + new Set(entries.map(e => e.stop)).size + " stops)";
+  let last = null, div = null;
+  entries.forEach(e => {
+    if (e.stop !== last) { div = h("div", {class: "pstop"}, box); h("div", {class: "ph"}, div, stopName(e.stop) + " — " + (D.stop_names[e.stop] || "")); last = e.stop; }
+    const via = e.via === "name E8" ? " (stored under the name E8)" : "";
+    if (e.rows === 1) {
+      h("div", {class: "pt"}, div, e.table + via + (e.context ? " · " + e.context : ""));
+      h("div", {class: "pv"}, div, e.values.map(v => v[0] + " = " + num(v[1], v[2])).join(" · "));
+    } else {
+      h("div", {class: "pt"}, div, e.table + via + ": " + fmt(e.rows) + " rows, " + fmt(e.count) + " values (" + e.columns.slice(0, 8).join(", ") + (e.columns.length > 8 ? ", ..." : "") + ")");
+    }
+  });
+}
+const turnBtn = document.getElementById("turn");
+let raf = null, lastT = 0;
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+turnBtn.addEventListener("click", () => {
+  state.turning = !state.turning; turnBtn.setAttribute("aria-pressed", String(state.turning));
+  if (state.turning) { lastT = performance.now(); raf = requestAnimationFrame(step); } else { cancelAnimationFrame(raf); }
+});
+function step(now){
+  const dt = Math.min(0.05, (now - lastT) / 1000); lastT = now;
+  state.t += dt * (reduce ? 0.15 : 0.35);
+  drawDetail();
+  if (state.turning) raf = requestAnimationFrame(step);
+}
+
+/* ---------- chart 1: diameter + 1 against distinct eigenvalues (log2 axes) ---------- */
+function tipShow(tip, wrap, ev, lines){
+  tip.textContent = ""; lines.forEach(([a, cls]) => h("div", {class: cls || ""}, tip, a)); tip.style.display = "block";
+  const b = wrap.getBoundingClientRect(); let x = ev.clientX - b.left + 14, y = ev.clientY - b.top + 10;
+  if (x + 280 > b.width) x = ev.clientX - b.left - 290; tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+function chart1(){
+  const svg = document.getElementById("ch1"); svg.textContent = "";
+  const W = 540, H = 340, L = 46, B = 40, T = 10, Rm = 16;
+  svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.style.width = "100%"; svg.style.height = "auto";
+  const lx = v => L + (Math.log2(v) - 0) / (Math.log2(128)) * (W - L - Rm);
+  const ly = v => H - B - (Math.log2(v)) / (Math.log2(128)) * (H - B - T);
+  [1, 2, 4, 8, 16, 32, 64, 128].forEach(v => {
+    sv("line", {x1: lx(v), x2: lx(v), y1: T, y2: H - B, stroke: "var(--grid)"}, svg); sv("text", {x: lx(v), y: H - B + 16, "text-anchor": "middle"}, svg, String(v));
+    sv("line", {x1: L, x2: W - Rm, y1: ly(v), y2: ly(v), stroke: "var(--grid)"}, svg); sv("text", {x: L - 8, y: ly(v) + 4, "text-anchor": "end"}, svg, String(v));
+  });
+  sv("line", {x1: lx(1), y1: ly(1), x2: lx(128), y2: ly(128), stroke: "var(--axis)"}, svg);
+  sv("text", {x: (L + W - Rm) / 2, y: H - 6, "text-anchor": "middle"}, svg, "diameter + 1");
+  sv("text", {x: 12, y: T + (H - B - T) / 2, "text-anchor": "middle", transform: "rotate(-90 12 " + (T + (H - B - T) / 2) + ")"}, svg, "distinct eigenvalues");
+  const groups = {}, spots = {};
+  D.shapes.forEach(s => {
+    const k = (s.diameter + 1) + "," + s.distinct_laplace_eigenvalues + "," + s.regular; (groups[k] = groups[k] || []).push(s);
+    const q = (s.diameter + 1) + "," + s.distinct_laplace_eigenvalues; (spots[q] = spots[q] || []).push(s);
+  });
+  const short = s => s.name.replace("E8's 240-corner shape (Gosset 4_21)", "E8's shape").replace("permutohedron of ", "permutohedron, ").replace(" things", "");
+  const place = {"4,5": [-8, -6, "end"], "6,9": [-9, 15, "end"], "7,10": [-8, -6, "end"], "11,25": [-8, -6, "end"], "16,27": [8, 4, "start"], "16,67": [-8, 4, "end"]};
+  Object.entries(spots).forEach(([q, g]) => {
+    const s0 = g[0]; if (s0.distinct_laplace_eigenvalues === s0.diameter + 1) return;
+    const [dx, dy, anchor] = place[q] || [8, 4, "start"];
+    sv("text", {x: lx(s0.diameter + 1) + dx, y: ly(s0.distinct_laplace_eigenvalues) + dy, "text-anchor": anchor, class: "lbl"}, svg, g.map(short).join(", "));
+  });
+  const wrap = svg.parentNode, tip = document.getElementById("tip1");
+  Object.values(groups).forEach(g => {
+    const s0 = g[0], x = lx(s0.diameter + 1), y = ly(s0.distinct_laplace_eigenvalues);
+    const shared = spots[(s0.diameter + 1) + "," + s0.distinct_laplace_eigenvalues].some(s => s.regular !== s0.regular);
+    const nx = shared ? (s0.regular ? -3.5 : 3.5) : 0;  // a regular and a non-regular shape at the same point: set side by side
+    sv("circle", {cx: x + nx, cy: y, r: 4 + Math.min(4, g.length - 1) * 0.8, fill: s0.regular ? "var(--blue)" : "var(--orange)", stroke: "var(--surface)", "stroke-width": 2}, svg);
+    const hit = sv("circle", {cx: x, cy: y, r: 12, class: "hit", tabindex: 0, "aria-label": g.map(s => s.name).join(", ") + ": diameter + 1 = " + (s0.diameter + 1) + ", distinct eigenvalues " + s0.distinct_laplace_eigenvalues}, svg);
+    const show = ev => tipShow(tip, wrap, ev.clientX != null ? ev : {clientX: wrap.getBoundingClientRect().left + x * wrap.clientWidth / W, clientY: wrap.getBoundingClientRect().top + y * wrap.clientWidth / W},
+      [[g.map(s => s.name).join(", "), "t1"], [s0.distinct_laplace_eigenvalues + " distinct eigenvalues", "v"], ["diameter " + s0.diameter]]);
+    hit.addEventListener("pointermove", show); hit.addEventListener("focus", show);
+    hit.addEventListener("pointerleave", () => tip.style.display = "none"); hit.addEventListener("blur", () => tip.style.display = "none");
+  });
+}
+
+/* ---------- chart 2: residual strip ---------- */
+function chart2(){
+  const svg = document.getElementById("ch2"); svg.textContent = "";
+  const W = 540, H = 200, L = 16, Rm = 16, B = 40;
+  svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.style.width = "100%"; svg.style.height = "auto";
+  const lo = -17, hi = 0;
+  const lx = v => L + (Math.log10(Math.max(v, 1e-17)) - lo) / (hi - lo) * (W - L - Rm);
+  for (let e = lo; e <= hi; e += 2) { sv("line", {x1: lx(Math.pow(10, e)), x2: lx(Math.pow(10, e)), y1: 10, y2: H - B, stroke: "var(--grid)"}, svg); sv("text", {x: lx(Math.pow(10, e)), y: H - B + 16, "text-anchor": "middle"}, svg, "1e" + e); }
+  sv("text", {x: (L + W - Rm) / 2, y: H - 6, "text-anchor": "middle"}, svg, "relative miss of L X = λ X");
+  const wrap = svg.parentNode, tip = document.getElementById("tip2");
+  const sorted = D.shapes.slice().sort((a, b) => a.coordinate_residual - b.coordinate_residual);
+  const lanes = {};
+  sorted.forEach(s => {
+    const x = lx(s.coordinate_residual), bin = Math.round(x / 9);
+    const lane = lanes[bin] = (lanes[bin] || 0) + 1;
+    const y = H - B - 12 - (lane - 1) * 11;
+    sv("circle", {cx: x, cy: y, r: 4, fill: s.regular ? "var(--blue)" : "var(--orange)", stroke: "var(--surface)", "stroke-width": 2}, svg);
+    const hit = sv("circle", {cx: x, cy: y, r: 10, class: "hit", tabindex: 0, "aria-label": s.name + ": relative miss " + s.coordinate_residual.toExponential(1)}, svg);
+    const show = ev => tipShow(tip, wrap, ev.clientX != null ? ev : {clientX: wrap.getBoundingClientRect().left + x * wrap.clientWidth / W, clientY: wrap.getBoundingClientRect().top + y * wrap.clientWidth / W},
+      [[s.name, "t1"], ["miss " + s.coordinate_residual.toExponential(1), "v"], ["λ = " + num(s.coordinate_lambda) + ", smallest nonzero eigenvalue " + num(s.lambda_2)]]);
+    hit.addEventListener("pointermove", show); hit.addEventListener("focus", show);
+    hit.addEventListener("pointerleave", () => tip.style.display = "none"); hit.addEventListener("blur", () => tip.style.display = "none");
+  });
+  sv("text", {x: lx(1e-14) + 10, y: 24, class: "lbl"}, svg, "23 regular shapes and E8's");
+  sv("text", {x: lx(0.4), y: 24, "text-anchor": "end", class: "lbl"}, svg, "permutohedra");
+}
+
+/* ---------- facts, computed from the data ---------- */
+(function(){
+  const ul = document.getElementById("facts"), add = t => h("li", {}, ul, t);
+  const C = {}; D.checks.forEach(c => C[c.check] = c);
+  const reg = D.shapes.filter(s => s.regular);
+  const perDim = {}; reg.forEach(s => perDim[s.dim] = (perDim[s.dim] || 0) + 1);
+  add("Regular shapes per dimension, 3 to 8: " + [3, 4, 5, 6, 7, 8].map(d => perDim[d]).join(", ") + ". From 5 dimensions up only the simplex, orthoplex and cube exist.");
+  const big = reg.filter(s => s.dim === 8);
+  add("S1 " + (C.S1.held ? "held" : "FAILED") + ": for all 23, flags = symmetries (cube 48; 600-cell and 120-cell 14,400; 8-cube " + fmt(SH["8d-0015"].symmetry_order) + ").");
+  const off = D.shapes.filter(s => s.regular && s.distinct_laplace_eigenvalues !== s.diameter + 1);
+  add("S2 " + (C.S2.held ? "held" : "FAILED") + ": distinct eigenvalues = diameter + 1 for " + (23 - off.length) + " of 23; more for " + off.map(s => s.name + " (" + s.distinct_laplace_eigenvalues + " against " + (s.diameter + 1) + ")").join(", ") + ".");
+  add("S3 " + (C.S3.held ? "held" : "FAILED") + ": whole-number spectra for all but the icosahedron, dodecahedron, 600-cell and 120-cell.");
+  const eig = D.shapes.filter(s => s.coordinate_residual < 1e-9), mx = Math.max(...eig.map(s => s.coordinate_residual));
+  const perms = D.shapes.filter(s => s.coordinate_residual >= 1e-9);
+  add("S4 " + (C.S4.held ? "held" : "FAILED") + ": the corners are eigenvectors for " + eig.length + " shapes (miss at most " + mx.toExponential(1) + "), at the smallest nonzero eigenvalue, as many times as the dimension; not for the permutohedra (miss " + perms.map(s => num(s.coordinate_residual)).join(", ") + ").");
+  const p = ["3d-0009", "4d-0019", "5d-0045"].map((k, i) => [SH[k].lambda_2, 2 - 2 * Math.cos(Math.PI / (4 + i))]);
+  add("Read from the data, not predicted: the permutohedra's smallest nonzero eigenvalues " + p.map(x => x[0].toFixed(6)).join(", ") + " are 2 − 2 cos(π/n) for n = 4, 5, 6 (largest gap " + Math.max(...p.map(x => Math.abs(x[0] - x[1]))).toExponential(1) + "): a path's.");
+  add("Most numbers that several stops reached for one shape are its radius, volume or area, stored as inputs. The one that several fields reached as a result is the smallest nonzero eigenvalue: consensus decay (stop 41), slowest vibration (28), breathing (48).");
+})();
+
+/* ---------- table ---------- */
+(function(){
+  const t = document.getElementById("tshapes");
+  const cols = [["Shape", ""], ["Dim", "n"], ["Group", ""], ["Corners", "n"], ["Edges", "n"], ["Symmetries", "n"], ["Flags", "n"], ["Diameter", "n"],
+    ["Distinct eigenvalues", "n"], ["Smallest nonzero eigenvalue", "n"], ["Times", "n"], ["d a²/(2R²)", "n"], ["Miss", "n"], ["Whole spectrum", ""], ["Stops", "n"], ["Values", "n"]];
+  const hr = h("tr", {}, h("thead", {}, t)); cols.forEach(([c, k]) => h("th", {class: k, scope: "col"}, hr, c));
+  const tb = h("tbody", {}, t);
+  D.rows.forEach(row => row.shapes.forEach(sid => {
+    const s = SH[sid], ck = D.per_check[sid] || {}, r = h("tr", {}, tb);
+    [[s.name, ""], [s.dim, "n"], [s.group, ""], [fmt(s.vertices), "n"], [fmt(s.edges), "n"], [fmt(s.symmetry_order), "n"], [s.flags == null ? "" : fmt(s.flags), "n"],
+     [s.diameter, "n"], [s.distinct_laplace_eigenvalues, "n"], [num(s.lambda_2), "n"], [s.lambda_2_multiplicity, "n"], [num(s.coordinate_lambda), "n"],
+     [s.coordinate_residual.toExponential(1), "n"], [ck.S3 ? (ck.S3.all_whole ? "yes" : "no") : "", ""], [s.stops, "n"], [fmt(s.values_total), "n"]]
+      .forEach(([v, k]) => h("td", {class: k}, r, String(v)));
+  }));
+})();
+
+function redrawAll(){ drawGallery(); drawDetail(); }
+const q = new URLSearchParams(location.search);
+chart1(); chart2(); drawGallery(); select(q.get("shape") && SH[q.get("shape")] ? q.get("shape") : "3d-0006");
+if (q.has("plane")) { state.plane = Math.min(+q.get("plane"), D.pics[state.sid].planes.length - 1); drawDetail(); }
+window.addEventListener("resize", () => drawDetail());
+})();
+</script>
+</body>
+</html>
