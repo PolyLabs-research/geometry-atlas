@@ -30,3 +30,11 @@ Page: docs/pascal/pascal-cube.html (scripts/pascal_page.py, scripts/pascal_templ
 - trading_layers.parquet: per prime, cube dimension (1 to 20) and layer: carries, corners skipping a carry level, which heights they
   skip, the fewest shuffles among them, their extra shuffles over the carries, and how far below the skipped level the replacements sit.
 - trading_checks.json: T1 to T4, all held.
+
+## Part 2: the permutohedron (scripts/orderings_data.py; docs/pascal/orderings-predictions.md; docs/pascal/orderings-report.md)
+
+- orderings_rows.parquet: Mahonian numbers M(n, i) (orderings of n things with i inversions) for n = 0 to 40, as exact decimal strings.
+- orderings_parity.parquet: for n up to 9, each layer's size and the number of its orderings fixed by w -> w0 w w0.
+- orderings_checks.json: M1 to M7 (M7 failed, kept) and amendment checks A1 to A3 (held); first rows in which each prime to 97 divides a
+  layer (permutohedron and cube); shares of entries divisible by each prime, rows 10 to 40.
+- Page: docs/pascal/orderings.html (scripts/orderings_page.py, scripts/orderings_template.html).

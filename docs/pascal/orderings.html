@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A prime looks at the permutohedron</title>
+<style>
+.viz-root{
+  --page:#f9f9f9; --surface:#ffffff; --text:#191919; --text2:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2; --blue:#257de0; --orange:#f47230;
+  --band:rgba(244,114,48,.12); --wash:rgba(37,125,224,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --blue:#338ced; --orange:#e76624;
+    --band:rgba(231,102,36,.18); --wash:rgba(51,140,237,.16);
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+  --grid:#303030; --axis:#474747; --blue:#338ced; --orange:#e76624;
+  --band:rgba(231,102,36,.18); --wash:rgba(51,140,237,.16);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1260px;margin:0 auto;padding:26px 18px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px;font-weight:650}
+h2{font-size:19px;margin:0 0 4px;font-weight:620}
+h3{font-size:15px;margin:12px 0 4px;font-weight:620}
+p{margin:0 0 10px}
+.lede{color:var(--text2);max-width:900px;margin-bottom:16px}
+.sub{color:var(--text2);font-size:13.5px;margin:0 0 10px;max-width:960px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.card{background:var(--surface);border-radius:10px;padding:16px 18px;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 16px}
+.tile{background:var(--surface);border-radius:10px;padding:12px 16px}
+.tile .label{color:var(--text2);font-size:13px}
+.tile .value{font-size:28px;font-weight:620;line-height:1.2}
+.tile .of{color:var(--text2);font-size:15px;font-weight:400}
+.tile .note{color:var(--text2);font-size:12.5px}
+button,input{font:inherit;color:inherit}
+.btn{background:transparent;border:1px solid var(--axis);border-radius:999px;padding:3px 11px;font-size:13px;cursor:pointer}
+.btn:hover{background:var(--wash)}
+.btn[aria-pressed="true"]{border-color:var(--blue);background:var(--wash);font-weight:600}
+.theme{border-radius:8px;background:var(--surface);white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 14px;position:sticky;top:0;background:var(--page);padding:8px 0;z-index:4}
+.fg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fg .lab{color:var(--text2);font-size:12.5px}
+.num{width:64px;background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:3px 8px;font-size:13px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:900px){.pair{grid-template-columns:1fr}}
+.tri{position:relative}
+.tri canvas{display:block;width:100%;cursor:crosshair}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--text2);margin:4px 0 8px;align-items:center}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:11px;height:11px;border-radius:2px}
+.kd{display:inline-block;width:10px;height:10px;border-radius:50%}
+.kl{display:inline-block;width:16px;height:2px}
+.tip{position:absolute;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--axis);border-radius:8px;padding:7px 10px;font-size:12.5px;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:320px;display:none;z-index:6;word-break:break-all}
+.tip .t1{color:var(--text2)}
+.tip .v{font-weight:650}
+.chartwrap{position:relative}
+svg text{fill:var(--text2);font-size:11px}
+svg .lbl{fill:var(--text);font-size:11.5px}
+.hit{fill:transparent}
+.small{font-size:12.5px;color:var(--text2)}
+.strip{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.checks{list-style:none;padding:0;margin:6px 0 0}
+.checks li{padding:6px 0;border-top:1px solid var(--grid);font-size:14px}
+.checks .st{font-weight:650;margin-right:6px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.cols3{grid-template-columns:1fr}}
+.cols3 ul{margin:6px 0 0;padding-left:18px}
+.cols3 li{margin-bottom:8px}
+details{background:var(--surface);border-radius:10px;padding:12px 18px;margin:0 0 12px}
+summary{cursor:pointer;font-weight:600}
+table.t{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+table.t th,table.t td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+table.t th{color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
+table.t td.n,table.t th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{max-height:480px;overflow:auto}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.foot{color:var(--text2);font-size:12.5px;margin-top:24px}
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <div class="top">
+    <div>
+      <h1>A prime looks at the permutohedron</h1>
+      <p class="lede">The permutohedron's corners are the n! orderings of n things, and its layers count them by inversions (pairs out of order):
+      the Mahonian numbers. Same questions as for the cube: which primes divide which layers, and why. The answers differ. The cube's primes
+      come from its symmetry and need room; the permutohedron has almost no symmetry at a corner, its primes arrive early, and near each prime
+      they follow Euler's pentagonal numbers.</p>
+    </div>
+    <button class="btn theme" id="theme" type="button" aria-label="Switch colour theme">Theme: system</button>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="filters" role="group" aria-label="Choices for the whole page">
+    <div class="fg" id="primes"><span class="lab">Prime</span></div>
+    <div class="fg" id="rowsel"><span class="lab">Rows</span></div>
+    <div class="fg" id="modes"><span class="lab">Colour</span></div>
+  </div>
+
+  <section class="card" aria-labelledby="f1">
+    <h2 id="f1">The same prime, two shapes</h2>
+    <p class="sub" id="f1sub"></p>
+    <div class="legend" id="legend"></div>
+    <div class="pair">
+      <div><h3 style="margin-top:0">Cube: Pascal's triangle (box with every side 2)</h3><div class="tri" id="wrapA"><canvas id="triA" role="img" aria-label="Pascal's triangle coloured by divisibility by the chosen prime"></canvas><div class="tip" id="tipA"></div></div><p class="small" id="statA"></p></div>
+      <div><h3 style="margin-top:0">Permutohedron: Mahonian rows (box with sides 1, 2, ..., n)</h3><div class="tri" id="wrapB"><canvas id="triB" role="img" aria-label="Mahonian rows coloured by divisibility by the chosen prime"></canvas><div class="tip" id="tipB"></div></div><p class="small" id="statB"></p></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="f2">
+    <h2 id="f2">A prime needs room in the cube, not in the permutohedron</h2>
+    <p class="sub">The first row in which each prime divides some layer. In the cube that is always row p (a prime needs p coordinates to turn). In the permutohedron primes arrive far earlier: 13&sup2; already divides a layer of the 7-permutohedron (169 orderings with 5 inversions).</p>
+    <div class="legend"><span><i class="kd" style="background:var(--orange)"></i>cube</span><span><i class="kd" style="background:var(--blue)"></i>permutohedron</span><span><i class="kl" style="background:var(--axis)"></i>row = p</span></div>
+    <div class="chartwrap"><svg id="ch2" role="img" aria-label="First row in which each prime divides a layer, cube against permutohedron"></svg><div class="tip" id="tip2"></div></div>
+    <p class="small" id="ch2note"></p>
+  </section>
+
+  <section class="card" aria-labelledby="f3">
+    <h2 id="f3">How often a prime divides a layer: the prediction that failed</h2>
+    <p class="sub">Share of the layers in rows 10 to 40 divisible by p, as a multiple of 1/p (1 = as often as random whole numbers). I predicted every prime from 17 to 97 would land in the shaded band (M7). Primes 29 to 41 land above it: they divide the permutohedron's layers up to about twice as often as random. The cube's layers are never divisible by primes above 40 in these rows.</p>
+    <div class="legend"><span><i class="kd" style="background:var(--blue)"></i>permutohedron</span><span><i class="kd" style="background:var(--orange)"></i>cube</span><span><i class="sw" style="background:var(--band)"></i>the predicted band</span></div>
+    <div class="chartwrap"><svg id="ch3" role="img" aria-label="Share of layers divisible by each prime, times the prime"></svg><div class="tip" id="tip3"></div></div>
+  </section>
+
+  <section class="card" aria-labelledby="f4">
+    <h2 id="f4">Why: Euler's pentagonal numbers</h2>
+    <p class="sub" id="f4sub"></p>
+    <div class="fg" style="margin-bottom:8px"><label class="lab" for="nn">Row n</label><input id="nn" type="range" min="1" max="40" style="width:200px"><span id="nnv" style="font-weight:600"></span>
+      <span class="lab" id="nnhint"></span></div>
+    <div class="legend"><span><i class="sw" style="background:var(--blue)"></i>not divisible by p</span><span><i class="sw" style="background:var(--grid)"></i>divisible by p</span><span><i class="sw" style="border:2px solid var(--orange)"></i>pentagonal number</span></div>
+    <div class="scroll" style="overflow-x:auto"><svg id="pent" role="img" aria-label="The first p entries of the chosen row, divisible or not, against the prediction from Euler's product"></svg></div>
+    <p class="small" id="pentnote"></p>
+  </section>
+
+  <section class="card" aria-labelledby="ck">
+    <h2 id="ck">Checks written down before the code ran</h2>
+    <p class="sub">docs/pascal/orderings-predictions.md. M7 failed and is kept; amendment 1 (A1-A3) was written after it, before its own code.</p>
+    <ul class="checks" id="checks"></ul>
+  </section>
+
+  <section class="card" aria-labelledby="rd">
+    <h2 id="rd">Reading it</h2>
+    <div class="cols3">
+      <div><h3>What the data shows</h3><ul id="facts"></ul></div>
+      <div><h3>What I read into it</h3>
+        <ul>
+          <li>Both shapes are boxes counted by coordinate sum: the cube's box has n sides of length 2, the permutohedron's has sides 1, 2, ..., n. Equal sides can be shuffled, so the cube has a large symmetry fixing a corner and its layers inherit the primes of that symmetry. Unequal sides cannot, and the permutohedron's layers do not.</li>
+          <li>Without that symmetry, a layer's size is just a number, and large primes divide it about as often as they divide random numbers. Primes comparable to n are the exception: modulo such a prime, the box's counting polynomial collapses to a few differences of Euler's product, whose coefficients are almost all zero.</li>
+          <li>So the cube's numbers are shaped by symmetry, and the permutohedron's by an identity about partitions (Euler's). Two boxes, two different sources of divisibility.</li>
+        </ul>
+      </div>
+      <div><h3>What it cannot show</h3>
+        <ul>
+          <li>Rows to 40 only. "Like random numbers" is a comparison of shares, not a test of independence.</li>
+          <li>The cyclotomic identities and Euler's pentagonal theorem are from memory; the checks confirm them on this range, they are not proofs.</li>
+          <li>The amendment came after the failure. It explains the excess near each prime; I have not measured how much of the excess far below p it accounts for.</li>
+          <li>The symmetry count (2 fixing a corner) comes from stop 50 for n = 4 and 5 only.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <details><summary>Table view: one row of each shape</summary><div class="tablewrap"><table class="t" id="trow"></table></div></details>
+
+  <p class="foot">Made by <code>scripts/orderings_data.py</code> (the checks) and <code>scripts/orderings_page.py</code>. The page recomputes the rows in the browser with exact whole
+  numbers and compares its first rows and shares with the Python build. Data: data/pascal/orderings_*. Predictions: docs/pascal/orderings-predictions.md.
+  Report: docs/pascal/orderings-report.md. Earlier: pascal-cube.html, forests.html.</p>
+</main>
+
+<script id="data" type="application/json">{"checks":[{"check":"M1","statement":"Mahonian numbers = inversions of every ordering (n <= 9) = stop 50's layers (n = 3-6) = the box count","cases_checked":13,"held":true,"failure_count":0},{"check":"M2","statement":"2 symmetries fix a corner (stop 50: 48/24, 240/120); w -> w0 w w0 keeps the inversion count","cases_checked":11,"held":true,"failure_count":0},{"check":"M3","statement":"M(n,i) has the parity of the orderings with i inversions fixed by w -> w0 w w0 (n <= 9)","cases_checked":129,"held":true,"failure_count":0},{"check":"M4","statement":"first rows divisible by 2, 3, 5, 7, 11, 13: n = 3, 4, 4, 6, 5, 7; 13^2 divides M(7,5) = 169","cases_checked":7,"held":true,"failure_count":0},{"check":"M5","statement":"only n = 3 (p = 2) has every inner entry divisible by p (n = 3-40, primes to 97)","cases_checked":950,"held":true,"failure_count":0},{"check":"M6","statement":"[n]_q! = prod Phi_d^floor(n/d); mod p = prod over p-free m of Phi_m^E_m (n <= 40, six primes)","cases_checked":280,"held":true,"failure_count":0},{"check":"M7","statement":"rows 10-40: share divisible by p within 1/(1.5p) .. 1.5/p for 17 <= p <= 97 (less sure); cube 0 for p > 40","cases_checked":19,"held":false,"failure_count":4},{"check":"A1","statement":"amendment 1: row p mod p = prod_{j<p} (1 - q^j) mod p (p <= 37)","cases_checked":12,"held":true,"failure_count":0},{"check":"A2","statement":"amendment 1: for n < p and i < p, M(n,i) = coefficient of (1-q)^(p-n) prod_{j<=n} (1-q^j) mod p (p <= 97)","cases_checked":31557,"held":true,"failure_count":0},{"check":"A3","statement":"amendment 1: p divides M(p,i), i < p, exactly when i is not pentagonal; else M(p,i) = (-1)^k mod p","cases_checked":197,"held":true,"failure_count":0}],"read":{"first_row_permutohedron":{"2":3,"3":4,"5":4,"7":6,"11":5,"13":7,"17":10,"19":8,"23":8,"29":6,"31":8,"37":7,"41":9,"43":8,"47":12,"53":10,"59":7,"61":11,"67":10,"71":6,"73":10,"79":12,"83":12,"89":10,"97":8},"first_row_cube":{"2":2,"3":3,"5":5,"7":7,"11":11,"13":13,"17":17,"19":19,"23":23,"29":29,"31":31,"37":37,"41":null,"43":null,"47":null,"53":null,"59":null,"61":null,"67":null,"71":null,"73":null,"79":null,"83":null,"89":null,"97":null},"M_7_5":169}}</script>
+<script>
+(function(){
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const NS = "http://www.w3.org/2000/svg";
+const fmt = n => n.toLocaleString("en-GB");
+function h(tag, attrs, parent, text){ const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+function sv(tag, attrs, parent, text){ const e = document.createElementNS(NS, tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
+const isDark = () => css("--surface").toLowerCase() === "#191919";
+const RAMP_L = ["#84b9f3", "#6aabf1", "#519ced", "#338ced", "#257de0", "#2370cd", "#1b64be", "#1757ac", "#0e3d7e"];
+const RAMP_D = ["#1757ac", "#1b64be", "#2370cd", "#257de0", "#338ced", "#519ced", "#6aabf1", "#84b9f3", "#cce3fd"];
+const isPrime = m => { if (m < 2) return false; for (let d = 2; d * d <= m; d++) if (m % d === 0) return false; return true; };
+const PRIMES = []; for (let q = 2; q <= 97; q++) if (isPrime(q)) PRIMES.push(q);
+const NMAX = 40;
+const state = {p: 37, N: 40, mode: "gasket", n: 37};
+
+/* ---------- exact rows ---------- */
+const Mrows = [[1n]], Prows = [[1n]];
+for (let n = 1; n <= NMAX; n++) {
+  const prev = Mrows[n - 1], out = new Array(prev.length + n - 1).fill(0n);
+  // multiply by 1 + q + ... + q^(n-1) with a running window sum
+  let acc = 0n; for (let i = 0; i < out.length; i++) { if (i < prev.length) acc += prev[i]; if (i - n >= 0 && i - n < prev.length) acc -= prev[i - n]; out[i] = acc; }
+  Mrows.push(out);
+  const pp = Prows[n - 1], row = [1n]; for (let k = 1; k < n; k++) row.push(pp[k - 1] + pp[k]); row.push(1n); Prows.push(row);
+}
+const vp = (x, p) => { const P = BigInt(p); let e = 0; while (x % P === 0n) { x /= P; e++; } return e; };
+
+/* ---------- theme, tiles, controls ---------- */
+const themeBtn = document.getElementById("theme"); const modes = ["system", "light", "dark"]; let mode = 0;
+themeBtn.addEventListener("click", () => { mode = (mode + 1) % 3;
+  if (modes[mode] === "system") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", modes[mode]);
+  themeBtn.textContent = "Theme: " + modes[mode]; drawAll(); });
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => drawAll());
+(function(){
+  const box = document.getElementById("tiles"), held = D.checks.filter(c => c.held).length, R = D.read;
+  [["Checks held", String(held), " of " + D.checks.length, "M7 failed; amendment A1-A3 held"],
+   ["First row 13 divides", String(R.first_row_permutohedron["13"]), " vs " + R.first_row_cube["13"], "permutohedron vs cube; 13² divides M(7, 5) = 169"],
+   ["Symmetries fixing a corner", "2", "", "permutohedron (stop 50, n = 4, 5); the cube's: n! coordinate shuffles"],
+   ["Row 37 mod 37", "pentagonal", "", "its first 37 entries are multiples of 37 except at 0, 1, 2, 5, 7, 12, 15, 22, 26, 35"]].forEach(([l, v, of, nn]) => {
+    const t = h("div", {class: "tile"}, box); h("div", {class: "label"}, t, l);
+    const vv = h("div", {class: "value"}, t, v); if (of) h("span", {class: "of"}, vv, of); h("div", {class: "note"}, t, nn);
+  });
+})();
+const pbox = document.getElementById("primes"), pbtns = {};
+[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43].forEach(p => { const b = h("button", {class: "btn", type: "button"}, pbox, String(p)); b.addEventListener("click", () => { state.p = p; state.n = Math.min(NMAX, p); drawAll(); }); pbtns[p] = b; });
+const pin = h("input", {class: "num", type: "number", min: 2, max: 97, "aria-label": "Another prime up to 97", placeholder: "other"}, pbox);
+pin.addEventListener("change", () => { const m = parseInt(pin.value, 10); if (isPrime(m) && m <= 97) { state.p = m; state.n = Math.min(NMAX, m); drawAll(); } });
+const rbox = document.getElementById("rowsel"), rbtns = {};
+[20, 30, 40].forEach(N => { const b = h("button", {class: "btn", type: "button"}, rbox, String(N)); b.addEventListener("click", () => { state.N = N; drawAll(); }); rbtns[N] = b; });
+const mbox = document.getElementById("modes"), mbtns = {};
+[["gasket", "Not divisible by the prime"], ["power", "Power of the prime"]].forEach(([m, l]) => { const b = h("button", {class: "btn", type: "button"}, mbox, l); b.addEventListener("click", () => { state.mode = m; drawAll(); }); mbtns[m] = b; });
+
+/* ---------- the two triangles ---------- */
+function drawTri(canvasId, wrapId, tipId, rows, label){
+  const canvas = document.getElementById(canvasId), wrap = document.getElementById(wrapId), tip = document.getElementById(tipId);
+  const N = state.N, p = state.p, P = BigInt(p), W = wrap.clientWidth || 560, rh = Math.max(4, Math.min(12, 520 / N)), H = Math.ceil(N * rh) + 2;
+  const dpr = window.devicePixelRatio || 1; canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); canvas.style.height = H + "px";
+  const ctx = canvas.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+  const maxLen = rows[N - 1].length, cw = W / maxLen, R = isDark() ? RAMP_D : RAMP_L;
+  let maxE = 1; const vals = [];
+  for (let n = 0; n < N; n++) { const r = rows[n], v = r.map(x => x % P === 0n ? vp(x, p) : 0); vals.push(v); v.forEach(e => { if (e > maxE) maxE = e; }); }
+  let nd = 0, tot = 0;
+  for (let n = 0; n < N; n++) { const r = rows[n], x0 = W / 2 - r.length * cw / 2;
+    for (let i = 0; i < r.length; i++) { const e = vals[n][i]; tot++; if (e === 0) nd++;
+      let c = null; if (state.mode === "gasket") c = e === 0 ? css("--blue") : css("--grid"); else c = e === 0 ? css("--grid") : R[maxE === 1 ? 4 : Math.round((e - 1) / (maxE - 1) * 8)];
+      ctx.fillStyle = c; ctx.fillRect(x0 + i * cw, n * rh, Math.max(cw - (cw > 4 ? 1 : 0), 0.6), rh - (rh > 5 ? 1 : 0)); } }
+  canvas.onpointermove = ev => { const b = canvas.getBoundingClientRect(), y = ev.clientY - b.top, x = ev.clientX - b.left, n = Math.floor(y / rh);
+    if (n < 0 || n >= N) { tip.style.display = "none"; return; } const r = rows[n], x0 = W / 2 - r.length * cw / 2, i = Math.floor((x - x0) / cw);
+    if (i < 0 || i >= r.length) { tip.style.display = "none"; return; }
+    tip.textContent = ""; h("div", {class: "t1"}, tip, label + ": row " + n + ", " + (label === "cube" ? i + " ones" : i + " inversions"));
+    h("div", {class: "v"}, tip, r[i].toLocaleString("en-GB")); h("div", {class: "t1"}, tip, vals[n][i] ? p + (vals[n][i] > 1 ? "^" + vals[n][i] : "") + " divides it" : "not divisible by " + p);
+    tip.style.display = "block"; let tx = x + 14; if (tx + 240 > W) tx = x - 250; tip.style.left = tx + "px"; tip.style.top = (y + 12) + "px"; };
+  canvas.onpointerleave = () => tip.style.display = "none";
+  return {nd, tot};
+}
+function drawTris(){
+  const a = drawTri("triA", "wrapA", "tipA", Prows, "cube"), b = drawTri("triB", "wrapB", "tipB", Mrows, "permutohedron");
+  const p = state.p;
+  document.getElementById("statA").textContent = fmt(a.tot - a.nd) + " of " + fmt(a.tot) + " entries divisible by " + p + " (" + (100 * (a.tot - a.nd) / a.tot).toFixed(1) + "%).";
+  document.getElementById("statB").textContent = fmt(b.tot - b.nd) + " of " + fmt(b.tot) + " entries divisible by " + p + " (" + (100 * (b.tot - b.nd) / b.tot).toFixed(1) + "%).";
+  document.getElementById("f1sub").textContent = "Rows 0 to " + (state.N - 1) + ". Each row is centred and scaled to its own width: the cube's rows have n + 1 entries, the permutohedron's n(n − 1)/2 + 1. Hover an entry.";
+  const lg = document.getElementById("legend"); lg.textContent = "";
+  if (state.mode === "gasket") { const s = h("span", {}, lg); const i = h("i", {class: "sw"}, s); i.style.background = css("--blue"); s.appendChild(document.createTextNode("not divisible by " + p));
+    const s2 = h("span", {}, lg); const i2 = h("i", {class: "sw"}, s2); i2.style.background = css("--grid"); s2.appendChild(document.createTextNode("divisible")); }
+  else { const s = h("span", {}, lg); [0, 4, 8].forEach(k => { const i = h("i", {class: "sw"}, s); i.style.background = (isDark() ? RAMP_D : RAMP_L)[k]; }); s.appendChild(document.createTextNode(p + ", " + p + "^2, ... divides it (light to dark)")); }
+}
+
+/* ---------- first rows ---------- */
+function firstRows(){ const out = {}; PRIMES.forEach(p => { const P = BigInt(p);
+  const f = rows => { for (let n = 1; n <= NMAX; n++) if (rows[n].some(x => x % P === 0n)) return n; return null; };
+  out[p] = [f(Prows), f(Mrows)]; }); return out; }
+function drawFirst(){
+  const fr = firstRows(), svg = document.getElementById("ch2"); svg.textContent = "";
+  const W = 760, H = 300, L = 44, B = 36, T = 10, R = 16, xs = p => L + (p - 2) / 95 * (W - L - R), ys = n => H - B - n / 100 * (H - B - T);
+  svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.style.width = "100%"; svg.style.maxWidth = W + "px"; svg.style.height = "auto";
+  [0, 20, 40, 60, 80, 100].forEach(v => { sv("line", {x1: L, x2: W - R, y1: ys(v), y2: ys(v), stroke: "var(--grid)"}, svg); sv("text", {x: L - 6, y: ys(v) + 4, "text-anchor": "end"}, svg, String(v)); });
+  [2, 11, 23, 41, 61, 79, 97].forEach(p => sv("text", {x: xs(p), y: H - B + 16, "text-anchor": "middle"}, svg, String(p)));
+  sv("text", {x: (L + W - R) / 2, y: H - 4, "text-anchor": "middle"}, svg, "prime p");
+  sv("text", {x: 12, y: T + (H - B - T) / 2, "text-anchor": "middle", transform: "rotate(-90 12 " + (T + (H - B - T) / 2) + ")"}, svg, "first row");
+  sv("line", {x1: xs(2), y1: ys(2), x2: xs(97), y2: ys(97), stroke: "var(--axis)"}, svg);
+  sv("line", {x1: L, x2: W - R, y1: ys(NMAX), y2: ys(NMAX), stroke: "var(--axis)"}, svg);
+  sv("text", {x: W - R, y: ys(NMAX) - 4, "text-anchor": "end"}, svg, "rows computed: 40");
+  const tip = document.getElementById("tip2"), wrap = svg.parentNode;
+  let agree = 0;
+  PRIMES.forEach(p => { const [c, m] = fr[p];
+    if (String(D.read.first_row_cube[p]) === String(c) && String(D.read.first_row_permutohedron[p]) === String(m)) agree++;
+    if (c != null) sv("circle", {cx: xs(p), cy: ys(c), r: 4, fill: "var(--orange)", stroke: "var(--surface)", "stroke-width": 2}, svg);
+    if (m != null) sv("circle", {cx: xs(p), cy: ys(m), r: 4.5, fill: "var(--blue)", stroke: "var(--surface)", "stroke-width": 2}, svg);
+    const hit = sv("rect", {x: xs(p) - 6, y: T, width: 12, height: H - B - T, class: "hit"}, svg);
+    hit.addEventListener("pointermove", ev => { tip.textContent = ""; h("div", {class: "t1"}, tip, "p = " + p);
+      h("div", {class: "v"}, tip, "permutohedron: row " + (m == null ? "> 40" : m)); h("div", {}, tip, "cube: row " + (c == null ? "> 40 (it is " + p + ")" : c));
+      tip.style.display = "block"; const b = wrap.getBoundingClientRect(); tip.style.left = (ev.clientX - b.left + 12) + "px"; tip.style.top = (ev.clientY - b.top + 10) + "px"; });
+    hit.addEventListener("pointerleave", () => tip.style.display = "none"); });
+  document.getElementById("ch2note").textContent = "Browser and Python agree on the first row for " + agree + " of " + PRIMES.length + " primes. Primes above 40 never divide a cube layer in these rows; every prime up to 97 divides some permutohedron layer by row " + Math.max(...PRIMES.map(p => fr[p][1] || 0)) + ".";
+}
+
+/* ---------- shares ---------- */
+function drawShares(){
+  const svg = document.getElementById("ch3"); svg.textContent = "";
+  const W = 760, H = 280, L = 44, B = 36, T = 10, R = 16, ps = PRIMES.filter(p => p >= 5);
+  const xs = p => L + (p - 5) / 92 * (W - L - R), ys = v => H - B - Math.min(v, 3.2) / 3.2 * (H - B - T);
+  svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.style.width = "100%"; svg.style.maxWidth = W + "px"; svg.style.height = "auto";
+  sv("rect", {x: xs(17) - 4, y: ys(1.5), width: xs(97) - xs(17) + 8, height: ys(1 / 1.5) - ys(1.5), fill: "var(--band)"}, svg);
+  [0, 1, 2, 3].forEach(v => { sv("line", {x1: L, x2: W - R, y1: ys(v), y2: ys(v), stroke: v === 1 ? "var(--axis)" : "var(--grid)"}, svg); sv("text", {x: L - 6, y: ys(v) + 4, "text-anchor": "end"}, svg, String(v)); });
+  sv("text", {x: W - R, y: ys(1) - 4, "text-anchor": "end"}, svg, "1 = as often as random numbers");
+  sv("text", {x: xs(44), y: T + 12}, svg, "\u25b2 cube for p up to 37: off the scale (hover for the value)");
+  [5, 17, 29, 41, 53, 67, 83, 97].forEach(p => sv("text", {x: xs(p), y: H - B + 16, "text-anchor": "middle"}, svg, String(p)));
+  sv("text", {x: (L + W - R) / 2, y: H - 4, "text-anchor": "middle"}, svg, "prime p");
+  sv("text", {x: 12, y: T + (H - B - T) / 2, "text-anchor": "middle", transform: "rotate(-90 12 " + (T + (H - B - T) / 2) + ")"}, svg, "share × p");
+  // computed in the browser
+  const ent = [], cub = []; for (let n = 10; n <= NMAX; n++) { Mrows[n].forEach(x => ent.push(x)); Prows[n].forEach(x => cub.push(x)); }
+  const tip = document.getElementById("tip3"), wrap = svg.parentNode;
+  ps.forEach(p => { const P = BigInt(p), sp = ent.filter(x => x % P === 0n).length / ent.length * p, sc = cub.filter(x => x % P === 0n).length / cub.length * p;
+    if (sc > 3.2) { const x = xs(p), y = ys(3.2); sv("path", {d: "M" + (x - 4) + " " + (y + 5) + " L" + x + " " + (y - 2) + " L" + (x + 4) + " " + (y + 5) + " Z", fill: "var(--orange)"}, svg); }
+    else sv("circle", {cx: xs(p), cy: ys(sc), r: 3.5, fill: "var(--orange)", stroke: "var(--surface)", "stroke-width": 2}, svg);
+    sv("circle", {cx: xs(p), cy: ys(sp), r: 4.5, fill: "var(--blue)", stroke: "var(--surface)", "stroke-width": 2}, svg);
+    const hit = sv("rect", {x: xs(p) - 6, y: T, width: 12, height: H - B - T, class: "hit"}, svg);
+    hit.addEventListener("pointermove", ev => { tip.textContent = ""; h("div", {class: "t1"}, tip, "p = " + p + ", rows 10 to 40");
+      h("div", {class: "v"}, tip, "permutohedron: " + sp.toFixed(2) + " × 1/p"); h("div", {}, tip, "cube: " + sc.toFixed(2) + " × 1/p");
+      h("div", {class: "t1"}, tip, p >= 17 ? ((sp >= 1 / 1.5 && sp <= 1.5) ? "inside the predicted band" : "OUTSIDE the predicted band") : "not part of the prediction");
+      tip.style.display = "block"; const b = wrap.getBoundingClientRect(); tip.style.left = (ev.clientX - b.left + 12) + "px"; tip.style.top = (ev.clientY - b.top + 10) + "px"; });
+    hit.addEventListener("pointerleave", () => tip.style.display = "none"); });
+}
+
+/* ---------- Euler ---------- */
+const nn = document.getElementById("nn");
+nn.addEventListener("input", () => { state.n = +nn.value; drawPent(); });
+function eulerMod(n, p, extra){ let poly = [1]; for (let j = 1; j <= n; j++) { const out = new Array(poly.length + j).fill(0); poly.forEach((c, i) => { out[i] = (out[i] + c) % p; out[i + j] = (out[i + j] - c % p + p) % p; }); poly = out; }
+  for (let t = 0; t < extra; t++) { const out = new Array(poly.length + 1).fill(0); poly.forEach((c, i) => { out[i] = (out[i] + c) % p; out[i + 1] = (out[i + 1] - c + p) % p; }); poly = out; } return poly; }
+function drawPent(){
+  const p = state.p, n = Math.min(state.n, NMAX), P = BigInt(p), row = Mrows[n], len = Math.min(p, row.length);
+  nn.value = n; document.getElementById("nnv").textContent = n;
+  document.getElementById("nnhint").textContent = n === p ? "(row p)" : n < p ? "(" + (p - n) + " below p)" : "(" + (n - p) + " above p: the formula here is for rows up to p)";
+  const pent = new Set(); for (let k = -20; k <= 20; k++) pent.add(k * (3 * k - 1) / 2);
+  const svg = document.getElementById("pent"); svg.textContent = "";
+  const cw = Math.max(10, Math.min(18, 900 / Math.max(len, 1))), W = 120 + len * cw + 10, Hh = 90;
+  svg.setAttribute("viewBox", "0 0 " + W + " " + Hh); svg.setAttribute("width", W); svg.setAttribute("height", Hh);
+  const pred = n <= p ? (n === p ? eulerMod(p - 1, p, 0) : eulerMod(n, p, p - n)) : null;
+  let agree = 0, zeros = 0;
+  [["row " + n + " mod " + p, i => row[i] % P === 0n], ["Euler's product", i => pred ? (pred[i] || 0) === 0 : null]].forEach(([label, isZero], r) => {
+    const y = 14 + r * 30; sv("text", {x: 112, y: y + 13, "text-anchor": "end"}, svg, label);
+    for (let i = 0; i < len; i++) { const z = isZero(i); if (z === null) continue;
+      sv("rect", {x: 120 + i * cw, y, width: cw - 2, height: 20, rx: 2, fill: z ? "var(--grid)" : "var(--blue)", stroke: n === p && pent.has(i) ? "var(--orange)" : "none", "stroke-width": 2}, svg); }
+  });
+  for (let i = 0; i < len; i += (len > 40 ? 5 : 1)) sv("text", {x: 120 + i * cw + cw / 2 - 1, y: 80, "text-anchor": "middle"}, svg, String(i));
+  for (let i = 0; i < len; i++) { const z = row[i] % P === 0n; if (z) zeros++; if (pred && ((pred[i] || 0) === 0) === z) agree++; }
+  document.getElementById("f4sub").textContent = "Modulo p, (1 − q)^p equals 1 − q^p. So the permutohedron's counting polynomial, which is ∏(1 − q^j) divided by (1 − q)^n, becomes for n = p the product (1 − q)(1 − q²)⋯(1 − q^(p−1)), and for n below p that product times (1 − q)^(p−n). Euler's product has almost every coefficient zero: the non-zero ones sit at the pentagonal numbers 0, 1, 2, 5, 7, 12, 15, 22, 26, 35, ... Below are the first " + len + " entries of row " + n + " for p = " + p + ".";
+  document.getElementById("pentnote").textContent = pred ? "Agreement in " + agree + " of " + len + " places. " + zeros + " of the " + len + " entries are multiples of " + p + " (random numbers: about " + (len / p).toFixed(1) + ")."
+    : "Choose a row at most p to compare with the formula.";
+}
+
+/* ---------- checks, facts, table ---------- */
+(function(){
+  const ul = document.getElementById("checks");
+  D.checks.forEach(c => { const li = h("li", {}, ul); h("span", {class: "st"}, li, c.check + (c.held ? " held" : " FAILED")); li.appendChild(document.createTextNode(c.statement + " "));
+    h("span", {class: "small"}, li, "(" + fmt(c.cases_checked) + " cases)"); });
+  const f = document.getElementById("facts"), add = t => h("li", {}, f, t), R = D.read;
+  add("The layers are the same numbers three ways: inversions of every ordering (n ≤ 9), stop 50's distance layers (n = 3 to 6), and the box count (M1).");
+  add("Only 2 symmetries fix a corner (stop 50: 48 for 24 corners, 240 for 120), and the one non-trivial symmetry explains exactly the parity of every layer (M2, M3).");
+  add("Primes arrive early: 5 divides a layer of the 4-permutohedron, 11 of the 5-, 13² of the 7- (M4). Every prime up to 97 divides some layer by row " + Math.max(...Object.values(R.first_row_permutohedron).map(v => v || 0)) + "; in the cube a prime first divides a layer in row p.");
+  add("Except n = 3 for p = 2, no row has all its inner entries divisible by a prime (M5). The cube has such rows at every power of p.");
+  add("Large primes (43 to 97) divide layers about as often as random numbers; primes from 29 to 41 about twice as often, which failed my prediction (M7). Near each prime the rows follow Euler's pentagonal numbers exactly (A1 to A3).");
+})();
+function drawRowTable(){
+  const t = document.getElementById("trow"), n = Math.min(state.n, NMAX), p = state.p, P = BigInt(p); t.textContent = "";
+  const hr = h("tr", {}, h("thead", {}, t)); [["i", "n"], ["permutohedron M(" + n + ", i)", "n"], ["power of " + p, "n"], ["cube C(" + n + ", i)", "n"], ["power of " + p, "n"]].forEach(([c, cl]) => h("th", {class: cl, scope: "col"}, hr, c));
+  const tb = h("tbody", {}, t), row = Mrows[n], prow = Prows[n];
+  for (let i = 0; i < row.length; i++) { const tr = h("tr", {}, tb); h("td", {class: "n"}, tr, String(i)); h("td", {class: "n"}, tr, row[i].toLocaleString("en-GB")); h("td", {class: "n"}, tr, String(vp(row[i], p)));
+    h("td", {class: "n"}, tr, i < prow.length ? prow[i].toLocaleString("en-GB") : ""); h("td", {class: "n"}, tr, i < prow.length ? String(vp(prow[i], p)) : ""); }
+}
+function drawAll(){
+  for (const p in pbtns) pbtns[p].setAttribute("aria-pressed", String(+p === state.p));
+  for (const N in rbtns) rbtns[N].setAttribute("aria-pressed", String(+N === state.N));
+  for (const m in mbtns) mbtns[m].setAttribute("aria-pressed", String(m === state.mode));
+  drawTris(); drawFirst(); drawShares(); drawPent(); drawRowTable();
+}
+const q = new URLSearchParams(location.search);
+if (q.has("p") && isPrime(+q.get("p")) && +q.get("p") <= 97) state.p = +q.get("p");
+if (q.has("n")) state.n = Math.max(1, Math.min(NMAX, +q.get("n"))); else state.n = Math.min(NMAX, state.p);
+if (q.get("mode") === "power") state.mode = "power";
+drawAll();
+window.addEventListener("resize", () => drawTris());
+window.__check = () => { const fr = firstRows(); return PRIMES.filter(p => String(D.read.first_row_cube[p]) === String(fr[p][0]) && String(D.read.first_row_permutohedron[p]) === String(fr[p][1])).length; };
+})();
+</script>
+</body>
+</html>
