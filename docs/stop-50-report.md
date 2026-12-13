@@ -1,6 +1,6 @@
 # Stop 50 report: computer science
 
-2026-12-12. Predictions: docs/stop-50-predictions.md (commit 65a5f3e, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-50-predictions.md (commit cbf9717, before any code). No amendment.
 Verdicts: data/compsci/judge.json. Sources: docs/sources.md rows 1009 to 1030.
 
 ## Result

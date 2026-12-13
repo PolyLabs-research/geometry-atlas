@@ -1,6 +1,6 @@
 # Does the slowest vibration always carry the shape's own pattern? Outside the catalogue: report
 
-2026-12-13. Predictions: docs/symmetry/beyond-predictions.md (commit 4ced663, before any code). No amendment.
+2026-12-13. Predictions: docs/symmetry/beyond-predictions.md (commit d923c1a, before any code). No amendment.
 Data: data/symmetry/beyond_catalogue.parquet, beyond_shapes.parquet, beyond_checks.json. Script: scripts/beyond_data.py.
 
 ## Result

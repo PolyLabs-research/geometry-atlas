@@ -1,6 +1,6 @@
 # Stop 20 report: global analysis, analysis on manifolds
 
-2026-12-10. Predictions: docs/stop-20-predictions.md (commit efba213, before any code).
+2026-12-10. Predictions: docs/stop-20-predictions.md (commit 673fd33, before any code).
 Verdicts: data/globalanalysis/judge.json. Sources: docs/sources.md rows 330 to 358.
 
 ## Result

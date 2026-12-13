@@ -1,6 +1,6 @@
 # Stop 9 report: K-theory
 
-2026-12-10. Predictions: docs/stop-09-predictions.md (commit e7a92ae, before any code).
+2026-12-10. Predictions: docs/stop-09-predictions.md (commit 1204005, before any code).
 Verdicts: data/ktheory/judge.json. Sources: docs/sources.md rows 139 to 151.
 
 ## Result

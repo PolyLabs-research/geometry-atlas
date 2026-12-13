@@ -1,6 +1,6 @@
 # Stop 55 report: integral transforms, operational calculus
 
-2026-12-12. Predictions: docs/stop-55-predictions.md (commit 3ac2933, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-55-predictions.md (commit 023a359, before any code). No amendment.
 Verdicts: data/transforms/judge.json. Sources: docs/sources.md rows 1096 to 1111.
 
 ## Result

@@ -1,6 +1,6 @@
 # Stop 43 report: statistics
 
-2026-12-12. Predictions: docs/stop-43-predictions.md (commit 41c63aa, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-43-predictions.md (commit ec5b77d, before any code). No amendment.
 Verdicts: data/statistics/judge.json. Sources: docs/sources.md rows 886 to 897.
 
 ## Result

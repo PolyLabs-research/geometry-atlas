@@ -1,6 +1,6 @@
 # Stop 57 report: order, lattices, ordered algebraic structures
 
-2026-12-12. Predictions: docs/stop-57-predictions.md (commit 5e9d6fa, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-57-predictions.md (commit 9ce8f51, before any code). No amendment.
 Verdicts: data/order/judge.json (first run: data/order/first_run/). Sources: docs/sources.md rows 1125 to 1138.
 
 ## Result

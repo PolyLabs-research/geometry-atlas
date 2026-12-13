@@ -1,7 +1,7 @@
 # Stop 10 report: algebraic topology
 
-2026-12-10. Predictions: docs/stop-10-predictions.md (commit 86fb1bd, before any code; amendment 1 in
-commit 78bdd53, before the build). Verdicts: data/topology/judge.json. Sources: docs/sources.md rows 152 to 175.
+2026-12-10. Predictions: docs/stop-10-predictions.md (commit 5271339, before any code; amendment 1 in
+commit c065daf, before the build). Verdicts: data/topology/judge.json. Sources: docs/sources.md rows 152 to 175.
 
 ## Result
 

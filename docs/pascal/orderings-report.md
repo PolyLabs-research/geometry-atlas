@@ -1,6 +1,6 @@
 # A prime looks at the permutohedron: report
 
-2026-12-13. Predictions: docs/pascal/orderings-predictions.md (commit bd9e629, before any code); amendment 1 (commit 1bdb7bd, after M7 failed, before A1-A3's code).
+2026-12-13. Predictions: docs/pascal/orderings-predictions.md (commit 324b7bf, before any code); amendment 1 (commit 5a0e735, after M7 failed, before A1-A3's code).
 Verdicts: data/pascal/orderings_checks.json. Page: docs/pascal/orderings.html.
 
 ## Result

@@ -1,6 +1,6 @@
 # Stop 5 report: combinatorics
 
-2026-12-10. Predictions: docs/stop-05-predictions.md (commit ef573ab, before any code).
+2026-12-10. Predictions: docs/stop-05-predictions.md (commit 18e5a35, before any code).
 Verdicts: data/combinatorics/judge.json. Sources: docs/sources.md rows 81 to 96.
 
 Leg 2 of the route starts here. Combinatorics is entered from the geometry block: from classical

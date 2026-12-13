@@ -1,6 +1,6 @@
 # Stop 17 report: field theory and polynomials
 
-2026-12-10. Predictions: docs/stop-17-predictions.md (commit 619cccb, before any code).
+2026-12-10. Predictions: docs/stop-17-predictions.md (commit af8d373, before any code).
 Verdicts: data/fields/judge.json. Sources: docs/sources.md rows 272 to 286.
 
 ## Result

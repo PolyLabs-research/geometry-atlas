@@ -1,6 +1,6 @@
 # Izmestiev's matrix in dimensions 5 to 8: report
 
-2026-12-13. Predictions: docs/symmetry/izmestiev-high-predictions.md (commit 92d3c8a, before any code; amendment 1 commit 53219bd,
+2026-12-13. Predictions: docs/symmetry/izmestiev-high-predictions.md (commit 2d940ab, before any code; amendment 1 commit 4af4416,
 before the rerun). Data: data/symmetry/izmestiev_high.parquet and izmestiev_high_checks.json (rerun);
 izmestiev_high_firstrun.parquet and _checks_firstrun.json (first run, kept). Script: scripts/izmestiev_high.py.
 

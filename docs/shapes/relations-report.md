@@ -1,6 +1,6 @@
 # Relations between the hub shapes: report
 
-2026-12-13. Predictions: docs/shapes/relations-predictions.md (commit 422ba99, before any code). No amendment.
+2026-12-13. Predictions: docs/shapes/relations-predictions.md (commit 6906a4a, before any code). No amendment.
 Data: data/shapes/relations.json, relations_checks.json. Page: docs/shapes/shape-explorer.html.
 
 ## Result

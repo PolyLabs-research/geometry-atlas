@@ -1,6 +1,6 @@
 # Stop 11 report: category theory and homological algebra
 
-2026-12-10. Predictions: docs/stop-11-predictions.md (commit 30f2dff, before any code).
+2026-12-10. Predictions: docs/stop-11-predictions.md (commit 5a90b7c, before any code).
 Verdicts: data/category/judge.json. Sources: docs/sources.md rows 176 to 192.
 
 ## Result

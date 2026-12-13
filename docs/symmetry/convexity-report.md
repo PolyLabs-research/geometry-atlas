@@ -1,7 +1,7 @@
 # Why the slowest symmetric drawing stays convex without mirrors: report
 
-2026-12-13. Predictions: docs/symmetry/convexity-predictions.md (commit 61c057e, before any code; amendment 1 commit 0f40dd3 and
-amendment 2 commit 59de68e, each before its code).
+2026-12-13. Predictions: docs/symmetry/convexity-predictions.md (commit 03c3f89, before any code; amendment 1 commit ba92bea and
+amendment 2 commit b56dbbd, each before its code).
 - Data: data/symmetry/convexity_checks.json (rerun after the K4 fix), convexity_checks_firstrun.json (first run, kept),
   convexity_groups.parquet, convexity_amendment.json, convexity_amendment2.json, convexity_logmap.parquet.
 - Scripts: scripts/convexity_data.py, convexity_amendment.py, convexity_amendment2.py.

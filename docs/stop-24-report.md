@@ -1,6 +1,6 @@
 # Stop 24 report: operator theory
 
-2026-12-11. Predictions: docs/stop-24-predictions.md (commit 110bb6a, before any code).
+2026-12-11. Predictions: docs/stop-24-predictions.md (commit aa28608, before any code).
 Verdicts: data/operators/judge.json. Sources: docs/sources.md rows 448 to 472.
 
 ## Result

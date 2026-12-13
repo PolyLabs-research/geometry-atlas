@@ -1,6 +1,6 @@
 # Stop 53 report: approximations and expansions
 
-2026-12-12. Predictions: docs/stop-53-predictions.md (commit b4e3ed4, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-53-predictions.md (commit c0274a4, before any code). No amendment.
 Verdicts: data/approx/judge.json. Sources: docs/sources.md rows 1069 to 1084.
 
 ## Result

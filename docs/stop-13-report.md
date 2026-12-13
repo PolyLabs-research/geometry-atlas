@@ -1,6 +1,6 @@
 # Stop 13 report: algebraic geometry
 
-2026-12-10. Predictions: docs/stop-13-predictions.md (commit bc58843, before any code).
+2026-12-10. Predictions: docs/stop-13-predictions.md (commit a52cc4d, before any code).
 Verdicts: data/algebraic/judge.json. Sources: docs/sources.md rows 211 to 230.
 
 ## Result

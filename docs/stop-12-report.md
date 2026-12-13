@@ -1,6 +1,6 @@
 # Stop 12 report: manifolds and cell complexes
 
-2026-12-10. Predictions: docs/stop-12-predictions.md (commit 45fd52c, before any code).
+2026-12-10. Predictions: docs/stop-12-predictions.md (commit ef7577d, before any code).
 Verdicts: data/manifolds/judge.json. Sources: docs/sources.md rows 193 to 210.
 
 ## Result

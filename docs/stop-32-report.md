@@ -1,7 +1,7 @@
 # Stop 32 report: general topology
 
-2026-12-11. Predictions: docs/stop-32-predictions.md (commit 0674e0a, before any code; every number in it
-from a script). Amendment 1: docs/stop-32-amendment-1.md (commit 9280f45). Verdicts:
+2026-12-11. Predictions: docs/stop-32-predictions.md (commit 915d1d4, before any code; every number in it
+from a script). Amendment 1: docs/stop-32-amendment-1.md (commit b5d46ec). Verdicts:
 data/gentopology/judge.json. Sources: docs/sources.md rows 674 to 702.
 
 ## Result

@@ -1,6 +1,6 @@
 # Stop 46 report: biology and other natural sciences
 
-2026-12-12. Predictions: docs/stop-46-predictions.md (commit f47617c, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-46-predictions.md (commit 27e677f, before any code). No amendment.
 Verdicts: data/biology/judge.json. Sources: docs/sources.md rows 929 to 940.
 
 ## Result

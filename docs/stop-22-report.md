@@ -1,6 +1,6 @@
 # Stop 22 report: quantum theory
 
-2026-12-11. Predictions: docs/stop-22-predictions.md (commit f5f9136, before any code).
+2026-12-11. Predictions: docs/stop-22-predictions.md (commit 8375f95, before any code).
 Verdicts: data/quantum/judge.json. Sources: docs/sources.md rows 391 to 421.
 
 ## Result

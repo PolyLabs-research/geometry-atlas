@@ -1,6 +1,6 @@
 # Stop 45 report: statistical mechanics, structure of matter
 
-2026-12-12. Predictions: docs/stop-45-predictions.md (commit 3a0578f, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-45-predictions.md (commit fc14af1, before any code). No amendment.
 Verdicts: data/matter/judge.json. Sources: docs/sources.md rows 914 to 928.
 
 ## Result

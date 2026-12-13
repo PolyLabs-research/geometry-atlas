@@ -1,6 +1,6 @@
 # Stop 58 report: general algebraic systems
 
-2026-12-12. Predictions: docs/stop-58-predictions.md (commit d604649, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-58-predictions.md (commit b5a83a0, before any code). No amendment.
 Verdicts: data/algebras/judge.json. Sources: docs/sources.md rows 1139 to 1146.
 
 ## Result

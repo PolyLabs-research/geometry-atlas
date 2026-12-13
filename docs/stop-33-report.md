@@ -1,6 +1,6 @@
 # Stop 33 report: difference and functional equations
 
-2026-12-11. Predictions: docs/stop-33-predictions.md (commit 318ae08, before any code; every number in it
+2026-12-11. Predictions: docs/stop-33-predictions.md (commit 8d5e4d1, before any code; every number in it
 from a script). No amendment. Verdicts: data/funceq/judge.json. Sources: docs/sources.md rows 703 to 731.
 
 ## Result

@@ -1,6 +1,6 @@
 # The slowest drawing page: report
 
-2026-12-13. Predictions: docs/symmetry/drawings-predictions.md (commit b7875be, before any code). Page: docs/symmetry/slowest-drawing.html
+2026-12-13. Predictions: docs/symmetry/drawings-predictions.md (commit de3ae77, before any code). Page: docs/symmetry/slowest-drawing.html
 (also on the tailnet preview). Data: data/symmetry/drawings.json. Scripts: scripts/drawings_data.py, drawings_page.py, drawings_template.html.
 
 ## Result

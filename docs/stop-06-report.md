@@ -1,6 +1,6 @@
 # Stop 6 report: special functions
 
-2026-12-10. Predictions: docs/stop-06-predictions.md (commit 0ea2754, before any code).
+2026-12-10. Predictions: docs/stop-06-predictions.md (commit d69770c, before any code).
 Verdicts: data/special/judge.json. Sources: docs/sources.md rows 97 to 107.
 
 Kept small on purpose: the link from combinatorics is thin.

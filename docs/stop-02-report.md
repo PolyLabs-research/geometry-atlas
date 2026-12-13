@@ -1,6 +1,6 @@
 # Stop 2 report: Lie groups, entered through root systems
 
-2026-12-10. Predictions: docs/stop-02-predictions.md (commit b6319e8, before any code).
+2026-12-10. Predictions: docs/stop-02-predictions.md (commit 3684296, before any code).
 Verdicts: data/lie/judge.json, from `uv run python -m atlas.stop02.judge`.
 
 ## Result

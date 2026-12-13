@@ -1,7 +1,7 @@
 # Stop 36 report: optics and electromagnetic theory
 
-2026-12-11. Predictions: docs/stop-36-predictions.md (commit 9fed516, before any code; I read the script's
-output before committing). Amendment 1: docs/stop-36-amendment-1.md (commit 28cf924). Verdicts:
+2026-12-11. Predictions: docs/stop-36-predictions.md (commit bc86d30, before any code; I read the script's
+output before committing). Amendment 1: docs/stop-36-amendment-1.md (commit 14a832a). Verdicts:
 data/optics/judge.json. Sources: docs/sources.md rows 769 to 788.
 
 ## Result

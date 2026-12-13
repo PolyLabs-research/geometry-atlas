@@ -1,6 +1,6 @@
 # Stop 31 report: real functions
 
-2026-12-11. Predictions: docs/stop-31-predictions.md (commit 5807b7f, before any code; every decimal in it
+2026-12-11. Predictions: docs/stop-31-predictions.md (commit ac96cfa, before any code; every decimal in it
 machine-evaluated from its formula but one recalled constant). No amendment. Verdicts:
 data/realfun/judge.json. Sources: docs/sources.md rows 637 to 673.
 

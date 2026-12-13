@@ -1,6 +1,6 @@
 # How many times a prime divides: report
 
-2026-12-13. Predictions: docs/pascal/carries-predictions.md (commit 5386e40, before any code). No amendment.
+2026-12-13. Predictions: docs/pascal/carries-predictions.md (commit a90aec6, before any code). No amendment.
 Verdicts: data/pascal/carries_checks.json. Page: docs/pascal/pascal-cube.html (section 'How many times').
 
 ## Result

@@ -1,6 +1,6 @@
 # Stop 16 report: nonassociative rings and algebras
 
-2026-12-10. Predictions: docs/stop-16-predictions.md (commit 65d0639, before any code).
+2026-12-10. Predictions: docs/stop-16-predictions.md (commit 1d7adec, before any code).
 Verdicts: data/nonassociative/judge.json. Sources: docs/sources.md rows 260 to 271.
 
 ## Result

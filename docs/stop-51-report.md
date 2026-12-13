@@ -1,7 +1,7 @@
 # Stop 51 report: information and communication, circuits
 
-2026-12-12. Predictions: docs/stop-51-predictions.md (commit d6b8c08, before any code). Amendment 1:
-docs/stop-51-amendment-1.md (commit 4b53d1b, after the first judge, before the amended run).
+2026-12-12. Predictions: docs/stop-51-predictions.md (commit 8c3ff21, before any code). Amendment 1:
+docs/stop-51-amendment-1.md (commit 6a36921, after the first judge, before the amended run).
 Verdicts: data/coding/judge.json. Sources: docs/sources.md rows 1031 to 1050.
 
 ## Result

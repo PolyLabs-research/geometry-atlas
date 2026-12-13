@@ -1,6 +1,6 @@
 # Stop 54 report: harmonic analysis on Euclidean spaces
 
-2026-12-12. Predictions: docs/stop-54-predictions.md (commit a963460, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-54-predictions.md (commit 12e3879, before any code). No amendment.
 Verdicts: data/fourier/judge.json. Sources: docs/sources.md rows 1085 to 1095.
 
 ## Result

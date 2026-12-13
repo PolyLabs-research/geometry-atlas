@@ -1,7 +1,7 @@
 # Stop 29 report: functional analysis
 
-2026-12-11. Predictions: docs/stop-29-predictions.md (commit 7f65184, before any code; amendment 1, three
-corrected decimals, commit 2eba9fc, before any code). Verdicts: data/functional/judge.json. Sources:
+2026-12-11. Predictions: docs/stop-29-predictions.md (commit 8b129fa, before any code; amendment 1, three
+corrected decimals, commit dde320e, before any code). Verdicts: data/functional/judge.json. Sources:
 docs/sources.md rows 592 to 614.
 
 ## Result

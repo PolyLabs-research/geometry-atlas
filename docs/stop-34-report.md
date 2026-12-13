@@ -1,6 +1,6 @@
 # Stop 34 report: partial differential equations
 
-2026-12-11. Predictions: docs/stop-34-predictions.md (commit c35b2bb, before any code; every number in it
+2026-12-11. Predictions: docs/stop-34-predictions.md (commit 2e09a95, before any code; every number in it
 from a script). No amendment. Verdicts: data/pde/judge.json. Sources: docs/sources.md rows 732 to 752.
 
 ## Result

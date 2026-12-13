@@ -1,6 +1,6 @@
 # Stop 61 report: mathematics education
 
-2026-12-12. Predictions: docs/stop-61-predictions.md (commit 0477bac, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-61-predictions.md (commit e66d46b, before any code). No amendment.
 Verdicts: data/education/judge.json. Sources: docs/sources.md rows 1147 to 1148.
 
 ## Result

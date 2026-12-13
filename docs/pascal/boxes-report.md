@@ -1,6 +1,6 @@
 # Boxes between the cube and the permutohedron: report
 
-2026-12-13. Predictions: docs/pascal/boxes-predictions.md (commit cdec7a5, before any code). No amendment.
+2026-12-13. Predictions: docs/pascal/boxes-predictions.md (commit bcc7513, before any code). No amendment.
 Verdicts: data/pascal/boxes_checks.json. Page: docs/pascal/boxes.html.
 
 ## Result

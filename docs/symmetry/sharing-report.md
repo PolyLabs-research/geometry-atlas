@@ -1,6 +1,6 @@
 # Do less symmetric shapes share fewer numbers across fields? Report
 
-2026-12-13. Predictions: docs/symmetry/sharing-predictions.md (commit 40fd52f, before any code). No amendment.
+2026-12-13. Predictions: docs/symmetry/sharing-predictions.md (commit 8bf3e7f, before any code). No amendment.
 Data: data/symmetry/sharing_shapes.parquet, sharing_checks.json.
 
 ## Result

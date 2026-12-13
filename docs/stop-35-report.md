@@ -1,7 +1,7 @@
 # Stop 35 report: potential theory
 
-2026-12-11. Predictions: docs/stop-35-predictions.md (commit 17a53b2, before any code). Amendment 1:
-docs/stop-35-amendment-1.md (commit 88a8982, also before any code). Verdicts: data/potential/judge.json.
+2026-12-11. Predictions: docs/stop-35-predictions.md (commit f00a1b9, before any code). Amendment 1:
+docs/stop-35-amendment-1.md (commit da13376, also before any code). Verdicts: data/potential/judge.json.
 Sources: docs/sources.md rows 753 to 768.
 
 ## Result

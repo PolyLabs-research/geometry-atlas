@@ -1,6 +1,6 @@
 # Stop 15 report: associative rings and algebras
 
-2026-12-10. Predictions: docs/stop-15-predictions.md (commit df5f342, before any code).
+2026-12-10. Predictions: docs/stop-15-predictions.md (commit f64f8c7, before any code).
 Verdicts: data/noncommutative/judge.json. Sources: docs/sources.md rows 244 to 259.
 
 ## Result

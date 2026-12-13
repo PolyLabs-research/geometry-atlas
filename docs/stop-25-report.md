@@ -1,6 +1,6 @@
 # Stop 25 report: integral equations
 
-2026-12-11. Predictions: docs/stop-25-predictions.md (commit fbf72da, before any code).
+2026-12-11. Predictions: docs/stop-25-predictions.md (commit fe28962, before any code).
 Verdicts: data/integraleq/judge.json. Sources: docs/sources.md rows 473 to 511.
 
 ## Result

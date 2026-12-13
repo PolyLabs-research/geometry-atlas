@@ -1,6 +1,6 @@
 # Stop 28 report: mechanics of particles and systems
 
-2026-12-11. Predictions: docs/stop-28-predictions.md (commit 293c20e, before any code; amendment 1, a
+2026-12-11. Predictions: docs/stop-28-predictions.md (commit 82042f4, before any code; amendment 1, a
 corrected decimal, before any code). Verdicts: data/mechanics/judge.json. Sources: docs/sources.md rows
 569 to 591.
 

@@ -1,6 +1,6 @@
 # Stop 47 report: classical thermodynamics, heat transfer
 
-2026-12-12. Predictions: docs/stop-47-predictions.md (commit 3a37dc0, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-47-predictions.md (commit 19dc333, before any code). No amendment.
 Verdicts: data/thermo/judge.json. Sources: docs/sources.md rows 941 to 961.
 
 ## Result

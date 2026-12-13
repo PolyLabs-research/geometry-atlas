@@ -1,7 +1,7 @@
 # Stop 48 report: mechanics of deformable solids
 
-2026-12-12. Predictions: docs/stop-48-predictions.md (commit 7c0342e, before any code). Amendment 1:
-docs/stop-48-amendment-1.md (commit d2cbce0, after the first judge, before the amended comparison).
+2026-12-12. Predictions: docs/stop-48-predictions.md (commit eff7efa, before any code). Amendment 1:
+docs/stop-48-amendment-1.md (commit 435e049, after the first judge, before the amended comparison).
 Verdicts: data/elasticity/judge.json. Sources: docs/sources.md rows 962 to 989.
 
 ## Result

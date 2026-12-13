@@ -1,7 +1,7 @@
 # Stop 26 report: ordinary differential equations
 
-2026-12-11. Predictions: docs/stop-26-predictions.md (commit 51d0040, before any code; amendment 1 in
-9da6803, before any code; amendment 2 in b745ee0, after the build's first part).
+2026-12-11. Predictions: docs/stop-26-predictions.md (commit 992e843, before any code; amendment 1 in
+ab7f0a9, before any code; amendment 2 in 1dc687a, after the build's first part).
 Verdicts: data/ode/judge.json. Sources: docs/sources.md rows 512 to 540.
 
 ## Result

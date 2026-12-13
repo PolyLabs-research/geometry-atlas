@@ -1,6 +1,6 @@
 # Why simple shapes make the slowest spring vibration equal lambda_2: report
 
-2026-12-13. Predictions: docs/symmetry/vibrations-predictions.md (commit bc87484, before any code). No amendment.
+2026-12-13. Predictions: docs/symmetry/vibrations-predictions.md (commit 955be85, before any code). No amendment.
 Data: data/symmetry/vibrations_shapes.parquet, vibrations_checks.json.
 
 ## Result

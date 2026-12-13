@@ -1,6 +1,6 @@
 # Stop 37 report: fluid mechanics
 
-2026-12-12. Predictions: docs/stop-37-predictions.md (commit 963c900, before any code; the script's output
+2026-12-12. Predictions: docs/stop-37-predictions.md (commit c782dc0, before any code; the script's output
 read before committing). No amendment. Verdicts: data/fluids/judge.json. Sources: docs/sources.md rows 789
 to 805.
 

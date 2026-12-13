@@ -1,7 +1,7 @@
 # Stop 49 report: operations research, mathematical programming
 
-2026-12-12. Predictions: docs/stop-49-predictions.md (commit 61a7197, before any code). Amendment 1:
-docs/stop-49-amendment-1.md (commit 71b781b, after the first judge, before the amended run).
+2026-12-12. Predictions: docs/stop-49-predictions.md (commit a33f4f8, before any code). Amendment 1:
+docs/stop-49-amendment-1.md (commit 77f9418, after the first judge, before the amended run).
 Verdicts: data/oprog/judge.json. Sources: docs/sources.md rows 990 to 1008.
 
 ## Result

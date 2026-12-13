@@ -1,7 +1,7 @@
 # Stop 21 report: differential geometry
 
-2026-12-10. Predictions: docs/stop-21-predictions.md (commit e22397b, before any code; amendment 1 in
-commit b95ac21, also before any code). Verdicts: data/diffgeo/judge.json. Sources: docs/sources.md rows 359 to 390.
+2026-12-10. Predictions: docs/stop-21-predictions.md (commit 781039b, before any code; amendment 1 in
+commit 9de4ea4, also before any code). Verdicts: data/diffgeo/judge.json. Sources: docs/sources.md rows 359 to 390.
 
 ## Result
 

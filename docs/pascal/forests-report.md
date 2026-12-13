@@ -1,6 +1,6 @@
 # Carries are levels: report
 
-2026-12-13. Predictions: docs/pascal/forests-predictions.md (commit c09b5c7, before any code). No amendment.
+2026-12-13. Predictions: docs/pascal/forests-predictions.md (commit b144f94, before any code). No amendment.
 Verdicts: data/pascal/forests_checks.json. Page: docs/pascal/forests.html.
 
 ## Result

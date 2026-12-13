@@ -1,6 +1,6 @@
 # Stop 4 report: series and summability
 
-2026-12-10. Predictions: docs/stop-04-predictions.md (commit 46b3a8e; amendment 1 at 3c82094, before its run).
+2026-12-10. Predictions: docs/stop-04-predictions.md (commit 79846d5; amendment 1 at f6191be, before its run).
 Verdicts: data/summability/judge.json and judge_amendment1.json. Sources: docs/sources.md rows 70 to 80.
 
 This stop was kept small on purpose. Its link to stop 3 is thin.

@@ -1,6 +1,6 @@
 # Stop 14 report: commutative algebra
 
-2026-12-10. Predictions: docs/stop-14-predictions.md (commit 61b3502, before any code).
+2026-12-10. Predictions: docs/stop-14-predictions.md (commit ad5e308, before any code).
 Verdicts: data/rings/judge.json. Sources: docs/sources.md rows 231 to 243.
 
 ## Result

@@ -1,6 +1,6 @@
 # A prime looks at the cube: report
 
-2026-12-13. Predictions: docs/pascal/predictions.md (commit affd5c4, before any code); amendment 1 (commit e0ed6bb, before P10's code).
+2026-12-13. Predictions: docs/pascal/predictions.md (commit abbc520, before any code); amendment 1 (commit 9db2649, before P10's code).
 Verdicts: data/pascal/checks.json. Page: docs/pascal/pascal-cube.html.
 
 ## Result

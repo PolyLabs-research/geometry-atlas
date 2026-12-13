@@ -1,6 +1,6 @@
 # Stop 8 report: linear algebra
 
-2026-12-10. Predictions: docs/stop-08-predictions.md (commit aaa55dd, before any code).
+2026-12-10. Predictions: docs/stop-08-predictions.md (commit 15cff24, before any code).
 Verdicts: data/linear/judge.json. Sources: docs/sources.md rows 127 to 138.
 
 Kept small on purpose. Nothing new is built from scratch: every matrix comes from an earlier stop.

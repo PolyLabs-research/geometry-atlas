@@ -1,6 +1,6 @@
 # Why the open shapes hold: report
 
-2026-12-13. Predictions: docs/symmetry/open-predictions.md (commit 4f31837, before any code). No amendment.
+2026-12-13. Predictions: docs/symmetry/open-predictions.md (commit 5543ea5, before any code). No amendment.
 Data: data/symmetry/open_grid.parquet (grand antiprism, weight triangle step 1/60), open_coarse.parquet (step 1/20, with
 convexity), open_curve.parquet (its symmetric drawings and their Izmestiev weights), open_samples.parquet (controls and 4D
 orbits), open_checks.json. Script: scripts/open_data.py. The "starvation" read was added to the script after the registered run

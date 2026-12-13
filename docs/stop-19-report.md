@@ -1,7 +1,7 @@
 # Stop 19 report: functions of a complex variable
 
-2026-12-10. Predictions: docs/stop-19-predictions.md (commit 4703a02, before any code; amendment 1 in
-commit d210fa5, also before any code). Verdicts: data/complex/judge.json. Sources: docs/sources.md rows 303 to 329.
+2026-12-10. Predictions: docs/stop-19-predictions.md (commit e6ddc9a, before any code; amendment 1 in
+commit 6a1bf50, also before any code). Verdicts: data/complex/judge.json. Sources: docs/sources.md rows 303 to 329.
 
 ## Result
 

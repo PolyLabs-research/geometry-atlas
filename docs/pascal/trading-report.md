@@ -1,6 +1,6 @@
 # Where the extra shuffles go: report
 
-2026-12-13. Predictions: docs/pascal/trading-predictions.md (commit 41218e2, before any code). No amendment.
+2026-12-13. Predictions: docs/pascal/trading-predictions.md (commit 6a1513d, before any code). No amendment.
 Verdicts: data/pascal/trading_checks.json. Page: docs/pascal/forests.html, section 'Where the extra shuffles go'.
 
 ## Result

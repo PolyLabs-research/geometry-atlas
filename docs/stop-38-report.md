@@ -1,6 +1,6 @@
 # Stop 38 report: geophysics
 
-2026-12-12. Predictions: docs/stop-38-predictions.md (commit 21191e0, before any code; the script's output
+2026-12-12. Predictions: docs/stop-38-predictions.md (commit d7ccec3, before any code; the script's output
 read before committing). No amendment. Verdicts: data/geophysics/judge.json. Sources: docs/sources.md rows
 806 to 821.
 

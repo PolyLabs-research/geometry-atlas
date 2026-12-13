@@ -1,6 +1,6 @@
 # Stop 60 report: history and biography
 
-2026-12-12. Predictions: docs/stop-60-predictions.md (commit 35ae6bd, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-60-predictions.md (commit f99a58b, before any code). No amendment.
 Verdicts: data/history/judge.json (earlier judges in data/history/first_run/). Sources: docs/sources.md section BJ (no rows).
 
 ## Result

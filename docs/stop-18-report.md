@@ -1,7 +1,7 @@
 # Stop 18 report: several complex variables and analytic spaces
 
-2026-12-10. Predictions: docs/stop-18-predictions.md (commit 13ba1db, before any code; amendment 1 in
-commit 03b28a2, before the build). Verdicts: data/analytic/judge.json. Sources: docs/sources.md rows 287 to 302.
+2026-12-10. Predictions: docs/stop-18-predictions.md (commit 9760e5b, before any code; amendment 1 in
+commit c272462, before the build). Verdicts: data/analytic/judge.json. Sources: docs/sources.md rows 287 to 302.
 
 ## Result
 

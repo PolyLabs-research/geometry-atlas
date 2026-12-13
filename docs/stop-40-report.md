@@ -1,6 +1,6 @@
 # Stop 40 report: calculus of variations and optimal control
 
-2026-12-12. Predictions: docs/stop-40-predictions.md (commit e54eec1, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-40-predictions.md (commit 398bb1c, before any code). No amendment.
 Verdicts: data/variations/judge.json. Sources: docs/sources.md rows 845 to 860.
 
 ## Result

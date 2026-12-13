@@ -1,6 +1,6 @@
 # Which shapes make three fields agree? Report
 
-2026-12-13. Predictions: docs/symmetry/spectral-predictions.md (commit d21a02e, before any code); amendment 1 (commit 3212e27, after D1 and D3 failed, before A1-A2's code).
+2026-12-13. Predictions: docs/symmetry/spectral-predictions.md (commit 7f14f89, before any code); amendment 1 (commit 00e65dc, after D1 and D3 failed, before A1-A2's code).
 Data: data/symmetry/spectral_shapes.parquet, spectral_checks.json, spectral_amendment.json, spectral_rule.parquet.
 
 ## Result

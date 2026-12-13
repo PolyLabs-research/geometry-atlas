@@ -11,3 +11,6 @@ Built by `atlas.stop59.build`: the atlas itself as a collection.
 - first_run/: the first two judges and the first run's broader parses (kept, superseded; see the report).
 - reruns/: a judge's re-run output, only if it differed from the committed one (none so far).
 - build_log.json (imprecision numbers, the source header, judge folders without a README), judge.json.
+- 2026-12-13: the history was rewritten before publication, which changed every commit hash. The two commit columns of
+  ledger.parquet were mapped to the new hashes (the same commits; recomputing them from the new history gave no
+  difference). Nothing else in this folder changed.

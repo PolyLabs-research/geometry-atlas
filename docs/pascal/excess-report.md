@@ -1,6 +1,6 @@
 # The remaining excess: report
 
-2026-12-13. Predictions: docs/pascal/excess-predictions.md (commit cdec7a5, before any code); amendment 1 (commit 5fa57f9, after E2 failed, before X1-X2's code).
+2026-12-13. Predictions: docs/pascal/excess-predictions.md (commit bcc7513, before any code); amendment 1 (commit 7612c8f, after E2 failed, before X1-X2's code).
 Verdicts: data/pascal/excess_checks.json. Page: docs/pascal/orderings.html, section 'The remaining excess, measured'.
 
 ## Result

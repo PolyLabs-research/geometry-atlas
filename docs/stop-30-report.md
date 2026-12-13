@@ -1,6 +1,6 @@
 # Stop 30 report: measure and integration
 
-2026-12-11. Predictions: docs/stop-30-predictions.md (commit 4348c44, before any code; every decimal in it
+2026-12-11. Predictions: docs/stop-30-predictions.md (commit ce66c18, before any code; every decimal in it
 machine-evaluated from its formula). No amendment. Verdicts: data/measure/judge.json. Sources:
 docs/sources.md rows 615 to 636.
 

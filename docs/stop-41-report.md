@@ -1,6 +1,6 @@
 # Stop 41 report: systems theory and control
 
-2026-12-12. Predictions: docs/stop-41-predictions.md (commit ddb42a6, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-41-predictions.md (commit 0ead12f, before any code). No amendment.
 Verdicts: data/control/judge.json. Sources: docs/sources.md rows 861 to 872.
 
 ## Result

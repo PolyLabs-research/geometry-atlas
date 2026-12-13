@@ -1,6 +1,6 @@
 # Stop 23 report: relativity and gravitational theory
 
-2026-12-11. Predictions: docs/stop-23-predictions.md (commit 91f9db2, before any code).
+2026-12-11. Predictions: docs/stop-23-predictions.md (commit 5f04767, before any code).
 Verdicts: data/relativity/judge.json. Sources: docs/sources.md rows 422 to 447.
 
 ## Result

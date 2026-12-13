@@ -1,6 +1,6 @@
 # Stop 39 report: astronomy and astrophysics
 
-2026-12-12. Predictions: docs/stop-39-predictions.md (commit 0a71aea, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-39-predictions.md (commit 298e486, before any code). No amendment.
 Verdicts: data/astro/judge.json. Sources: docs/sources.md rows 822 to 844.
 
 ## Result

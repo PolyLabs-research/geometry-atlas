@@ -1,6 +1,6 @@
 # Stop 7 report: number theory
 
-2026-12-10. Predictions: docs/stop-07-predictions.md (commit 4a1fe20, before any code).
+2026-12-10. Predictions: docs/stop-07-predictions.md (commit 12f92ee, before any code).
 Verdicts: data/numbers/judge.json. Sources: docs/sources.md rows 108 to 126.
 
 ## Result

@@ -1,6 +1,6 @@
 # Stop 1 report: reflection groups and the shapes they make
 
-2026-12-10. Predictions: docs/stop-01-predictions.md (commit b23a9b6, before any code).
+2026-12-10. Predictions: docs/stop-01-predictions.md (commit 564bc25, before any code).
 Verdicts: data/coxeter/judge.json, from `uv run python -m atlas.stop01.judge`.
 
 ## Result

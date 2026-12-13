@@ -1,6 +1,6 @@
 # Stop 44 report: probability theory
 
-2026-12-12. Predictions: docs/stop-44-predictions.md (commit 9078256, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-44-predictions.md (commit a600c17, before any code). No amendment.
 Verdicts: data/probability/judge.json. Sources: docs/sources.md rows 898 to 913.
 
 ## Result

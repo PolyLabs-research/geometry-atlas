@@ -1,6 +1,6 @@
 # Stop 42 report: game theory, economics, finance
 
-2026-12-12. Predictions: docs/stop-42-predictions.md (commit b4d27cf, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-42-predictions.md (commit d53d3bb, before any code). No amendment.
 Verdicts: data/games/judge.json. Sources: docs/sources.md rows 873 to 885.
 
 ## Result

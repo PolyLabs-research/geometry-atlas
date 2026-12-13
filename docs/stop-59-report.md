@@ -1,6 +1,6 @@
 # Stop 59 report: general and overarching topics; collections
 
-2026-12-12. Predictions: docs/stop-59-predictions.md (commit 19147d5, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-59-predictions.md (commit 755afdb, before any code). No amendment.
 Verdicts: data/collection/judge.json (earlier judges in data/collection/first_run/). Sources: docs/sources.md section BI (no rows).
 
 ## Result

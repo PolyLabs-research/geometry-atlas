@@ -1,6 +1,6 @@
 # Stop 3 report: harmonic analysis on groups
 
-2026-12-10. Predictions: docs/stop-03-predictions.md (commit 974e9bb, before any code).
+2026-12-10. Predictions: docs/stop-03-predictions.md (commit 84aa7c3, before any code).
 Verdicts: data/harmonic/judge.json, from `uv run python -m atlas.stop03.judge`.
 Sources: docs/sources.md, rows 46 to 69.
 

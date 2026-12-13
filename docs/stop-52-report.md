@@ -1,6 +1,6 @@
 # Stop 52 report: numerical analysis
 
-2026-12-12. Predictions: docs/stop-52-predictions.md (commit 036874f, before any code). No amendment.
+2026-12-12. Predictions: docs/stop-52-predictions.md (commit 9674b7f, before any code). No amendment.
 Verdicts: data/numerics/judge.json (first run: data/numerics/judge_first_run.json). Sources: docs/sources.md rows 1051 to 1068.
 
 ## Result

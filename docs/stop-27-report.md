@@ -1,6 +1,6 @@
 # Stop 27 report: dynamical systems and ergodic theory
 
-2026-12-11. Predictions: docs/stop-27-predictions.md (commit 343d555, before any code). No amendment.
+2026-12-11. Predictions: docs/stop-27-predictions.md (commit 53e2e66, before any code). No amendment.
 Verdicts: data/dynamics/judge.json. Sources: docs/sources.md rows 541 to 568.
 
 ## Result
