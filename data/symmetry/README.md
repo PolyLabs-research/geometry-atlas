@@ -21,3 +21,17 @@ Predictions and amendment: docs/symmetry/spectral-predictions.md. Report: docs/s
 - vibrations_shapes.parquet: per shape (373): number of rings, dimension of the symmetric movement fields, residual of K - L x I on them,
   their eigenvalues and those eigenvalues' multiplicities in L, lambda_2; for simple shapes the corner floor gamma_min and the slowest vibration mu.
 - vibrations_checks.json: V1-V3, all held.
+
+## The slowest vibration outside the catalogue (scripts/beyond_data.py; docs/symmetry/beyond-predictions.md; beyond-report.md)
+
+- beyond_catalogue.parquet: per catalogue shape (373): rings, edge kinds, lambda_2, smallest symmetric eigenvalue and its gap, the slowest
+  symmetric drawing's ring weights (positive flag, max/min ratio), uniqueness count u, one-orbit rule, two-parts result; for 3D and 4D shapes
+  Izmestiev's matrix of the uniform shape (X) and of the drawing (R): balance residual, inertia [positive, zero, negative], proportionality
+  error against lambda_2 I - L.
+- beyond_shapes.parquet: per shape outside it (247 rows; families A no mirrors needed, B products, C Catalan solids, D corners of regular
+  shapes linked at one distance, disconnected classes listed without spectra): group order found and expected, edges, corner kinds, fixed
+  dimensions, symmetric dimension, split (commutant dimension), edge kinds, lambda_2 and multiplicity, symmetric eigenvalues, P, u, the
+  drawing's status (same network / different network / flat / tie) and scalars, Izmestiev results, two-parts counts; for D the link angle,
+  links per corner, obtuse rule and the coordinates' eigenvalue.
+- beyond_checks.json: B1-B10, C1-C4 (C3 failed, kept), the prism and antiprism Izmestiev ratios at three heights, the twisted control and the
+  generic-code control per 3D shape.
