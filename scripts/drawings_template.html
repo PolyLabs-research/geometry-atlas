@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The slowest vibration draws the shape</title>
+<style>
+.viz-root{
+  --page:#f9f9f9; --surface:#ffffff; --text:#191919; --text2:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2; --k1:#257de0; --k2:#f47230; --k3:#00b894; --wash:rgba(37,125,224,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --k1:#338ced; --k2:#e76624; --k3:#00a888; --wash:rgba(51,140,237,.16);
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+  --grid:#303030; --axis:#474747; --k1:#338ced; --k2:#e76624; --k3:#00a888; --wash:rgba(51,140,237,.16);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1260px;margin:0 auto;padding:26px 18px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px;font-weight:650}
+h2{font-size:19px;margin:0 0 4px;font-weight:620}
+h3{font-size:15px;margin:12px 0 4px;font-weight:620}
+p{margin:0 0 10px}
+.lede{color:var(--text2);max-width:920px;margin-bottom:16px}
+.sub{color:var(--text2);font-size:13.5px;margin:0 0 10px;max-width:960px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.card{background:var(--surface);border-radius:10px;padding:16px 18px;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:0 0 16px}
+.tile{background:var(--surface);border-radius:10px;padding:12px 16px}
+.tile .label{color:var(--text2);font-size:13px}
+.tile .value{font-size:28px;font-weight:620;line-height:1.2}
+.tile .of{color:var(--text2);font-size:15px;font-weight:400}
+.tile .note{color:var(--text2);font-size:12.5px}
+button,input,select{font:inherit;color:inherit}
+.btn{background:transparent;border:1px solid var(--axis);border-radius:999px;padding:3px 11px;font-size:13px;cursor:pointer}
+.btn:hover{background:var(--wash)}
+.btn[aria-pressed="true"]{border-color:var(--k1);background:var(--wash);font-weight:600}
+.theme{border-radius:8px;background:var(--surface);white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 12px}
+.fg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fg .lab{color:var(--text2);font-size:12.5px}
+select{background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:3px 8px;font-size:13.5px;max-width:330px}
+input[type=range]{width:220px;accent-color:var(--k1)}
+.views{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:820px){.views{grid-template-columns:1fr}}
+.view{position:relative}
+.view canvas{width:100%;height:430px;display:block;border:1px solid var(--grid);border-radius:10px;cursor:grab;touch-action:none;background:var(--surface)}
+.view canvas:focus{outline:2px solid var(--k1);outline-offset:2px}
+.view .cap{font-size:13.5px;color:var(--text2);margin:6px 2px 0}
+.view .cap b{color:var(--text)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--text2);margin:8px 0 4px;align-items:center}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:18px;height:3px;border-radius:2px}
+.swsq{display:inline-block;width:11px;height:11px;border-radius:2px}
+.info{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:10px}
+@media (max-width:820px){.info{grid-template-columns:1fr}}
+.say{font-size:15px;margin:0 0 8px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:13.5px}
+.kv .k{color:var(--text2)}
+.kv .v{font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:22px}
+.two>*,.views>*,.info>*{min-width:0}
+#tri{display:block;max-width:100%;height:auto}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+.chartwrap{position:relative}
+svg text{fill:var(--text2);font-size:11.5px}
+svg .lbl{fill:var(--text);font-size:12px;paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+.tip{position:absolute;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--axis);border-radius:8px;padding:7px 10px;font-size:12.5px;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:300px;display:none;z-index:6}
+.tip .t1{color:var(--text2)}
+.tip .v{font-weight:650}
+.small{font-size:12.5px;color:var(--text2)}
+table.t{border-collapse:collapse;width:100%;font-size:13px;margin-top:6px}
+table.t th,table.t td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+table.t th{color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
+table.t td.n,table.t th.n{text-align:right;font-variant-numeric:tabular-nums}
+table.t tbody tr{cursor:pointer}
+table.t tbody tr:hover{background:var(--wash)}
+table.t tr.sel td{font-weight:650}
+.tablewrap{max-height:520px;overflow:auto}
+ol.steps{margin:6px 0 0;padding-left:20px}
+ol.steps li{margin-bottom:8px}
+ul.plain{margin:6px 0 0;padding-left:18px}
+ul.plain li{margin-bottom:7px}
+.checks{list-style:none;padding:0;margin:6px 0 0}
+.checks li{padding:6px 0;border-top:1px solid var(--grid);font-size:13.5px}
+.checks .st{font-weight:650;margin-right:6px}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.foot{color:var(--text2);font-size:12.5px;margin-top:24px}
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <div class="top">
+    <div>
+      <h1>The slowest vibration draws the shape</h1>
+      <p class="lede">Take a shape's corners and edges as a network of plain links, and find its slowest way to vibrate. That vibration
+        moves each corner in some direction. Read those directions as new positions and you get a drawing of the network. For every shape
+        in the catalogue, that drawing is the same shape again, convex and with the same edges, only with other edge lengths. This page
+        shows each shape next to its drawing, explains why it happens, and shows where it breaks.</p>
+    </div>
+    <button class="btn theme" id="theme" type="button" aria-label="Switch colour theme">Theme: system</button>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card" aria-labelledby="h-ex">
+    <h2 id="h-ex">Shape and drawing</h2>
+    <p class="sub">Drag either view to turn both. The slider blends the right view from the shape (left end) to its slowest drawing (right
+      end). Edges are coloured by kind; edges of one kind are swapped by the shape's symmetries.</p>
+    <div class="filters">
+      <div class="fg" role="group" aria-label="Kind of shape" id="groups"></div>
+      <div class="fg"><span class="lab">Shape</span><select id="pick" aria-label="Shape"></select></div>
+      <div class="fg"><button class="btn" id="spin" type="button" aria-pressed="true">Turn slowly</button></div>
+      <div class="fg"><span class="lab">shape</span><input type="range" id="blend" min="0" max="100" value="100" aria-label="Blend from shape to slowest drawing"><span class="lab">drawing</span>
+        <button class="btn" id="play" type="button">Play</button></div>
+    </div>
+    <div class="views">
+      <div class="view"><canvas id="cvA" tabindex="0" aria-label="The shape, as built"></canvas><div class="cap"><b>The shape</b>, as built</div></div>
+      <div class="view"><canvas id="cvB" tabindex="0" aria-label="The slowest drawing"></canvas><div class="cap" id="capB"><b>Its slowest drawing</b></div></div>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="info">
+      <div><p class="say" id="say"></p><p class="small" id="say2"></p></div>
+      <div class="kv" id="kv"></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="h-why">
+    <h2 id="h-why">Why the drawing is the shape again</h2>
+    <ol class="steps">
+      <li><b>The slowest symmetric vibration redraws the shape.</b> If each corner moves by the mirror image of its neighbour's movement, the
+        whole network reduces to a small table, one row per kind of edge. Built from the mirrors, that table never has positive entries off
+        its diagonal, and such a table's slowest pattern is positive everywhere (Perron and Frobenius). Positive here means every mirror
+        distance stays positive, so the drawing is the same Wythoff shape with other edge lengths. Checked: 301 of 301 multi-ring shapes.</li>
+      <li><b>Only one symmetric network matrix fits that drawing.</b> A symmetric matrix on the network has one number per kind of edge plus
+        one for the diagonal, and asking it to kill the drawing leaves one solution up to scale. Checked: 373 of 373.</li>
+      <li><b>Izmestiev's theorem finishes it.</b> Every convex shape has a weighted version of its network (built from its polar) whose
+        second-slowest patterns are exactly its coordinates, with nothing slower but the trivial one. For the drawing of step 1, that
+        weighted network must be the plain one (step 2). In 3D and 4D they agree to 1e-13, with all edge weights equal. So every other
+        vibration is faster, and the slowest one holds exactly one copy of the shape's pattern.</li>
+    </ol>
+    <p class="small">The all-rings case was known (Ivrissimtzis and Peyerimhoff 2013; with Lange and Liu 2024). For every other ring
+      pattern this answers Winter's Question 3.20 (thesis, 2021). Four drawings below the line also answer his Question 3.19 in the
+      negative. Details: <code>docs/symmetry/beyond-literature.md</code>.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-out">
+    <h2 id="h-out">Outside the catalogue</h2>
+    <ul class="plain">
+      <li><b>No mirrors needed.</b> Snubs and random orbits of rotation groups still vibrate slowest in a convex copy of themselves, and the
+        drawing can be more symmetric than the shape. A random orbit of the 12 tetrahedral rotations is drawn as a regular icosahedron.</li>
+      <li><b>Products keep one piece.</b> In prisms and antiprisms the symmetry splits the coordinates into two pieces, and the slowest
+        vibration carries only one of them: the drawing is flat. Izmestiev's weights for a prism are locked at ratio 1/(1 - cos 2pi/p) at
+        every height, so plain weights fit only the cube.</li>
+      <li><b>Corners not all alike.</b> Catalan solids keep the symmetric pattern too. Their drawing moves each kind of corner in or out by a
+        positive factor, which creases the faces but keeps the shape's layout.</li>
+      <li><b>Stars.</b> A star's network is a convex network in disguise (its Galois twin). The slowest vibration does not draw the star: it
+        draws the convex twin, a regular shape whose edges are exactly the star's links.</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-open">
+    <h2 id="h-open">The open shapes: what can beat the symmetric pattern</h2>
+    <p class="sub">For the grand antiprism and three 4D rotation-group orbits the argument above does not apply, yet the symmetric pattern
+      still wins at plain weights. To see why, give each kind of edge its own weight. The triangle maps every weighting of the grand
+      antiprism's three kinds of edge (each point's weights add to 1; corners = all weight on one kind).</p>
+    <div class="two">
+      <div>
+        <div class="legend" id="tlegend"></div>
+        <div class="chartwrap" id="twrap"><svg id="tri" role="img" aria-labelledby="tri-title" viewBox="0 0 560 500" width="100%"><title id="tri-title">Grand antiprism: weightings where the slowest vibration is symmetric</title></svg><div class="tip" id="tip"></div></div>
+      </div>
+      <div>
+        <p>Blue: the slowest vibration is the symmetric one. Orange: it is not. In every orange point the winner is the same pattern, one ring
+          of 50 corners moving against the other, and it wins exactly when the edges joining the rings are weak. Its rate is 8 times their
+          weight, and that eigenvalue is exact.</p>
+        <p id="opentext"></p>
+        <h3>Starving edges on purpose (unregistered look)</h3>
+        <p class="small">Each row cuts a shape apart by weakening a set of edge kinds to 1% of the rest.</p>
+        <div class="tablewrap" style="max-height:300px"><table class="t" id="starve"><thead><tr><th>Shape</th><th class="n">Kinds weakened</th><th class="n">Clusters left</th><th>Symmetric slowest?</th><th class="n">Multiplicity</th><th class="n">Share on clusters</th></tr></thead><tbody></tbody></table></div>
+        <p class="small">Few big clusters beat the symmetric pattern; many small clusters do not, because then the clusters themselves form a
+          smaller symmetric network.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="h-table">
+    <h2 id="h-table">All shapes on this page</h2>
+    <p class="sub">Click a row to show it above. The drawing is the slowest symmetric vibration, except for stars, where it is lambda_2's own pattern.</p>
+    <div class="tablewrap"><table class="t" id="tbl"><thead><tr>
+      <th>Shape</th><th>Kind</th><th class="n">Corners</th><th class="n">Edges</th><th class="n">Edge kinds</th><th class="n">lambda_2</th>
+      <th class="n">Copies</th><th>Symmetric slowest?</th><th>Drawing</th><th class="n">Izmestiev max/min, shape to drawing</th><th class="n">Symmetries, shape to drawing</th>
+    </tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-checks">
+    <h2 id="h-checks">Checks behind this page</h2>
+    <p class="sub">Each was written down and committed before its code ran. "Held" means every case held.</p>
+    <ul class="checks" id="checks"></ul>
+    <p class="small">One control failed and is kept (beyond C3: the twisted pattern does not exist for the 7 edge-transitive 3D shapes).
+      Two open checks held only vacuously (O6, half of O5). A first run of this page's data compared two edge lists in different row
+      orders and wrongly reported "not convex". This was fixed by sorting before the run shown here.</p>
+  </section>
+
+  <p class="foot">Reports: docs/symmetry/beyond-report.md, open-report.md, beyond-literature.md. Data: data/symmetry/drawings.json, open_*.parquet,
+    beyond_*.parquet. Rebuild: <code>uv run python scripts/drawings_data.py</code> then <code>uv run python scripts/drawings_page.py</code>.</p>
+</main>
+<script id="data" type="application/json">/*DATA*/null</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const S = D.shapes;
+const $ = id => document.getElementById(id);
+function h(tag, attrs, parent, text) { const e = document.createElement(tag); for (const k in attrs || {}) e.setAttribute(k, attrs[k]); if (text !== undefined) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+const css = n => getComputedStyle(document.querySelector(".viz-root")).getPropertyValue(n).trim();
+const fmt = (x, d = 3) => x === null || x === undefined ? "-" : (Math.abs(x) >= 1000 ? x.toFixed(0) : x.toFixed(d));
+
+/* ---------- theme ---------- */
+const themeBtn = $("theme"); const modes = ["system", "light", "dark"]; let mode = 0;
+themeBtn.addEventListener("click", () => { mode = (mode + 1) % 3;
+  if (modes[mode] === "system") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", modes[mode]);
+  themeBtn.textContent = "Theme: " + modes[mode]; dirty = true; drawTri(); });
+
+/* ---------- tiles ---------- */
+const nCat = S.filter(s => s.group === "catalogue").length;
+const tiles = [
+  ["Catalogue shapes drawn as a convex copy", "373", "of 373", "one copy of the pattern, multiplicity d; 16 are shown here"],
+  ["Stars drawn as their convex twin", String(S.filter(s => s.status === "convex twin").length), "of " + S.filter(s => s.group === "stars").length, "the slowest vibration does not draw the star"],
+  ["Grand antiprism: weightings that keep the pattern", (100 * D.open.grid_share).toFixed(0) + "%", "of the triangle", "fails only when its ring-joining edges drop below " + D.open.threshold.toFixed(3) + " of the others"],
+  ["4D rotation orbits: weightings that fail", String(Object.values(D.open.orbits).reduce((a, o) => a + o.fails, 0)), "of 1,200", "random weightings, ratios up to 1 : 170,000"],
+];
+tiles.forEach(([l, v, of, n]) => { const t = h("div", {class: "tile"}, $("tiles")); h("div", {class: "label"}, t, l); const vv = h("div", {class: "value"}, t, v); h("span", {class: "of"}, vv, " " + of); h("div", {class: "note"}, t, n); });
+
+/* ---------- picker ---------- */
+const GROUPS = [["catalogue", "Catalogue"], ["no mirrors", "No mirrors"], ["products", "Products"], ["Catalan", "Catalan solids"], ["stars", "Stars"]];
+let group = "catalogue", cur = S.findIndex(s => s.name === "truncated icosahedron");
+GROUPS.forEach(([g, lab]) => { const b = h("button", {class: "btn", type: "button", "aria-pressed": String(g === group)}, $("groups"), lab);
+  b.addEventListener("click", () => { group = g; [...$("groups").children].forEach(x => x.setAttribute("aria-pressed", String(x === b))); fillPick(); cur = S.findIndex(s => s.group === g); $("pick").value = cur; select(cur); }); });
+function fillPick() { const p = $("pick"); p.innerHTML = ""; S.forEach((s, i) => { if (s.group === group) h("option", {value: i}, p, s.name); }); }
+$("pick").addEventListener("change", e => select(+e.target.value));
+
+/* ---------- 3D views ---------- */
+let R = mulM(rotX(-0.45), rotY(0.55)), dirty = true;
+let spin = !matchMedia("(prefers-reduced-motion: reduce)").matches, t = 1;
+function rotY(a) { const c = Math.cos(a), s = Math.sin(a); return [[c, 0, s], [0, 1, 0], [-s, 0, c]]; }
+function rotX(a) { const c = Math.cos(a), s = Math.sin(a); return [[1, 0, 0], [0, c, -s], [0, s, c]]; }
+function mulM(A, B) { return A.map((r, i) => [0, 1, 2].map(j => r[0] * B[0][j] + r[1] * B[1][j] + r[2] * B[2][j])); }
+const kcol = () => [css("--k1"), css("--k2"), css("--k3")];
+function render(cv, P, E, ek) {
+  const dpr = window.devicePixelRatio || 1, w = cv.clientWidth, hh = cv.clientHeight;
+  if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(hh * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(hh * dpr); }
+  const ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, hh);
+  const sc = Math.min(w, hh) * 0.40, cx = w / 2, cy = hh / 2, cols = kcol(), txt = css("--text");
+  const Q = P.map(p => { const x = R[0][0] * p[0] + R[0][1] * p[1] + R[0][2] * p[2], y = R[1][0] * p[0] + R[1][1] * p[1] + R[1][2] * p[2], z = R[2][0] * p[0] + R[2][1] * p[1] + R[2][2] * p[2];
+    const f = 1 / (1 - 0.16 * z); return [cx + sc * x * f, cy - sc * y * f, z]; });
+  const order = E.map((e, i) => i).sort((a, b) => (Q[E[a][0]][2] + Q[E[a][1]][2]) - (Q[E[b][0]][2] + Q[E[b][1]][2]));
+  ctx.lineCap = "round";
+  for (const i of order) { const [a, b] = E[i], z = (Q[a][2] + Q[b][2]) / 2, f = (z + 1) / 2;
+    ctx.globalAlpha = 0.28 + 0.72 * f; ctx.strokeStyle = cols[ek[i] % 3]; ctx.lineWidth = 1.1 + 1.6 * f;
+    ctx.beginPath(); ctx.moveTo(Q[a][0], Q[a][1]); ctx.lineTo(Q[b][0], Q[b][1]); ctx.stroke(); }
+  ctx.fillStyle = txt;
+  Q.forEach(q => { ctx.globalAlpha = 0.25 + 0.55 * (q[2] + 1) / 2; ctx.beginPath(); ctx.arc(q[0], q[1], 1.9, 0, 2 * Math.PI); ctx.fill(); });
+  ctx.globalAlpha = 1;
+}
+function blended(s) { if (!s.D) return s.X; return s.X.map((p, i) => [0, 1, 2].map(k => (1 - t) * p[k] + t * s.D[i][k])); }
+function frame() { if (spin) { R = mulM(rotY(0.0045), R); dirty = true; }
+  if (dirty) { const s = S[cur]; render($("cvA"), s.X, s.E, s.ek); render($("cvB"), blended(s), s.E, s.ek); dirty = false; }
+  requestAnimationFrame(frame); }
+["cvA", "cvB"].forEach(id => { const cv = $(id); let drag = null;
+  cv.addEventListener("pointerdown", e => { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); cv.style.cursor = "grabbing"; });
+  cv.addEventListener("pointermove", e => { if (!drag) return; const dx = e.clientX - drag[0], dy = e.clientY - drag[1]; drag = [e.clientX, e.clientY];
+    R = mulM(rotX(dy * 0.009), mulM(rotY(dx * 0.009), R)); dirty = true; });
+  cv.addEventListener("pointerup", () => { drag = null; cv.style.cursor = "grab"; });
+  cv.addEventListener("keydown", e => { const a = 0.08; if (e.key === "ArrowLeft") R = mulM(rotY(-a), R); else if (e.key === "ArrowRight") R = mulM(rotY(a), R);
+    else if (e.key === "ArrowUp") R = mulM(rotX(-a), R); else if (e.key === "ArrowDown") R = mulM(rotX(a), R); else return; e.preventDefault(); dirty = true; });
+});
+$("spin").setAttribute("aria-pressed", String(spin));
+$("spin").addEventListener("click", () => { spin = !spin; $("spin").setAttribute("aria-pressed", String(spin)); });
+$("blend").addEventListener("input", e => { t = e.target.value / 100; dirty = true; });
+let playing = null;
+$("play").addEventListener("click", () => { if (playing) { cancelAnimationFrame(playing); playing = null; return; }
+  const from = t > 0.5 ? 1 : 0, to = 1 - from, t0 = performance.now();
+  const step = now => { const u = Math.min(1, (now - t0) / 2200), e = u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; t = from + (to - from) * e;
+    $("blend").value = Math.round(t * 100); dirty = true; if (u < 1) playing = requestAnimationFrame(step); else playing = null; };
+  playing = requestAnimationFrame(step); });
+window.addEventListener("resize", () => { dirty = true; drawTri(); });
+
+/* ---------- info ---------- */
+const STATUS = {
+  "convex copy": "a convex copy with exactly the same edges",
+  "flat": "flat: it lies in one piece of the space",
+  "folds faces": "the same corners pushed in or out, which creases the faces",
+  "convex twin": "the star's convex twin: a regular shape whose edges are the star's links",
+};
+function select(i) {
+  cur = i; const s = S[i]; $("pick").value = i; dirty = true;
+  [...$("tbl").tBodies[0].rows].forEach(r => r.classList.toggle("sel", +r.dataset.i === i));
+  const L = $("legend"); L.innerHTML = ""; const cols = kcol();
+  s.kind_counts.forEach((n, k) => { const sp = h("span", {}, L); h("i", {class: "sw", style: "background:" + cols[k % 3]}, sp);
+    const ls = s.kind_lengths_shape[k], ld = s.kind_lengths_drawing.length ? s.kind_lengths_drawing[k] : null;
+    const maxS = Math.max(...s.kind_lengths_shape), maxD = s.kind_lengths_drawing.length ? Math.max(...s.kind_lengths_drawing) : null;
+    sp.append(`kind ${k + 1}: ${n} edges, length ${fmt(ls / maxS, 3)} in the shape` + (ld !== null ? `, ${fmt(ld / maxD, 3)} in the drawing` : "") + " (longest = 1)"); });
+  let say = "", say2 = "";
+  if (s.group === "stars") { say = "This network is a star, and its slowest vibration does not draw it. It draws the convex twin, a regular shape whose edges are exactly the star's links."; say2 = "The same network, relabelled: these are Galois twins of convex shapes. lambda_2 is not symmetric here (P fails), so the drawing uses lambda_2's own pattern."; }
+  else if (s.status === "flat") { say = "A product: its symmetry splits the coordinates into two pieces, and the slowest vibration carries only one. The drawing is flat."; say2 = "The symmetric pattern is still the slowest (P holds), with multiplicity " + s.mult + " instead of 3."; }
+  else if (s.group === "Catalan") { say = "Corners are not all alike. The drawing pushes each kind of corner in or out by a positive factor, so the faces crease" + (s.status === "convex copy" ? " (here they stay flat: the faces are triangles)." : ".");
+    say2 = "The symmetric pattern is still the slowest, with multiplicity 3."; }
+  else if (s.group === "no mirrors") { say = "No mirrors, yet the slowest vibration still draws a convex copy with exactly the same edges.";
+    say2 = s.symmetries_drawing > s.symmetries_shape ? `The drawing is more symmetric than the shape: ${s.symmetries_shape} symmetries become ${s.symmetries_drawing}, because the vibration sees the network's symmetry, not the shape's.` : `The drawing has the same ${s.symmetries_shape} symmetries as the shape.`; }
+  else { const k = s.kinds; say = k === 1 ? "One kind of edge: the drawing is the shape itself, scaled." : `The drawing is the same shape with other edge lengths: ${k} kinds of edge, longest to shortest ${fmt(Math.max(...s.kind_lengths_drawing) / Math.min(...s.kind_lengths_drawing), 3)} in the drawing.`;
+    say2 = s.izm_ratio_shape !== null ? `Izmestiev's edge weights: max/min ${fmt(s.izm_ratio_shape, 3)} on the shape, ${fmt(s.izm_ratio_drawing, 6)} on the drawing. Equal weights on the drawing are what make it the slowest.` : ""; }
+  $("say").textContent = say; $("say2").textContent = say2;
+  $("capB").innerHTML = "<b>Its slowest drawing</b>: " + (STATUS[s.status] || s.status);
+  const kv = $("kv"); kv.innerHTML = "";
+  const rows = [["Corners, edges", `${s.corners}, ${s.edges}`], ["Kinds of edge", s.kinds], ["lambda_2 (slowest rate)", fmt(s.lambda_2, 5)],
+    ["Copies of the pattern", `${s.mult} (dimension ${s.dim})`], ["Symmetric pattern slowest?", s.P ? "yes" : "no"],
+    ["Symmetries, shape to drawing", `${s.symmetries_shape} to ${s.symmetries_drawing === null ? "-" : s.symmetries_drawing}`],
+    ["Izmestiev max/min, shape to drawing", s.izm_ratio_shape === null && s.izm_ratio_drawing === null ? "-" : `${fmt(s.izm_ratio_shape, 3)} to ${fmt(s.izm_ratio_drawing, 6)}`]];
+  rows.forEach(([k, v]) => { h("div", {class: "k"}, kv, k); h("div", {class: "v"}, kv, String(v)); });
+}
+
+/* ---------- table ---------- */
+const GL = Object.fromEntries(GROUPS);
+S.forEach((s, i) => { const tr = h("tr", {}, $("tbl").tBodies[0]); tr.dataset.i = i;
+  [[s.name], [GL[s.group]], [s.corners, 1], [s.edges, 1], [s.kinds, 1], [fmt(s.lambda_2, 5), 1], [`${s.mult} of ${s.dim}`, 1], [s.P ? "yes" : "no"], [s.status],
+   [s.izm_ratio_shape === null && s.izm_ratio_drawing === null ? "-" : `${fmt(s.izm_ratio_shape, 3)} to ${fmt(s.izm_ratio_drawing, 4)}`, 1],
+   [`${s.symmetries_shape} to ${s.symmetries_drawing === null ? "-" : s.symmetries_drawing}`, 1]].forEach(([v, n]) => h("td", n ? {class: "n"} : {}, tr, String(v)));
+  tr.addEventListener("click", () => { group = s.group; [...$("groups").children].forEach((x, j) => x.setAttribute("aria-pressed", String(GROUPS[j][0] === group))); fillPick(); select(i); window.scrollTo({top: $("h-ex").offsetTop - 10, behavior: "smooth"}); }); });
+
+/* ---------- starvation table, open text ---------- */
+D.open.starve.forEach(r => { const tr = h("tr", {}, $("starve").tBodies[0]);
+  [[r.shape], [r.kinds, 1], [r.clusters, 1], [r.P ? "yes" : "no"], [r.mult, 1], [r.share.toFixed(3), 1]].forEach(([v, n]) => h("td", n ? {class: "n"} : {}, tr, String(v))); });
+$("opentext").textContent = `With the two kinds inside the rings at weight 1, the symmetric pattern loses only when the joining edges drop below ${D.open.threshold.toFixed(3)}; plain weights are ${(1 / D.open.threshold).toFixed(1)} times above that. The curve marks the weights at which Izmestiev's theorem guarantees the symmetric pattern: those of the shape's convex redrawings. The plain point is not on it, which is why the argument does not cover this shape, but it sits well inside the blue.`;
+
+/* ---------- ternary chart ---------- */
+const svgNS = "http://www.w3.org/2000/svg";
+function s_(tag, attrs, parent, text) { const e = document.createElementNS(svgNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text !== undefined) e.textContent = text; parent.appendChild(e); return e; }
+const A = [50, 448], B = [510, 448], C = [280, 448 - 460 * Math.sqrt(3) / 2];
+const pos = (w0, w1, w2) => [w0 * A[0] + w1 * C[0] + w2 * B[0], w0 * A[1] + w1 * C[1] + w2 * B[1]];
+function drawTri() {
+  const svg = $("tri"); [...svg.querySelectorAll(":not(title)")].forEach(e => e.remove());
+  const k1 = css("--k1"), k2 = css("--k2"), txt = css("--text"), axis = css("--axis");
+  s_("polygon", {points: [A, B, C].map(p => p.join(",")).join(" "), fill: "none", stroke: axis, "stroke-width": 1}, svg);
+  const g = s_("g", {}, svg);
+  D.grid.forEach(r => { const [x, y] = pos(r.w0, r.w1, r.w2); s_("circle", {cx: x.toFixed(1), cy: y.toFixed(1), r: 3.6, fill: r.P ? k1 : k2}, g); });
+  const cv = [...D.curve].sort((a, b) => a.theta - b.theta).map(r => pos(r.w0, r.w1, r.w2));
+  s_("polyline", {points: cv.map(p => p.map(v => v.toFixed(1)).join(",")).join(" "), fill: "none", stroke: css("--surface"), "stroke-width": 5, "stroke-linejoin": "round"}, svg);
+  s_("polyline", {points: cv.map(p => p.map(v => v.toFixed(1)).join(",")).join(" "), fill: "none", stroke: txt, "stroke-width": 2, "stroke-linejoin": "round"}, svg);
+  const pl = pos(1 / 3, 1 / 3, 1 / 3);
+  s_("circle", {cx: pl[0], cy: pl[1], r: 7, fill: "none", stroke: css("--surface"), "stroke-width": 5}, svg);
+  s_("circle", {cx: pl[0], cy: pl[1], r: 7, fill: "none", stroke: txt, "stroke-width": 2}, svg);
+  s_("text", {x: pl[0] + 11, y: pl[1] + 4, class: "lbl"}, svg, "plain weights");
+  const th = D.open.threshold, x = th / (2 + th), tp = pos((1 - x) / 2, x, (1 - x) / 2);
+  s_("circle", {cx: tp[0], cy: tp[1], r: 4.5, fill: txt}, svg);
+  s_("text", {x: tp[0] + 9, y: tp[1] - 6, class: "lbl"}, svg, `threshold: joining edges ${th.toFixed(3)} x the others`);
+  s_("line", {x1: pl[0], y1: pl[1], x2: tp[0], y2: tp[1], stroke: txt, "stroke-dasharray": "3 4", "stroke-width": 1}, svg);
+  s_("text", {x: A[0] - 8, y: A[1] + 22, "text-anchor": "start"}, svg, "all weight on zigzag edges (in rings)");
+  s_("text", {x: B[0] + 8, y: B[1] + 22, "text-anchor": "end"}, svg, "all on pentagon edges (in rings)");
+  s_("text", {x: C[0], y: C[1] - 10, "text-anchor": "middle"}, svg, "all on the edges joining the rings");
+  const hit = s_("rect", {x: 0, y: 0, width: 560, height: 500, fill: "transparent"}, svg);
+  hit.addEventListener("mousemove", ev => { const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    let best = null, bd = 1e9; D.grid.forEach(r => { const q = pos(r.w0, r.w1, r.w2), d2 = (q[0] - p.x) ** 2 + (q[1] - p.y) ** 2; if (d2 < bd) { bd = d2; best = r; } });
+    const tip = $("tip"); if (!best || bd > 120) { tip.style.display = "none"; return; }
+    tip.innerHTML = ""; h("div", {class: "v"}, tip, best.P ? "symmetric pattern is slowest" : "ring against ring is slowest");
+    h("div", {class: "t1"}, tip, `weights: zigzag ${best.w0.toFixed(3)}, joining ${best.w1.toFixed(3)}, pentagon ${best.w2.toFixed(3)}`);
+    h("div", {class: "t1"}, tip, `slowest rate ${best.lambda_2.toFixed(4)}; symmetric ${best.mu_sym.toFixed(4)}; ring against ring ${best.ring_eigenvalue.toFixed(4)}`);
+    const r = $("twrap").getBoundingClientRect(); tip.style.display = "block";
+    tip.style.left = Math.min(ev.clientX - r.left + 14, r.width - 300) + "px"; tip.style.top = (ev.clientY - r.top + 14) + "px"; });
+  hit.addEventListener("mouseleave", () => { $("tip").style.display = "none"; });
+  const TL = $("tlegend"); TL.innerHTML = "";
+  [[k1, "symmetric pattern slowest", "sq"], [k2, "ring against ring slowest", "sq"], [txt, "convex redrawings (Izmestiev's weights)", "line"]].forEach(([c, l, kind]) => {
+    const sp = h("span", {}, TL); h("i", {class: kind === "sq" ? "swsq" : "sw", style: "background:" + c}, sp); sp.append(l); });
+}
+
+/* ---------- checks ---------- */
+D.checks.forEach(c => { const li = h("li", {}, $("checks")); h("span", {class: "st"}, li, c.held ? "Held" : "Failed"); li.append(`${c.src} ${c.check}: ${c.statement} (${c.cases} cases)`); });
+
+fillPick(); select(cur); drawTri(); requestAnimationFrame(frame);
+</script>
+</body>
+</html>

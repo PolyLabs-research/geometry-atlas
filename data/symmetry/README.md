@@ -48,3 +48,9 @@ Predictions and amendment: docs/symmetry/spectral-predictions.md. Report: docs/s
   lambda_2, multiplicity, smallest symmetric eigenvalue, convexity where computed, ring-weight positivity for Wythoff controls.
 - open_checks.json: O1-O7 (all held; O6 and half of O5 vacuously) and the read: thresholds, margins, per-orbit summaries, and the
   unregistered starvation read (every minimal cut set of edge kinds starved to 0.1, 0.01, 0.001).
+
+## The slowest drawing page (scripts/drawings_data.py, drawings_page.py; docs/symmetry/drawings-predictions.md, drawings-report.md)
+
+- drawings.json: 34 shapes shown on docs/symmetry/slowest-drawing.html: corners of the shape (X) and of its slowest drawing (D), edges and
+  edge kinds, lambda_2, multiplicity, P, drawing status, edge lengths per kind, Izmestiev max/min weight ratios, symmetry counts; and
+  checks G1-G3 (all held).
