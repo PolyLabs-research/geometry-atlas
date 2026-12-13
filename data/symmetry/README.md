@@ -7,3 +7,11 @@ Made by scripts/sharing_data.py. Predictions: docs/symmetry/sharing-predictions.
   (within), size-matched baseline, lift.
 - sharing_checks.json: C1 and C2 (both failed); read: the tables used, the non-whole-only version, the raw comparison over every table,
   and which stop pairs share values.
+
+## Which shapes make three fields agree (scripts/spectral_data.py, scripts/spectral_amendment.py)
+
+Predictions and amendment: docs/symmetry/spectral-predictions.md. Report: docs/symmetry/spectral-report.md.
+- spectral_shapes.parquet: per shape (373, dimension 3 to 8): corners, edges, degree, regular, single ring, lambda_2 (control), the coordinates'
+  eigenvalue and residual, breathing quotient and residual (elasticity), smallest nonzero frequency of the spring network (mechanics, where computed).
+- spectral_checks.json: D1-D3 (D1 and D3 failed, kept; D2 held). spectral_amendment.json: A1 (one-orbit rule) and A2 (mechanics on large simple shapes),
+  both held. spectral_rule.parquet: the one-orbit rule per shape.

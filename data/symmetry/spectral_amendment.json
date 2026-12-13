@@ -1,0 +1,309 @@
+{
+ "checks": [
+  {
+   "check": "A1",
+   "statement": "control = elasticity and eigen-coordinates exactly when the ringed nodes form one orbit under the ring-preserving diagram symmetries",
+   "cases_checked": 373,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "A2",
+   "statement": "large simple non-simplex shapes: smallest eigenvalue of R R^T = lambda_2 (less sure)",
+   "cases_checked": 31,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ],
+ "read_not_predicted": {
+  "rule_counts": {
+   "one orbit | not regular | several rings": 18,
+   "one orbit | not regular | single ring": 51,
+   "one orbit | regular | single ring": 23,
+   "several orbits | not regular | several rings": 281
+  },
+  "a2_shapes": [
+   {
+    "shape": "4d-0033",
+    "dim": 4,
+    "corners": 1152,
+    "edges": 2304,
+    "smallest_of_RRt": 0.06814834742186353,
+    "lambda_2": 0.06814834742186363,
+    "agrees": true
+   },
+   {
+    "shape": "4d-0036",
+    "dim": 4,
+    "corners": 2400,
+    "edges": 4800,
+    "smallest_of_RRt": 0.02441569330497971,
+    "lambda_2": 0.024415693304979995,
+    "agrees": true
+   },
+   {
+    "shape": "4d-0038",
+    "dim": 4,
+    "corners": 3600,
+    "edges": 7200,
+    "smallest_of_RRt": 0.03355201085662818,
+    "lambda_2": 0.03355201085662839,
+    "agrees": true
+   },
+   {
+    "shape": "5d-0042",
+    "dim": 5,
+    "corners": 640,
+    "edges": 1600,
+    "smallest_of_RRt": 0.14422749336401164,
+    "lambda_2": 0.14422749336401156,
+    "agrees": true
+   },
+   {
+    "shape": "5d-0045",
+    "dim": 5,
+    "corners": 720,
+    "edges": 1800,
+    "smallest_of_RRt": 0.26794919243112314,
+    "lambda_2": 0.2679491924311231,
+    "agrees": true
+   },
+   {
+    "shape": "5d-0046",
+    "dim": 5,
+    "corners": 960,
+    "edges": 2400,
+    "smallest_of_RRt": 0.22428714426378585,
+    "lambda_2": 0.22428714426378593,
+    "agrees": true
+   },
+   {
+    "shape": "5d-0047",
+    "dim": 5,
+    "corners": 960,
+    "edges": 2400,
+    "smallest_of_RRt": 0.18639349735166974,
+    "lambda_2": 0.18639349735166932,
+    "agrees": true
+   },
+   {
+    "shape": "5d-0053",
+    "dim": 5,
+    "corners": 1920,
+    "edges": 4800,
+    "smallest_of_RRt": 0.15224093497742694,
+    "lambda_2": 0.15224093497742688,
+    "agrees": true
+   },
+   {
+    "shape": "5d-0054",
+    "dim": 5,
+    "corners": 1920,
+    "edges": 4800,
+    "smallest_of_RRt": 0.10878015128970694,
+    "lambda_2": 0.10878015128970674,
+    "agrees": true
+   },
+   {
+    "shape": "5d-0058",
+    "dim": 5,
+    "corners": 3840,
+    "edges": 9600,
+    "smallest_of_RRt": 0.09788696740969324,
+    "lambda_2": 0.09788696740969324,
+    "agrees": true
+   },
+   {
+    "shape": "6d-0046",
+    "dim": 6,
+    "corners": 840,
+    "edges": 2520,
+    "smallest_of_RRt": 0.2955321857406867,
+    "lambda_2": 0.2955321857406867,
+    "agrees": true
+   },
+   {
+    "shape": "6d-0049",
+    "dim": 6,
+    "corners": 960,
+    "edges": 2880,
+    "smallest_of_RRt": 0.2984378812835764,
+    "lambda_2": 0.2984378812835759,
+    "agrees": true
+   },
+   {
+    "shape": "6d-0059",
+    "dim": 6,
+    "corners": 1260,
+    "edges": 3780,
+    "smallest_of_RRt": 0.2679491924311229,
+    "lambda_2": 0.26794919243112286,
+    "agrees": true
+   },
+   {
+    "shape": "6d-0068",
+    "dim": 6,
+    "corners": 1920,
+    "edges": 5760,
+    "smallest_of_RRt": 0.2534317530042831,
+    "lambda_2": 0.2534317530042829,
+    "agrees": true
+   },
+   {
+    "shape": "6d-0069",
+    "dim": 6,
+    "corners": 1920,
+    "edges": 5760,
+    "smallest_of_RRt": 0.11797945514293158,
+    "lambda_2": 0.1179794551429317,
+    "agrees": true
+   },
+   {
+    "shape": "6d-0083",
+    "dim": 6,
+    "corners": 2520,
+    "edges": 7560,
+    "smallest_of_RRt": 0.22537710049551074,
+    "lambda_2": 0.22537710049551093,
+    "agrees": true
+   },
+   {
+    "shape": "6d-0090",
+    "dim": 6,
+    "corners": 3840,
+    "edges": 11520,
+    "smallest_of_RRt": 0.14422749336401203,
+    "lambda_2": 0.14422749336401167,
+    "agrees": true
+   },
+   {
+    "shape": "6d-0100",
+    "dim": 6,
+    "corners": 4320,
+    "edges": 12960,
+    "smallest_of_RRt": 0.19645750431740513,
+    "lambda_2": 0.1964575043174048,
+    "agrees": true
+   },
+   {
+    "shape": "7d-0033",
+    "dim": 7,
+    "corners": 840,
+    "edges": 2940,
+    "smallest_of_RRt": 0.37380193147270646,
+    "lambda_2": 0.3738019314727066,
+    "agrees": true
+   },
+   {
+    "shape": "7d-0041",
+    "dim": 7,
+    "corners": 896,
+    "edges": 3136,
+    "smallest_of_RRt": 0.2279981273412348,
+    "lambda_2": 0.2279981273412344,
+    "agrees": true
+   },
+   {
+    "shape": "7d-0043",
+    "dim": 7,
+    "corners": 1120,
+    "edges": 3920,
+    "smallest_of_RRt": 0.3542486889354092,
+    "lambda_2": 0.35424868893540934,
+    "agrees": true
+   },
+   {
+    "shape": "7d-0051",
+    "dim": 7,
+    "corners": 1680,
+    "edges": 5880,
+    "smallest_of_RRt": 0.27740689567820526,
+    "lambda_2": 0.2774068956782047,
+    "agrees": true
+   },
+   {
+    "shape": "7d-0067",
+    "dim": 7,
+    "corners": 2688,
+    "edges": 9408,
+    "smallest_of_RRt": 0.25834261322605956,
+    "lambda_2": 0.2583426132260583,
+    "agrees": true
+   },
+   {
+    "shape": "7d-0072",
+    "dim": 7,
+    "corners": 3360,
+    "edges": 11760,
+    "smallest_of_RRt": 0.23844281816811,
+    "lambda_2": 0.23844281816810953,
+    "agrees": true
+   },
+   {
+    "shape": "8d-0017",
+    "dim": 8,
+    "corners": 504,
+    "edges": 2016,
+    "smallest_of_RRt": 0.9999999999999994,
+    "lambda_2": 0.9999999999999988,
+    "agrees": true
+   },
+   {
+    "shape": "8d-0018",
+    "dim": 8,
+    "corners": 504,
+    "edges": 2016,
+    "smallest_of_RRt": 0.4427980834572259,
+    "lambda_2": 0.4427980834572246,
+    "agrees": true
+   },
+   {
+    "shape": "8d-0022",
+    "dim": 8,
+    "corners": 630,
+    "edges": 2520,
+    "smallest_of_RRt": 0.9999999999999983,
+    "lambda_2": 0.999999999999999,
+    "agrees": true
+   },
+   {
+    "shape": "8d-0034",
+    "dim": 8,
+    "corners": 1512,
+    "edges": 6048,
+    "smallest_of_RRt": 0.3571597874887266,
+    "lambda_2": 0.35715978748872534,
+    "agrees": true
+   },
+   {
+    "shape": "8d-0043",
+    "dim": 8,
+    "corners": 2048,
+    "edges": 8192,
+    "smallest_of_RRt": 0.20416847668728091,
+    "lambda_2": 0.20416847668727972,
+    "agrees": true
+   },
+   {
+    "shape": "8d-0046",
+    "dim": 8,
+    "corners": 2520,
+    "edges": 10080,
+    "smallest_of_RRt": 0.32717629899905243,
+    "lambda_2": 0.32717629899905104,
+    "agrees": true
+   },
+   {
+    "shape": "8d-0053",
+    "dim": 8,
+    "corners": 3024,
+    "edges": 12096,
+    "smallest_of_RRt": 0.265034019537187,
+    "lambda_2": 0.26503401953718536,
+    "agrees": true
+   }
+  ]
+ }
+}

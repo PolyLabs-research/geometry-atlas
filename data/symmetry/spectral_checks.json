@@ -1,0 +1,98 @@
+{
+ "checks": [
+  {
+   "check": "D1",
+   "statement": "coordinates are Laplace eigenvectors for every single-ring shape and for no multi-ring shape",
+   "cases_checked": 373,
+   "held": false,
+   "failures": [
+    "4d-0006",
+    "4d-0008",
+    "4d-0021",
+    "4d-0026",
+    "5d-0007",
+    "5d-0017",
+    "6d-0008",
+    "6d-0016",
+    "6d-0024",
+    "6d-0027",
+    "6d-0080",
+    "7d-0005",
+    "7d-0024",
+    "7d-0027",
+    "8d-0005",
+    "8d-0022",
+    "8d-0025",
+    "8d-0040"
+   ],
+   "failure_count": 18
+  },
+  {
+   "check": "D2",
+   "statement": "for single-ring shapes the coordinates' eigenvalue d a^2/(2R^2) is lambda_2",
+   "cases_checked": 74,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "D3",
+   "statement": "control and elasticity agree (breathing = lambda_2) for every single-ring shape and no multi-ring shape",
+   "cases_checked": 373,
+   "held": false,
+   "failures": [
+    "4d-0006",
+    "4d-0008",
+    "4d-0021",
+    "4d-0026",
+    "5d-0007",
+    "5d-0017",
+    "6d-0008",
+    "6d-0016",
+    "6d-0024",
+    "6d-0027",
+    "6d-0080",
+    "7d-0005",
+    "7d-0024",
+    "7d-0027",
+    "8d-0005",
+    "8d-0022",
+    "8d-0025",
+    "8d-0040"
+   ],
+   "failure_count": 18
+  }
+ ],
+ "read_not_predicted": {
+  "shapes": 373,
+  "single_ring": 74,
+  "single_ring_regular": 23,
+  "multi_ring": 299,
+  "not_uniform": [],
+  "dense_check_max_relative_gap": 9.644383426077056e-14,
+  "multi_ring_breathing_over_lambda2": {
+   "min": 1.0000000000000002,
+   "median": 1.1914893617021296,
+   "max": 2.998067263636306
+  },
+  "mechanics": {
+   "single-ring regular": {
+    "computed": 23,
+    "agrees_with_lambda2": 8
+   },
+   "single-ring not regular": {
+    "computed": 36,
+    "agrees_with_lambda2": 0
+   },
+   "multi-ring": {
+    "computed": 110,
+    "agrees_with_lambda2": 38
+   }
+  },
+  "agree_counts": {
+   "single-ring regular": 23,
+   "single-ring not regular": 51,
+   "multi-ring": 18
+  }
+ }
+}
