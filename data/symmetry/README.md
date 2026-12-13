@@ -74,3 +74,12 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   ratio across kinds, spread within kinds, facets at a corner, largest polar face; for R also diagonal/weight against lambda_2 - degree.
 - izmestiev_high_checks.json: I1-I4 (all held after amendment 1); izmestiev_high_firstrun.parquet and izmestiev_high_checks_firstrun.json: the
   first run, where I2's eigenvalue counting failed.
+
+## The note's independent review (scripts/review_checks.py; docs/symmetry/review-predictions.md, review-report.md)
+
+- review_checks.json: RV1-RV4 (all held after amendment 1); review_checks_firstrun.json: the first run, where RV3 failed on a check bug.
+- review_closed_form.parquet (rerun; review_closed_form_firstrun.parquet is the first run): per 3D/4D catalogue shape and ring-value setting
+  (uniform, random0-2; 224 rows): construction, ring values a, edges per type m, corners, edges, closed-form error, balance residual, spread
+  within types, kappa, edge entries per type, diagonal; for the weights c_i = beta_i/(m_i a_i): lambda_2, multiplicity, residual, gap.
+- review_uniform_criterion.parquet: all 373 catalogue shapes: construction, rings, m, S m, its relative spread, proportional or not, and the
+  one-orbit rule.

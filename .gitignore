@@ -7,3 +7,7 @@ data/external/
 # saved copies of copyrighted sources, kept locally only (data/sources/stop47/README.md)
 data/sources/stop47/*.html
 data/sources/stop47/*.txt
+# LaTeX build files of the note
+docs/symmetry/note/*.aux
+docs/symmetry/note/*.log
+docs/symmetry/note/*.out

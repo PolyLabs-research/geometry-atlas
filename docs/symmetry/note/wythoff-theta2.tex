@@ -14,7 +14,7 @@
 \newtheorem*{theoremA}{Theorem A}
 \newtheorem*{corollaryA}{Corollary A$'$}
 \newtheorem*{theoremB}{Theorem B}
-\newtheorem*{propositionC}{Proposition C}
+\newtheorem*{propositionC}{Observation C}
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
 \newtheorem{remark}[theorem]{Remark}
@@ -32,27 +32,30 @@
 \title[Wythoffian polytopes and the second eigenvalue]{Wythoffian polytopes and the second eigenspace of their edge graphs}
 \subjclass[2020]{52B15, 05C50, 20F55}
 \keywords{Wythoffian polytope, reflection group, spectral polytope, eigenpolytope, Colin de Verdi\`ere matrix, Izmestiev matrix, Perron--Frobenius}
-\date{Draft of 13 December 2026}
+\date{Draft of 13 December 2026, revised after an independent review}
 % Author line to be completed by the author.
 
 \begin{document}
 
 \begin{abstract}
-Let $W$ be a finite irreducible reflection group acting on $\R^d$ and let $P$ be a Wythoffian polytope of $W$, that is, the
-convex hull of a $W$-orbit. We show that for every positive weighting of the edge orbits of its edge graph $G$, the second
+Let $W$ be a finite irreducible reflection group acting on $\R^d$, $d\ge2$, and let $P$ be a Wythoffian polytope of $W$, that
+is, the convex hull of a $W$-orbit. We show that for every positive weighting of the edge orbits of its edge graph $G$, the second
 smallest eigenvalue of the weighted Laplacian of $G$ has multiplicity exactly $d$. Its eigenspace is spanned by the coordinate
-functions of a second Wythoffian polytope $P^*$ of $W$ with the same Coxeter--Dynkin diagram as $P$. In particular every
+functions of a second Wythoffian polytope $P^*$ of $W$ with the same ringed set as $P$. In particular every
 Wythoffian polytope of an irreducible reflection group is combinatorially equivalent to a $\theta_2$-spectral polytope. This
 answers Question~3.20 of Winter's thesis for these polytopes. The proof has three steps: a Perron--Frobenius argument on a Schur
 complement of the Coxeter Gram matrix, a uniqueness count for invariant matrices supported on $G$, and Izmestiev's theorem on
-the Hessian of the volume of the polar polytope.
+the Hessian of the volume of the polar polytope. The same count gives the Izmestiev matrix of every Wythoffian
+polytope in closed form: every Wythoffian polytope is the slowest drawing of its edge graph for explicit edge weights, and it is
+$\theta_2$-spectral exactly when its Izmestiev matrix is constant on edges.
 
-We also give a Perron--Frobenius argument for convex cones. It places the slowest equivariant eigenvector of the graph of any
-generic orbit of the rotation subgroup $W^+$ inside the Weyl chamber, for all positive edge weights. For $d=3$ this yields the
-snub polyhedra, under a combinatorial hypothesis that we verify numerically. Finally, computer-assisted examples (among them a
-$\theta_2$-realization of the grand antiprism) give $\theta_2$-spectral polytopes whose Izmestiev matrices have non-constant edge
-entries. Since the Izmestiev matrix only rescales under linear maps, this answers Winter's Question~3.19 in the negative. All
-statements were also checked numerically on the 373 Wythoffian polytopes of dimensions $3$ to $8$ in our tables.
+We also give a Perron--Frobenius argument for convex cones. It places the slowest equivariant eigenvector of the Cayley graph of
+the rotation subgroup $W^+$ on a generic orbit inside the fundamental chamber, for all positive edge weights. For $d=3$ this yields
+the snub polyhedra, under a combinatorial hypothesis that held at every point we tested. Finally, numerical computations (among
+them a $\theta_2$-realization of the grand antiprism) exhibit $\theta_2$-spectral polytopes whose Izmestiev matrices have
+non-constant edge entries. Since the Izmestiev matrix only rescales under linear maps, they indicate a negative answer to Winter's
+Question~3.19; these computations are in floating point and not yet certified. Theorem~A and its lemmas were also checked
+numerically on the 373 Wythoffian polytopes of dimensions $3$ to $8$ in our tables.
 \end{abstract}
 
 \maketitle
@@ -87,21 +90,27 @@ reducible $W$ the answer to Question~3.20 is no in general: Winter's 6-prism \ci
 eigenspace at all. The qualifier ``irreducible'' is therefore needed.
 
 \subsection{Results}
-Throughout, $W$ is a finite irreducible reflection group of rank $d$ acting on $\R^d$. Notation is fixed in
+Throughout, $W$ is a finite irreducible reflection group of rank $d\ge2$ acting on $\R^d$ (for $d=1$ every statement below is
+trivial). Notation is fixed in
 Section~\ref{sec:prelim}.
 
 \begin{theoremA}
 Let $P=\conv(Wx_0)$ be a Wythoffian polytope of $W$ with ringed node set $R\neq\emptyset$, let $G$ be its edge graph, and let $L_c$
 be the Laplacian of $G$ weighted by any positive constants $c_i$ on the $|R|$ edge orbits. Then $\lambda_2(L_c)$ has multiplicity
 exactly $d$. Its eigenspace is spanned by the coordinate functions $wx_0\mapsto\langle y, wp^*\rangle$ ($y\in\R^d$) of a point
-$p^*$ in the relative interior of the face of the Weyl chamber spanned by $\{\omega_i:i\in R\}$. In particular $P^*=\conv(Wp^*)$ is
+$p^*$ in the relative interior of the face of the fundamental chamber spanned by $\{\omega_i:i\in R\}$. In particular $P^*=\conv(Wp^*)$ is
 a Wythoffian polytope with the same ringed set, and $wx_0\mapsto wp^*$ is a combinatorial isomorphism $P\to P^*$.
 \end{theoremA}
 
 \begin{corollaryA}
 Every Wythoffian polytope of a finite irreducible reflection group is combinatorially equivalent to a $\theta_2$-spectral polytope,
-namely to $P^*$ for $c\equiv1$. This answers \cite[Question~3.20]{Winter-thesis} for Wythoffian polytopes.
+namely to $P^*$ for $c\equiv1$. This answers \cite[Question~3.20]{Winter-thesis} for Wythoffian polytopes of irreducible
+reflection groups.
 \end{corollaryA}
+
+\noindent Winter's qualifier ``irreducible'' refers to the symmetry group of the polytope. A Wythoffian polytope of a reducible
+group can have an irreducible symmetry group, for example the $\{p\}\times\{p\}$ duoprism with the swap of its factors; such
+polytopes are not covered here.
 
 The all-rings case ($R$ everything, $G$ the Cayley graph of $W$ with its simple reflections) was known. There, Ivrissimtzis and
 Peyerimhoff \cite{IP} showed that the second eigenvalue of every weighting is the geometric one, with multiplicity at least $d$.
@@ -109,12 +118,13 @@ Ivrissimtzis, Lange, Liu and Peyerimhoff \cite{ILLP} obtained multiplicity exact
 \cite[Remark~1.11(a)]{IP}. The proof of Theorem~A has the same last ingredient. The new parts are the reduction to an
 $|R|\times|R|$ Schur complement (Lemma~\ref{lem:pf}), which works for every ringed set, and a uniqueness count
 (Lemma~\ref{lem:unique}). For $R=[d]$, Lemma~\ref{lem:pf} is essentially the Perron--Frobenius step in the proof of
-\cite[Cor.~1.7]{IP}. The count replaces both the inequality used in \cite{IP} and the global bijection $\Psi_\Delta$.
+\cite[Cor.~1.7]{IP}. The count replaces both the calculation after Kassabov behind \cite[Prop.~1.9]{IP} and the global bijection $\Psi_\Delta$;
+Proposition~\ref{prop:closed} recovers $\Psi_\Delta$, with an explicit inverse, for every ringed set.
 
 Theorem~B (Section~\ref{sec:omnisnub}) concerns the graphs $G^+$ of generic orbits of the rotation subgroup $W^+$. The slowest
-$W^+$-equivariant eigenvector of every positive weighting lies in the open Weyl chamber. The proof is a Perron--Frobenius argument
-for cones, resting on a regression lemma for $M$-matrices (Lemma~\ref{lem:regression}). Proposition~C (Section~\ref{sec:q319}) is
-computer-assisted and answers \cite[Question~3.19]{Winter-thesis} in the negative.
+$W^+$-equivariant eigenvector of every positive weighting lies in the open fundamental chamber. The proof is a Perron--Frobenius argument
+for cones, resting on a regression lemma for $M$-matrices (Lemma~\ref{lem:regression}). Observation~C (Section~\ref{sec:q319}) is
+numerical and indicates a negative answer to \cite[Question~3.19]{Winter-thesis}.
 
 \section{Preliminaries}\label{sec:prelim}
 
@@ -161,7 +171,8 @@ for $v\in W_J$,
 \[
 2\langle x_0,n_i\rangle\,\pi(n_i)=\pi(x_0-vs_ix_0)=\pi(x_0-us_jx_0)=2\langle x_0,n_j\rangle\,\pi(n_j).
 \]
-The $\pi(n_k)$ are linearly independent and $\langle x_0,n_i\rangle,\langle x_0,n_j\rangle>0$, so $i=j$. The second statement
+The $\pi(n_k)$ are linearly independent and $\langle x_0,n_i\rangle,\langle x_0,n_j\rangle>0$, so $i=j$. Each type is a single
+$W$-orbit, since $W_J$ is transitive on $N_i$ and $W$ on the vertices; so there are exactly $|R|$ edge orbits. The last statement
 follows from transitivity of $W$ on vertices and on each edge orbit.
 \end{proof}
 
@@ -188,7 +199,10 @@ corank is exactly $d$.
 \end{enumerate}
 \end{fact}
 
-\noindent (Izmestiev states this for $-H$, which is a Colin de Verdi\`ere matrix of the dual graph of the polar.) $H(Q)$ is
+\noindent (Izmestiev states this for $-H$, which is a Colin de Verdi\`ere matrix of the dual graph of the polar. Winter
+\cite[Thm.~3.13]{Winter-thesis} also states the signs of $-H$: negative edge entries and one negative eigenvalue. For the Hessian as
+defined the edge entries are positive: for the square with vertices $e_1,e_2,-e_1,-e_2$, $Q^\circ(t)=[-t_3,t_1]\times[-t_4,t_2]$,
+and $H(Q)$ is the adjacency matrix of the 4-cycle.) $H(Q)$ is
 invariant under the orthogonal symmetries of $Q$, because they preserve $Q$ and permute the support numbers. Fact~\ref{fact:winter}
 follows from Fact~\ref{fact:izmestiev}: if $H=\alpha I+\beta A$ with $\beta>0$, then $\ker H$ is the eigenspace of $A$ for
 $-\alpha/\beta$, and by (iii) it is the second.
@@ -220,7 +234,6 @@ For $q=us_ix_0\in N_i$ ($u\in W_J$) we have $\phi(q)=us_ip$ and, as $up=p$,
 \[
 p-us_ip=p-u\bigl(p-2\langle p,n_i\rangle n_i\bigr)=2\langle p,n_i\rangle\,un_i.
 \]
-This depends only on $q$ (when $\langle p,n_i\rangle=0$ it vanishes), so $un_i$ depends only on $q$ whenever $N_i$ contributes.
 The map $u\mapsto us_ix_0$ from $W_J$ onto $N_i$ has fibres of size $|W_J|/m_i$, hence
 \[
 \sum_{q\in N_i}\bigl(p-\phi(q)\bigr)=2\langle p,n_i\rangle\,\frac{m_i}{|W_J|}\sum_{u\in W_J}un_i=2\langle p,n_i\rangle\,m_i\,\pi(n_i).
@@ -298,21 +311,57 @@ Take $c\equiv1$. $G$ is regular, so the $\theta_2$-eigenspace of its adjacency m
 which is the column space of $\Phi^*$. Thus $P^*$ is $\theta_2$-spectral, and it is combinatorially equivalent to $P$.
 \end{proof}
 
+\begin{proposition}\label{prop:closed}
+Let $P=\conv(Wx_0)$ be any Wythoffian polytope of $W$, with ring values $a_i=\langle x_0,n_i\rangle>0$ ($i\in R$), and let
+$\beta=S^{-1}a$, so that $x_0=\sum_{i\in R}\beta_i\pi(n_i)$. Then $\beta_i>0$ for all $i$, and for some $\kappa>0$
+\[
+H(P)=\kappa\Bigl[\Bigl(1-\sum_{l\in R}\frac{\beta_l}{2a_l}\Bigr)I+\sum_{i\in R}\frac{\beta_i}{2m_ia_i}A_i\Bigr].
+\]
+Consequently:
+\begin{enumerate}[(i)]
+\item $H(P)$ has the same entry on all edges if and only if $a$ is an eigenvector of $S\operatorname{diag}(m)$. For uniform $P$
+($a$ constant) this means $Sm\in\R\mathbf 1_R$.
+\item $P=P^*(c)$, with $\mu_c=2$, for the weights $c_i=\beta_i/(m_ia_i)$. Hence $c\mapsto\R_{>0}\,p^*(c)$ is a bijection from
+positive weightings up to scale onto the rays in the open face $\{x\in\Ch:J(x)=J\}$, with inverse $x_0\mapsto(\beta_i/(m_ia_i))_i$.
+For $R=[d]$ this recovers the bijection $\Psi_\Delta$ of \cite[Cor.~1.7]{IP}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+$S$ is an irreducible nonsingular $M$-matrix (Lemma~\ref{lem:pf}), so $S^{-1}>0$ entrywise by (M1), and $\beta>0$. The proof of
+Lemma~\ref{lem:unique} uses only $a_i\ne0$, not the eigenvalue equation. Applied to the matrix $\Phi$ with rows $wx_0$, it shows
+that the matrices in $\cA$ killing $\Phi$ form the line spanned by the bracket. $H(P)$ lies on this line by
+Fact~\ref{fact:izmestiev} and $W$-invariance, and $\kappa>0$ because its edge entries are positive.
+
+(i) The edge coefficients $\beta_i/(2m_ia_i)$ are all equal if and only if $\beta\in\R\operatorname{diag}(m)a$, that is, if and
+only if $a=S\beta\in\R\,S\operatorname{diag}(m)a$.
+
+(ii) With these $c_i$, $2c_im_ia_i=2\beta_i$, so \eqref{eq:eigen} holds with $\mu=2$, and $a>0$ is an eigenvector of $SD_c$. By the
+uniqueness of positive eigenvectors in Perron--Frobenius (Lemma~\ref{lem:pf}), $\mu_c=2$ and $x_0$ is a positive multiple of
+$p^*(c)$. Conversely, \eqref{eq:eigen} determines $c$ from $p^*(c)$ up to scale.
+\end{proof}
+
 \begin{remark}\label{rem:consequences}
 \begin{enumerate}[(a)]
 \item By \eqref{eq:eigen}, the half edge-lengths of $P^*$ ($|x-s_ix|=2a_i$ on type-$i$ edges) are $a_i=\mu_c\beta_i/(2c_im_i)$.
-For $c\equiv1$ they are generally unequal. For the truncated cuboctahedron, the three edge lengths of $P^*$ have max/min ratio
-$\sqrt3$ (numerically), while $P$ itself is uniform.
-\item $P$ itself is $\theta_2$-spectral exactly when $x_0$ is a positive multiple of $p^*$ for $c\equiv1$, since the
-$\lambda_2$-eigenspace contains a single copy of the coordinate representation. If $H(P)$ has the same entry on all edges, this
-holds by Fact~\ref{fact:winter}. That happens in particular when $P$ is edge-transitive (Winter's Corollary~3.15), for instance
-when, for some Wythoff construction of $P$, the ringed nodes form one orbit under the diagram automorphisms preserving them.
-Conversely, in all 373 polytopes of Section~\ref{sec:evidence}, $H(P)$ has equal edge entries only in that case. We have no
-proof of this converse.
+For $c\equiv1$ they are generally unequal. For the truncated cuboctahedron ($B_3$, all rings, $m_i=1$), $a$ is the eigenvector of
+$C$ for its smallest eigenvalue $1-\sqrt3/2$, so the edge lengths of $P^*$ are proportional to $(\sqrt2,\sqrt3,1)$ along the
+diagram, while $P$ itself is uniform.
+\item $P$ itself is $\theta_2$-spectral exactly when $x_0$ is a positive multiple of $p^*$ for $c\equiv1$: by Schur's lemma (the
+coordinate representation of $W$ is absolutely irreducible), the $\lambda_2$-eigenspace contains a single copy of it. By
+Proposition~\ref{prop:closed} this happens exactly when $\beta_i/(m_ia_i)$ is constant, that is, exactly when $H(P)$ has the same
+entry on all edges. So within Wythoffian polytopes of irreducible groups the criterion of Fact~\ref{fact:winter} is also
+necessary. For uniform $P$ the condition is $Sm\in\R\mathbf 1_R$. It holds when the ringed nodes form one orbit under the diagram
+automorphisms preserving $R$, since $S$ and $m$ are then invariant; such $P$ are edge-transitive (Winter's Corollary~3.15).
+Conversely, among the 373 uniform polytopes of Section~\ref{sec:evidence}, the relative spread of $Sm$ is below $10^{-15}$ in the
+92 one-orbit cases and at least $0.25$ in all others. For non-uniform $P$ the diagram condition is neither necessary nor
+sufficient: every $P^*$ for $c\equiv1$ has equal edge entries, while for $A_3$ with the two end nodes ringed and
+$x_0=\omega_1+2\omega_3$ the two edge entries are in the ratio $0.7$.
 \item Irreducibility is essential. For the prism over a regular $p$-gon (reducible $W$), Fact~\ref{fact:izmestiev} forces the
-ratio of the Izmestiev weights on polygon edges and lateral edges to be $1/(1-\cos(2\pi/p))$ at every height: both components of
-$\R^3$ must share the kernel eigenvalue. Equal weights are therefore possible only for $p=4$. Accordingly $\lambda_2$ has
-multiplicity $1$ or $2$, not $3$, except for the cube.
+ratio of the Izmestiev weights on polygon edges and lateral edges to be $1/(1-\cos(2\pi/p))$ at every height, since both components of
+$\R^3$ must lie in the kernel. Equal weights are therefore possible only for $p=4$. Correspondingly, the Laplacian with these two
+weights has $\lambda_2$ of multiplicity $3$ exactly at that ratio; with equal weights the multiplicity is $1$ ($p=3$) or $2$
+($p\ge5$), and $3$ only for the cube. For the antiprism the corresponding ratio is $(1+\cos(\pi/p))/(1-\cos(2\pi/p))$.
 \end{enumerate}
 \end{remark}
 
@@ -334,8 +383,8 @@ complement $S'$ of $C$ onto $K'$, an $M$-matrix by (M2). By (M3), $\alpha_k=-S'_
 \end{proof}
 
 \begin{theoremB}
-The smallest eigenvalue of the weighted Laplacian of $G^+$ on $W^+$-equivariant fields is simple, and its eigenvector $p^*$ lies
-in the open chamber $\operatorname{int}\Ch$.
+The smallest eigenvalue of the weighted Laplacian of $G^+$ on $W^+$-equivariant fields is simple, and its eigenvectors are the
+multiples of a vector $p^*$ in the open chamber $\operatorname{int}\Ch$.
 \end{theoremB}
 
 \begin{proof}
@@ -357,8 +406,10 @@ with a positive eigenvector $x$. Then $p^*=\sum_kx_k\omega_k\in\operatorname{int
 eigenvalue of $T$.
 \end{proof}
 
-\noindent If some $\kappa_{ij}$ vanish, $B$ can become reducible and $p^*$ can lie on the boundary of $\Ch$. We observed exactly
-this numerically when some weights were set to $10^{-6}$ (Section~\ref{sec:evidence}).
+\noindent Theorem~B gives $p^*\in\operatorname{int}\Ch$ for all positive weights, but the margin can be tiny: with some weights set to
+$10^{-6}$, in 8 of 4\,600 trials $\min_k\langle p^*,n_k\rangle/|p^*|$ was between $5\cdot10^{-16}$ and $9\cdot10^{-13}$, that is, on
+the wall up to rounding (Section~\ref{sec:evidence}). If some $\kappa_{ij}$ vanish, $B$ can become reducible and $p^*$ can lie on
+the boundary of $\Ch$.
 
 \begin{hypothesis}\label{hyp:snub}
 \begin{enumerate}
@@ -376,21 +427,28 @@ dodecahedron) are combinatorially equivalent to $\theta_2$-spectral polytopes.
 \end{corollary}
 
 \begin{proof}
-The first statement is Theorem~B with (H). For $d=3$ we repeat Section~4 with $W^+$ in place of $W$.
+The first statement is Theorem~B with (H). For $d=3$ we repeat Section~4 with $W^+$ in place of $W$. Two facts used there carry over:
+$W^+$ acts irreducibly on $\R^d$ for $d\ge3$ (otherwise its reflection character $\chi$ would satisfy $\chi=\chi\cdot\operatorname{sgn}$,
+but $\chi(s)=d-2\ne0$ on a reflection $s$), and $G^+$ is connected, since the $r_{ij}$ generate $W^+$.
 
 The three pairs $\{i,j\}$ give three edge orbits. If $w\in W^+$ maps $\{x_0,r_{ij}x_0\}$ onto $\{x_0,r_{kl}^{\pm1}x_0\}$, then
 either $w=1$ or $w=r_{ij}^{-1}$, as the action is free. In both cases $r_{ij}^{\pm1}=r_{kl}^{\pm1}$, so $E_{ij}=E_{kl}$ and
 $\{i,j\}=\{k,l\}$. So the invariant matrices supported on $G^+$ form a 4-dimensional space. The
 condition of killing $\Phi^*$ is $c_0p^*+\sum_{i<j}c_{ij}'\nu_{ij}\Sym(r_{ij})p^*=0$, with $\nu_{ij}\in\{1,2\}$ the number of
-neighbours of that pair. In dimension $3$, $\Sym(r_{ij})=\cos\theta\,I+(1-\cos\theta)\hat\omega_k\hat\omega_k^{\top}$ with $k$ the
-third index. As $\langle p^*,\omega_k\rangle>0$ for all $k$ (positive Gram matrix $\Gamma$), the vectors $p^*$ and
-$\Sym(r_{ij})p^*$ span $\R^3$. So the solution space is a line, and Lemma~\ref{lem:unique} holds.
+neighbours of that pair. In dimension $3$, $r_{ij}$ is the rotation by $\theta_{ij}=2\pi/m_{ij}$ about $\hat\omega_k=\omega_k/|\omega_k|$, $k$ the third
+index, so $\Sym(r_{ij})p^*=\cos\theta_{ij}\,p^*+(1-\cos\theta_{ij})\langle p^*,\hat\omega_k\rangle\hat\omega_k$. Here
+$\langle p^*,\hat\omega_k\rangle>0$, because $p^*$ is a positive combination of the $\omega_l$ and $\Gamma=C^{-1}$ is entrywise
+positive by (M1). Write $p^*=\sum_k\gamma_k\hat\omega_k$ with $\gamma_k>0$, let $\{i,j\}_k$ be the pair not containing $k$, and let
+$K=c_0+\sum_{i<j}c'_{ij}\nu_{ij}\cos\theta_{ij}$. In the basis $(\hat\omega_k)$ the condition reads
+$K\gamma_k+c'_{\{i,j\}_k}\nu_{\{i,j\}_k}(1-\cos\theta_{\{i,j\}_k})\langle p^*,\hat\omega_k\rangle=0$ for $k=1,2,3$. So every
+solution is determined by $K$, and the solutions form a line: Lemma~\ref{lem:unique} holds.
 
 $H(\conv(W^+p^*))$ lies on that line by (E), (H) and Fact~\ref{fact:izmestiev}, and the argument of Section~4 applies.
 \end{proof}
 
-\noindent For $d=4$ the same count gives a solution space of dimension $6+1-4=3$, and the argument does not apply. Numerically
-$\lambda_2$ is nevertheless equivariant there, with multiplicity $4$ (Section~\ref{sec:evidence}).
+\noindent For $d=4$ the same count gives a solution space of dimension $6+1-4=3$, and the argument does not apply. Numerically,
+for $c\equiv1$ and for most weightings we tried, $\lambda_2$ is still equivariant there with multiplicity $4$; for some weightings it
+loses to bottleneck patterns (Section~\ref{sec:evidence}).
 
 \section{Izmestiev matrices under linear maps, and Question 3.19}\label{sec:q319}
 
@@ -400,20 +458,14 @@ Let $T\in GL(d)$ and $0\in\operatorname{int}Q$, and label the vertices of $TQ$ c
 \end{lemma}
 
 \begin{proof}
-$(TQ)^\circ=T^{-\top}Q^\circ$, so the polar face of the edge $Tq_kTq_l$ is $T^{-\top}F_{kl}$. $F_{kl}$ lies in an affine
-translate of $U^\perp$, where $U=\spn(q_k,q_l)$. Choose orthonormal bases adapted to $U\oplus U^\perp$ and $TU\oplus(TU)^\perp$.
-Then $T$ is block upper triangular with diagonal blocks $T_{11}$ and $T_{22}$, and $T^{-\top}$ maps $U^\perp$ onto $(TU)^\perp$
-with matrix $T_{22}^{-\top}$. Hence
-\[
-\vol_{d-2}(T^{-\top}F_{kl})=\frac{|\det T_{11}|}{|\det T|}\,\vol_{d-2}(F_{kl}),\qquad
-|Tq_k\wedge Tq_l|=|\det T_{11}|\,|q_k\wedge q_l|.
-\]
-By Fact~\ref{fact:izmestiev}(i) the off-diagonal entries scale by $|\det T|^{-1}$. The diagonal is fixed by (ii), which is
-preserved under $q\mapsto Tq$.
+For all $t$,
+\[(TQ)^\circ(t)=\{y:\langle Tq_k,y\rangle\le t_k\ \forall k\}=T^{-\top}Q^\circ(t),\]
+so $\vol_d(TQ)^\circ(t)=|\det T|^{-1}\vol_dQ^\circ(t)$. Differentiate twice at $t=(1,\dots,1)$.
 \end{proof}
 
 \begin{lemma}\label{lem:origin}
-Let $Q$ be $\theta_2$-spectral with regular edge graph of degree $k$ and vertex barycenter $0$. If for some $z\in\operatorname{int}Q$
+Let $Q$ be $\theta_2$-spectral with regular edge graph of degree $k$ (its vertex barycenter is then $0$, as the columns of $\Phi$
+are $\theta_2$-eigenvectors and so orthogonal to $\mathbf 1$). If for some $z\in\operatorname{int}Q$
 the matrix $H(Q-z)$ has constant diagonal and constant edge entries, then $z=0$.
 \end{lemma}
 
@@ -428,33 +480,38 @@ $\Phi\ne0$, $\theta=\theta_2\ne k$, and then $z=0$.
 image of such a $Q$ if and only if $H(Q)$, taken with the origin at the barycenter, has constant diagonal and constant edge
 entries.
 
-\begin{propositionC}[computer-assisted]
+\begin{propositionC}[numerical]
 Let $G$ be the edge graph of one of
 \begin{enumerate}[(a)]
 \item the grand antiprism (100 vertices, 500 edges, symmetry group of order 400);
-\item[(b)--(d)] the convex hull of a generic orbit of the rotation subgroup of $A_4$, $B_4$ or $F_4$ (60, 192, 576 vertices).
+\item[(b)--(d)] $\conv(W^+x)$ for $W=A_4,B_4,F_4$ (60, 192, 576 vertices), where $x$ is a random unit vector (fixed seeds in
+\texttt{scripts/beyond\_data.py}); at these points the edge graph is $G^+$, that is, (E) holds there.
 \end{enumerate}
-Let $\widehat Q$ be the realization of $G$ by an orthonormal basis of its $\theta_2$-eigenspace. Then:
+Let $\widehat Q$ be the realization of $G$ by an orthonormal basis of its $\theta_2$-eigenspace. In floating point:
 \begin{itemize}
 \item the $\theta_2$-eigenspace has dimension $4$;
 \item $\widehat Q$ is a convex polytope whose edge graph is $G$, so $\widehat Q$ is $\theta_2$-spectral;
 \item the edge entries of $H(\widehat Q)$ are not constant: their max/min ratio is $1.569$, $2.000$, $2.108$, $2.000$ respectively.
 \end{itemize}
-Consequently no affine image of $\widehat Q$ satisfies the hypothesis of Fact~\ref{fact:winter}, and Theorem~3.14 of
-\cite{Winter-thesis} does not characterize $\theta_2$-spectral polytopes, even up to affine maps. This answers Question~3.19 in the
-negative.
+If these statements hold exactly, then no affine image of $\widehat Q$ satisfies the hypothesis of Fact~\ref{fact:winter}. Then
+Theorem~3.14 of \cite{Winter-thesis} does not characterize $\theta_2$-spectral polytopes, even up to affine maps, and the answer to
+Question~3.19 is negative. By Remark~\ref{rem:consequences}(b), such examples cannot be Wythoffian polytopes of irreducible groups.
 \end{propositionC}
 
-\noindent The certificates are numerical, with wide margins:
+\noindent The evidence and its limits:
 \begin{itemize}
-\item For the grand antiprism $\lambda_2=1.771489$ with multiplicity $4$, and the next eigenvalue is $3.527864$.
-\item The edges of $\widehat Q$ are certified by linear programs with slack at least $0.0028$ on edges and at most $0$ on non-edges.
+\item For the grand antiprism $\lambda_2=1.771489$ (Laplacian) with multiplicity $4$; the next eigenvalue is $3.527864$.
+\item The edges of $\widehat Q$ have linear-programming slack at least $0.0028$. The non-edges have slack at most $0$, but not
+uniformly below it: some have slack $0$ up to rounding, as diagonals of planar 2-faces with more than three vertices do. So the
+floating-point edge certificate is not complete.
 \item The weights were computed by two independent implementations (all facets; one vertex cone), which agree to $3\cdot10^{-13}$
 on 112 test polytopes.
+\item Only edge graphs were compared, not face lattices.
 \end{itemize}
-An exact certificate (for (a), over $\mathbb Q(\sqrt5)$) has not been attempted. In these examples the space $\cA_0$ of
-Lemma~\ref{lem:unique} has dimension $2$ or $3$. So $H(\widehat Q)$ and $\theta_2I-A$ are two independent invariant matrices that
-both kill $\widehat\Phi$ and both have the inertia of Fact~\ref{fact:izmestiev}(iii).
+An exact certificate (for (a), over a number field of degree at most $4$) is the next step. In these examples the space $\cA_0$ of
+Lemma~\ref{lem:unique} has dimension $2$ or $3$, so the lemma does not apply. $H(\widehat Q)$ and $A-\theta_2I=\lambda_2I-L$ are
+then two invariant matrices that both kill $\widehat\Phi$ and both have the inertia of Fact~\ref{fact:izmestiev}(iii); they are
+independent because the edge entries of $H(\widehat Q)$ are not constant.
 
 \section{Computational evidence}\label{sec:evidence}
 
@@ -472,11 +529,13 @@ Lemma~\ref{lem:pf}: $a_i>0$ for the slowest equivariant field ($|R|\ge2$) & 301 
 Lemma~\ref{lem:unique}: $\dim\cA_0=1$ (numerical rank, gap $\ge0.014$) & 373 & all\\
 $H(P^*)\propto\mu I-L$ (dimensions 3--4, all facets) & 56 & error $\le6.5\cdot10^{-14}$\\
 $H(P^*)\propto\mu I-L$ and inertia of Fact~\ref{fact:izmestiev}(iii) (dims 5--8, one vertex cone) & 317 & error $\le1.5\cdot10^{-12}$\\
-Remark~\ref{rem:consequences}(b): $H(P)$ constant on edges iff one diagram orbit of rings & 373 & all\\
+Remark~\ref{rem:consequences}(b): uniform $P$, $Sm\in\R\mathbf 1_R$ iff one diagram orbit of rings & 373 & all\\
+Proposition~\ref{prop:closed}: closed form of $H(P)$ against the polar, uniform and random $a$ (dims 3--4) & 224 & error $\le2.5\cdot10^{-13}$\\
+Proposition~\ref{prop:closed}(ii): $\lambda_2=2$ with multiplicity $d$ for $c_i=\beta_i/(m_ia_i)$ (dims 3--4) & 224 & all\\
 Theorem~A for random weightings (three polytopes, 200 each) & 600 & all\\
 Lemma~\ref{lem:regression}, every subset $K$, all 23 groups of rank 3--8 & 23 & all\\
 Theorem~B, random weightings in $[10^{-3},10^3]$, ranks 3--8 & 46\,000 & all interior\\
-Theorem~B with some weights $10^{-6}$ & 4\,600 & 8 on the boundary\\
+Theorem~B with some weights $10^{-6}$ & 4\,600 & 8 within $10^{-12}$ of a wall\\
 Hypothesis (E): hull neighbours are exactly $r_{ij}^{\pm1}x_0$, $W^+$ of $A_3,B_3,H_3,A_4,B_4,D_4,F_4,A_5$ & 16 & all\\
 Hypothesis (H) at the slowest drawing: hull checks, $W^+$ of $A_3,B_3,H_3,A_4,D_4,A_5$ & 53 & all\\
 Remark~\ref{rem:consequences}(c): prism and antiprism weight ratios at three heights & 126 & error $\le4\cdot10^{-15}$\\
@@ -486,19 +545,22 @@ Remark~\ref{rem:consequences}(c): prism and antiprism weight ratios at three hei
 
 \noindent Beyond Wythoffian polytopes, the same equivariant $\lambda_2$ with multiplicity $d$ was observed for the snub 24-cell, the
 grand antiprism, and generic orbits of $W^+$ for $A_4,B_4,D_4,F_4$. For the snub 24-cell the analogue of Lemma~\ref{lem:unique} holds ($\dim\cA_0=1$), and its slowest equivariant drawing is a
-convex copy. So the argument of Section~4 applies to it, computer-assisted. The generic $D_4^+$-orbits have the snub 24-cell's
+convex polytope with the same edge graph. So the argument of Section~4 applies to it, numerically. The generic $D_4^+$-orbits have the snub 24-cell's
 edge graph, and their slowest drawing has its symmetry group of order 576. For the grand antiprism and the generic
 $W^+$-orbits of $A_4,B_4,F_4$, the analogue of Lemma~\ref{lem:unique} fails ($\dim\cA_0=2,3,3,3$), even for the symmetry group
 of the drawing. There, varying the edge weights shows that the equivariant eigenvalue loses only to ``bottleneck''
 patterns, constant on large clusters of vertices, once the edges joining the clusters are weighted down. For the grand antiprism
 this happens below weight $0.146$ on the edges joining its two rings, the others being $1$.
 
-The code and data are in the authors' repository \texttt{geometry-atlas}. The scripts are in \texttt{scripts/}:
+The code and data are in the repository
+\begin{center}\url{https://github.com/PolyLabs-research/geometry-atlas}\end{center}
+The scripts are in \texttt{scripts/}:
 \begin{itemize}
 \item \texttt{beyond\_data.py}: equivariant fields, Lemmas~\ref{lem:pf}--\ref{lem:unique}, and Izmestiev matrices in dimensions 3--4;
 \item \texttt{open\_data.py}: weightings and bottleneck patterns;
 \item \texttt{convexity\_data.py}: Lemma~\ref{lem:regression}, Theorem~B and the hypotheses;
-\item \texttt{izmestiev\_high.py}: Izmestiev matrices in dimensions 5--8.
+\item \texttt{izmestiev\_high.py}: Izmestiev matrices in dimensions 5--8;
+\item \texttt{review\_checks.py}: Proposition~\ref{prop:closed} and Remark~\ref{rem:consequences}(b).
 \end{itemize}
 The reports are in \texttt{docs/symmetry/}. Every check was registered in writing before its code was run. Failures of
 registered checks are recorded there; none affects the statements above.
@@ -506,13 +568,16 @@ registered checks are recorded there; none affects the statements above.
 \section{Open questions}
 \begin{enumerate}
 \item Irreducible uniform non-Wythoffian polytopes. The snub 24-cell and the grand antiprism both have $\theta_2$-spectral
-realizations combinatorially equivalent to them (numerically), so the answer to the other half of Question~3.20 is yes in every case
-we computed. For the grand antiprism this realization is not covered by Fact~\ref{fact:winter} (Proposition~C).
+realizations with the same edge graph (numerically). Whether these are combinatorially equivalent to them, which is what the other
+half of Question~3.20 asks, we have not checked. For the grand antiprism this realization is not covered by
+Fact~\ref{fact:winter} (Observation~C).
 \item Why is $\lambda_2$ equivariant when $\dim\cA_0\ge2$? The examples suggest a quantitative bottleneck criterion.
-\item Prove (E) and (H) for generic $W^+$-orbits. We verified them numerically in ranks 3--5.
-\item Non-vertex-transitive polytopes (e.g.\ Catalan solids). Here the Laplacian and adjacency versions differ. For the Laplacian, a
-Perron--Frobenius argument on the radial fields of each vertex orbit works whenever all edges between different orbits subtend acute
-angles at the center.
+\item Prove (E) and (H) for generic $W^+$-orbits. We spot-checked (E) at 16 points and (H) at 53 slowest drawings in ranks 3--5,
+not (H) for $B_4$ or $F_4$. For $d=3$, (E) at every point of $\operatorname{int}\Ch$ implies (H), by Whitney's theorem that a
+3-connected planar graph determines its faces; for $W=A_3$, (E) on the whole open chamber is stated in \cite[\S4.3]{ILLP}.
+\item Non-vertex-transitive polytopes (e.g.\ Catalan solids). Here the Laplacian and adjacency versions differ. In the Catalan solids
+we tested, the edges between different vertex orbits subtend acute angles at the center, and the slowest symmetric drawing rescales
+each vertex orbit by a positive factor at every weighting we tried. Does acuteness suffice in general?
 \end{enumerate}
 
 \begin{thebibliography}{99}
