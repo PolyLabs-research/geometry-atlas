@@ -16,3 +16,11 @@ Page: docs/pascal/pascal-cube.html (scripts/pascal_page.py, scripts/pascal_templ
   of independent chunk turns and how many such orbits, all orbit sizes as [power of p, count], the smallest orbit when the
   chunks turn together, the number of generators and the group's order (by closure).
 - carries_checks.json: G1 to G4, all held; and the read-only count of layers where turning together gives a different minimum (37 of 920).
+
+## Round 3: carries are levels (scripts/forests_data.py; docs/pascal/forests-predictions.md; docs/pascal/forests-report.md)
+
+- forests_layers.parquet: per prime (2, 3, 5, 7), cube dimension (1 to 20) and layer: carries and their heights, smallest orbit, how many
+  cheapest corners and orbits, how many corners are shuffled at every carry level, orbit counts by size enumerated and by formula,
+  one cheapest corner built from the digits (as a bit mask, first coordinate = lowest bit) and its stabilizer's order.
+- forests_checks.json: F1 to F9, all held; read-only figures (corners alike at a carry level, cheapest corners).
+- Page: docs/pascal/forests.html (scripts/forests_page.py, scripts/forests_template.html).

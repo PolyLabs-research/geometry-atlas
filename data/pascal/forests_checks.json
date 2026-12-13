@@ -1,0 +1,94 @@
+{
+ "checks": [
+  {
+   "check": "F1",
+   "statement": "internal nodes = v_p(n!); the group's orbits on coordinates are the trees (n_i of size p^i)",
+   "cases_checked": 3686,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "F2",
+   "statement": "orbit size = p^(shuffled nodes) for every corner; orbits = markings up to the turns",
+   "cases_checked": 80,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "F3",
+   "statement": "cheapest corners: shuffled exactly once at height j+1 per carry out of position j, nowhere else",
+   "cases_checked": 920,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "F4",
+   "statement": "the stronger reading is false: 4-cube, k = 2, corner 1010 is alike at the carry level and shuffled twice below",
+   "cases_checked": 1,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "F5",
+   "statement": "cheapest iff ones = whole subtrees with k's digits and zeros = whole subtrees with (n-k)'s digits; shuffled = mixed nodes",
+   "cases_checked": 920,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "F6",
+   "statement": "stabilizer of a cheapest corner: p^(v_p(k!)+v_p((n-k)!)) elements; orbits on ones = k's digits, on zeros = (n-k)'s",
+   "cases_checked": 920,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "F7",
+   "statement": "generating function gives the exact orbit counts by size in every layer; T_h(x,p) = (1+x)^(p^h)",
+   "cases_checked": 990,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "F8",
+   "statement": "formula, n <= 64, six primes: lowest power of y = carries, coefficient = C(n,k)/p^c mod p, nonzero",
+   "cases_checked": 12864,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "F9",
+   "statement": "product over primes p <= n of the smallest orbit on layer k = C(n,k)",
+   "cases_checked": 230,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ],
+ "read_not_predicted": {
+  "f4_example": {
+   "corner": "1010 (ones at the first and third coordinates)",
+   "orbit": 4,
+   "shuffled_by_height": [
+    0,
+    2,
+    0
+   ],
+   "smallest_in_layer": 2
+  },
+  "layers_with_a_carry": 372,
+  "layers_where_some_corner_is_not_shuffled_at_a_carry_level": 146,
+  "corners_in_layers_with_a_carry": 4415802,
+  "of_them_shuffled_at_every_carry_level": 4214638,
+  "cheapest_corners_total": 25856,
+  "corners_total": 8388600
+ }
+}
