@@ -37,3 +37,25 @@ Each holds only if every case holds.
 
 Mechanics (smallest nonzero frequency of K, computed where 8 x corners <= 3,000 or dimension x corners <= 3,000) against lambda_2, by
 kind; how far the breathing quotient sits above lambda_2 for multi-ring shapes; a dense cross-check of lambda_2 for small shapes.
+
+## Amendment 1 (2026-12-13, after D1-D3 ran; written before any code for A1-A2). D1 and D3 FAILED and stay failed; D2 held.
+
+Seen: all 74 single-ring shapes behave as predicted (coordinates are lambda_2 eigenvectors; control = elasticity), 23 regular and
+51 not. But 18 multi-ring shapes do too, and every one is a two-ring construction whose rings sit symmetrically on the diagram:
+A_n with rings at i and n + 1 - i (A4:1001, A4:0110, A5:10001, ...), F4:1001, F4:0110, E6:100010, E6:010100.
+
+Derivation (mine). A symmetry of the diagram that maps the ring set to itself is a symmetry of the shape (for these groups it is
+realised by an isometry: -w0 for A_n and E6; for F4 the duality that swaps its two kinds of mirror). Such a symmetry that swaps
+the two rings fixes the corner and, on the plane the parabolic subgroup leaves fixed, keeps only the corner's own direction. So
+the condition is: the ringed nodes form a single orbit under the diagram symmetries that keep the ring set. One ring is the
+special case. (Diagram symmetries counted from stop 1's Coxeter matrices: permutations of nodes keeping every label.)
+
+A1. Control and elasticity agree, and the coordinates are Laplace eigenvectors, exactly for the shapes that have a construction
+whose ringed nodes form a single orbit under the ring-preserving diagram symmetries; all 373 shapes, both directions.
+
+Also seen (read, now to be predicted out of sample): among the 169 shapes where mechanics was computed, its smallest nonzero
+frequency equals lambda_2 for 46 shapes, all simple (each corner has as many edges as the dimension), and for no shape that is not
+simple; the 6 simplices are the only simple shapes where it does not (their value is 1).
+
+A2 (less sure). For every simple shape other than a simplex where mechanics was not computed (dimension x corners > 3,000), the
+smallest eigenvalue of R R^T (same nonzero spectrum as K) equals lambda_2 (relative 1e-6). Computed with a sparse solver.
