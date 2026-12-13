@@ -16,7 +16,14 @@ def main() -> None:
     checks = json.loads((ROOT / "data/pascal/checks.json").read_text())
     for c in checks:
         c.pop("failures", None)
-    blob = json.dumps({"summary": summary, "checks": checks}, separators=(",", ":")).replace("</", "<\\/")
+    import pyarrow.parquet as pq
+    cc = json.loads((ROOT / "data/pascal/carries_checks.json").read_text())
+    for c in cc["checks"]:
+        c.pop("failures", None)
+    layers = [r for r in pq.read_table(ROOT / "data/pascal/carries_layers.parquet").to_pylist() if r["n"] <= 12]
+    carries = {"checks": cc["checks"], "read": cc["read_not_predicted"],
+               "layers": {f"{r['p']}:{r['n']}:{r['k']}": [r["smallest_orbit"], r["smallest_count"], r["sizes"]] for r in layers}}
+    blob = json.dumps({"summary": summary, "checks": checks, "carries": carries}, separators=(",", ":")).replace("</", "<\\/")
     tpl = (ROOT / "scripts/pascal_template.html").read_text()
     out = ROOT / "docs/pascal/pascal-cube.html"
     out.write_text(tpl.replace("/*DATA*/null", blob))

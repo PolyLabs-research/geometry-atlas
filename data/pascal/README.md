@@ -9,3 +9,10 @@ Page: docs/pascal/pascal-cube.html (scripts/pascal_page.py, scripts/pascal_templ
   the number Lucas's rule expects, and the number of orbits of p. From enumerating every corner.
 - cube_tower.parquet: the same for the whole tower of rotations: corners no level moves, the product of digit binomials, levels.
 - checks.json: P1 to P10 with case counts; all held. summary.json: figures the page compares its own counts with.
+
+## Round 2: how many times (scripts/carries_data.py; docs/pascal/carries-predictions.md; docs/pascal/carries-report.md)
+
+- carries_layers.parquet: per prime (2, 3, 5, 7), cube dimension (1 to 20) and layer: size, carries, smallest orbit of the group
+  of independent chunk turns and how many such orbits, all orbit sizes as [power of p, count], the smallest orbit when the
+  chunks turn together, the number of generators and the group's order (by closure).
+- carries_checks.json: G1 to G4, all held; and the read-only count of layers where turning together gives a different minimum (37 of 920).

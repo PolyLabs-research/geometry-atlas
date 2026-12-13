@@ -1,0 +1,40 @@
+{
+ "checks": [
+  {
+   "check": "G1",
+   "statement": "v_p(n!) generators; group of exactly p^v_p(n!) elements (a Sylow p-subgroup)",
+   "cases_checked": 80,
+   "held": true,
+   "failures": []
+  },
+  {
+   "check": "G2",
+   "statement": "smallest orbit in layer k has exactly p^(carries) corners; all orbit sizes powers of p",
+   "cases_checked": 920,
+   "held": true,
+   "failures": [],
+   "failure_count": 0,
+   "corners": 8388600
+  },
+  {
+   "check": "G3",
+   "statement": "number of smallest orbits not divisible by p; equals C(n,k)/p^c mod p",
+   "cases_checked": 920,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "G4",
+   "statement": "C(n,k)/p^c = (-1)^c prod n_i!/(k_i! r_i!) mod p",
+   "cases_checked": 1085406,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ],
+ "read_not_predicted": {
+  "layers": 920,
+  "layers_where_turning_together_gives_a_different_smallest_orbit": 37
+ }
+}
