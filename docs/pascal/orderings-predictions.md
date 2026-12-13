@@ -50,3 +50,22 @@ Each holds only if every case named holds; a check on no cases fails.
 ## Not predicted
 
 The first rows for primes above 13; how many entries per row escape p; the pictures.
+
+## Amendment 1 (2026-12-13, after M1-M7 ran; written before any code for A1-A3). M7 FAILED and stays failed.
+
+Seen: for 17 <= p <= 41 the share of entries divisible by p is 1.1 to 2.1 times 1/p, over the 1.5 allowed; above 43 it is
+near 1/p. The excess is not only in rows n >= p (41 is enriched although every row checked is below 41). In row 37, the
+entries divisible by 37 start at i = 3, 4, 6, 8, 9, 10, 11, 13 ..., skipping 0, 1, 2, 5, 7, 12: the pentagonal numbers.
+
+Derivation (mine). [n]_q! = prod_{j<=n} (1 - q^j) / (1 - q)^n. Mod p, (1 - q)^p = 1 - q^p. So for n < p,
+(1 - q)^(-n) = (1 - q)^(p-n) (1 - q)^(-p) = (1 - q)^(p-n) / (1 - q^p), and for n = p, [p]_q! = prod_{j<p} (1 - q^j) mod p.
+Euler's product prod (1 - q^j) has coefficient 0 except at the pentagonal numbers k(3k - 1)/2 (k = 0, 1, -1, 2, -2, ...),
+where it is (-1)^k (Euler's pentagonal number theorem, from memory). Rows near p are a few differences of this sparse
+sequence, so many of their entries are multiples of p.
+
+A1. Row p mod p is the product prod_{j=1..p-1} (1 - q^j) mod p, for every prime p <= 37 (rows to 40).
+A2. For every prime p <= 97 and every n < p (n <= 40), and every i < p: M(n, i) is congruent mod p to the coefficient of q^i in
+(1 - q)^(p-n) prod_{j=1..n} (1 - q^j).
+A3. For every prime p <= 37 and i < p: p divides M(p, i) exactly when i is not a pentagonal number, and M(p, i) = (-1)^k mod p
+when i = k(3k - 1)/2.
+Each holds only if every case holds.
