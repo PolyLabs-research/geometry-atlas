@@ -1,0 +1,496 @@
+{
+ "F1": {
+  "held": true,
+  "rows": [
+   {
+    "shape": "3d-0001",
+    "facet_expected": "2d-0001",
+    "facet_stop1": [
+     "2d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "3d-0002",
+    "facet_expected": "2d-0001",
+    "facet_stop1": [
+     "2d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "3d-0003",
+    "facet_expected": "2d-0002",
+    "facet_stop1": [
+     "2d-0002"
+    ],
+    "held": true
+   },
+   {
+    "shape": "3d-0006",
+    "facet_expected": "2d-0001",
+    "facet_stop1": [
+     "2d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "3d-0007",
+    "facet_expected": "2d-0003",
+    "facet_stop1": [
+     "2d-0003"
+    ],
+    "held": true
+   },
+   {
+    "shape": "4d-0001",
+    "facet_expected": "3d-0001",
+    "facet_stop1": [
+     "3d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "4d-0002",
+    "facet_expected": "3d-0001",
+    "facet_stop1": [
+     "3d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "4d-0004",
+    "facet_expected": "3d-0003",
+    "facet_stop1": [
+     "3d-0003"
+    ],
+    "held": true
+   },
+   {
+    "shape": "4d-0007",
+    "facet_expected": "3d-0002",
+    "facet_stop1": [
+     "3d-0002"
+    ],
+    "held": true
+   },
+   {
+    "shape": "4d-0020",
+    "facet_expected": "3d-0001",
+    "facet_stop1": [
+     "3d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "4d-0031",
+    "facet_expected": "3d-0007",
+    "facet_stop1": [
+     "3d-0007"
+    ],
+    "held": true
+   },
+   {
+    "shape": "5d-0001",
+    "facet_expected": "4d-0001",
+    "facet_stop1": [
+     "4d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "5d-0002",
+    "facet_expected": "4d-0001",
+    "facet_stop1": [
+     "4d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "5d-0008",
+    "facet_expected": "4d-0004",
+    "facet_stop1": [
+     "4d-0004"
+    ],
+    "held": true
+   },
+   {
+    "shape": "6d-0001",
+    "facet_expected": "5d-0001",
+    "facet_stop1": [
+     "5d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "6d-0002",
+    "facet_expected": "5d-0001",
+    "facet_stop1": [
+     "5d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "6d-0010",
+    "facet_expected": "5d-0008",
+    "facet_stop1": [
+     "5d-0008"
+    ],
+    "held": true
+   },
+   {
+    "shape": "7d-0001",
+    "facet_expected": "6d-0001",
+    "facet_stop1": [
+     "6d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "7d-0002",
+    "facet_expected": "6d-0001",
+    "facet_stop1": [
+     "6d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "7d-0012",
+    "facet_expected": "6d-0010",
+    "facet_stop1": [
+     "6d-0010"
+    ],
+    "held": true
+   },
+   {
+    "shape": "8d-0001",
+    "facet_expected": "7d-0001",
+    "facet_stop1": [
+     "7d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "8d-0002",
+    "facet_expected": "7d-0001",
+    "facet_stop1": [
+     "7d-0001"
+    ],
+    "held": true
+   },
+   {
+    "shape": "8d-0015",
+    "facet_expected": "7d-0012",
+    "facet_stop1": [
+     "7d-0012"
+    ],
+    "held": true
+   }
+  ]
+ },
+ "D1": {
+  "held": true,
+  "rows": [
+   {
+    "shape": "3d-0001",
+    "reversed_symbol_shape": "3d-0001",
+    "other_end_construction": "A3:001",
+    "other_end_shape": "3d-0001",
+    "faces_reversed": true,
+    "self_dual": true,
+    "held": true
+   },
+   {
+    "shape": "3d-0002",
+    "reversed_symbol_shape": "3d-0003",
+    "other_end_construction": "B3:100",
+    "other_end_shape": "3d-0003",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "3d-0003",
+    "reversed_symbol_shape": "3d-0002",
+    "other_end_construction": "B3:001",
+    "other_end_shape": "3d-0002",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "3d-0006",
+    "reversed_symbol_shape": "3d-0007",
+    "other_end_construction": "H3:100",
+    "other_end_shape": "3d-0007",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "3d-0007",
+    "reversed_symbol_shape": "3d-0006",
+    "other_end_construction": "H3:001",
+    "other_end_shape": "3d-0006",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "4d-0001",
+    "reversed_symbol_shape": "4d-0001",
+    "other_end_construction": "A4:0001",
+    "other_end_shape": "4d-0001",
+    "faces_reversed": true,
+    "self_dual": true,
+    "held": true
+   },
+   {
+    "shape": "4d-0002",
+    "reversed_symbol_shape": "4d-0004",
+    "other_end_construction": "B4:1000",
+    "other_end_shape": "4d-0004",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "4d-0004",
+    "reversed_symbol_shape": "4d-0002",
+    "other_end_construction": "B4:0001",
+    "other_end_shape": "4d-0002",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "4d-0007",
+    "reversed_symbol_shape": "4d-0007",
+    "other_end_construction": "F4:0001",
+    "other_end_shape": "4d-0007",
+    "faces_reversed": true,
+    "self_dual": true,
+    "held": true
+   },
+   {
+    "shape": "4d-0020",
+    "reversed_symbol_shape": "4d-0031",
+    "other_end_construction": "H4:1000",
+    "other_end_shape": "4d-0031",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "4d-0031",
+    "reversed_symbol_shape": "4d-0020",
+    "other_end_construction": "H4:0001",
+    "other_end_shape": "4d-0020",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "5d-0001",
+    "reversed_symbol_shape": "5d-0001",
+    "other_end_construction": "A5:00001",
+    "other_end_shape": "5d-0001",
+    "faces_reversed": true,
+    "self_dual": true,
+    "held": true
+   },
+   {
+    "shape": "5d-0002",
+    "reversed_symbol_shape": "5d-0008",
+    "other_end_construction": "B5:10000",
+    "other_end_shape": "5d-0008",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "5d-0008",
+    "reversed_symbol_shape": "5d-0002",
+    "other_end_construction": "B5:00001",
+    "other_end_shape": "5d-0002",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "6d-0001",
+    "reversed_symbol_shape": "6d-0001",
+    "other_end_construction": "A6:000001",
+    "other_end_shape": "6d-0001",
+    "faces_reversed": true,
+    "self_dual": true,
+    "held": true
+   },
+   {
+    "shape": "6d-0002",
+    "reversed_symbol_shape": "6d-0010",
+    "other_end_construction": "B6:100000",
+    "other_end_shape": "6d-0010",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "6d-0010",
+    "reversed_symbol_shape": "6d-0002",
+    "other_end_construction": "B6:000001",
+    "other_end_shape": "6d-0002",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "7d-0001",
+    "reversed_symbol_shape": "7d-0001",
+    "other_end_construction": "A7:0000001",
+    "other_end_shape": "7d-0001",
+    "faces_reversed": true,
+    "self_dual": true,
+    "held": true
+   },
+   {
+    "shape": "7d-0002",
+    "reversed_symbol_shape": "7d-0012",
+    "other_end_construction": "B7:1000000",
+    "other_end_shape": "7d-0012",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "7d-0012",
+    "reversed_symbol_shape": "7d-0002",
+    "other_end_construction": "B7:0000001",
+    "other_end_shape": "7d-0002",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "8d-0001",
+    "reversed_symbol_shape": "8d-0001",
+    "other_end_construction": "A8:00000001",
+    "other_end_shape": "8d-0001",
+    "faces_reversed": true,
+    "self_dual": true,
+    "held": true
+   },
+   {
+    "shape": "8d-0002",
+    "reversed_symbol_shape": "8d-0015",
+    "other_end_construction": "B8:10000000",
+    "other_end_shape": "8d-0015",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   },
+   {
+    "shape": "8d-0015",
+    "reversed_symbol_shape": "8d-0002",
+    "other_end_construction": "B8:00000001",
+    "other_end_shape": "8d-0002",
+    "faces_reversed": true,
+    "self_dual": false,
+    "held": true
+   }
+  ]
+ },
+ "C1": {
+  "held": true,
+  "parts": {
+   "tetrahedra in cube = 2": true,
+   "cubes in dodecahedron = 5": true,
+   "tetrahedra in dodecahedron = 10": true,
+   "squares in octahedron = 3": true,
+   "no 3D shape inside tetrahedron, octahedron, icosahedron": true
+  }
+ },
+ "C2": {
+  "held": false,
+  "parts": {
+   "16-cells in tesseract = 2": true,
+   "16-cells in 24-cell = 3": true,
+   "tesseracts in 24-cell = 3": true,
+   "24-cells in 600-cell = 25": true,
+   "16-cells in 600-cell = 75": true,
+   "tesseracts in 600-cell = 75": true,
+   "no 5-cell in 600-cell": true,
+   "5-cells in 120-cell = 120": false,
+   "a 24-cell in 120-cell": true,
+   "a 600-cell in 120-cell": true
+  }
+ },
+ "C3": {
+  "held": false,
+  "parts": {
+   "3-orthoplex in 3-cube: no": true,
+   "3-simplex in 3-cube: yes": true,
+   "4-orthoplex in 4-cube: yes": true,
+   "4-simplex in 4-cube: no": true,
+   "3-cube in 4-cube: no": true,
+   "3-orthoplex in 4-orthoplex: 4 copies": true,
+   "5-orthoplex in 5-cube: no": true,
+   "5-simplex in 5-cube: no": true,
+   "3-cube in 5-cube: no": true,
+   "4-cube in 5-cube: no": true,
+   "4-orthoplex in 5-orthoplex: 5 copies": true,
+   "6-orthoplex in 6-cube: no": true,
+   "6-simplex in 6-cube: no": true,
+   "3-cube in 6-cube: no": false,
+   "4-cube in 6-cube: no": true,
+   "5-cube in 6-cube: no": true,
+   "5-orthoplex in 6-orthoplex: 6 copies": true,
+   "7-orthoplex in 7-cube: no": true,
+   "7-simplex in 7-cube: yes": true,
+   "3-cube in 7-cube: no": true,
+   "4-cube in 7-cube: no": true,
+   "5-cube in 7-cube: no": true,
+   "6-cube in 7-cube: no": true,
+   "6-orthoplex in 7-orthoplex: 7 copies": true,
+   "8-orthoplex in 8-cube: yes": true,
+   "8-simplex in 8-cube: no": true,
+   "3-cube in 8-cube: no": true,
+   "4-cube in 8-cube: no": false,
+   "5-cube in 8-cube: no": true,
+   "6-cube in 8-cube: no": true,
+   "7-cube in 8-cube: no": true,
+   "7-orthoplex in 8-orthoplex: 8 copies": false
+  }
+ },
+ "C4": {
+  "held": true,
+  "parts": {
+   "24-cell in E8's shape": true,
+   "16-cell in E8's shape": true,
+   "tesseract in E8's shape": true,
+   "8-orthoplex in E8's shape": true,
+   "regular 3-gon in E8's shape": true,
+   "regular 4-gon in E8's shape": true,
+   "6-gon (permutohedron of 3) in E8's shape": true,
+   "no 600-cell in E8's shape": true,
+   "no 3-simplex in E8's shape": true,
+   "no 4-simplex in E8's shape": true,
+   "no 5-simplex in E8's shape": true,
+   "no 6-simplex in E8's shape": true,
+   "no 7-simplex in E8's shape": true,
+   "no 8-simplex in E8's shape": true,
+   "no 5-cube in E8's shape": true,
+   "no 6-cube in E8's shape": true,
+   "no 7-cube in E8's shape": true,
+   "no 8-cube in E8's shape": true
+  }
+ },
+ "C5": {
+  "held": true,
+  "parts": {
+   "no 6-gon corners in the truncated octahedron": true,
+   "no truncated octahedron in permutohedron of 5": true,
+   "no permutohedron of 5 in permutohedron of 6": true
+  }
+ }
+}

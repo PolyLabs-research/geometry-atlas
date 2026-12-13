@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shape explorer: the hub shapes and how they relate</title>
+<style>
+.viz-root{
+  --page:#f9f9f9; --surface:#ffffff; --text:#191919; --text2:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2; --blue:#257de0; --orange:#f47230; --aqua:#00b894;
+  --wash:rgba(37,125,224,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --blue:#338ced; --orange:#e76624; --aqua:#00a888;
+    --wash:rgba(51,140,237,.16);
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  --page:#0b0b0b; --surface:#191919; --text:#efefef; --text2:#9c9c9c;
+  --grid:#303030; --axis:#474747; --blue:#338ced; --orange:#e76624; --aqua:#00a888;
+  --wash:rgba(51,140,237,.16);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1260px;margin:0 auto;padding:26px 18px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px;font-weight:650}
+h2{font-size:19px;margin:0 0 4px;font-weight:620}
+h3{font-size:15px;margin:14px 0 4px;font-weight:620}
+p{margin:0 0 10px}
+.lede{color:var(--text2);max-width:880px;margin-bottom:16px}
+.sub{color:var(--text2);font-size:13.5px;margin:0 0 10px;max-width:940px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.card{background:var(--surface);border-radius:10px;padding:16px 18px;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:0 0 16px}
+.tile{background:var(--surface);border-radius:10px;padding:12px 16px}
+.tile .label{color:var(--text2);font-size:13px}
+.tile .value{font-size:28px;font-weight:620;line-height:1.2}
+.tile .of{color:var(--text2);font-size:15px;font-weight:400}
+.tile .note{color:var(--text2);font-size:12.5px}
+button{font:inherit;color:inherit}
+.btn{background:transparent;border:1px solid var(--axis);border-radius:999px;padding:3px 11px;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{background:var(--wash)}
+.btn[aria-pressed="true"]{border-color:var(--blue);background:var(--wash);font-weight:600}
+.theme{border-radius:8px;background:var(--surface);white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0 0 10px}
+.filters .lab{color:var(--text2);font-size:12.5px}
+.kl{display:inline-block;width:16px;height:2px;border-radius:1px}
+.scroll{overflow-x:auto;position:relative}
+svg text{fill:var(--text2);font-size:11px}
+svg .nlab{fill:var(--text);font-size:11px}
+svg .lane{fill:var(--text2);font-size:11.5px;font-weight:600}
+svg .colh{fill:var(--text2);font-size:12px;font-weight:600}
+.node{cursor:pointer}
+.node:focus{outline:none}
+.node:focus .ring{stroke:var(--blue);stroke-width:2}
+.ehit{fill:none;stroke:transparent;stroke-width:12;cursor:pointer}
+.tip{position:absolute;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--axis);border-radius:8px;padding:7px 10px;font-size:12.5px;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:300px;display:none;z-index:5}
+.tip .t1{color:var(--text2)}
+.tip .v{font-weight:650}
+.groups{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.detail{display:grid;grid-template-columns:minmax(300px,500px) 1fr;gap:22px}
+@media (max-width:900px){.detail{grid-template-columns:1fr}}
+.big{width:100%;aspect-ratio:1/1;display:block}
+.ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px;align-items:center}
+.ctrl .lab{color:var(--text2);font-size:12.5px;margin-right:2px}
+.cap{font-size:13.5px;margin:6px 0 0}
+.cap .k{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:14px;margin:6px 0 8px}
+.kv dt{color:var(--text2)}
+.kv dd{margin:0;font-variant-numeric:tabular-nums}
+.rl{list-style:none;margin:2px 0 0;padding:0}
+.rl li{padding:3px 0}
+.rbtn{background:none;border:none;padding:0;text-align:left;cursor:pointer;color:var(--text);font-size:14px;text-decoration:underline;text-decoration-color:var(--axis);text-underline-offset:3px}
+.rbtn:hover{text-decoration-color:var(--blue)}
+.rbtn[aria-current="true"]{font-weight:650;text-decoration-color:var(--blue)}
+.small{font-size:12.5px;color:var(--text2)}
+.muted{color:var(--text2)}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.cols3{grid-template-columns:1fr}}
+.cols3 ul{margin:6px 0 0;padding-left:18px}
+.cols3 li{margin-bottom:8px}
+.checks{list-style:none;padding:0;margin:6px 0 0}
+.checks li{padding:6px 0;border-top:1px solid var(--grid);font-size:14px}
+.checks .st{font-weight:650;margin-right:6px}
+details{background:var(--surface);border-radius:10px;padding:12px 18px;margin:0 0 12px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{max-height:560px;overflow:auto}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.foot{color:var(--text2);font-size:12.5px;margin-top:24px}
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <div class="top">
+    <div>
+      <h1>Shape explorer</h1>
+      <p class="lede">The atlas's hub shapes and how they relate: which shapes are built from which (facets), which are
+      each other's duals, and which hide whole inside another (every corner of one is a corner of the other).
+      Click a shape on the map to open it; click a link, or a line in the shape's lists, to see one shape drawn inside the other.</p>
+    </div>
+    <button class="btn theme" id="theme" type="button" aria-label="Switch colour theme">Theme: system</button>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card" aria-labelledby="m1">
+    <h2 id="m1">Map of the shapes</h2>
+    <p class="sub">Across: dimensions 2 to 8. Down: families. Each disc is the shape in its most symmetric view.
+    Arrows point from the part to the whole. Hover a shape or a link to read it.</p>
+    <div class="filters" id="filters" role="group" aria-label="Kinds of link"></div>
+    <div class="scroll" id="mapwrap">
+      <svg id="map" role="img" aria-label="Map of 31 shapes by dimension and family with links for facets, duals and corners inside; the tables at the foot of the page list every link."></svg>
+      <div class="tip" id="tip"></div>
+    </div>
+    <div class="groups" id="groups"></div>
+  </section>
+
+  <section class="card" aria-labelledby="dname" id="detailcard">
+    <div class="detail">
+      <div>
+        <canvas class="big" id="big" role="img" aria-label="Drawing of the chosen shape and relation"></canvas>
+        <p class="cap" id="cap"></p>
+        <div class="ctrl" id="planes"></div>
+        <div class="ctrl"><span class="lab">Motion</span><button class="btn" id="turn" type="button" aria-pressed="false">Turn through other dimensions</button></div>
+      </div>
+      <div>
+        <h2 id="dname"></h2>
+        <p class="muted" id="dsub"></p>
+        <dl class="kv" id="dkv"></dl>
+        <div id="dlists"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="ck">
+    <h2 id="ck">Checks written down before the code ran</h2>
+    <p class="sub">From docs/shapes/relations-predictions.md. Failures are kept as failures.</p>
+    <ul class="checks" id="checks"></ul>
+  </section>
+
+  <section class="card" aria-labelledby="rd">
+    <h2 id="rd">Reading it</h2>
+    <div class="cols3">
+      <div><h3>What the data shows</h3><ul id="facts"></ul></div>
+      <div><h3>What I read into it</h3>
+        <ul>
+          <li>Shapes relate in two ways: by building (a shape is made of facets, which are smaller shapes) and by hiding (a bigger shape holds a smaller one whole among its corners). The first runs along a family, one dimension at a time. The second jumps across families.</li>
+          <li>In four dimensions the hiding forms a nest: 16-cell inside tesseract inside 24-cell inside 600-cell inside 120-cell. E8's shape is a second nest in eight dimensions that holds the 24-cell family but none of the five-fold shapes. Five-fold symmetry and E8 meet elsewhere: through stop 15's icosians, a construction, not shared corners.</li>
+          <li>Whether one shape hides in another is a question about angles: every angle between the small shape's corners must occur between the big shape's corners. That is why the families that exist in every dimension obey number rules (Hadamard's: an orthoplex hides in a cube only in dimensions 4 and 8 here).</li>
+        </ul>
+      </div>
+      <div><h3>What it cannot show</h3>
+        <ul>
+          <li>"Inside" means same centre and same radius; a shape sitting elsewhere among the corners does not count.</li>
+          <li>Two predictions failed (one count, one rule that was too broad), 9 counts did not finish within the search budget and one search was left undecided.</li>
+          <li>Links are only among these 31 shapes. The three unnamed permutohedron facets are named by my reading, not by stop 1.</li>
+          <li>Counts I recognise from memory (3,150 24-cells in E8's shape; 25 in the 600-cell) are not checked against a source here.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <details><summary>Table view: every link</summary><div class="tablewrap"><table id="trel"></table></div></details>
+  <details><summary>Table view: searches that did not finish</summary><div class="tablewrap"><table id="tsearch"></table></div></details>
+
+  <p class="foot">Made by <code>scripts/relations_data.py</code> and <code>scripts/explorer_page.py</code>. Corners, groups and facets from stop 1
+  (data/coxeter); duals by the reversed Schl&auml;fli symbol, drawn by ringing the other end node; corners inside found by matching inner products
+  from one corner. Data: data/shapes/relations.json. Report: docs/shapes/relations-report.md.</p>
+</main>
+
+<script id="data" type="application/json">/*DATA*/null</script>
+<script>
+(function(){
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const NS = "http://www.w3.org/2000/svg";
+const N = {}; D.nodes.forEach(n => N[n.id] = n);
+const fmt = n => n.toLocaleString("en-GB");
+function h(tag, attrs, parent, text){ const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+function sv(tag, attrs, parent, text){ const e = document.createElementNS(NS, tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
+const short = id => ({"2d-0001": "3-gon", "2d-0002": "4-gon (square)", "2d-0003": "5-gon", "2d-0004": "6-gon",
+  "3d-0009": "truncated octahedron", "4d-0019": "permutohedron of 5", "5d-0045": "permutohedron of 6", "8d-0011": "E8's shape"}[id] || (N[id] ? N[id].name : id));
+const plural = t => /shape$/.test(t) ? t : / of \d$/.test(t) ? t.replace(/on of/, "a of") : / \(/.test(t) ? t.replace(/ \(/, "s (") : t + "s";
+const KIND = {inside: {label: "Corners inside", color: "var(--blue)", cv: "--blue"}, facet: {label: "Facet of", color: "var(--aqua)", cv: "--aqua"},
+  dual: {label: "Dual", color: "var(--orange)", cv: "--orange"}};
+
+/* ---------- relations ---------- */
+const R = D.relations;
+R.forEach((r, i) => r.i = i);
+const insideSet = new Set(R.filter(r => r.kind === "inside").map(r => r.a + ">" + r.b));
+const reduced = new Set(R.filter(r => r.kind === "inside").filter(r =>
+  !D.nodes.some(m => m.id !== r.a && m.id !== r.b && insideSet.has(r.a + ">" + m.id) && insideSet.has(m.id + ">" + r.b))).map(r => r.i));
+function phrase(r){
+  if (r.kind === "inside") return (r.count != null ? fmt(r.count) + " × " : "") + short(r.a) + " inside the " + short(r.b) + (r.count == null ? " (count not finished)" : "");
+  if (r.kind === "facet") return fmt(r.count) + " × " + (r.a ? short(r.a) : r.a_name) + " as facets of the " + short(r.b);
+  return r.self_dual ? "the " + short(r.b) + " is its own dual" : "the " + short(r.a) + " is the dual of the " + short(r.b);
+}
+
+/* ---------- theme ---------- */
+const themeBtn = document.getElementById("theme"); const modes = ["system", "light", "dark"]; let mode = 0;
+themeBtn.addEventListener("click", () => {
+  mode = (mode + 1) % 3;
+  if (modes[mode] === "system") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", modes[mode]);
+  themeBtn.textContent = "Theme: " + modes[mode]; refreshThumbs(); drawBig();
+});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { refreshThumbs(); drawBig(); });
+
+/* ---------- tiles ---------- */
+(function(){
+  const box = document.getElementById("tiles");
+  const ins = R.filter(r => r.kind === "inside").length, fac = R.filter(r => r.kind === "facet").length;
+  const duals = R.filter(r => r.kind === "dual"), pairs = new Set(duals.filter(r => !r.self_dual).map(r => [r.a, r.b].sort().join())), selfd = duals.filter(r => r.self_dual).length;
+  const held = Object.values(D.checks).filter(c => c.held).length, all = Object.keys(D.checks).length;
+  [["Shapes", String(D.nodes.length), "", "the 27 hub shapes and the 3-, 4-, 5-, 6-gon"],
+   ["Corners-inside links", String(ins), "", "found by search among " + fmt(D.searches.length) + " pairs"],
+   ["Facet links", String(fac), "", "from stop 1's construction table"],
+   ["Dual pairs", String(pairs.size), " + " + selfd + " self-dual", "by the reversed Schläfli symbol"],
+   ["Checks held", String(held), " of " + all, (all - held) + " failed, kept as failures"]].forEach(([l, v, of, n]) => {
+    const t = h("div", {class: "tile"}, box); h("div", {class: "label"}, t, l);
+    const vv = h("div", {class: "value"}, t, v); if (of) h("span", {class: "of"}, vv, of); h("div", {class: "note"}, t, n);
+  });
+})();
+
+/* ---------- drawing ---------- */
+function col(p, j){ const n = p.n, o = new Array(n); for (let i = 0; i < n; i++) o[i] = p.basis[i * n + j]; return o; }
+function frameFor(p, plane, t){
+  const n = p.n, a0 = 2 * plane, a1 = 2 * plane + 1;
+  if (n === 2) { const c0 = col(p, 0), c1 = col(p, 1); return [c0.map((x, i) => Math.cos(t) * x - Math.sin(t) * c1[i]), c1.map((x, i) => Math.sin(t) * c0[i] + Math.cos(t) * x)]; }
+  const c0 = col(p, a0), c1 = col(p, a1);
+  if (!t) return [c0, c1];
+  const others = []; for (let j = 0; j < n; j++) if (j !== a0 && j !== a1) others.push(j);
+  const b0 = col(p, others[0]);
+  const f0 = c0.map((x, i) => Math.cos(t) * x + Math.sin(t) * b0[i]);
+  if (others.length < 2) return [f0, c1];
+  const b1 = col(p, others[1]), t2 = t * 0.61;
+  return [f0, c1.map((x, i) => Math.cos(t2) * x + Math.sin(t2) * b1[i])];
+}
+function project(Xflat, n, f){ const V = Xflat.length / n, xs = new Float64Array(V), ys = new Float64Array(V);
+  for (let i = 0; i < V; i++) { let x = 0, y = 0; for (let k = 0; k < n; k++) { const c = Xflat[i * n + k]; x += c * f[0][k]; y += c * f[1][k]; } xs[i] = x; ys[i] = y; } return [xs, ys]; }
+function render(canvas, id, plane, t, W, ov){
+  const p = D.pictures[id], n = p.n, E = p.edges.length / 2, V = p.X.length / n;
+  const dpr = window.devicePixelRatio || 1;
+  if (canvas.width !== Math.round(W * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(W * dpr); }
+  const ctx = canvas.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, W);
+  const f = frameFor(p, plane, t), [xs, ys] = project(p.X, n, f);
+  const fit = ov && ov.kind === "dual" ? Math.max(1, ov.scale) : 1;   // the dual of a compound can reach past the shape
+  const Rr = (W / 2 - (W > 200 ? 10 : 3)) / fit, cx = W / 2, cy = W / 2, X = i => cx + xs[i] * Rr, Y = i => cy - ys[i] * Rr;
+  const hl = ov && ov.kind !== "dual";
+  ctx.strokeStyle = css("--text2"); ctx.lineWidth = W > 200 ? 1 : 0.7;
+  ctx.globalAlpha = Math.max(0.08, Math.min(0.8, 0.8 * Math.sqrt(40 / E))) * (ov ? 0.55 : 1);
+  ctx.beginPath(); for (let e = 0; e < E; e++) { const a = p.edges[2 * e], b = p.edges[2 * e + 1]; ctx.moveTo(X(a), Y(a)); ctx.lineTo(X(b), Y(b)); } ctx.stroke();
+  ctx.globalAlpha = ov ? 0.5 : 1; ctx.fillStyle = css("--text");
+  const r = (V > 200 ? 1.1 : V > 50 ? 1.6 : 2.4) * (W > 200 ? 1.5 : 1);
+  for (let i = 0; i < V; i++) { ctx.beginPath(); ctx.arc(X(i), Y(i), r, 0, 2 * Math.PI); ctx.fill(); }
+  ctx.globalAlpha = 1;
+  if (hl && ov.corners) {
+    const c = css(KIND[ov.kind].cv); ctx.strokeStyle = c; ctx.fillStyle = c; ctx.lineWidth = 2;
+    ctx.beginPath(); (ov.edges || []).forEach(([a, b]) => { ctx.moveTo(X(a), Y(a)); ctx.lineTo(X(b), Y(b)); }); ctx.stroke();
+    ov.corners.forEach(i => { ctx.beginPath(); ctx.arc(X(i), Y(i), r * 1.7 + 1, 0, 2 * Math.PI); ctx.fill(); });
+  }
+  if (ov && ov.kind === "dual") {
+    const [dx, dy] = project(ov.dual_X, n, f), c = css("--orange");
+    ctx.strokeStyle = c; ctx.fillStyle = c; ctx.lineWidth = 1.5; ctx.globalAlpha = Math.max(0.25, Math.min(1, Math.sqrt(40 / ov.dual_edges.length)));
+    ctx.beginPath(); ov.dual_edges.forEach(([a, b]) => { ctx.moveTo(cx + dx[a] * Rr, cy - dy[a] * Rr); ctx.lineTo(cx + dx[b] * Rr, cy - dy[b] * Rr); }); ctx.stroke();
+    ctx.globalAlpha = 1; for (let i = 0; i < dx.length; i++) { ctx.beginPath(); ctx.arc(cx + dx[i] * Rr, cy - dy[i] * Rr, r * 1.3, 0, 2 * Math.PI); ctx.fill(); }
+  }
+}
+
+/* ---------- map ---------- */
+const LEFT = 150, COLW = 150, TOP = 46, ROWH = 92, NR = 31;
+const MW = LEFT + 6 * COLW + 90, MH = TOP + 6 * ROWH + 66;
+const mapSvg = document.getElementById("map");
+mapSvg.setAttribute("viewBox", "0 0 " + MW + " " + MH); mapSvg.setAttribute("width", MW); mapSvg.setAttribute("height", MH);
+const PX = id => LEFT + N[id].pos[0] * COLW, PY = id => TOP + N[id].pos[1] * ROWH + 4;
+for (let c = 0; c <= 6; c++) sv("text", {x: LEFT + c * COLW, y: 18, "text-anchor": "middle", class: "colh"}, mapSvg, (c + 2) + "D");
+D.lanes.forEach(([row, label]) => {
+  const words = label.split(" "), lines = [];
+  words.forEach(w => { if (lines.length && (lines[lines.length - 1] + " " + w).length <= 11) lines[lines.length - 1] += " " + w; else lines.push(w); });
+  lines.forEach((l, i) => sv("text", {x: 10, y: TOP + row * ROWH + 8 + (i - (lines.length - 1) / 2) * 14, class: "lane"}, mapSvg, l));
+});
+const defs = sv("defs", {}, mapSvg);
+["inside", "facet", "dual"].forEach(k => {
+  const m = sv("marker", {id: "ar-" + k, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto-start-reverse"}, defs);
+  sv("path", {d: "M0,1 L10,5 L0,9 z", fill: KIND[k].color}, m);
+});
+sv("clipPath", {id: "disc"}, defs).appendChild(sv("circle", {cx: 0, cy: 0, r: NR - 2}));
+const gEdges = sv("g", {}, mapSvg), gNodes = sv("g", {}, mapSvg);
+const state = {show: {inside: true, facet: true, dual: true}, every: false, sel: "4d-0020", hover: null, hoverEdge: null,
+  big: "4d-0020", ov: null, plane: 0, t: 0, turning: false, group: null};
+
+// one map edge per facet or inside relation (between shapes on the map) and one per dual pair
+const mapEdges = [];
+const seenDual = new Set();
+R.forEach(r => {
+  if (!r.a || !N[r.a] || !N[r.b] || r.a === r.b) return;
+  if (r.kind === "dual") { const key = [r.a, r.b].sort().join(); if (seenDual.has(key)) return; seenDual.add(key); }
+  mapEdges.push(r);
+});
+function edgePath(r){
+  const x1 = PX(r.a), y1 = PY(r.a), x2 = PX(r.b), y2 = PY(r.b), dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy);
+  const ux = dx / L, uy = dy / L, sgn = r.kind === "inside" ? 1 : r.kind === "facet" ? -1 : 1;
+  const bend = Math.min(60, L * 0.16) * sgn * (r.kind === "dual" ? 1.6 : 1);
+  const mx = (x1 + x2) / 2 - uy * bend, my = (y1 + y2) / 2 + ux * bend;
+  const s1 = [mx - x1, my - y1], s2 = [mx - x2, my - y2], l1 = Math.hypot(...s1), l2 = Math.hypot(...s2);
+  const ax = x1 + s1[0] / l1 * (NR + 2), ay = y1 + s1[1] / l1 * (NR + 2), bx = x2 + s2[0] / l2 * (NR + 4), by = y2 + s2[1] / l2 * (NR + 4);
+  return "M" + ax.toFixed(1) + " " + ay.toFixed(1) + " Q" + mx.toFixed(1) + " " + my.toFixed(1) + " " + bx.toFixed(1) + " " + by.toFixed(1);
+}
+const edgeEls = mapEdges.map(r => {
+  const g = sv("g", {}, gEdges);
+  const p = sv("path", {d: edgePath(r), fill: "none", stroke: KIND[r.kind].color, "stroke-width": 1.4, "stroke-linecap": "round",
+    "marker-end": "url(#ar-" + r.kind + ")"}, g);
+  if (r.kind === "dual") p.setAttribute("marker-start", "url(#ar-dual)");
+  const hit = sv("path", {d: edgePath(r), class: "ehit"}, g);
+  hit.addEventListener("pointermove", ev => { state.hoverEdge = r; paintMap(); tipAt(ev, [[phrase(r), "v"], [r.kind === "inside" ? "computed here" : r.kind === "facet" ? "from stop 1" : "reversed Schläfli symbol", "t1"]]); });
+  hit.addEventListener("pointerleave", () => { state.hoverEdge = null; paintMap(); hideTip(); });
+  hit.addEventListener("click", () => { showRelation(r); });
+  return {r, g, p};
+});
+const nodeEls = {};
+D.nodes.forEach(n => {
+  const g = sv("g", {class: "node", transform: "translate(" + PX(n.id) + "," + PY(n.id) + ")", tabindex: 0, role: "button", "aria-label": n.name + ", " + n.dim + " dimensions. Open."}, gNodes);
+  sv("circle", {r: NR, fill: "var(--surface)"}, g);
+  const img = sv("image", {x: -(NR - 2), y: -(NR - 2), width: 2 * (NR - 2), height: 2 * (NR - 2), "clip-path": "url(#disc)"}, g);
+  const ring = sv("circle", {r: NR, fill: "none", stroke: "var(--axis)", "stroke-width": 1, class: "ring"}, g);
+  const lab = short(n.id);
+  const words = lab.length > 18 ? [lab.slice(0, lab.lastIndexOf(" ", 18)), lab.slice(lab.lastIndexOf(" ", 18) + 1)] : [lab];
+  words.forEach((w, i) => sv("text", {y: NR + 13 + i * 12, "text-anchor": "middle", class: "nlab"}, g, w));
+  g.addEventListener("pointerenter", ev => { state.hover = n.id; paintMap(); nodeTip(n, ev); });
+  g.addEventListener("pointermove", ev => nodeTip(n, ev));
+  g.addEventListener("pointerleave", () => { state.hover = null; paintMap(); hideTip(); });
+  g.addEventListener("focus", () => { state.hover = n.id; paintMap(); });
+  g.addEventListener("blur", () => { state.hover = null; paintMap(); });
+  g.addEventListener("click", () => selectNode(n.id, true));
+  g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); selectNode(n.id, true); } });
+  nodeEls[n.id] = {g, img, ring};
+});
+function refreshThumbs(){
+  const c = document.createElement("canvas");
+  D.nodes.forEach(n => { render(c, n.id, 0, 0, 2 * (NR - 2), null); nodeEls[n.id].img.setAttribute("href", c.toDataURL()); });
+}
+const visible = r => state.show[r.kind] && (r.kind !== "inside" || state.every || reduced.has(r.i));
+function paintMap(){
+  const focus = state.hoverEdge ? null : (state.hover || state.sel);
+  const near = new Set();
+  edgeEls.forEach(({r, g, p}) => {
+    const vis = visible(r) || state.hoverEdge === r;
+    g.style.display = vis ? "" : "none";
+    if (!vis) return;
+    const on = state.hoverEdge ? state.hoverEdge === r : (!focus || r.a === focus || r.b === focus);
+    p.setAttribute("stroke-opacity", on ? 1 : (state.hover || state.hoverEdge ? 0.1 : 0.28)); p.setAttribute("stroke-width", on && focus ? 2 : 1.4);
+    if (on && focus) { near.add(r.a); near.add(r.b); }
+  });
+  const grp = state.group;
+  D.nodes.forEach(n => {
+    const e = nodeEls[n.id];
+    let o = 1;
+    if (grp) o = n.groups.includes(grp) ? 1 : 0.25;
+    else if (state.hoverEdge) o = (n.id === state.hoverEdge.a || n.id === state.hoverEdge.b) ? 1 : 0.35;
+    else if (state.hover) o = (n.id === focus || near.has(n.id)) ? 1 : 0.35;
+    e.g.style.opacity = o;
+    const isSel = n.id === state.sel, inGrp = grp && n.groups.includes(grp);
+    e.ring.setAttribute("stroke", isSel ? "var(--blue)" : inGrp ? "var(--text)" : "var(--axis)");
+    e.ring.setAttribute("stroke-width", isSel || inGrp ? 2.5 : 1);
+  });
+}
+const tip = document.getElementById("tip"), mapwrap = document.getElementById("mapwrap");
+function tipAt(ev, lines){
+  tip.textContent = ""; lines.forEach(([t, c]) => h("div", {class: c || ""}, tip, t)); tip.style.display = "block";
+  const b = mapwrap.getBoundingClientRect(); let x = ev.clientX - b.left + mapwrap.scrollLeft + 14, y = ev.clientY - b.top + 12;
+  if (ev.clientX - b.left + 320 > b.width) x -= 330; tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+function hideTip(){ tip.style.display = "none"; }
+function nodeTip(n, ev){
+  const links = R.filter(r => r.a === n.id || r.b === n.id);
+  tipAt(ev, [[n.dim + " dimensions · group " + n.group, "t1"], [n.name, "v"],
+    [fmt(n.corners) + " corners, " + fmt(n.edges) + " edges, " + fmt(n.symmetries) + " symmetries"],
+    [links.length + " links (click to open)", "t1"]]);
+}
+
+/* ---------- filters and groups ---------- */
+const filters = document.getElementById("filters");
+h("span", {class: "lab"}, filters, "Show");
+["inside", "facet", "dual"].forEach(k => {
+  const b = h("button", {class: "btn", type: "button", "aria-pressed": "true"}, filters);
+  const key = h("i", {class: "kl"}, b); key.style.background = KIND[k].color; b.appendChild(document.createTextNode(KIND[k].label));
+  b.addEventListener("click", () => { state.show[k] = !state.show[k]; b.setAttribute("aria-pressed", String(state.show[k])); paintMap(); });
+});
+const every = h("button", {class: "btn", type: "button", "aria-pressed": "false"}, filters, "Every corners-inside pair");
+every.addEventListener("click", () => { state.every = !state.every; every.setAttribute("aria-pressed", String(state.every)); paintMap(); });
+h("span", {class: "lab"}, filters, "(off: a link implied by two others is hidden)");
+const gbox = document.getElementById("groups");
+h("span", {class: "small"}, gbox, "Built by reflection group:");
+const allGroups = [...new Set(D.nodes.flatMap(n => n.groups))].sort((a, b) => a.localeCompare(b, "en", {numeric: true}));
+const gbtns = {};
+allGroups.forEach(g => {
+  const b = h("button", {class: "btn", type: "button", "aria-pressed": "false"}, gbox, g + " (" + D.nodes.filter(n => n.groups.includes(g)).length + ")");
+  b.addEventListener("click", () => { state.group = state.group === g ? null : g; for (const k in gbtns) gbtns[k].setAttribute("aria-pressed", String(k === state.group)); paintMap(); });
+  gbtns[g] = b;
+});
+
+/* ---------- detail ---------- */
+const big = document.getElementById("big");
+function drawBig(){ render(big, state.big, state.plane, state.t, big.clientWidth || 460, state.ov); }
+function setBig(id, ov){
+  state.big = id; state.ov = ov; state.plane = 0; state.t = (ov && ov.kind === "dual" && D.pictures[id].n === 3) ? 0.45 : 0;
+  const p = D.pictures[id], pl = document.getElementById("planes"); pl.textContent = ""; h("span", {class: "lab"}, pl, "View");
+  p.planes.forEach((m, i) => {
+    const b = h("button", {class: "btn", type: "button", "aria-pressed": String(i === 0)}, pl, i === 0 ? "Coxeter plane" : "turn by " + m);
+    b.addEventListener("click", () => { state.plane = i; state.t = 0; [...pl.querySelectorAll("button")].forEach((x, j) => x.setAttribute("aria-pressed", String(j === i))); drawBig(); });
+  });
+  const cap = document.getElementById("cap"); cap.textContent = "";
+  if (ov) {
+    const k = h("span", {class: "k"}, cap); k.style.background = KIND[ov.kind].color;
+    cap.appendChild(document.createTextNode(ov.kind === "inside" ? "One of the " + (ov.count != null ? fmt(ov.count) + " " : "") + plural(short(ov.a)) + " inside the " + short(ov.b) + "; its corners and edges in colour."
+      : ov.kind === "facet" ? "One " + (ov.a ? short(ov.a) : ov.a_name) + " facet of the " + short(ov.b) + " (" + fmt(ov.count) + " in all)."
+      : (ov.self_dual ? "The " + short(ov.b) + " and its dual, another " + short(ov.b) : "The " + short(ov.b) + " with its dual, the " + short(ov.a)) + " (in colour), scaled so the edges cross at their midpoints."));
+  } else cap.textContent = short(id) + " in its Coxeter plane.";
+  document.querySelectorAll(".rbtn").forEach(b => b.setAttribute("aria-current", String(ov != null && +b.dataset.rel === ov.i)));
+  drawBig();
+}
+function showRelation(r){
+  if (state.sel !== r.b && state.sel !== r.a) selectNode(r.b, false);
+  setBig(r.b, r);
+  document.getElementById("detailcard").scrollIntoView({behavior: "smooth", block: "nearest"});
+}
+function selectNode(id, scroll){
+  state.sel = id; paintMap(); fillInfo(); setBig(id, null);
+  if (scroll) document.getElementById("detailcard").scrollIntoView({behavior: "smooth", block: "start"});
+}
+function fillInfo(){
+  const n = N[state.sel];
+  document.getElementById("dname").textContent = n.name;
+  document.getElementById("dsub").textContent = n.dim + " dimensions · " + (n.regular ? "regular, Schläfli symbol {" + n.schlafli.join(",") + "}" : "not regular") +
+    " · drawn from stop 1's " + n.construction;
+  const kv = document.getElementById("dkv"); kv.textContent = "";
+  const add = (a, b) => { h("dt", {}, kv, a); h("dd", {}, kv, b); };
+  add("Faces by dimension", n.f_vector.map(fmt).join(", "));
+  add("Symmetries", fmt(n.symmetries));
+  add("Built by", n.groups.join(", ") + " (Coxeter number " + n.coxeter_number + " for " + n.group + ")");
+  if (n.diameter != null) {
+    add("Corner graph", "diameter " + n.diameter + ", " + n.distinct + " distinct eigenvalues");
+    add("Corners are eigenvectors?", n.eigen_corners ? "yes" : "no");
+    add("Stops that stored values", String(n.stops));
+  }
+  const box = document.getElementById("dlists"); box.textContent = "";
+  const list = (title, rs, label) => {
+    if (!rs.length) return;
+    h("h3", {}, box, title);
+    const ul = h("ul", {class: "rl"}, box);
+    rs.forEach(r => { const li = h("li", {}, ul); const b = h("button", {class: "rbtn", type: "button", "data-rel": r.i}, li, label(r)); b.addEventListener("click", () => setBig(r.b, r)); });
+  };
+  const id = n.id, byDim = (a, b) => ((N[a.a] || {dim: 0}).dim - (N[b.a] || {dim: 0}).dim) || ((b.count || 0) - (a.count || 0));
+  list("Hidden inside it", R.filter(r => r.kind === "inside" && r.b === id).sort(byDim), r => (r.count != null ? fmt(r.count) + " × " : "at least one ") + short(r.a));
+  list("It hides inside", R.filter(r => r.kind === "inside" && r.a === id).sort((a, b) => N[a.b].dim - N[b.b].dim), r => "the " + short(r.b) + (r.count != null ? " (" + fmt(r.count) + " copies)" : " (count not finished)"));
+  list("Its facets", R.filter(r => r.kind === "facet" && r.b === id), r => fmt(r.count) + " × " + (r.a ? short(r.a) : r.a_name));
+  list("It is a facet of", R.filter(r => r.kind === "facet" && r.a === id), r => "the " + short(r.b) + " (" + fmt(r.count) + " of them)");
+  list("Dual", R.filter(r => r.kind === "dual" && r.b === id), r => r.self_dual ? "self-dual: drawn with its twin" : "the " + short(r.a));
+  if (!box.childNodes.length) h("p", {class: "muted"}, box, "No links to the other shapes on the map.");
+}
+const turnBtn = document.getElementById("turn"); let raf = null, last = 0;
+turnBtn.addEventListener("click", () => {
+  state.turning = !state.turning; turnBtn.setAttribute("aria-pressed", String(state.turning));
+  if (state.turning) { last = performance.now(); raf = requestAnimationFrame(step); } else cancelAnimationFrame(raf);
+});
+const slow = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function step(now){ state.t += Math.min(0.05, (now - last) / 1000) * (slow ? 0.15 : 0.35); last = now; drawBig(); if (state.turning) raf = requestAnimationFrame(step); }
+
+/* ---------- checks ---------- */
+(function(){
+  const say = {D1: "Duals: the reversed symbol, with the faces reversed, built by the other end node", F1: "Facets: the symbol without its last entry",
+    C1: "Three dimensions: 2 tetrahedra in the cube, 5 cubes and 10 tetrahedra in the dodecahedron, 3 squares in the octahedron",
+    C2: "Four dimensions: the nest from 16-cell to 120-cell, with counts", C3: "Cubes, orthoplexes, simplices: Hadamard's rule and the families",
+    C4: "Inside E8's shape: the 24-cell family yes, five-fold shapes and simplices no", C5: "Permutohedra: facets of the next, not inside it"};
+  const ul = document.getElementById("checks");
+  Object.entries(D.checks).forEach(([k, c]) => {
+    const li = h("li", {}, ul); h("span", {class: "st"}, li, k + (c.held ? " held" : " FAILED")); li.appendChild(document.createTextNode(say[k] || ""));
+    const bad = c.parts ? Object.entries(c.parts).filter(([, v]) => !v).map(([p]) => p) : [];
+    if (bad.length) h("div", {class: "small"}, li, "Did not hold: " + bad.join("; ") + ".");
+  });
+})();
+
+/* ---------- facts ---------- */
+(function(){
+  const ul = document.getElementById("facts"), add = t => h("li", {}, ul, t);
+  const c = (a, b) => { const r = R.find(x => x.kind === "inside" && x.a === a && x.b === b); return r ? (r.count != null ? fmt(r.count) : "at least one") : "none"; };
+  add("Every regular shape's dual is a regular shape, and its facets are the regular shape one dimension down (D1 and F1 held for all 23).");
+  add("The 600-cell holds " + c("4d-0007", "4d-0020") + " 24-cells, " + c("4d-0004", "4d-0020") + " tesseracts and " + c("4d-0002", "4d-0020") + " 16-cells; the 120-cell holds " + c("4d-0020", "4d-0031") + " 600-cells, " + c("4d-0007", "4d-0031") + " 24-cells and " + c("4d-0001", "4d-0031") + " 5-cells.");
+  add("E8's shape holds " + c("4d-0007", "8d-0011") + " 24-cells, " + c("4d-0004", "8d-0011") + " tesseracts and the 8-orthoplex (count not finished), but no 600-cell and no simplex of 3 or more dimensions.");
+  add("The cube holds 2 tetrahedra; the dodecahedron " + c("3d-0003", "3d-0007") + " cubes and " + c("3d-0001", "3d-0007") + " tetrahedra; the icosahedron and octahedron hold no 3D shape.");
+  add("An orthoplex hides in the same-dimension cube only in dimensions 4 and 8, a simplex only in 3 and 7 (" + c("7d-0001", "7d-0012") + " 7-simplices in the 7-cube). A cube hides in a cube of twice or more its dimension: " + c("3d-0003", "6d-0010") + " cubes in the 6-cube.");
+  add("Each permutohedron is a facet of the next: " + R.filter(r => r.kind === "facet" && ["4d-0019", "5d-0045"].includes(r.b) && r.a && r.a !== "2d-0002").map(r => fmt(r.count) + " \u00d7 " + short(r.a) + " in the " + short(r.b)).join("; ") + ".");
+})();
+
+/* ---------- tables ---------- */
+(function(){
+  const t = document.getElementById("trel");
+  const hr = h("tr", {}, h("thead", {}, t)); [["Kind", ""], ["Part", ""], ["Whole", ""], ["Count", "n"], ["Source", ""]].forEach(([c, k]) => h("th", {class: k, scope: "col"}, hr, c));
+  const tb = h("tbody", {}, t);
+  R.forEach(r => { const tr = h("tr", {}, tb);
+    [[KIND[r.kind].label, ""], [r.a ? N[r.a] ? N[r.a].name : r.a : r.a_name, ""], [N[r.b].name, ""], [r.kind === "dual" ? (r.self_dual ? "self" : "") : (r.count != null ? fmt(r.count) : "not finished"), "n"], [r.source || "", ""]]
+      .forEach(([v, k]) => h("td", {class: k}, tr, v)); });
+  const t2 = document.getElementById("tsearch");
+  const hr2 = h("tr", {}, h("thead", {}, t2)); [["Smaller", ""], ["Larger", ""], ["Outcome", ""], ["Steps", "n"]].forEach(([c, k]) => h("th", {class: k, scope: "col"}, hr2, c));
+  const tb2 = h("tbody", {}, t2);
+  D.searches.filter(s => !s.complete).forEach(s => { const tr = h("tr", {}, tb2);
+    [[N[s.a].name, ""], [N[s.b].name, ""], [s.found ? "found; count not finished" : "undecided: none found before the budget ran out", ""], [fmt(s.steps), "n"]].forEach(([v, k]) => h("td", {class: k}, tr, v)); });
+})();
+
+refreshThumbs();
+const q = new URLSearchParams(location.search);
+selectNode(q.get("shape") && N[q.get("shape")] ? q.get("shape") : "4d-0020", false);
+if (q.get("rel") != null && R[+q.get("rel")]) showRelation(R[+q.get("rel")]);
+window.addEventListener("resize", () => drawBig());
+})();
+</script>
+</body>
+</html>

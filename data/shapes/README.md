@@ -20,3 +20,13 @@ The 27 shapes: the 23 regular polytopes of dimensions 3 to 8 in stop 1's catalog
   eigenplanes of the group's Coxeter element (the first two = the Coxeter plane).
 
 Reproduce: `uv run python scripts/shapes_data.py && uv run python scripts/shapes_page.py` (a few seconds, one process).
+
+## Relations (scripts/relations_data.py; predictions docs/shapes/relations-predictions.md; report docs/shapes/relations-report.md)
+
+- relations.json: 31 shapes (the 27 plus the 3-, 4-, 5-, 6-gon) with coordinates and Coxeter-plane bases; every link
+  (facet from stop 1, dual by the reversed symbol, corners inside by search) with the corner indices for drawing one
+  shape inside the other; and every corners-inside search with its outcome and steps.
+- relations_checks.json: D1, F1, C1-C5. 5 of 7 held; C2 and C3 failed (kept).
+- Page: docs/shapes/shape-explorer.html (scripts/explorer_page.py, scripts/explorer_template.html).
+
+Reproduce: `uv run python scripts/relations_data.py && uv run python scripts/explorer_page.py` (about 75 seconds, one process).
