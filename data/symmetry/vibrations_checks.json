@@ -1,0 +1,28 @@
+{
+ "checks": [
+  {
+   "check": "V1",
+   "statement": "symmetric movement fields: dimension = rings, K = L x I on them, eigenvalues in L with multiplicity >= d",
+   "cases_checked": 373,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "V2",
+   "statement": "simple shapes: mu = 2 gamma_min (the floor is reached) (less sure)",
+   "cases_checked": 83,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "V3",
+   "statement": "simple non-simplex: 2 gamma_min = smallest symmetric eigenvalue = lambda_2; simplices: 2 gamma_min below it",
+   "cases_checked": 83,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ]
+}

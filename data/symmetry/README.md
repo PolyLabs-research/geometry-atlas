@@ -15,3 +15,9 @@ Predictions and amendment: docs/symmetry/spectral-predictions.md. Report: docs/s
   eigenvalue and residual, breathing quotient and residual (elasticity), smallest nonzero frequency of the spring network (mechanics, where computed).
 - spectral_checks.json: D1-D3 (D1 and D3 failed, kept; D2 held). spectral_amendment.json: A1 (one-orbit rule) and A2 (mechanics on large simple shapes),
   both held. spectral_rule.parquet: the one-orbit rule per shape.
+
+## Why simple shapes vibrate at lambda_2 (scripts/vibrations_data.py; docs/symmetry/vibrations-predictions.md; vibrations-report.md)
+
+- vibrations_shapes.parquet: per shape (373): number of rings, dimension of the symmetric movement fields, residual of K - L x I on them,
+  their eigenvalues and those eigenvalues' multiplicities in L, lambda_2; for simple shapes the corner floor gamma_min and the slowest vibration mu.
+- vibrations_checks.json: V1-V3, all held.
