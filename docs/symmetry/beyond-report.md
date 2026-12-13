@@ -47,9 +47,12 @@ For the uniform shapes themselves, Izmestiev's matrix has unequal edge weights e
 shapes proportional to 2.3e-15, the other 34 at least 0.017 away). That is the earlier finding (control = elasticity iff one
 diagram orbit) seen from a new side.
 
-The argument also works with any positive weights on the edge kinds. If it is right, it settles Ivrissimtzis and Peyerimhoff's
-Remark 1.11(a) (multiplicity = rank for every finite irreducible Coxeter group). I did not find it in the two papers I read; it may
-be known elsewhere.
+The argument also works with any positive weights on the edge kinds. Correction after the literature check
+(docs/symmetry/beyond-literature.md): for the all-rings shapes this was already known. Ivrissimtzis and Peyerimhoff (2013) have
+step 1 and P, and Ivrissimtzis, Lange, Liu and Peyerimhoff (2024) settled their Remark 1.11(a) with Izmestiev's corank. An earlier
+version of this paragraph said our argument "settles" that remark; that was wrong. What the argument adds is every other ring
+pattern. That answers Winter's Question 3.20 for all Wythoffian polytopes of irreducible groups, and four of our drawings answer
+his Question 3.19 in the negative (see the literature note).
 
 ## Outside the catalogue: what each ingredient does
 
