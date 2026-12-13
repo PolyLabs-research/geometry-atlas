@@ -1,0 +1,36 @@
+{
+ "checks": [
+  {
+   "check": "I1",
+   "statement": "local method = global method on 3D and 4D shapes (uniform and R*), relative 1e-9",
+   "cases_checked": 112,
+   "held": true,
+   "worst": 3.278617782506968e-13,
+   "failures": []
+  },
+  {
+   "check": "I2",
+   "statement": "5D-8D: balance, one positive eigenvalue, corank exactly d (uniform and R*)",
+   "cases_checked": 634,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "I3",
+   "statement": "5D-8D: R*'s weights all equal and diagonal/weight = lambda_2 - degree",
+   "cases_checked": 317,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "I4",
+   "statement": "5D-8D: uniform shape's weights all equal exactly when the one-orbit rule holds",
+   "cases_checked": 317,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ]
+}

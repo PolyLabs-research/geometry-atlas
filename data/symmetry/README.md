@@ -66,3 +66,11 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - convexity_logmap.parquet: grand antiprism, 2,401 weightings on a log scale (the end kind fixed at 1): drawing angle, P, lambda_2,
   multiplicity, and convexity by exact hulls (KB2).
 - convexity_amendment2.json: KB1 (convex range = arc, 0.02-degree scan) and KB2, and the single-kind drawings.
+
+## Izmestiev's matrix in dimensions 5-8 (scripts/izmestiev_high.py; docs/symmetry/izmestiev-high-predictions.md, izmestiev-high-report.md)
+
+- izmestiev_high.parquet: per catalogue shape of dimension 5-8 (317): degree, edge kinds, one-orbit rule, lambda_2; for the uniform shape (X_) and
+  the slowest symmetric drawing (R_): balance residual, inertia test (positive top, kernel residual, largest eigenvalue on the rest), weight
+  ratio across kinds, spread within kinds, facets at a corner, largest polar face; for R also diagonal/weight against lambda_2 - degree.
+- izmestiev_high_checks.json: I1-I4 (all held after amendment 1); izmestiev_high_firstrun.parquet and izmestiev_high_checks_firstrun.json: the
+  first run, where I2's eigenvalue counting failed.

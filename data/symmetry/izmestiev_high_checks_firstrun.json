@@ -1,0 +1,169 @@
+{
+ "checks": [
+  {
+   "check": "I1",
+   "statement": "local method = global method on 3D and 4D shapes (uniform and R*), relative 1e-9",
+   "cases_checked": 112,
+   "held": true,
+   "worst": 3.278617782506968e-13,
+   "failures": []
+  },
+  {
+   "check": "I2",
+   "statement": "5D-8D: balance, one positive eigenvalue, corank exactly d (uniform and R*)",
+   "cases_checked": 634,
+   "held": false,
+   "failures": [
+    [
+     "5d-0001",
+     "X",
+     3.837457064962589e-16,
+     {
+      "top": 1.2,
+      "zeros": 4,
+      "next_after_zeros": null
+     },
+     1.906586229693902e-15
+    ],
+    [
+     "5d-0001",
+     "R",
+     1.1315267577967014e-16,
+     {
+      "top": 1.1999999999999995,
+      "zeros": 4,
+      "next_after_zeros": null
+     },
+     1.9065862296939077e-15
+    ],
+    [
+     "5d-0053",
+     "X",
+     1.605317079232904e-16,
+     {
+      "top": 0.03333333333333455,
+      "zeros": 4,
+      "next_after_zeros": -0.04531998126524404
+     },
+     0.0
+    ],
+    [
+     "5d-0053",
+     "R",
+     7.008818970709425e-17,
+     {
+      "top": 0.03044818699548889,
+      "zeros": 4,
+      "next_after_zeros": -0.03970738428869633
+     },
+     0.0
+    ],
+    [
+     "5d-0054",
+     "X",
+     9.113514879089333e-17,
+     {
+      "top": 0.02615888978728552,
+      "zeros": 4,
+      "next_after_zeros": -0.03229741200612224
+     },
+     4.101586276566991e-16
+    ],
+    [
+     "5d-0055",
+     "X",
+     0.0,
+     {
+      "top": 0.03649702311350748,
+      "zeros": 4,
+      "next_after_zeros": -0.04759170105170068
+     },
+     1.0346370910895373e-15
+    ],
+    [
+     "5d-0056",
+     "X",
+     1.399802676027094e-16,
+     {
+      "top": 0.04002356367421395,
+      "zeros": 4,
+      "next_after_zeros": -0.05524896760420747
+     },
+     5.147002223395625e-16
+    ],
+    [
+     "5d-0056",
+     "R",
+     9.098089093925015e-17,
+     {
+      "top": 0.03738119071063602,
+      "zeros": 4,
+      "next_after_zeros": -0.049086425274032515
+     },
+     9.549093571505191e-15
+    ],
+    [
+     "5d-0057",
+     "X",
+     1.5906794646943947e-16,
+     {
+      "top": 0.03143299059372221,
+      "zeros": 4,
+      "next_after_zeros": -0.03890939266744523
+     },
+     2.7726644448899132e-15
+    ],
+    [
+     "5d-0058",
+     "X",
+     8.422855970516389e-17,
+     {
+      "top": 0.021439841607323713,
+      "zeros": 4,
+      "next_after_zeros": -0.027777720891485665
+     },
+     0.0
+    ],
+    [
+     "5d-0058",
+     "R",
+     4.183839647808391e-16,
+     {
+      "top": 0.01957739348193541,
+      "zeros": 4,
+      "next_after_zeros": -0.02410635355648455
+     },
+     0.0
+    ],
+    [
+     "6d-0001",
+     "X",
+     2.6029515848558146e-16,
+     {
+      "top": 1.1666666666666665,
+      "zeros": 5,
+      "next_after_zeros": null
+     },
+     1.7051422899815924e-15
+    ]
+   ],
+   "failure_count": 247
+  },
+  {
+   "check": "I3",
+   "statement": "5D-8D: R*'s weights all equal and diagonal/weight = lambda_2 - degree",
+   "cases_checked": 317,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "I4",
+   "statement": "5D-8D: uniform shape's weights all equal exactly when the one-orbit rule holds",
+   "cases_checked": 317,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ]
+}
