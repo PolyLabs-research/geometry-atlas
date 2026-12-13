@@ -1,0 +1,384 @@
+{
+ "A4": {
+  "D1": {
+   "order": 60,
+   "dets": [
+    "1"
+   ],
+   "distinct_points": 60,
+   "barycenter_zero": true,
+   "held": true
+  },
+  "D2": {
+   "closed": true,
+   "f_vector": [
+    60,
+    270,
+    300,
+    90
+   ],
+   "edges": 270,
+   "edges_equal_Gplus": true,
+   "facet_sizes": {
+    "4": 60,
+    "6": 20,
+    "12": 10
+   },
+   "candidate_mismatches": 0,
+   "held": true
+  },
+  "D3": {
+   "T_char_poly": [
+    "24",
+    "36",
+    "-10",
+    "-6",
+    "1"
+   ],
+   "integer": true,
+   "factors": [
+    [
+     -4,
+     -6,
+     1
+    ],
+    [
+     -6,
+     0,
+     1
+    ]
+   ],
+   "theta2_min_poly": [
+    -4,
+    -6,
+    1
+   ],
+   "theta2": "6.60555127546398929311",
+   "eigen_equation_exact": true,
+   "rank4": true,
+   "held": true
+  },
+  "D4": {
+   "t1": "6605551/1000000",
+   "t2": "412847/62500",
+   "t1_below": true,
+   "t2_above": true,
+   "blocks": 1,
+   "block_size": 60,
+   "above_t1": 5,
+   "above_t2": 1,
+   "held": true
+  },
+  "D5": {
+   "closed": true,
+   "f_vector": [
+    60,
+    270,
+    300,
+    90
+   ],
+   "edges_equal_G": true,
+   "same_facets_as_seed_hull": true,
+   "facet_sizes": {
+    "4": 60,
+    "6": 20,
+    "12": 10
+   },
+   "candidate_mismatches": 0,
+   "held": true
+  },
+  "D6": {
+   "distinct_values": 4,
+   "pairs_per_value": [
+    [
+     "12",
+     "34"
+    ],
+    [
+     "23"
+    ],
+    [
+     "14"
+    ],
+    [
+     "13",
+     "24"
+    ]
+   ],
+   "entries": [
+    0.011881679247503083,
+    0.01584223899667078,
+    0.017822518871254626,
+    0.023763358495006166
+   ],
+   "increasing_exact": true,
+   "max_min_ratio_30_digits": "2",
+   "ratio_squared_exact": [
+    "4",
+    "0"
+   ],
+   "float_crosscheck_rel_diff": 1.970998075091815e-15,
+   "float_spread_within_orbits": 3.722996364062317e-15,
+   "held": true
+  }
+ },
+ "B4": {
+  "D1": {
+   "order": 192,
+   "dets": [
+    "1"
+   ],
+   "distinct_points": 192,
+   "barycenter_zero": true,
+   "held": true
+  },
+  "D2": {
+   "closed": true,
+   "f_vector": [
+    192,
+    864,
+    944,
+    272
+   ],
+   "edges": 864,
+   "edges_equal_Gplus": true,
+   "facet_sizes": {
+    "4": 192,
+    "6": 32,
+    "8": 24,
+    "12": 16,
+    "24": 8
+   },
+   "candidate_mismatches": 0,
+   "held": true
+  },
+  "D3": {
+   "T_char_poly": [
+    "40",
+    "50",
+    "-7",
+    "-8",
+    "1"
+   ],
+   "integer": true,
+   "factors": [
+    [
+     40,
+     50,
+     -7,
+     -8,
+     1
+    ]
+   ],
+   "theta2_min_poly": [
+    40,
+    50,
+    -7,
+    -8,
+    1
+   ],
+   "theta2": "8.01764942236593041849",
+   "eigen_equation_exact": true,
+   "rank4": true,
+   "held": true
+  },
+  "D4": {
+   "t1": "8017649/1000000",
+   "t2": "160353/20000",
+   "t1_below": true,
+   "t2_above": true,
+   "blocks": 8,
+   "block_size": 24,
+   "above_t1": 5,
+   "above_t2": 1,
+   "held": true
+  },
+  "D5": {
+   "closed": true,
+   "f_vector": [
+    192,
+    864,
+    944,
+    272
+   ],
+   "edges_equal_G": true,
+   "same_facets_as_seed_hull": true,
+   "facet_sizes": {
+    "4": 192,
+    "6": 32,
+    "8": 24,
+    "12": 16,
+    "24": 8
+   },
+   "candidate_mismatches": 0,
+   "held": true
+  },
+  "D6": {
+   "distinct_values": 6,
+   "pairs_per_value": [
+    [
+     "12"
+    ],
+    [
+     "34"
+    ],
+    [
+     "23"
+    ],
+    [
+     "14"
+    ],
+    [
+     "24"
+    ],
+    [
+     "13"
+    ]
+   ],
+   "entries": [
+    0.0002416665336004563,
+    0.00025003189393368625,
+    0.0003265603762544727,
+    0.0003700653569153481,
+    0.0004743970581229774,
+    0.0005094832698633404
+   ],
+   "increasing_exact": true,
+   "max_min_ratio_30_digits": "2.108207794736119580547255623436",
+   "ratio_squared_exact": [
+    "4225240/1207801",
+    "1896830/1207801",
+    "603359/1207801",
+    "-102544/1207801"
+   ],
+   "float_crosscheck_rel_diff": 7.324396570938098e-16,
+   "float_spread_within_orbits": 2.8185660678252816e-15,
+   "held": true
+  }
+ },
+ "F4": {
+  "D1": {
+   "order": 576,
+   "dets": [
+    "1"
+   ],
+   "distinct_points": 576,
+   "barycenter_zero": true,
+   "held": true
+  },
+  "D2": {
+   "closed": true,
+   "f_vector": [
+    576,
+    2592,
+    2832,
+    816
+   ],
+   "edges": 2592,
+   "edges_equal_Gplus": true,
+   "facet_sizes": {
+    "4": 576,
+    "6": 192,
+    "24": 48
+   },
+   "candidate_mismatches": 0,
+   "held": true
+  },
+  "D3": {
+   "T_char_poly": [
+    "14",
+    "44",
+    "-10",
+    "-8",
+    "1"
+   ],
+   "integer": true,
+   "factors": [
+    [
+     14,
+     44,
+     -10,
+     -8,
+     1
+    ]
+   ],
+   "theta2_min_poly": [
+    14,
+    44,
+    -10,
+    -8,
+    1
+   ],
+   "theta2": "8.54524030348946427413",
+   "eigen_equation_exact": true,
+   "rank4": true,
+   "held": true
+  },
+  "D4": {
+   "t1": "213631/25000",
+   "t2": "8545241/1000000",
+   "t1_below": true,
+   "t2_above": true,
+   "blocks": 8,
+   "block_size": 72,
+   "above_t1": 5,
+   "above_t2": 1,
+   "held": true
+  },
+  "D5": {
+   "closed": true,
+   "f_vector": [
+    576,
+    2592,
+    2832,
+    816
+   ],
+   "edges_equal_G": true,
+   "same_facets_as_seed_hull": true,
+   "facet_sizes": {
+    "4": 576,
+    "6": 192,
+    "24": 48
+   },
+   "candidate_mismatches": 0,
+   "held": true
+  },
+  "D6": {
+   "distinct_values": 4,
+   "pairs_per_value": [
+    [
+     "12",
+     "34"
+    ],
+    [
+     "23"
+    ],
+    [
+     "14"
+    ],
+    [
+     "13",
+     "24"
+    ]
+   ],
+   "entries": [
+    2.6937180311115952e-05,
+    3.482689775819706e-05,
+    4.1669613420723854e-05,
+    5.3874360622231905e-05
+   ],
+   "increasing_exact": true,
+   "max_min_ratio_30_digits": "2.000000000000000000000000000000",
+   "ratio_squared_exact": [
+    "4",
+    "0",
+    "0",
+    "0"
+   ],
+   "float_crosscheck_rel_diff": 1.4635694261559652e-15,
+   "float_spread_within_orbits": 6.206777578643803e-14,
+   "held": true
+  }
+ },
+ "seconds": 3.6
+}

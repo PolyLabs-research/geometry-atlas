@@ -89,3 +89,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - certificate_ga.json: C1-C6 (all held) with the exact values (a, b, Delta, the quartic of theta_2, the two squared edge entries in K).
 - certificate_ga_firstrun.json: the first run, all held, but the ratio was evaluated coefficient by coefficient in floating point and lost
   four digits (1.569449 instead of 1.569171); values are now evaluated to 60 digits.
+
+## Exact certificates for the A4+, B4+, F4+ orbit polytopes (scripts/certify_orbits.py; docs/symmetry/certificate-4d-predictions.md, certificate-4d-report.md)
+
+- certificate_orbits.json: per group, D1-D6 (all held): group order, seed hull (f-vector, facet sizes, edges = G+), the characteristic
+  polynomial of T and its factors, theta_2, exact inertia counts, the theta_2-realization's hull, and the exact squared Izmestiev entries per
+  pair (i, j) with the max/min ratio.
