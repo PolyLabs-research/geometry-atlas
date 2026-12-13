@@ -1,0 +1,44 @@
+{
+ "checks": [
+  {
+   "check": "T1",
+   "statement": "in a layer with a carry at height h, every corner has a mixed node at height h",
+   "cases_checked": 553,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "T2",
+   "statement": "a corner skipping carry height h has a mixed alike node there; inside it, shuffles per lower height are multiples of p, at least p",
+   "cases_checked": 219,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "T3",
+   "statement": "height 1 is never skipped; so no skipping for p = 5, 7 in cubes to n = 20",
+   "cases_checked": 258,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "T4",
+   "statement": "fewest shuffles among skipping corners = carries + p - 1 (less sure)",
+   "cases_checked": 146,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ],
+ "read_not_predicted": {
+  "skipping_corners_by_prime": {
+   "2": 184964,
+   "3": 16200,
+   "5": 0,
+   "7": 0
+  }
+ }
+}

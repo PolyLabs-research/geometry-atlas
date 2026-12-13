@@ -24,3 +24,9 @@ Page: docs/pascal/pascal-cube.html (scripts/pascal_page.py, scripts/pascal_templ
   one cheapest corner built from the digits (as a bit mask, first coordinate = lowest bit) and its stabilizer's order.
 - forests_checks.json: F1 to F9, all held; read-only figures (corners alike at a carry level, cheapest corners).
 - Page: docs/pascal/forests.html (scripts/forests_page.py, scripts/forests_template.html).
+
+## Round 3b: where the extra shuffles go (scripts/trading_data.py; docs/pascal/trading-predictions.md; docs/pascal/trading-report.md)
+
+- trading_layers.parquet: per prime, cube dimension (1 to 20) and layer: carries, corners skipping a carry level, which heights they
+  skip, the fewest shuffles among them, their extra shuffles over the carries, and how far below the skipped level the replacements sit.
+- trading_checks.json: T1 to T4, all held.

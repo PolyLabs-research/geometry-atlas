@@ -126,6 +126,7 @@ code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
       <span><i class="kd" style="border:1.5px solid var(--axis);background:var(--surface)"></i>a zero</span>
       <span><i class="kd" style="background:var(--orange)"></i>shuffled node: its branches differ</span>
       <span><i class="kb"></i>height where the addition carries</span>
+      <span><i class="kd" style="border:2.5px solid var(--orange);background:var(--surface)"></i>skipped carry: a mixed block whose branches look alike</span>
     </div>
     <div id="panels"></div>
   </section>
@@ -136,6 +137,19 @@ code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
     <div class="fact" id="factor"></div>
     <div class="fact" id="factor2"></div>
     <p class="small" id="factornote"></p>
+  </section>
+
+  <section class="card" aria-labelledby="s4" id="sec4">
+    <h2 id="s4">Where the extra shuffles go</h2>
+    <p class="sub">A corner can skip a carry level: the block there is mixed, but its p branches look alike. Then each branch is itself mixed,
+    so the corner is shuffled inside every branch instead, p times as often, lower down. The lowest level can never be skipped, because p single
+    coordinates holding both ones and zeros always differ. So skipping costs at least p &minus; 1 extra shuffles, and in every layer the cheapest skipping corner pays exactly that.</p>
+    <div class="fg" style="margin-bottom:10px"><span class="lab">Load an example</span>
+      <button class="btn" type="button" id="ex1">4-cube, corner 1010 (p = 2)</button>
+      <button class="btn" type="button" id="ex2">9-cube, corner 100100100 (p = 3)</button>
+      <button class="btn" type="button" id="ex3">8-cube, corner 10101010 (p = 2)</button></div>
+    <p class="sub" style="margin-top:4px">Extra shuffles over the carries, among all corners that skip a carry level, every cube to dimension 20:</p>
+    <div class="fg" id="extrabars" style="align-items:flex-start;gap:24px"></div>
   </section>
 
   <section class="card" aria-labelledby="s3">
@@ -152,6 +166,8 @@ code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
     <h2 id="ck">Checks written down before the code ran</h2>
     <p class="sub">docs/pascal/forests-predictions.md. Every corner of every n-cube for n up to 20 and the primes 2, 3, 5, 7; the formula to n = 64 for six primes; every prime to 19 for the product.</p>
     <ul class="checks" id="checks"></ul>
+    <h3>Where the extra shuffles go (docs/pascal/trading-predictions.md)</h3>
+    <ul class="checks" id="checks2"></ul>
   </section>
 
   <section class="card" aria-labelledby="rd">
@@ -161,7 +177,7 @@ code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
       <div><h3>What I read into it</h3>
         <ul>
           <li>Adding in base p is assembling forests. The ones of a cheapest corner fill whole subtrees shaped like k's digits, the zeros fill subtrees shaped like n &minus; k's digits, and each carry joins p subtrees of one height into a block one level up that belongs to neither. Those joins are the only places the corner gets shuffled.</li>
-          <li>"Can't avoid being shuffled" is true of the layer, not of every corner. A corner can be alike at a carry level, but such a corner is never among the cheapest: it pays with extra shuffles elsewhere (in the 4-cube example, two shuffles one level down instead of one at the carry). The cheap way is one shuffle per carry.</li>
+          <li>"Can't avoid being shuffled" is true of the layer, not of every corner. A corner can skip a carry level by making the merging block's branches look alike, but each branch then needs its own shuffle lower down: one shuffle becomes at least p. The cheapest corners never skip.</li>
           <li>The layer's size C(n, k) is a list of these forced shuffles, one entry per prime: C(n, k) = &prod; p<sup>carries for p</sup>. Each prime reads the same cube as its own forest. In that sense the factorisation of C(n, k) is a record of how the layer looks to each prime.</li>
           <li>At bottom this is the p-adic view: for a prime, whole numbers sit on a tree whose levels are the powers of p, and closeness means sharing a long branch. From memory (Ostrowski), the usual size on the number line and one such tree for each prime are the only ways to measure the rational numbers.</li>
         </ul>
@@ -233,6 +249,14 @@ function analyse(corner, n, p){
   });
   return {trees, nodes, shuffled, byH};
 }
+function skips(A, hts, p){
+  const out = [];
+  hts.forEach(hh => { if (A.byH[hh]) return;
+    A.nodes.filter(nd => nd.h === hh && nd.w > 0 && nd.w < nd.size && !nd.shuffled).forEach(nd => {
+      let inside = 0; const walk = x => { if (x.h > 0) { if (x.shuffled && x !== nd) inside++; x.kids.forEach(walk); } }; walk(nd);
+      nd.skipMark = inside; out.push({h: hh, node: nd, inside}); }); });
+  return out;
+}
 function cheapest(n, p, k){
   const trees = forest(n, p), cost = (hh, w) => (w === 0 || w === Math.pow(p, hh)) ? 0 : hh - vp(w, p);
   const T = trees.length, INF = 1e9, best = []; for (let i = 0; i <= T; i++) best.push(new Array(k + 1).fill(INF)); best[T][0] = 0;
@@ -263,8 +287,8 @@ themeBtn.addEventListener("click", () => { mode = (mode + 1) % 3;
   themeBtn.textContent = "Theme: " + modes[mode]; drawAll(); });
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => drawAll());
 (function(){
-  const box = document.getElementById("tiles"), R = D.read, held = D.checks.filter(c => c.held).length;
-  [["Checks held", String(held), " of " + D.checks.length, "written down before the code ran"],
+  const box = document.getElementById("tiles"), R = D.read, allC = D.checks.concat(D.trading.checks), held = allC.filter(c => c.held).length;
+  [["Checks held", String(held), " of " + allC.length, "two rounds, each written down before its code ran"],
    ["Corners checked", fmt(R.corners_total), "", "every corner of every n-cube to n = 20, four primes"],
    ["Cheapest corners", fmt(R.cheapest_corners_total), "", "all shuffled exactly at the carry levels"],
    ["Corners that dodge a carry level", (100 * (1 - R.of_them_shuffled_at_every_carry_level / R.corners_in_layers_with_a_carry)).toFixed(1) + "%", "",
@@ -311,6 +335,9 @@ function drawPanels(){
     const res2 = h("div", {class: "res"}, left), byH = Object.entries(A.byH).map(([hh, m]) => m + " at height " + hh).join(", ");
     const b = h("b", {}, res2, "This corner: shuffled " + A.shuffled + " time" + (A.shuffled === 1 ? "" : "s"));
     res2.appendChild(document.createTextNode((A.shuffled ? " (" + byH + ")" : "") + ", orbit " + fmt(Math.pow(p, A.shuffled)) + " corners" + (A.shuffled === c ? ": cheapest." : ".")));
+    const sk = skips(A, ci.hts, p);
+    if (sk.length) { const byh = {}; sk.forEach(x => { byh[x.h] = (byh[x.h] || 0) + x.inside; });
+      h("div", {class: "res"}, left, Object.entries(byh).map(([hh, m]) => "Skips the carry at height " + hh + ": inside the skipped block" + (sk.filter(x => x.h === +hh).length > 1 ? "s" : "") + " it is shuffled " + m + " times lower down (a multiple of " + p + "), not once at the carry.").join(" ")); }
     const listed = Math.pow(p, A.shuffled) <= 70000 ? orbitByListing(corner, n, p, 70001) : null;
     h("div", {class: "small"}, left, listed == null ? "Orbit too large to list here." : "Checked by listing the orbit: " + fmt(listed) + " corners" + (listed === Math.pow(p, A.shuffled) ? " ✓" : " — DISAGREES"));
     const btn = h("button", {class: "btn", type: "button", style: "margin-top:6px"}, left, "cheapest for " + p);
@@ -339,9 +366,11 @@ function drawPanels(){
         if (sx >= 16) sv("text", {x: X(nd.a), y: Y(0) + 20, "text-anchor": "middle"}, svg, String(nd.a + 1));
       } else {
         const whole1 = nd.w === nd.size, whole0 = nd.w === 0;
-        const e = sv("circle", {cx: nx(nd), cy: Y(nd.h), r: nd.shuffled ? 6.5 : 4.5, fill: nd.shuffled ? "var(--orange)" : whole1 ? "var(--blue)" : whole0 ? "var(--axis)" : "var(--text2)", stroke: "var(--surface)", "stroke-width": 2}, svg);
+        const skipped = nd.skipMark != null;
+        const e = sv("circle", {cx: nx(nd), cy: Y(nd.h), r: nd.shuffled || skipped ? 6.5 : 4.5, fill: nd.shuffled ? "var(--orange)" : skipped ? "var(--surface)" : whole1 ? "var(--blue)" : whole0 ? "var(--axis)" : "var(--text2)",
+          stroke: skipped ? "var(--orange)" : "var(--surface)", "stroke-width": skipped ? 2.5 : 2}, svg);
         e.addEventListener("pointermove", ev => show(ev, [["height " + nd.h + ": coordinates " + (nd.a + 1) + "–" + (nd.b + 1), "t1"],
-          [nd.shuffled ? "shuffled: its branches differ" : whole1 ? "whole: all ones" : whole0 ? "whole: all zeros" : "alike: every branch marked the same way", "v"],
+          [nd.shuffled ? "shuffled: its branches differ" : nd.skipMark != null ? "skipped carry: mixed, branches alike; " + nd.skipMark + " shuffles inside, lower down" : whole1 ? "whole: all ones" : whole0 ? "whole: all zeros" : "alike: every branch marked the same way", "v"],
           ["ones in each branch: " + nd.branchW.join(", "), "t1"]]));
         e.addEventListener("pointerleave", () => tip.style.display = "none");
       }
@@ -368,6 +397,32 @@ function drawFactor(){
   document.getElementById("factornote").textContent = (prodC === C ? "The product of the forced shuffles equals the layer's size, as it must (F9). " : "MISMATCH between the product and C(n, k). ") +
     (all ? "This corner is cheapest for every prime at once." : "Outlined: primes for which this corner is shuffled more than it has to be (orbit larger than the cheapest).");
 }
+
+/* ---------- where the extra shuffles go ---------- */
+[["ex1", 4, "1010"], ["ex2", 9, "100100100"], ["ex3", 8, "10101010"]].forEach(([id, n, c]) => document.getElementById(id).addEventListener("click", () => {
+  state.n = n; state.corner = c.split("").map(Number); drawAll(); document.getElementById("s1").scrollIntoView({behavior: "smooth", block: "start"}); }));
+function drawExtra(){
+  const box = document.getElementById("extrabars"); box.textContent = "";
+  Object.entries(D.trading.extra).forEach(([p, dist]) => {
+    const entries = Object.entries(dist).map(([e, m]) => [+e, m]).sort((a, b) => a[0] - b[0]);
+    if (!entries.length) return;
+    const wrap = h("div", {}, box); h("div", {class: "small", style: "font-weight:600;color:var(--text)"}, wrap, "p = " + p);
+    const maxE = Math.max(...entries.map(x => x[0])), maxM = Math.max(...entries.map(x => x[1])), bw = 22, Hc = 110, W = Math.max(280, 40 + maxE * (bw + 2)), Ht = Hc + 34;
+    const svg = sv("svg", {width: W, height: Ht, viewBox: "0 0 " + W + " " + Ht, role: "img", "aria-label": "Skipping corners by extra shuffles, p = " + p}, wrap);
+    sv("line", {x1: 30, x2: W, y1: Hc, y2: Hc, stroke: "var(--axis)"}, svg);
+    for (let e = 1; e <= maxE; e++) { const m = dist[String(e)] || 0, x = 32 + (e - 1) * (bw + 2), hgt = m ? Math.max(4, m / maxM * (Hc - 16)) : 0;
+      if (m) { const bar = sv("path", {d: "M" + x + " " + Hc + " V" + (Hc - hgt + 3) + " Q" + x + " " + (Hc - hgt) + " " + (x + 3) + " " + (Hc - hgt) + " H" + (x + bw - 3) + " Q" + (x + bw) + " " + (Hc - hgt) + " " + (x + bw) + " " + (Hc - hgt + 3) + " V" + Hc + " Z",
+        fill: e === +p - 1 ? "var(--orange)" : "var(--blue)"}, svg); sv("title", {}, bar, m.toLocaleString("en-GB") + " corners pay " + e + " extra"); }
+      sv("text", {x: x + bw / 2, y: Hc + 14, "text-anchor": "middle"}, svg, String(e)); }
+    sv("text", {x: 30, y: Hc + 30}, svg, "extra shuffles (orange: the least, p \u2212 1)");
+    const tot = entries.reduce((s2, x) => s2 + x[1], 0);
+    h("div", {class: "small"}, wrap, tot.toLocaleString("en-GB") + " skipping corners; " + (dist[String(+p - 1)] || 0).toLocaleString("en-GB") + " pay only " + (+p - 1) + ".");
+  });
+  if (!box.childNodes.length) h("p", {class: "small"}, box, "No corner skips a level.");
+}
+(function(){ const ul = document.getElementById("checks2");
+  D.trading.checks.forEach(c => { const li = h("li", {}, ul); h("span", {class: "st"}, li, c.check + (c.held ? " held" : " FAILED")); li.appendChild(document.createTextNode(c.statement + " "));
+    h("span", {class: "small"}, li, "(" + fmt(c.cases_checked) + " cases)"); }); })();
 
 /* ---------- formula table ---------- */
 function polyMul(A, B, X){ const out = []; for (let i = 0; i < Math.min(A.length + B.length - 1, X + 1); i++) out.push([]);
@@ -438,6 +493,7 @@ function drawTable(){
   add("Every cheapest corner is shuffled exactly once at the height of each carry and nowhere else (F3). Its ones fill whole subtrees shaped like k's digits and its zeros subtrees shaped like n − k's, and every corner of that form is cheapest (F5).");
   add("The stronger reading fails, as predicted (F4): the 4-cube corner " + ex.corner + " is alike at the carry level and shuffled twice one level down, an orbit of " + ex.orbit + " instead of " + ex.smallest_in_layer + ". Such dodging corners occur in " + R.layers_where_some_corner_is_not_shuffled_at_a_carry_level + " of " + R.layers_with_a_carry + " layers with a carry, " + (100 * (1 - R.of_them_shuffled_at_every_carry_level / R.corners_in_layers_with_a_carry)).toFixed(1) + "% of their corners.");
   add("The counting formula reproduced the enumerated orbit counts in every layer to n = 20 (F7) and the carries and leftovers to n = 64 for six primes (F8).");
+  add("Skipping a carry level always moves the payment inside the skipped block and lower down, in multiples of p (T2); the lowest level is never skipped (T3), so for 5 and 7 nothing skips in cubes to dimension 20; and the cheapest skipping corner pays exactly p \u2212 1 extra (T4, held in all 146 layers with skipping corners).");
   add("Multiplying, over every prime up to n, the smallest orbit of that prime's turns on a layer gives the layer's size exactly, for every layer to n = 20 (F9).");
 })();
 function drawTableView(){
@@ -454,7 +510,7 @@ function drawAll(){
   const n = state.n; if (state.corner.length !== n) state.corner = cheapest(n, 2, Math.min(countK(), n));
   nsl.value = n; document.getElementById("nval").textContent = n; ksl.max = n; ksl.value = countK(); document.getElementById("kval").textContent = countK();
   if (state.fp > n) state.fp = PR.filter(p => p <= n).slice(-1)[0] || 2;
-  drawPanels(); drawFactor(); drawTable(); drawTableView();
+  drawPanels(); drawFactor(); drawExtra(); drawTable(); drawTableView();
 }
 const q = new URLSearchParams(location.search);
 state.n = Math.max(1, Math.min(32, +(q.get("n") || 12)));

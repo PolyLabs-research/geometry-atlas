@@ -19,7 +19,16 @@ def main() -> None:
         c.pop("failures", None)
     rows = pq.read_table(ROOT / "data/pascal/forests_layers.parquet").to_pylist()
     layers = {f"{r['p']}:{r['n']}:{r['k']}": r["orbits_by_size"] for r in rows}
-    blob = json.dumps({"checks": fc["checks"], "read": fc["read_not_predicted"], "layers": layers},
+    tc = json.loads((ROOT / "data/pascal/trading_checks.json").read_text())
+    for c in tc["checks"]:
+        c.pop("failures", None)
+    extra = {}
+    for r in pq.read_table(ROOT / "data/pascal/trading_layers.parquet").to_pylist():
+        for e, m in json.loads(r["extra_over_carries"]):
+            extra.setdefault(str(r["p"]), {}).setdefault(str(e), 0)
+            extra[str(r["p"])][str(e)] += m
+    blob = json.dumps({"checks": fc["checks"], "read": fc["read_not_predicted"], "layers": layers,
+                       "trading": {"checks": tc["checks"], "extra": extra}},
                       separators=(",", ":")).replace("</", "<\\/")
     tpl = (ROOT / "scripts/forests_template.html").read_text()
     out = ROOT / "docs/pascal/forests.html"
