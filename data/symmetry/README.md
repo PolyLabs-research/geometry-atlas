@@ -35,3 +35,16 @@ Predictions and amendment: docs/symmetry/spectral-predictions.md. Report: docs/s
   links per corner, obtuse rule and the coordinates' eigenvalue.
 - beyond_checks.json: B1-B10, C1-C4 (C3 failed, kept), the prism and antiprism Izmestiev ratios at three heights, the twisted control and the
   generic-code control per 3D shape.
+
+## Why the open shapes hold (scripts/open_data.py; docs/symmetry/open-predictions.md; open-report.md)
+
+- open_grid.parquet: grand antiprism, every weighting of its three edge kinds on the triangle with step 1/60 (1,711 points): weights, P,
+  lambda_2 and multiplicity, smallest symmetric eigenvalue, the ring-against-ring pattern's eigenvalue and its share of the slowest pattern,
+  next eigenvalue.
+- open_coarse.parquet: the same on step 1/20 (171 points) with whether the slowest symmetric drawing is a convex copy.
+- open_curve.parquet: the grand antiprism's 360 symmetric drawings: convex copy or not; for the 90 convex ones their Izmestiev weights
+  (normalised), P there, and whether the slowest drawing is that drawing.
+- open_samples.parquet: per sampled weighting of the controls (three Wythoff shapes, snub cube) and of the A4+, B4+, F4+ orbits: weights, P,
+  lambda_2, multiplicity, smallest symmetric eigenvalue, convexity where computed, ring-weight positivity for Wythoff controls.
+- open_checks.json: O1-O7 (all held; O6 and half of O5 vacuously) and the read: thresholds, margins, per-orbit summaries, and the
+  unregistered starvation read (every minimal cut set of edge kinds starved to 0.1, 0.01, 0.001).

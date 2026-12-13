@@ -1,0 +1,883 @@
+{
+ "checks": [
+  {
+   "check": "O1",
+   "statement": "Wythoff controls: P_w at every weighting, ring weights positive",
+   "cases_checked": 600,
+   "held": true,
+   "failure_count": 0,
+   "failures": []
+  },
+  {
+   "check": "O2",
+   "statement": "snub cube: convex copy implies P_w",
+   "cases_checked": 200,
+   "held": true,
+   "failure_count": 0,
+   "failures": []
+  },
+  {
+   "check": "O3",
+   "statement": "grand antiprism: at Izmestiev weights of convex redrawings, P and the same drawing",
+   "cases_checked": 90,
+   "held": true,
+   "failure_count": 0,
+   "failures": []
+  },
+  {
+   "check": "O4",
+   "statement": "grand antiprism: failures are exactly the ring-against-ring pattern undercutting",
+   "cases_checked": 1711,
+   "held": true,
+   "failure_count": 0,
+   "failures": []
+  },
+  {
+   "check": "O5",
+   "statement": "grand antiprism: convex region strictly contains the P region",
+   "cases_checked": 171,
+   "held": true,
+   "failure_count": 0,
+   "failures": []
+  },
+  {
+   "check": "O6",
+   "statement": "4D orbits: failing patterns have multiplicity below 4",
+   "cases_checked": 1200,
+   "held": true,
+   "failure_count": 0,
+   "failures": []
+  },
+  {
+   "check": "O7",
+   "statement": "all four open shapes: P within 20% of plain weights",
+   "cases_checked": 400,
+   "held": true,
+   "failure_count": 0,
+   "failures": []
+  }
+ ],
+ "read_not_predicted": {
+  "starvation_unregistered": {
+   "grand antiprism": [
+    {
+     "kinds": [
+      1
+     ],
+     "clusters": 2,
+     "cluster_sizes": [
+      50,
+      50
+     ],
+     "eps": {
+      "0.1": {
+       "P": false,
+       "mult": 1,
+       "lambda_2": 0.8000000000000014,
+       "mu_sym": 1.0749411737556898,
+       "cluster_share": 1.0000000000000027
+      },
+      "0.01": {
+       "P": false,
+       "mult": 1,
+       "lambda_2": 0.08000000000000082,
+       "mu_sym": 0.8029854572461107,
+       "cluster_share": 0.9999999999999973
+      },
+      "0.001": {
+       "P": false,
+       "mult": 1,
+       "lambda_2": 0.007999999999998848,
+       "mu_sym": 0.7679225504291766,
+       "cluster_share": 0.9999999999999971
+      }
+     }
+    }
+   ],
+   "A4+ orbit": [
+    {
+     "kinds": [
+      0,
+      2,
+      4
+     ],
+     "clusters": 10,
+     "cluster_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.39024783421521203,
+       "mu_sym": 0.3902478342152121,
+       "cluster_share": 0.9938273621926115
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.04139741076034137,
+       "mu_sym": 0.04139741076034444,
+       "cluster_share": 0.9999356193014415
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.004163970313705957,
+       "mu_sym": 0.004163970313711723,
+       "cluster_share": 0.9999993544368033
+      }
+     }
+    },
+    {
+     "kinds": [
+      0,
+      3,
+      5
+     ],
+     "clusters": 5,
+     "cluster_sizes": [
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.47328820836778907,
+       "mu_sym": 0.4732882083677887,
+       "cluster_share": 0.9900786812630527
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.049752020498234614,
+       "mu_sym": 0.049752020498234295,
+       "cluster_share": 0.9999145664203422
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.004997539522017912,
+       "mu_sym": 0.004997539522021907,
+       "cluster_share": 0.9999991596956328
+      }
+     }
+    },
+    {
+     "kinds": [
+      1,
+      2,
+      3
+     ],
+     "clusters": 10,
+     "cluster_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.39024783421520914,
+       "mu_sym": 0.3902478342152115,
+       "cluster_share": 0.9938220272468566
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.041397410760342604,
+       "mu_sym": 0.04139741076034392,
+       "cluster_share": 0.9999355537726942
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.004163970313705312,
+       "mu_sym": 0.004163970313709589,
+       "cluster_share": 0.9999993537717451
+      }
+     }
+    },
+    {
+     "kinds": [
+      1,
+      4,
+      5
+     ],
+     "clusters": 5,
+     "cluster_sizes": [
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.4732882083677899,
+       "mu_sym": 0.4732882083677923,
+       "cluster_share": 0.9900186369902559
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.04975202049823315,
+       "mu_sym": 0.0497520204982376,
+       "cluster_share": 0.9999140673921668
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.004997539522017573,
+       "mu_sym": 0.004997539522019895,
+       "cluster_share": 0.9999991548049206
+      }
+     }
+    },
+    {
+     "kinds": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "clusters": 6,
+     "cluster_sizes": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.585265593604382,
+       "mu_sym": 0.585265593604382,
+       "cluster_share": 0.0031775787297764558
+      },
+      "0.01": {
+       "P": false,
+       "mult": 5,
+       "lambda_2": 0.08336675564337334,
+       "mu_sym": 0.4023605117973568,
+       "cluster_share": 0.9995397891636204
+      },
+      "0.001": {
+       "P": false,
+       "mult": 5,
+       "lambda_2": 0.008393750624704512,
+       "mu_sym": 0.3840062472284822,
+       "cluster_share": 0.9999955151648235
+      }
+     }
+    }
+   ],
+   "B4+ orbit": [
+    {
+     "kinds": [
+      0,
+      1,
+      4
+     ],
+     "clusters": 24,
+     "cluster_sizes": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.2157232073999507,
+       "mu_sym": 0.21572320739996378,
+       "cluster_share": 0.988820568360866
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.024622602436987075,
+       "mu_sym": 0.02462260243699983,
+       "cluster_share": 0.9998640834635009
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.002496191344708405,
+       "mu_sym": 0.002496191344722712,
+       "cluster_share": 0.9999986166951492
+      }
+     }
+    },
+    {
+     "kinds": [
+      0,
+      2,
+      3
+     ],
+     "clusters": 32,
+     "cluster_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.1534719797242123,
+       "mu_sym": 0.15347197972422089,
+       "cluster_share": 0.9970484414501356
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.016522724420855946,
+       "mu_sym": 0.01652272442086641,
+       "cluster_share": 0.9999648112197507
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.0016652143997546547,
+       "mu_sym": 0.0016652143997632207,
+       "cluster_share": 0.9999996418198182
+      }
+     }
+    },
+    {
+     "kinds": [
+      1,
+      2,
+      5
+     ],
+     "clusters": 8,
+     "cluster_sizes": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.3309051044924622,
+       "mu_sym": 0.330905104492467,
+       "cluster_share": 0.950142085430246
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.03933483774912438,
+       "mu_sym": 0.039334837749131865,
+       "cluster_share": 0.9995196088681193
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.003993401284277269,
+       "mu_sym": 0.003993401284280978,
+       "cluster_share": 0.9999952762361636
+      }
+     }
+    },
+    {
+     "kinds": [
+      3,
+      4,
+      5
+     ],
+     "clusters": 16,
+     "cluster_sizes": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.18156960874038014,
+       "mu_sym": 0.1815696087403869,
+       "cluster_share": 0.9940566381867554
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.0198045424584594,
+       "mu_sym": 0.019804542458463303,
+       "cluster_share": 0.9999330774394493
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.0019980345382594016,
+       "mu_sym": 0.0019980345382659723,
+       "cluster_share": 0.9999993235809672
+      }
+     }
+    },
+    {
+     "kinds": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "clusters": 12,
+     "cluster_sizes": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.23605957726655952,
+       "mu_sym": 0.23605957726656338,
+       "cluster_share": 0.007105440902345929
+      },
+      "0.01": {
+       "P": false,
+       "mult": 6,
+       "lambda_2": 0.06703978599631152,
+       "mu_sym": 0.16064809521644222,
+       "cluster_share": 0.9949054315694116
+      },
+      "0.001": {
+       "P": false,
+       "mult": 6,
+       "lambda_2": 0.006970929321907844,
+       "mu_sym": 0.15308196031780585,
+       "cluster_share": 0.9999506555454077
+      }
+     }
+    },
+    {
+     "kinds": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "clusters": 4,
+     "cluster_sizes": [
+      48,
+      48,
+      48,
+      48
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.34814339272655276,
+       "mu_sym": 0.34814339272656153,
+       "cluster_share": 0.0051714724202865
+      },
+      "0.01": {
+       "P": false,
+       "mult": 3,
+       "lambda_2": 0.07973111537941131,
+       "mu_sym": 0.2761689374991541,
+       "cluster_share": 0.9999100424509071
+      },
+      "0.001": {
+       "P": false,
+       "mult": 3,
+       "lambda_2": 0.007997331111500125,
+       "mu_sym": 0.26877350181546844,
+       "cluster_share": 0.9999991136523443
+      }
+     }
+    }
+   ],
+   "F4+ orbit": [
+    {
+     "kinds": [
+      0,
+      1,
+      4
+     ],
+     "clusters": 96,
+     "cluster_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.07544781752708664,
+       "mu_sym": 0.07544781752709416,
+       "cluster_share": 0.9982805592109899
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.008245346109538473,
+       "mu_sym": 0.008245346109546858,
+       "cluster_share": 0.9999785895919294
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.0008324432744689673,
+       "mu_sym": 0.0008324432744780674,
+       "cluster_share": 0.9999997809339956
+      }
+     }
+    },
+    {
+     "kinds": [
+      0,
+      2,
+      5
+     ],
+     "clusters": 24,
+     "cluster_sizes": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.14831546168511403,
+       "mu_sym": 0.1483154616851235,
+       "cluster_share": 0.9704563863646265
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.01937065966387415,
+       "mu_sym": 0.01937065966388322,
+       "cluster_share": 0.9995494267732707
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.0019935873158494063,
+       "mu_sym": 0.0019935873158547254,
+       "cluster_share": 0.999995320546631
+      }
+     }
+    },
+    {
+     "kinds": [
+      1,
+      2,
+      3
+     ],
+     "clusters": 96,
+     "cluster_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.07544781752708414,
+       "mu_sym": 0.07544781752709011,
+       "cluster_share": 0.9982871874626813
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.008245346109538506,
+       "mu_sym": 0.008245346109540364,
+       "cluster_share": 0.9999786726061003
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.000832443274469399,
+       "mu_sym": 0.0008324432744721832,
+       "cluster_share": 0.9999997817838536
+      }
+     }
+    },
+    {
+     "kinds": [
+      3,
+      4,
+      5
+     ],
+     "clusters": 24,
+     "cluster_sizes": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.14831546168511686,
+       "mu_sym": 0.14831546168512552,
+       "cluster_share": 0.9704801356128477
+      },
+      "0.01": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.019370659663877066,
+       "mu_sym": 0.019370659663885792,
+       "cluster_share": 0.9995497831375096
+      },
+      "0.001": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.001993587315846494,
+       "mu_sym": 0.0019935873158572204,
+       "cluster_share": 0.9999953242389862
+      }
+     }
+    },
+    {
+     "kinds": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "clusters": 24,
+     "cluster_sizes": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.10704021328057947,
+       "mu_sym": 0.10704021328058726,
+       "cluster_share": 0.0016015681606168617
+      },
+      "0.01": {
+       "P": false,
+       "mult": 6,
+       "lambda_2": 0.05668375473588353,
+       "mu_sym": 0.0720456541745692,
+       "cluster_share": 0.9983870823169608
+      },
+      "0.001": {
+       "P": false,
+       "mult": 6,
+       "lambda_2": 0.005816596339806718,
+       "mu_sym": 0.0685381802251267,
+       "cluster_share": 0.9999833804426027
+      }
+     }
+    },
+    {
+     "kinds": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "clusters": 3,
+     "cluster_sizes": [
+      192,
+      192,
+      192
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.18843476434689646,
+       "mu_sym": 0.1884347643469032,
+       "cluster_share": 0.0015926533963480827
+      },
+      "0.01": {
+       "P": false,
+       "mult": 2,
+       "lambda_2": 0.0900000000000001,
+       "mu_sym": 0.15599973162602637,
+       "cluster_share": 1.0000000000000027
+      },
+      "0.001": {
+       "P": false,
+       "mult": 2,
+       "lambda_2": 0.008999999999997768,
+       "mu_sym": 0.15261839600071783,
+       "cluster_share": 0.9999999999999977
+      }
+     }
+    },
+    {
+     "kinds": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "clusters": 2,
+     "cluster_sizes": [
+      288,
+      288
+     ],
+     "eps": {
+      "0.1": {
+       "P": true,
+       "mult": 4,
+       "lambda_2": 0.20699252384337413,
+       "mu_sym": 0.20699252384337563,
+       "cluster_share": 0.001739130434782607
+      },
+      "0.01": {
+       "P": false,
+       "mult": 1,
+       "lambda_2": 0.09999999999999885,
+       "mu_sym": 0.17533071921643031,
+       "cluster_share": 1.0000000000000147
+      },
+      "0.001": {
+       "P": false,
+       "mult": 1,
+       "lambda_2": 0.010000000000001048,
+       "mu_sym": 0.17195126002281452,
+       "cluster_share": 0.9999999999999973
+      }
+     }
+    }
+   ]
+  },
+  "grid_share_P": 0.8947983635300993,
+  "threshold_join_weight": 0.14618585465138811,
+  "join_links_per_corner": 4,
+  "o5_convex_not_P": 12,
+  "o5_P_not_convex": 0,
+  "o2_P_not_convex": 0,
+  "orbits": {
+   "A4+ orbit": {
+    "corners": 60,
+    "edges": 270,
+    "kinds": 6,
+    "kind_sizes": [
+     60,
+     60,
+     60,
+     30,
+     30,
+     30
+    ],
+    "fails": 0,
+    "fail_multiplicities": {},
+    "starved_kind_in_fails": {},
+    "convex_not_P": 0,
+    "P_not_convex": 0,
+    "plain_lambda_2": 2.3944487245360087,
+    "plain_next": 5.0280392316029,
+    "plain_next_mult": 5,
+    "plain_P": true
+   },
+   "B4+ orbit": {
+    "corners": 192,
+    "edges": 864,
+    "kinds": 6,
+    "kind_sizes": [
+     192,
+     192,
+     96,
+     192,
+     96,
+     96
+    ],
+    "fails": 0,
+    "fail_multiplicities": {},
+    "starved_kind_in_fails": {},
+    "convex_not_P": null,
+    "P_not_convex": null,
+    "plain_lambda_2": 0.9823505776340673,
+    "plain_next": 2.2168528194175843,
+    "plain_next_mult": 6,
+    "plain_P": true
+   },
+   "F4+ orbit": {
+    "corners": 576,
+    "edges": 2592,
+    "kinds": 6,
+    "kind_sizes": [
+     576,
+     576,
+     288,
+     576,
+     288,
+     288
+    ],
+    "fails": 0,
+    "fail_multiplicities": {},
+    "starved_kind_in_fails": {},
+    "convex_not_P": null,
+    "P_not_convex": null,
+    "plain_lambda_2": 0.45475969651053255,
+    "plain_next": 1.1657571809799245,
+    "plain_next_mult": 9,
+    "plain_P": true
+   }
+  },
+  "grand_antiprism_plain": {
+   "lambda_2": 1.771488979212089,
+   "next": 3.527864045000417,
+   "next_mult": 4,
+   "ring_eigenvalue": 8.000000000000002
+  },
+  "curve_convex_count": 90
+ }
+}
