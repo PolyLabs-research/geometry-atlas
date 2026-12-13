@@ -1,0 +1,224 @@
+{
+ "checks": [
+  {
+   "check": "C1",
+   "statement": "regular shapes' mean lift exceeds non-regular shapes' (permutation within dimension, p < 0.05)",
+   "held": false,
+   "regular": 23,
+   "non_regular": 166,
+   "mean_lift_regular": -0.0028286749482401667,
+   "mean_lift_non_regular": 0.008575372920252436,
+   "difference": -0.011404047868492603,
+   "p_difference": 0.5684431556844316
+  },
+  {
+   "check": "C2",
+   "statement": "lift rises with the symmetries fixing a corner (Spearman > 0, p < 0.05)",
+   "held": false,
+   "spearman": -0.04473529300098962,
+   "p_spearman": 0.928907109289071
+  }
+ ],
+ "read_not_predicted": {
+  "tables": [
+   [
+    50,
+    "compsci/automorphisms",
+    11,
+    11,
+    [
+     "automorphisms",
+     "colour_refinement_classes"
+    ]
+   ],
+   [
+    50,
+    "compsci/hamiltonian_counts",
+    8,
+    2,
+    [
+     "hamiltonian_cycles"
+    ]
+   ],
+   [
+    50,
+    "compsci/hulls",
+    5,
+    11,
+    [
+     "euler"
+    ]
+   ],
+   [
+    21,
+    "diffgeo/hopf_polytopes",
+    4,
+    1,
+    [
+     "axis_order",
+     "image_points"
+    ]
+   ],
+   [
+    48,
+    "elasticity/frames",
+    23,
+    131,
+    [
+     "rank",
+     "mechanisms",
+     "self_stresses",
+     "maxwell_count",
+     "smallest_kept",
+     "largest_dropped",
+     "in_gap"
+    ]
+   ],
+   [
+    20,
+    "globalanalysis/angle_defects",
+    5,
+    11,
+    [
+     "smallest_defect",
+     "largest_defect",
+     "total_defect",
+     "dual_total_defect",
+     "dual_smallest_defect",
+     "dual_largest_defect",
+     "dual_different_defects"
+    ]
+   ],
+   [
+    20,
+    "globalanalysis/morse_polytopes",
+    14,
+    69,
+    [
+     "smallest_height_gap"
+    ]
+   ],
+   [
+    56,
+    "logic/colourings",
+    21,
+    11,
+    [
+     "chromatic",
+     "colourings_at_chi"
+    ]
+   ],
+   [
+    49,
+    "oprog/diameters",
+    23,
+    350,
+    [
+     "diameter",
+     "slack"
+    ]
+   ],
+   [
+    49,
+    "oprog/flows",
+    23,
+    263,
+    [
+     "sink",
+     "distance",
+     "edge_flow"
+    ]
+   ],
+   [
+    49,
+    "oprog/vertex_cover",
+    23,
+    200,
+    [
+     "lp_value",
+     "ip_value",
+     "ip_gap"
+    ]
+   ],
+   [
+    57,
+    "order/face_lattices",
+    14,
+    11,
+    [
+     "intervals_checked",
+     "intervals_not_eulerian"
+    ]
+   ],
+   [
+    23,
+    "relativity/regge",
+    6,
+    32,
+    [
+     "smallest_deficit",
+     "largest_deficit",
+     "action",
+     "action_over_round_sphere"
+    ]
+   ],
+   [
+    55,
+    "transforms/shadows",
+    5,
+    11,
+    [
+     "mean_shadow"
+    ]
+   ]
+  ],
+  "non_whole_only": {
+   "regular": 15,
+   "non_regular": 62,
+   "mean_lift_regular": 0.0,
+   "mean_lift_non_regular": 0.0,
+   "difference": 0.0,
+   "p_difference": 1.0,
+   "spearman": NaN,
+   "p_spearman": 9.999000099990002e-05
+  },
+  "raw_every_table": {
+   "regular": {
+    "shapes": 23,
+    "mean_stops": 17.869565217391305,
+    "mean_within_rate": 0.2660894332613264,
+    "mean_lift": 0.10590939206628634
+   },
+   "non_regular": {
+    "shapes": 166,
+    "mean_stops": 2.855421686746988,
+    "mean_within_rate": 0.04529546758462421,
+    "mean_lift": -0.0016473034997131393
+   }
+  },
+  "shared_by_stop_pair": {
+   "20-21 non-regular": 1,
+   "20-48 regular": 1,
+   "20-49 non-regular": 3,
+   "20-49 regular": 1,
+   "20-50 non-regular": 8,
+   "20-50 regular": 5,
+   "20-56 non-regular": 2,
+   "21-49 regular": 4,
+   "21-50 non-regular": 1,
+   "21-50 regular": 2,
+   "21-56 regular": 3,
+   "48-49 non-regular": 11,
+   "48-49 regular": 2,
+   "48-50 non-regular": 2,
+   "48-50 regular": 3,
+   "48-56 regular": 1,
+   "49-50 non-regular": 1,
+   "49-50 regular": 3,
+   "49-56 non-regular": 5,
+   "49-56 regular": 8,
+   "50-56 non-regular": 4,
+   "50-56 regular": 3
+  }
+ }
+}
