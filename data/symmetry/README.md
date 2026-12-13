@@ -83,3 +83,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   within types, kappa, edge entries per type, diagonal; for the weights c_i = beta_i/(m_i a_i): lambda_2, multiplicity, residual, gap.
 - review_uniform_criterion.parquet: all 373 catalogue shapes: construction, rings, m, S m, its relative spread, proportional or not, and the
   one-orbit rule.
+
+## Exact certificate for the grand antiprism (scripts/certify_ga.py; docs/symmetry/certificate-predictions.md, certificate-report.md)
+
+- certificate_ga.json: C1-C6 (all held) with the exact values (a, b, Delta, the quartic of theta_2, the two squared edge entries in K).
+- certificate_ga_firstrun.json: the first run, all held, but the ratio was evaluated coefficient by coefficient in floating point and lost
+  four digits (1.569449 instead of 1.569171); values are now evaluated to 60 digits.

@@ -14,7 +14,7 @@
 \newtheorem*{theoremA}{Theorem A}
 \newtheorem*{corollaryA}{Corollary A$'$}
 \newtheorem*{theoremB}{Theorem B}
-\newtheorem*{propositionC}{Observation C}
+\newtheorem*{propositionC}{Proposition C}
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
 \newtheorem{remark}[theorem]{Remark}
@@ -51,10 +51,10 @@ $\theta_2$-spectral exactly when its Izmestiev matrix is constant on edges.
 
 We also give a Perron--Frobenius argument for convex cones. It places the slowest equivariant eigenvector of the Cayley graph of
 the rotation subgroup $W^+$ on a generic orbit inside the fundamental chamber, for all positive edge weights. For $d=3$ this yields
-the snub polyhedra, under a combinatorial hypothesis that held at every point we tested. Finally, numerical computations (among
-them a $\theta_2$-realization of the grand antiprism) exhibit $\theta_2$-spectral polytopes whose Izmestiev matrices have
-non-constant edge entries. Since the Izmestiev matrix only rescales under linear maps, they indicate a negative answer to Winter's
-Question~3.19; these computations are in floating point and not yet certified. Theorem~A and its lemmas were also checked
+the snub polyhedra, under a combinatorial hypothesis that held at every point we tested. Finally, the $\theta_2$-realization of the
+grand antiprism is a $\theta_2$-spectral polytope, combinatorially equivalent to the grand antiprism, whose Izmestiev matrix has
+two different edge entries; we certify this with exact arithmetic in a quartic number field. Since the Izmestiev matrix only
+rescales under linear maps, this answers Winter's Question~3.19 in the negative. Three further examples are numerical. Theorem~A and its lemmas were also checked
 numerically on the 373 Wythoffian polytopes of dimensions $3$ to $8$ in our tables.
 \end{abstract}
 
@@ -123,8 +123,8 @@ Proposition~\ref{prop:closed} recovers $\Psi_\Delta$, with an explicit inverse, 
 
 Theorem~B (Section~\ref{sec:omnisnub}) concerns the graphs $G^+$ of generic orbits of the rotation subgroup $W^+$. The slowest
 $W^+$-equivariant eigenvector of every positive weighting lies in the open fundamental chamber. The proof is a Perron--Frobenius argument
-for cones, resting on a regression lemma for $M$-matrices (Lemma~\ref{lem:regression}). Observation~C (Section~\ref{sec:q319}) is
-numerical and indicates a negative answer to \cite[Question~3.19]{Winter-thesis}.
+for cones, resting on a regression lemma for $M$-matrices (Lemma~\ref{lem:regression}). Proposition~C (Section~\ref{sec:q319})
+answers \cite[Question~3.19]{Winter-thesis} in the negative, by an exact computer-checked certificate for the grand antiprism.
 
 \section{Preliminaries}\label{sec:prelim}
 
@@ -480,38 +480,52 @@ $\Phi\ne0$, $\theta=\theta_2\ne k$, and then $z=0$.
 image of such a $Q$ if and only if $H(Q)$, taken with the origin at the barycenter, has constant diagonal and constant edge
 entries.
 
-\begin{propositionC}[numerical]
-Let $G$ be the edge graph of one of
-\begin{enumerate}[(a)]
-\item the grand antiprism (100 vertices, 500 edges, symmetry group of order 400);
-\item[(b)--(d)] $\conv(W^+x)$ for $W=A_4,B_4,F_4$ (60, 192, 576 vertices), where $x$ is a random unit vector (fixed seeds in
-\texttt{scripts/beyond\_data.py}); at these points the edge graph is $G^+$, that is, (E) holds there.
-\end{enumerate}
-Let $\widehat Q$ be the realization of $G$ by an orthonormal basis of its $\theta_2$-eigenspace. In floating point:
+\begin{propositionC}[computer-assisted, exact arithmetic]
+Let $G$ be the edge graph of the grand antiprism (100 vertices, 500 edges), and let $\widehat Q$ be the realization of $G$ by an
+orthonormal basis of its $\theta_2$-eigenspace. Then:
 \begin{itemize}
-\item the $\theta_2$-eigenspace has dimension $4$;
-\item $\widehat Q$ is a convex polytope whose edge graph is $G$, so $\widehat Q$ is $\theta_2$-spectral;
-\item the edge entries of $H(\widehat Q)$ are not constant: their max/min ratio is $1.569$, $2.000$, $2.108$, $2.000$ respectively.
+\item $\theta_2=(b+\sqrt{b^2+4a})/2=8.228511\dots$ with $a=-\tfrac32-\tfrac52\sqrt5$ and $b=\tfrac72+\tfrac52\sqrt5$, a root of
+$t^4-7t^3-16t^2+52t-29$, and its eigenspace has dimension exactly $4$;
+\item $\widehat Q$ is a convex polytope combinatorially equivalent to the grand antiprism (the same 300 tetrahedra and 20
+pentagonal antiprisms as facets, under the natural labelling), so $\widehat Q$ is $\theta_2$-spectral;
+\item the edge entries of $H(\widehat Q)$ take exactly two values, on $200$ and $300$ edges, in the ratio $1.569170\dots$.
 \end{itemize}
-If these statements hold exactly, then no affine image of $\widehat Q$ satisfies the hypothesis of Fact~\ref{fact:winter}. Then
-Theorem~3.14 of \cite{Winter-thesis} does not characterize $\theta_2$-spectral polytopes, even up to affine maps, and the answer to
-Question~3.19 is negative. By Remark~\ref{rem:consequences}(b), such examples cannot be Wythoffian polytopes of irreducible groups.
+Consequently no affine image of $\widehat Q$ satisfies the hypothesis of Fact~\ref{fact:winter}: Theorem~3.14 of
+\cite{Winter-thesis} does not characterize $\theta_2$-spectral polytopes, even up to affine maps, and the answer to Question~3.19 is
+negative. By Remark~\ref{rem:consequences}(b), no such example can be a Wythoffian polytope of an irreducible group.
 \end{propositionC}
 
-\noindent The evidence and its limits:
-\begin{itemize}
-\item For the grand antiprism $\lambda_2=1.771489$ (Laplacian) with multiplicity $4$; the next eigenvalue is $3.527864$.
-\item The edges of $\widehat Q$ have linear-programming slack at least $0.0028$. The non-edges have slack at most $0$, but not
-uniformly below it: some have slack $0$ up to rounding, as diagonals of planar 2-faces with more than three vertices do. So the
-floating-point edge certificate is not complete.
-\item The weights were computed by two independent implementations (all facets; one vertex cone), which agree to $3\cdot10^{-13}$
-on 112 test polytopes.
-\item Only edge graphs were compared, not face lattices.
-\end{itemize}
-An exact certificate (for (a), over a number field of degree at most $4$) is the next step. In these examples the space $\cA_0$ of
-Lemma~\ref{lem:unique} has dimension $2$ or $3$, so the lemma does not apply. $H(\widehat Q)$ and $A-\theta_2I=\lambda_2I-L$ are
-then two invariant matrices that both kill $\widehat\Phi$ and both have the inertia of Fact~\ref{fact:izmestiev}(iii); they are
-independent because the edge entries of $H(\widehat Q)$ are not constant.
+\begin{proof}[Certificate]
+All decisions are exact. The vertices of the 600-cell lie in $\mathbb Q(\sqrt5)^4$. Removing the great decagon in the plane of
+$(1,0,0,0)$ and $(\varphi/2,\frac12,\frac1{2\varphi},0)$ and the one in the orthogonal plane leaves the grand antiprism, with
+coordinate matrix $X_1$. For $X_2=AX_1$ one checks $AX_2=aX_1+bX_2$ on all 400 entries. Then $\Delta=b^2+4a$ is positive and not
+a square in $\mathbb Q(\sqrt5)$ (its norm is $1125=5\cdot15^2$), and over $K=\mathbb Q(\sqrt5,\sqrt\Delta)$ the matrix
+$X_\theta=(\theta_2-b)X_1+X_2$ satisfies $AX_\theta=\theta_2X_\theta$ and has rank $4$. By Sylvester's law of inertia, computed by
+fraction-free elimination of $qA-pI$ for $p/q=8.2285$ and $8.2286$, exactly $5$ and exactly $1$ eigenvalues of $A$ exceed these
+numbers. So $\theta_2$ is the second largest eigenvalue, of multiplicity $4$, and the columns of $X_\theta$ span its eigenspace.
+
+Each of the $320$ facets of $\conv X_\theta$ proposed by a floating-point hull was verified exactly: a normal in $K^4$, equality on
+its vertices, strict inequality on all others, with signs in $K$ decided by comparing squares. The 2-faces of every facet (its
+intersections with other facets in affine dimension $2$) form a closed surface, so no facet is missing, since the facet--ridge
+graph of a polytope is connected. The facets coincide with those of the grand antiprism, certified in the same way, and the edges
+are exactly those of $G$. The squared edge entries of $H(\conv X_\theta)$ lie in $K$: each is the squared area of a polar polygon,
+a squared bivector norm, divided by $|x_u\wedge x_v|^2$. They take two different values. As $\widehat Q$ is a linear image of
+$\conv X_\theta$, Lemmas~\ref{lem:linear} and~\ref{lem:origin} complete the proof. The script \texttt{scripts/certify\_ga.py} runs
+in seconds; the exact entries agree with the floating-point implementation to $3\cdot10^{-15}$.
+\end{proof}
+
+\begin{remark}[numerical]\label{rem:more319}
+The same is seen in floating point for $\conv(W^+x)$ with $W=A_4,B_4,F_4$ (60, 192, 576 vertices), where $x$ is a random unit
+vector (fixed seeds in \texttt{scripts/beyond\_data.py}) at which the edge graph is $G^+$. The $\theta_2$-eigenspace has
+dimension $4$, the realization has edge graph $G^+$, and the edge entries of its Izmestiev matrix have max/min ratio $2.000$,
+$2.108$ and $2.000$. These computations are not certified: the edges have linear-programming slack at least $0.0028$, but the
+non-edges have slack at most $0$ with no margin (diagonals of planar 2-faces with more than three vertices have slack $0$), and
+only edge graphs were compared.
+\end{remark}
+
+\noindent In all four examples the space $\cA_0$ of Lemma~\ref{lem:unique} has dimension $2$ or $3$, so the lemma does not apply.
+$H(\widehat Q)$ and $A-\theta_2I=\lambda_2I-L$ are then two invariant matrices that both kill $\widehat\Phi$ and both have the
+inertia of Fact~\ref{fact:izmestiev}(iii). They are independent because the edge entries of $H(\widehat Q)$ are not constant.
 
 \section{Computational evidence}\label{sec:evidence}
 
@@ -532,6 +546,7 @@ $H(P^*)\propto\mu I-L$ and inertia of Fact~\ref{fact:izmestiev}(iii) (dims 5--8,
 Remark~\ref{rem:consequences}(b): uniform $P$, $Sm\in\R\mathbf 1_R$ iff one diagram orbit of rings & 373 & all\\
 Proposition~\ref{prop:closed}: closed form of $H(P)$ against the polar, uniform and random $a$ (dims 3--4) & 224 & error $\le2.5\cdot10^{-13}$\\
 Proposition~\ref{prop:closed}(ii): $\lambda_2=2$ with multiplicity $d$ for $c_i=\beta_i/(m_ia_i)$ (dims 3--4) & 224 & all\\
+Proposition~C: grand antiprism, eigenspace, multiplicity, facets and edge entries in exact arithmetic & 1 & certified\\
 Theorem~A for random weightings (three polytopes, 200 each) & 600 & all\\
 Lemma~\ref{lem:regression}, every subset $K$, all 23 groups of rank 3--8 & 23 & all\\
 Theorem~B, random weightings in $[10^{-3},10^3]$, ranks 3--8 & 46\,000 & all interior\\
@@ -560,17 +575,18 @@ The scripts are in \texttt{scripts/}:
 \item \texttt{open\_data.py}: weightings and bottleneck patterns;
 \item \texttt{convexity\_data.py}: Lemma~\ref{lem:regression}, Theorem~B and the hypotheses;
 \item \texttt{izmestiev\_high.py}: Izmestiev matrices in dimensions 5--8;
-\item \texttt{review\_checks.py}: Proposition~\ref{prop:closed} and Remark~\ref{rem:consequences}(b).
+\item \texttt{review\_checks.py}: Proposition~\ref{prop:closed} and Remark~\ref{rem:consequences}(b);
+\item \texttt{certify\_ga.py}: the exact certificate of Proposition~C.
 \end{itemize}
 The reports are in \texttt{docs/symmetry/}. Every check was registered in writing before its code was run. Failures of
 registered checks are recorded there; none affects the statements above.
 
 \section{Open questions}
 \begin{enumerate}
-\item Irreducible uniform non-Wythoffian polytopes. The snub 24-cell and the grand antiprism both have $\theta_2$-spectral
-realizations with the same edge graph (numerically). Whether these are combinatorially equivalent to them, which is what the other
-half of Question~3.20 asks, we have not checked. For the grand antiprism this realization is not covered by
-Fact~\ref{fact:winter} (Observation~C).
+\item Irreducible uniform non-Wythoffian polytopes. For the grand antiprism the $\theta_2$-realization is combinatorially
+equivalent to it (Proposition~C, exact), so the other half of Question~3.20 has the answer yes there, by a realization not covered
+by Fact~\ref{fact:winter}. The snub 24-cell has a $\theta_2$-spectral realization with the same edge graph (numerically); its face
+lattice we have not compared.
 \item Why is $\lambda_2$ equivariant when $\dim\cA_0\ge2$? The examples suggest a quantitative bottleneck criterion.
 \item Prove (E) and (H) for generic $W^+$-orbits. We spot-checked (E) at 16 points and (H) at 53 slowest drawings in ranks 3--5,
 not (H) for $B_4$ or $F_4$. For $d=3$, (E) at every point of $\operatorname{int}\Ch$ implies (H), by Whitney's theorem that a

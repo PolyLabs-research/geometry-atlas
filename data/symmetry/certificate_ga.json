@@ -1,0 +1,91 @@
+{
+ "C1": {
+  "cell600": 120,
+  "unit_norms": true,
+  "removed": [
+   10,
+   10
+  ],
+  "vertices": 100,
+  "edges": 500,
+  "degrees": [
+   10
+  ],
+  "held": true
+ },
+ "C2": {
+  "a": "-3/2 + -5/2*sqrt5",
+  "b": "7/2 + 5/2*sqrt5",
+  "Delta": "75/2 + 15/2*sqrt5",
+  "Delta_float": 54.270509831248425,
+  "norm_of_Delta": "1125",
+  "invariant_400_entries": true,
+  "theta2": 8.22851102078791,
+  "theta2_minus_8.228511": 2.078791005999392e-08,
+  "eigen_equation_exact": true,
+  "rank4": true,
+  "quartic_over_Q_irreducibility_not_checked": "t^4 + (-7) t^3 + (-16) t^2 + (52) t + (-29)",
+  "held": true
+ },
+ "C3": {
+  "t1": "16457/2000",
+  "t2": "41143/5000",
+  "t1_below_theta": true,
+  "t2_above_theta": true,
+  "eigenvalues_above_t1": 5,
+  "eigenvalues_above_t2": 1,
+  "held": true
+ },
+ "C4": {
+  "closed": true,
+  "f_vector": [
+   100,
+   500,
+   720,
+   320
+  ],
+  "edges_equal_G": true,
+  "held": true
+ },
+ "C5": {
+  "standard_closed": true,
+  "standard_f_vector": [
+   100,
+   500,
+   720,
+   320
+  ],
+  "standard_edges_equal_G": true,
+  "same_facet_vertex_sets": true,
+  "facet_sizes": [
+   4,
+   10
+  ],
+  "facet_counts": {
+   "4": 300,
+   "10": 20
+  },
+  "held": true
+ },
+ "C6": {
+  "distinct_values": 2,
+  "edges_per_value": [
+   200,
+   300
+  ],
+  "values_float": [
+   0.00011716307969840458,
+   0.00018384885286491554
+  ],
+  "values_strictly_increasing_exact": true,
+  "max_min_ratio": 1.5691705385192178,
+  "max_min_ratio_30_digits": "1.569170538519217732523648223108",
+  "float_crosscheck_rel_diff": 2.2114677809863637e-15,
+  "squared_values_exact": [
+   "(1088368/125 + 2433576/625*sqrt5) + (-147732/125 + -330356/625*sqrt5)*sqrtDelta",
+   "(4865252/125 + 10877904/625*sqrt5) + (-660336/125 + -59072/25*sqrt5)*sqrtDelta"
+  ],
+  "held": true
+ },
+ "seconds": 6.7
+}
