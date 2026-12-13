@@ -98,3 +98,24 @@ New checks:
   This tests "P implies a convex drawing", which open-report never met.
 - KA3 (sure-ish). For all 11 Catalan solids of K5, every edge between two different kinds of corner subtends less than 90 degrees
   at the centre. This is the condition the Perron-Frobenius argument actually needs.
+
+## Amendment 2 (written after amendment 1's run, before its code)
+
+Amendment 1's run:
+- KA3 held: edges between different corner kinds are acute in all 11 Catalan solids (at most 70.5 degrees). The obtuse edges lie
+  within a kind.
+- KA1 failed. With weight on kind 0, the drawing stayed at 25.84 degrees at every eps instead of moving to 91.1. The cause is a bug
+  in K4, not geometry. Kind 0's 2 x 2 block is exactly 0.763932 x the identity (3 - sqrt5), so it has no preferred direction.
+  K4's code still took the eigensolver's arbitrary direction for it (90 degrees), which widened the arc. Without kind 0, the arc
+  runs between the other two kinds' drawings, 20.43 and 65.43 degrees. That is essentially the convex range found at 0.25-degree
+  steps (20.50 to 65.25).
+
+So K4 is rerun with that bug fixed (a kind whose block is a multiple of the identity contributes no direction), and both first-run
+results are kept in the report. New checks:
+- KB1 (sure-ish). The grand antiprism's convex range is the arc between its two directional kinds' drawings. Exact hulls every
+  0.02 degrees within 0.5 degrees of each end: directions inside the arc are convex copies, directions outside are not
+  (allowing the one step that holds the end itself).
+- KB2 (sure-ish). On amendment 1's log-scale weight map (2,401 weightings, ratios up to 1 : 1,000,000), exact hulls find every
+  drawing a convex copy. So the 886 "non-convex" there were range-classification artefacts at the 0.25-degree ends, and P never
+  holds with a non-convex drawing on that map.
+- KB3 (read). What the single-kind drawings are, the arc's two ends: number of distinct points and symmetries.
