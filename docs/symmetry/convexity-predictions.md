@@ -77,3 +77,24 @@ In 3D the faces are single rays, and step 3 just says that the fundamental weigh
 - How close the drawings come to the walls of C (the smallest <b, n_i>/|b|).
 - The arcs' positions.
 - Why T_h behaves as it does.
+
+## Amendment 1 (written after the first run, before its code)
+
+First run: K1, K3 and K6 held. Three checks failed:
+- K2 failed in 8 of 50,600 trials, all among the 200 per group with some weights at 1e-6. There the drawing sits on a wall of C
+  (margin about 1e-15), not inside. All 46,000 ordinary trials were strictly inside. The theorem gives the closed chamber; strict
+  interior needs every pair weighted.
+- K4 failed for the grand antiprism. The drawings of all positive weightings fill the arc from 20.4 to 91.1 degrees, but convex
+  copies occupy only about 20.5 to 65 degrees. (For the snub 24-cell the arc is exactly the convex range, 30 degrees.)
+- K5 failed as worded. Two Catalan solids have edges at 90 degrees or more (triakis tetrahedron 109.5, triakis octahedron 90.0),
+  yet no weighting gave a sign change. My condition was too strong: only edges between different kinds of corner enter the
+  off-diagonal entries; edges within one kind touch only the diagonal.
+
+New checks:
+- KA1 (sure, from the arc algebra and the first run's range). Grand antiprism: find the single kind whose drawing sits at the
+  91.1-degree end. Along w = e_k + eps (1,1,1), eps = 1e-1, 1e-2, 1e-3, 1e-4, the drawing's angle moves toward 91.1 degrees. Once
+  past the convex range it is not a convex copy (exact hulls), so "the slowest symmetric drawing is always convex" is false here.
+- KA2 (read, not predicted). At those weightings, does the symmetric pattern still give lambda_2 (P), with a non-convex drawing?
+  This tests "P implies a convex drawing", which open-report never met.
+- KA3 (sure-ish). For all 11 Catalan solids of K5, every edge between two different kinds of corner subtends less than 90 degrees
+  at the centre. This is the condition the Perron-Frobenius argument actually needs.
