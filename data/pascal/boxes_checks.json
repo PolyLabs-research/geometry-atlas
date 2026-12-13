@@ -1,0 +1,61 @@
+{
+ "checks": [
+  {
+   "check": "B1",
+   "statement": "symmetry is a lower bound: forced exponent <= actual exponent in every layer",
+   "cases_checked": 69240,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "B2",
+   "statement": "forced exponent = least multinomial carries, added over side lengths (formula = enumeration)",
+   "cases_checked": 3696,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "B3",
+   "statement": "no extra divisibility (p <= 7) exactly for cubes and one-side boxes",
+   "cases_checked": 916,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "B4",
+   "statement": "along the path 9-cube -> permutohedron of 10, the forced share never rises, from 1 to 0 (less sure)",
+   "cases_checked": 1,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ],
+ "read_not_predicted": {
+  "boxes": 916,
+  "kinds": {
+   "all different|extra": 57,
+   "cube|none": 6,
+   "equal sides|extra": 24,
+   "mixed|extra": 824,
+   "one side|none": 5
+  },
+  "path_shares": [
+   1.0,
+   0.7142857142857143,
+   0.09090909090909091,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "single_type_layers": 7640,
+  "single_type_with_extra": 0,
+  "mixed_layers": 61600,
+  "mixed_with_extra": 20365
+ }
+}

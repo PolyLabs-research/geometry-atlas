@@ -16,7 +16,12 @@ def main() -> None:
     for c in oc["checks"]:
         c.pop("failures", None)
     read = {k: oc["read_not_predicted"][k] for k in ("first_row_permutohedron", "first_row_cube", "M_7_5")}
-    blob = json.dumps({"checks": oc["checks"], "read": read}, separators=(",", ":")).replace("</", "<\\/")
+    ex = json.loads((ROOT / "data/pascal/excess_checks.json").read_text())
+    for c in ex["checks"]:
+        c.pop("failures", None)
+    excess = {"checks": ex["checks"], "bins": ex["read_not_predicted"]["bins"], "bands": ex["read_not_predicted"]["bands_distance_1_5"],
+              "m7": ex["read_not_predicted"]["m7_rows_10_40"]}
+    blob = json.dumps({"checks": oc["checks"], "read": read, "excess": excess}, separators=(",", ":")).replace("</", "<\\/")
     tpl = (ROOT / "scripts/orderings_template.html").read_text()
     out = ROOT / "docs/pascal/orderings.html"
     out.write_text(tpl.replace("/*DATA*/null", blob))

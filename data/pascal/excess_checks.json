@@ -1,0 +1,352 @@
+{
+ "checks": [
+  {
+   "check": "E1",
+   "statement": "for n < p: M(n,i) = sum_m F_(i-mp) mod p, F = (1-q)^(p-n) prod_{j<=n}(1-q^j); zero beyond the row",
+   "cases_checked": 2163,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "E2",
+   "statement": "middle of the rows: share x p in [0.8, 1.25] in every distance bin",
+   "cases_checked": 6,
+   "held": false,
+   "failures": [
+    [
+     "1-5",
+     3.166
+    ]
+   ],
+   "failure_count": 1
+  },
+  {
+   "check": "E3",
+   "statement": "ends: share x p above 2 at distances 1-10; within [0.6, 1.5] at 41 and more (less sure)",
+   "cases_checked": 4,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "E4",
+   "statement": "at distances 1-10, at least 70% of the ends' excess is entries with F_i = 0 as a whole number (less sure)",
+   "cases_checked": 2,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "X1",
+   "statement": "amendment 1: at distance 1-5, share x p does not rise from band 0 to 4, below 1.5 from band 8 (less sure)",
+   "cases_checked": 1,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  },
+  {
+   "check": "X2",
+   "statement": "amendment 1: in bands 0-3 at distance 1-5, at least 70% of the excess has the folded G_i = 0 exactly (less sure)",
+   "cases_checked": 4,
+   "held": true,
+   "failures": [],
+   "failure_count": 0
+  }
+ ],
+ "read_not_predicted": {
+  "bins": [
+   {
+    "bin": "1-5",
+    "region": "ends",
+    "entries": 4360,
+    "divisible": 1306,
+    "expected": 112.6,
+    "share_times_p": 11.59823787690717,
+    "zero_F": 1306,
+    "share_of_excess_from_zero_F": 1.0660919979086885
+   },
+   {
+    "bin": "1-5",
+    "region": "middle",
+    "entries": 38320,
+    "divisible": 2666,
+    "expected": 842.19,
+    "share_times_p": 3.1655562269721753,
+    "zero_F": null,
+    "share_of_excess_from_zero_F": null
+   },
+   {
+    "bin": "11-20",
+    "region": "ends",
+    "entries": 8804,
+    "divisible": 182,
+    "expected": 167.37,
+    "share_times_p": 1.087393918400363,
+    "zero_F": 60,
+    "share_of_excess_from_zero_F": 4.0239233340794485
+   },
+   {
+    "bin": "11-20",
+    "region": "middle",
+    "entries": 78028,
+    "divisible": 1284,
+    "expected": 1314.41,
+    "share_times_p": 0.9768651825334973,
+    "zero_F": null,
+    "share_of_excess_from_zero_F": null
+   },
+   {
+    "bin": "21-40",
+    "region": "ends",
+    "entries": 15616,
+    "divisible": 226,
+    "expected": 234.32,
+    "share_times_p": 0.9644949772403232,
+    "zero_F": 6,
+    "share_of_excess_from_zero_F": null
+   },
+   {
+    "bin": "21-40",
+    "region": "middle",
+    "entries": 132453,
+    "divisible": 1774,
+    "expected": 1824.55,
+    "share_times_p": 0.972293602741825,
+    "zero_F": null,
+    "share_of_excess_from_zero_F": null
+   },
+   {
+    "bin": "41-80",
+    "region": "ends",
+    "entries": 30328,
+    "divisible": 276,
+    "expected": 313.3,
+    "share_times_p": 0.8809438285153939,
+    "zero_F": 0,
+    "share_of_excess_from_zero_F": null
+   },
+   {
+    "bin": "41-80",
+    "region": "middle",
+    "entries": 262929,
+    "divisible": 2559,
+    "expected": 2563.99,
+    "share_times_p": 0.9980528002670492,
+    "zero_F": null,
+    "share_of_excess_from_zero_F": null
+   },
+   {
+    "bin": "6-10",
+    "region": "ends",
+    "entries": 4162,
+    "divisible": 210,
+    "expected": 96.99,
+    "share_times_p": 2.165239355598614,
+    "zero_F": 172,
+    "share_of_excess_from_zero_F": 1.4864824511026957
+   },
+   {
+    "bin": "6-10",
+    "region": "middle",
+    "entries": 35427,
+    "divisible": 758,
+    "expected": 706.67,
+    "share_times_p": 1.0726437503512807,
+    "zero_F": null,
+    "share_of_excess_from_zero_F": null
+   },
+   {
+    "bin": "81+",
+    "region": "ends",
+    "entries": 58786,
+    "divisible": 308,
+    "expected": 370.31,
+    "share_times_p": 0.8317456491174151,
+    "zero_F": 0,
+    "share_of_excess_from_zero_F": null
+   },
+   {
+    "bin": "81+",
+    "region": "middle",
+    "entries": 485955,
+    "divisible": 2804,
+    "expected": 2989.02,
+    "share_times_p": 0.938100301643403,
+    "zero_F": null,
+    "share_of_excess_from_zero_F": null
+   }
+  ],
+  "m7_rows_10_40": {
+   "29": {
+    "excess_entries": 241.5,
+    "excess_in_ends": 112.4,
+    "excess_in_middle": 129.1,
+    "share_times_p_ends": 3.02,
+    "share_times_p_middle": 1.42,
+    "excess_by_rows": {
+     "further below p": -8.1,
+     "within 5 below p": 143.6,
+     "at or above p": 106.0
+    }
+   },
+   "31": {
+    "excess_entries": 270.0,
+    "excess_in_ends": 130.0,
+    "excess_in_middle": 140.0,
+    "share_times_p_ends": 3.5,
+    "share_times_p_middle": 1.48,
+    "excess_by_rows": {
+     "further below p": 6.5,
+     "within 5 below p": 138.7,
+     "at or above p": 124.8
+    }
+   },
+   "37": {
+    "excess_entries": 317.3,
+    "excess_in_ends": 178.4,
+    "excess_in_middle": 138.9,
+    "share_times_p_ends": 5.1,
+    "share_times_p_middle": 1.57,
+    "excess_by_rows": {
+     "further below p": -14.4,
+     "within 5 below p": 193.9,
+     "at or above p": 137.8
+    }
+   },
+   "41": {
+    "excess_entries": 255.2,
+    "excess_in_ends": 104.7,
+    "excess_in_middle": 150.5,
+    "share_times_p_ends": 3.66,
+    "share_times_p_middle": 1.69,
+    "excess_by_rows": {
+     "further below p": 33.1,
+     "within 5 below p": 222.0
+    }
+   }
+  },
+  "bands_distance_1_5": [
+   {
+    "band": 0,
+    "entries": 4240,
+    "divisible": 1268,
+    "share_times_p": 11.643178642185774,
+    "zero_G": 1055,
+    "share_of_excess_from_zero_G": 0.8868144159294309
+   },
+   {
+    "band": 1,
+    "entries": 4240,
+    "divisible": 892,
+    "share_times_p": 8.190627246711127,
+    "zero_G": 797,
+    "share_of_excess_from_zero_G": 0.9916152148547817
+   },
+   {
+    "band": 2,
+    "entries": 4235,
+    "divisible": 520,
+    "share_times_p": 4.787735270093157,
+    "zero_G": 471,
+    "share_of_excess_from_zero_G": 1.1155392166423688
+   },
+   {
+    "band": 3,
+    "entries": 4109,
+    "divisible": 398,
+    "share_times_p": 3.9230005348029744,
+    "zero_G": 353,
+    "share_of_excess_from_zero_G": 1.160976940394217
+   },
+   {
+    "band": 4,
+    "entries": 3898,
+    "divisible": 268,
+    "share_times_p": 2.960566327649479,
+    "zero_G": 235,
+    "share_of_excess_from_zero_G": 1.2933669311459834
+   },
+   {
+    "band": 5,
+    "entries": 3742,
+    "divisible": 206,
+    "share_times_p": 2.4600282329662915,
+    "zero_G": 170,
+    "share_of_excess_from_zero_G": 1.359350518307237
+   },
+   {
+    "band": 6,
+    "entries": 3489,
+    "divisible": 140,
+    "share_times_p": 1.8649484690402347,
+    "zero_G": 100,
+    "share_of_excess_from_zero_G": 1.5069620773657
+   },
+   {
+    "band": 7,
+    "entries": 3202,
+    "divisible": 82,
+    "share_times_p": 1.2481320698651295,
+    "zero_G": 44,
+    "share_of_excess_from_zero_G": 2.643704991785558
+   },
+   {
+    "band": 8,
+    "entries": 2953,
+    "divisible": 74,
+    "share_times_p": 1.2558476759185122,
+    "zero_G": 41,
+    "share_of_excess_from_zero_G": 2.665348856873003
+   },
+   {
+    "band": 9,
+    "entries": 2489,
+    "divisible": 30,
+    "share_times_p": 0.6323055676665301,
+    "zero_G": 9,
+    "share_of_excess_from_zero_G": null
+   },
+   {
+    "band": 10,
+    "entries": 1978,
+    "divisible": 38,
+    "share_times_p": 1.0653002179726656,
+    "zero_G": 7,
+    "share_of_excess_from_zero_G": 2.95099452359286
+   },
+   {
+    "band": 11,
+    "entries": 1642,
+    "divisible": 18,
+    "share_times_p": 0.6308786269645533,
+    "zero_G": 1,
+    "share_of_excess_from_zero_G": null
+   },
+   {
+    "band": 12,
+    "entries": 1298,
+    "divisible": 20,
+    "share_times_p": 0.9098827461098311,
+    "zero_G": 3,
+    "share_of_excess_from_zero_G": null
+   },
+   {
+    "band": 13,
+    "entries": 952,
+    "divisible": 18,
+    "share_times_p": 1.1372046483867662,
+    "zero_G": 0,
+    "share_of_excess_from_zero_G": 0.0
+   },
+   {
+    "band": 14,
+    "entries": 213,
+    "divisible": 0,
+    "share_times_p": 0.0,
+    "zero_G": 0,
+    "share_of_excess_from_zero_G": null
+   }
+  ]
+ }
+}

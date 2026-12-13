@@ -140,10 +140,29 @@ code{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
     <p class="small" id="pentnote"></p>
   </section>
 
+  <section class="card" aria-labelledby="f5">
+    <h2 id="f5">The remaining excess, measured</h2>
+    <p class="sub">Rows up to 60, primes up to 199, rows below each prime. Euler's zeros act at the ends of a row; I predicted the middle would be random at every
+    distance from p (E2). It is not, within five rows of p: there the excess reaches well into the middle and fades gradually from the ends inward, because the
+    product's coefficients stay small whole numbers, often exactly zero, far past degree n (amendment, X1 and X2).</p>
+    <div class="pair">
+      <div><h3 style="margin-top:0">Within five rows of p: from the ends of a row to its centre</h3>
+        <p class="small">Band b holds the entries b&middot;n to (b+1)&middot;n from the nearer end. Share of entries divisible by p, as a multiple of 1/p.</p>
+        <div class="chartwrap"><svg id="ch5" role="img" aria-label="Share times p by band from the row ends, distance 1 to 5"></svg><div class="tip" id="tip5"></div></div></div>
+      <div><h3 style="margin-top:0">By distance from p: ends and middle</h3>
+        <p class="small">Ends: the first and last n entries of a row. Share as a multiple of 1/p; 1 = as random numbers.</p>
+        <div class="legend"><span><i class="kd" style="background:var(--orange)"></i>ends</span><span><i class="kd" style="background:var(--blue)"></i>middle</span></div>
+        <div class="chartwrap"><svg id="ch6" role="img" aria-label="Share times p by distance bin, ends and middle"></svg><div class="tip" id="tip6"></div></div></div>
+    </div>
+    <p class="small" id="m7note"></p>
+  </section>
+
   <section class="card" aria-labelledby="ck">
     <h2 id="ck">Checks written down before the code ran</h2>
     <p class="sub">docs/pascal/orderings-predictions.md. M7 failed and is kept; amendment 1 (A1-A3) was written after it, before its own code.</p>
     <ul class="checks" id="checks"></ul>
+    <h3>The remaining excess (docs/pascal/excess-predictions.md)</h3>
+    <ul class="checks" id="checks2"></ul>
   </section>
 
   <section class="card" aria-labelledby="rd">
@@ -348,6 +367,50 @@ function drawPent(){
     : "Choose a row at most p to compare with the formula.";
 }
 
+/* ---------- the remaining excess ---------- */
+function drawExcess(){
+  const X = D.excess;
+  // bands
+  const svg = document.getElementById("ch5"); svg.textContent = "";
+  const bands = X.bands.filter(b => b.entries >= 200), W = 520, H = 240, L = 40, B = 34, T = 10, R = 10;
+  const maxV = Math.max(...bands.map(b => b.share_times_p)), ys = v => H - B - v / Math.ceil(maxV) * (H - B - T), bw = (W - L - R) / bands.length;
+  svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.style.width = "100%"; svg.style.maxWidth = W + "px"; svg.style.height = "auto";
+  for (let v = 0; v <= Math.ceil(maxV); v += 2) { sv("line", {x1: L, x2: W - R, y1: ys(v), y2: ys(v), stroke: "var(--grid)"}, svg); sv("text", {x: L - 6, y: ys(v) + 4, "text-anchor": "end"}, svg, String(v)); }
+  const tip = document.getElementById("tip5"), wrap = svg.parentNode;
+  bands.forEach((b, k) => { const x = L + k * bw + 2, w = Math.min(24, bw - 4), y = ys(b.share_times_p), hgt = H - B - y;
+    sv("path", {d: "M" + x + " " + (H - B) + " V" + (y + 4) + " Q" + x + " " + y + " " + (x + 4) + " " + y + " H" + (x + w - 4) + " Q" + (x + w) + " " + y + " " + (x + w) + " " + (y + 4) + " V" + (H - B) + " Z", fill: "var(--blue)"}, svg);
+    sv("text", {x: x + w / 2, y: H - B + 14, "text-anchor": "middle"}, svg, String(b.band));
+    const hit = sv("rect", {x: x - 2, y: T, width: w + 4, height: H - B - T, class: "hit"}, svg);
+    hit.addEventListener("pointermove", ev => { tip.textContent = ""; h("div", {class: "t1"}, tip, "band " + b.band + ": " + fmt(b.entries) + " entries");
+      h("div", {class: "v"}, tip, b.share_times_p.toFixed(2) + " \u00d7 1/p"); if (b.share_of_excess_from_zero_G != null) h("div", {class: "t1"}, tip, "entries exactly zero in whole numbers: " + fmt(b.zero_G));
+      tip.style.display = "block"; const bb = wrap.getBoundingClientRect(); tip.style.left = (ev.clientX - bb.left + 12) + "px"; tip.style.top = (ev.clientY - bb.top + 10) + "px"; });
+    hit.addEventListener("pointerleave", () => tip.style.display = "none"); });
+  sv("line", {x1: L, x2: W - R, y1: ys(1), y2: ys(1), stroke: "var(--axis)"}, svg);
+  sv("text", {x: W - R, y: ys(1) - 4, "text-anchor": "end"}, svg, "1 = random");
+  sv("text", {x: (L + W - R) / 2, y: H - 4, "text-anchor": "middle"}, svg, "band from the row ends (0 = the ends)");
+  // bins
+  const svg2 = document.getElementById("ch6"); svg2.textContent = "";
+  const order = ["1-5", "6-10", "11-20", "21-40", "41-80", "81+"], W2 = 520, H2 = 240, L2 = 40;
+  const vmax = Math.max(...X.bins.map(b => b.share_times_p)), ys2 = v => H2 - B - Math.log2(Math.max(v, 0.25) / 0.25) / Math.log2(vmax / 0.25 * 1.1) * (H2 - B - T), xs2 = k => L2 + (k + 0.5) * (W2 - L2 - R) / order.length;
+  svg2.setAttribute("viewBox", "0 0 " + W2 + " " + H2); svg2.style.width = "100%"; svg2.style.maxWidth = W2 + "px"; svg2.style.height = "auto";
+  [0.5, 1, 2, 4, 8].forEach(v => { if (v > vmax * 1.1) return; sv("line", {x1: L2, x2: W2 - R, y1: ys2(v), y2: ys2(v), stroke: v === 1 ? "var(--axis)" : "var(--grid)"}, svg2); sv("text", {x: L2 - 6, y: ys2(v) + 4, "text-anchor": "end"}, svg2, String(v)); });
+  const tip6 = document.getElementById("tip6"), wrap6 = svg2.parentNode;
+  order.forEach((bn, k) => { sv("text", {x: xs2(k), y: H2 - B + 14, "text-anchor": "middle"}, svg2, bn);
+    ["ends", "middle"].forEach(rg => { const b = X.bins.find(x => x.bin === bn && x.region === rg); if (!b) return;
+      const c = sv("circle", {cx: xs2(k) + (rg === "ends" ? -6 : 6), cy: ys2(b.share_times_p), r: 5, fill: rg === "ends" ? "var(--orange)" : "var(--blue)", stroke: "var(--surface)", "stroke-width": 2}, svg2);
+      c.addEventListener("pointermove", ev => { tip6.textContent = ""; h("div", {class: "t1"}, tip6, "distance " + bn + ", " + rg + ": " + fmt(b.entries) + " entries");
+        h("div", {class: "v"}, tip6, b.share_times_p.toFixed(2) + " \u00d7 1/p"); tip6.style.display = "block"; const bb = wrap6.getBoundingClientRect(); tip6.style.left = (ev.clientX - bb.left + 12) + "px"; tip6.style.top = (ev.clientY - bb.top + 10) + "px"; });
+      c.addEventListener("pointerleave", () => tip6.style.display = "none"); }); });
+  sv("text", {x: (L2 + W2 - R) / 2, y: H2 - 4, "text-anchor": "middle"}, svg2, "distance p \u2212 n (rows below p), doubling scale");
+  const m7 = X.m7, part = (p, g) => Math.round(100 * (m7[p].excess_by_rows[g] || 0) / m7[p].excess_entries);
+  document.getElementById("m7note").textContent = "The earlier failure (M7, rows 10 to 40): for 29, 31, 37 and 41, rows within five below p hold " +
+    [29, 31, 37, 41].map(p => part(p, "within 5 below p") + "%").join(", ") + " of the excess, rows at or above p " + [29, 31, 37].map(p => part(p, "at or above p") + "%").join(", ") +
+    " (41 has none in range), and rows further below p " + [29, 31, 37, 41].map(p => part(p, "further below p") + "%").join(", ") + ". Rows just above p are enriched too (their ends about 6 times, their middle 1.5 times); I have not studied them further.";
+  const ul = document.getElementById("checks2");
+  X.checks.forEach(c => { const li = h("li", {}, ul); h("span", {class: "st"}, li, c.check + (c.held ? " held" : " FAILED")); li.appendChild(document.createTextNode(c.statement + " "));
+    h("span", {class: "small"}, li, "(" + fmt(c.cases_checked) + " cases)"); });
+}
+
 /* ---------- checks, facts, table ---------- */
 (function(){
   const ul = document.getElementById("checks");
@@ -371,7 +434,7 @@ function drawAll(){
   for (const p in pbtns) pbtns[p].setAttribute("aria-pressed", String(+p === state.p));
   for (const N in rbtns) rbtns[N].setAttribute("aria-pressed", String(+N === state.N));
   for (const m in mbtns) mbtns[m].setAttribute("aria-pressed", String(m === state.mode));
-  drawTris(); drawFirst(); drawShares(); drawPent(); drawRowTable();
+  drawTris(); drawFirst(); drawShares(); drawPent(); drawRowTable(); if (!window.__excessDone) { drawExcess(); window.__excessDone = true; }
 }
 const q = new URLSearchParams(location.search);
 if (q.has("p") && isPrime(+q.get("p")) && +q.get("p") <= 97) state.p = +q.get("p");

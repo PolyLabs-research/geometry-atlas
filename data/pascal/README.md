@@ -38,3 +38,16 @@ Page: docs/pascal/pascal-cube.html (scripts/pascal_page.py, scripts/pascal_templ
 - orderings_checks.json: M1 to M7 (M7 failed, kept) and amendment checks A1 to A3 (held); first rows in which each prime to 97 divides a
   layer (permutohedron and cube); shares of entries divisible by each prime, rows 10 to 40.
 - Page: docs/pascal/orderings.html (scripts/orderings_page.py, scripts/orderings_template.html).
+
+## The remaining excess (scripts/excess_data.py; docs/pascal/excess-predictions.md; docs/pascal/excess-report.md)
+
+- excess_bins.parquet, excess_curve.parquet, excess_bands.parquet, excess_above.parquet: shares of Mahonian entries divisible by p (as multiples of 1/p),
+  by distance from p, by row region (ends, middle), by band from the row ends (distance 1-5), and for rows at or above p.
+- excess_checks.json: E1-E4 (E2 failed, kept) and amendment checks X1-X2 (held); the M7 range split by row distance.
+
+## Boxes between the cube and the permutohedron (scripts/boxes_data.py; docs/pascal/boxes-predictions.md; docs/pascal/boxes-report.md)
+
+- boxes_layers.parquet: per box (sides), prime and layer: size, power of p, forced power (enumerated and by formula), extra.
+- boxes_summary.parquet: per box: kind and whether some layer has extra. boxes_path.parquet: the 9-cube -> permutohedron of 10 path.
+- boxes_checks.json: B1-B4, all held; read figures (kinds, single-type vs mixed layers).
+- Page: docs/pascal/boxes.html (scripts/boxes_page.py, scripts/boxes_template.html).
