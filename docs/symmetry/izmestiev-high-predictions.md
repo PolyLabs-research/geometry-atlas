@@ -43,3 +43,19 @@ adjacency. The top d + 3 of those come from a sparse solver.
 
 - Running time and the sizes involved: facets through a corner, points per polar face.
 - How unequal the uniform shapes' weights are, by dimension.
+
+## Amendment 1 (written after the first run, before the rerun)
+
+First run: I1, I3 and I4 held (I3: all 317 drawings have equal weights and the right diagonal). I2 failed on 247 of 634 cases.
+Every failure was in counting the d-fold zero eigenvalue; balance, within-kind spread and the positive top eigenvalue were right
+in all 634. Two implementation errors caused it:
+- for the simplices (d + 1 corners) the code computed one eigenvalue too few;
+- for large matrices the sparse solver returned fewer copies of the repeated eigenvalue than exist.
+
+I2 is rerun with a test that has no repeated eigenvalue to count:
+- M times the constant vector is (M_vv + weighted degree) times it, and that number is positive;
+- M kills the d coordinate functions (the balance residual already measured);
+- the largest eigenvalue of M on the space orthogonal to the constant vector and the coordinate functions is strictly negative
+  (below -1e-8 of the scale).
+
+Together these give one positive eigenvalue and corank exactly d. Both runs are kept.
