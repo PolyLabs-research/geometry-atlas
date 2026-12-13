@@ -33,7 +33,8 @@
 \subjclass[2020]{52B15, 05C50, 20F55}
 \keywords{Wythoffian polytope, reflection group, spectral polytope, eigenpolytope, Colin de Verdi\`ere matrix, Izmestiev matrix, Perron--Frobenius}
 \date{Draft of 13 December 2026, revised after an independent review}
-% Author line to be completed by the author.
+\author{Michael Kerr}
+\author{Claude}
 
 \begin{document}
 
@@ -54,7 +55,8 @@ the rotation subgroup $W^+$ on a generic orbit inside the fundamental chamber, f
 the snub polyhedra, under a combinatorial hypothesis that held at every point we tested. Finally, the $\theta_2$-realization of the
 grand antiprism is a $\theta_2$-spectral polytope, combinatorially equivalent to the grand antiprism, whose Izmestiev matrix has
 two different edge entries; we certify this with exact arithmetic in a quartic number field. Since the Izmestiev matrix only
-rescales under linear maps, this answers Winter's Question~3.19 in the negative. Three further examples, from the rotation groups
+rescales under linear maps, this answers Winter's Question~3.19 in the negative. For orbit polytopes of rotation groups in rank $4$
+we give Izmestiev's matrix in closed form on edge types; it explains an exact factor $2$ in the examples. Three further examples, from the rotation groups
 of $A_4$, $B_4$ and $F_4$, are certified in the same way. Theorem~A and its lemmas were also checked
 numerically on the 373 Wythoffian polytopes of dimensions $3$ to $8$ in our tables.
 \end{abstract}
@@ -544,7 +546,52 @@ with the floating-point implementation to $3\cdot10^{-15}$.
 \end{proof}
 
 \noindent For $A_4$ and $F_4$ the largest edge entry, on the edges of $r_{13}$ and $r_{24}$, is exactly twice the smallest, on the
-edges of $r_{12}$ and $r_{34}$. We have no explanation for this.
+edges of $r_{12}$ and $r_{34}$. The reason is a closed form for Izmestiev's matrix on these orbit polytopes.
+
+\begin{proposition}\label{prop:product}
+Let $W$ have rank $4$, $p\in\operatorname{int}\Ch$ and $Q=\conv(W^+p)$. Assume the cells of $Q$ are the images of the tetrahedron
+$\Delta=\conv(s_1p,\dots,s_4p)$ under odd elements of $W$ and the images of $C_k=\conv(W^+_{[4]\setminus k}p)$, $k\in[4]$, and that the
+cells around an edge of type $ij$ are $C_k$, $C_l$, where $\{k,l\}=[4]\setminus\{i,j\}$, together with one tetrahedron if
+$m_{ij}\ge3$ and two if $m_{ij}=2$. Let $T_{ij}$ be the sum of the entries of $H(Q)$ over the edges of type $ij$ at a vertex, and let
+$a_i=\langle p,n_i\rangle$ and $b_i=\langle p,\omega_i\rangle$. Then
+\[
+T_{ij}=\frac{4\,a_ka_l}{b_kb_l\,|\det(s_1p,s_2p,s_3p,s_4p)|}.
+\]
+In particular $T_{ij}$ is proportional to $\xi_i\xi_j$ with $\xi_i=b_i/a_i$, and $T_{12}T_{34}=T_{13}T_{24}=T_{14}T_{23}$.
+\end{proposition}
+
+\begin{proof}
+Work in the congruent copy $\conv(W^-p)$, where $\Delta$ itself is a cell. Let $e_m=s_mp$ and let $(\sigma_m)$ be the dual basis,
+$\langle e_m,\sigma_n\rangle=\delta_{mn}$. Since $\langle e_m,y\rangle=1$ for all $m$ at the polar point $y$ of $\Delta$,
+$y_\Delta=\sum_m\sigma_m$. The cell $\conv(W^-_{[4]\setminus k}p)$ is invariant under $W^+_{[4]\setminus k}$, which fixes only the line
+of $\omega_k$; and $\langle wp,\omega_k\rangle\le\langle p,\omega_k\rangle=b_k$ for all $w\in W$, with equality exactly on
+$W_{[4]\setminus k}p$. So its polar point is $\omega_k/b_k$. As $s_m$ fixes $\omega_k$ for $m\ne k$ and $\langle s_kp,\omega_k\rangle
+=b_k-2a_k$, this point is $y_\Delta-(2a_k/b_k)\sigma_k$. The edge $e_ie_j$ of $\Delta$ has type $ij$. Its polar polygon is the triangle
+with vertices $y_\Delta$, $\omega_k/b_k$, $\omega_l/b_l$ if $m_{ij}\ge3$; if $m_{ij}=2$ it consists of two copies of this triangle,
+exchanged by the involution $r_{ij}$. A vertex has two edges of type $ij$ in the first case and one in the second, so in both cases
+\[
+T_{ij}=\frac{|(2a_k/b_k)\sigma_k\wedge(2a_l/b_l)\sigma_l|}{|e_i\wedge e_j|}.
+\]
+Finally, $|\sigma_k\wedge\sigma_l|=|e_i\wedge e_j|/|\det(e_1,\dots,e_4)|$, by Jacobi's identity for complementary minors applied to the
+Gram matrix of $(e_m)$ and its inverse.
+\end{proof}
+
+\begin{corollary}\label{cor:factor2}
+For $W=A_4$ and $F_4$, the edge entries of $H(\widehat Q)$ in Proposition~C(b) and~(d) satisfy $w_{13}=w_{24}=2w_{12}=2w_{34}$.
+\end{corollary}
+
+\begin{proof}
+The diagram flip $f(i)=5-i$ preserves the Gram matrix $C$, so it is realized by an orthogonal map $O$ with $On_i=n_{f(i)}$. $O$
+normalizes $W$ and permutes the generators $r_{ij}^{\pm1}$, so it commutes with $T$. As $\theta_2$ is a simple root of the
+characteristic polynomial of $T$, and the eigenvector $p$ lies in $\operatorname{int}\Ch$ (Theorem~B), which $O$ preserves, we get
+$Op=p$. Hence $a_1=a_4$, $a_2=a_3$, $b_1=b_4$ and $b_2=b_3$, and Proposition~\ref{prop:product} gives
+$T_{12}=T_{13}=T_{24}=T_{34}$. A vertex has two edges each of types $12$ and $34$ and one each of types $13$ and $24$.
+\end{proof}
+
+\noindent The assumption of Proposition~\ref{prop:product} holds at the points of Proposition~C(b)--(d), where the identity was
+also verified exactly, and the formula agrees with Izmestiev's matrix computed from all facets to $6\cdot10^{-15}$ at $80$ random
+points of $A_4$, $B_4$, $D_4$, $F_4$ (\texttt{scripts/factor2\_checks.py}). For $B_4$, whose diagram has no flip, all six entries
+differ.
 
 \noindent In all four examples the space $\cA_0$ of Lemma~\ref{lem:unique} has dimension $2$ or $3$, so the lemma does not apply.
 $H(\widehat Q)$ and $A-\theta_2I=\lambda_2I-L$ are then two invariant matrices that both kill $\widehat\Phi$ and both have the
@@ -570,6 +617,8 @@ Remark~\ref{rem:consequences}(b): uniform $P$, $Sm\in\R\mathbf 1_R$ iff one diag
 Proposition~\ref{prop:closed}: closed form of $H(P)$ against the polar, uniform and random $a$ (dims 3--4) & 224 & error $\le2.5\cdot10^{-13}$\\
 Proposition~\ref{prop:closed}(ii): $\lambda_2=2$ with multiplicity $d$ for $c_i=\beta_i/(m_ia_i)$ (dims 3--4) & 224 & all\\
 Proposition~C: four examples, eigenspace, multiplicity, facets and edge entries in exact arithmetic & 4 & certified\\
+Proposition~\ref{prop:product}: formula against all-facet Izmestiev matrices, $A_4,B_4,D_4,F_4$, random points & 80 & error $\le6\cdot10^{-15}$\\
+Proposition~\ref{prop:product} at the $\theta_2$-drawings of $A_4^+,B_4^+,F_4^+$, exact arithmetic & 3 & exact\\
 Theorem~A for random weightings (three polytopes, 200 each) & 600 & all\\
 Lemma~\ref{lem:regression}, every subset $K$, all 23 groups of rank 3--8 & 23 & all\\
 Theorem~B, random weightings in $[10^{-3},10^3]$, ranks 3--8 & 46\,000 & all interior\\
@@ -599,7 +648,8 @@ The scripts are in \texttt{scripts/}:
 \item \texttt{convexity\_data.py}: Lemma~\ref{lem:regression}, Theorem~B and the hypotheses;
 \item \texttt{izmestiev\_high.py}: Izmestiev matrices in dimensions 5--8;
 \item \texttt{review\_checks.py}: Proposition~\ref{prop:closed} and Remark~\ref{rem:consequences}(b);
-\item \texttt{certify\_ga.py} and \texttt{certify\_orbits.py}: the exact certificates of Proposition~C.
+\item \texttt{certify\_ga.py} and \texttt{certify\_orbits.py}: the exact certificates of Proposition~C;
+\item \texttt{factor2\_checks.py}: Proposition~\ref{prop:product} and Corollary~\ref{cor:factor2}.
 \end{itemize}
 The reports are in \texttt{docs/symmetry/}. Every check was registered in writing before its code was run. Failures of
 registered checks are recorded there; none affects the statements above.

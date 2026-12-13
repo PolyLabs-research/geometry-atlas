@@ -95,3 +95,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - certificate_orbits.json: per group, D1-D6 (all held): group order, seed hull (f-vector, facet sizes, edges = G+), the characteristic
   polynomial of T and its factors, theta_2, exact inertia counts, the theta_2-realization's hull, and the exact squared Izmestiev entries per
   pair (i, j) with the max/min ratio.
+
+## The exact factor 2 (scripts/factor2_checks.py; docs/symmetry/factor2-predictions.md, factor2-report.md)
+
+- factor2_checks.json: F1 (formula against all-facet Izmestiev matrices, 20 random points each of A4, B4, F4, D4: worst error, cells around
+  each edge type, the reciprocal rule's error), F2 (the formula exactly at the theta_2-drawings of A4+, B4+, F4+, with x_i/x_1), F3 (flip
+  equalities exactly), F4 (the reciprocal rule fails).

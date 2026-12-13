@@ -114,6 +114,9 @@ def group_data(name):
     if name == "F4":
         return [reflection((0, 1, -1, 0)), reflection((0, 0, 1, -1)), reflection((0, 0, 0, 1)),
                 reflection((Fr(1, 2), Fr(-1, 2), Fr(-1, 2), Fr(-1, 2)))], (Fr(13), Fr(6), Fr(4), Fr(1))
+    if name == "D4":   # Bourbaki: e1-e2, e2-e3, e3-e4, e3+e4 (node 2 is the centre)
+        return [reflection((1, -1, 0, 0)), reflection((0, 1, -1, 0)), reflection((0, 0, 1, -1)), reflection((0, 0, 1, 1))], \
+            (Fr(13), Fr(6), Fr(4), Fr(1))
     raise ValueError(name)
 
 
@@ -502,7 +505,7 @@ def certify_hull_sym(F, X, L, label):
             "candidate_mismatches": mismatches, "candidates_rejected": rejected}
 
 
-def run(name, res):
+def run(name, res, stash=None):
     S, seed = group_data(name)
     log(f"== {name}")
     # ---- D1: the rotation group, its elements as matrices, the orbit
@@ -692,6 +695,8 @@ def run(name, res):
     d6["held"] = bool(len(vals) >= 2 and increasing and abs(float(ratio_d) - target) <= 0.001)
     log("D6", d6)
     res[name] = {"D1": d1, "D2": d2, "D3": d3, "D4": d4, "D5": d5, "D6": d6}
+    if stash is not None:      # for scripts/factor2_checks.py; no effect on the certificate
+        stash[name] = {"K": K, "theta": theta, "p": p, "els": els, "idx": idx, "gens": gens, "per_pair": per_pair, "S": S}
 
 
 def sumK(F, it):
