@@ -51,3 +51,20 @@ Each holds only if it holds for every case named. A check on no cases fails.
 ## Not predicted
 
 The page's pictures. Any reading of what this says about primes in general.
+
+## Amendment 1 (2026-12-13, after P1-P9 ran and held; written before any code for P10)
+
+Seen while looking at the first build of the page: my prose said a prime divides a layer "exactly when the rotation
+leaves none of its corners in place". That is wrong for the one rotation of P6: in the 4-cube with p = 2, layer 2 has
+6 corners, 2 of them (1100 and 0011) stay in place, and 6 is even. P6 itself is right as written (the size and the
+number left in place agree modulo p). The exact statement needs the rotation at every level.
+
+P10. The tower of rotations. Level i (for every i with p^i <= n) cuts the first p^i floor(n / p^i) coordinates into
+chunks of p^i and turns each chunk by p^(i-1) places: level 1 turns blocks of p, level 2 turns blocks of blocks, and
+so on. Apply level 1 to all corners, level 2 to the corners level 1 left in place, and so on. Expected, by enumerating
+every corner, for p = 2, 3, 5, 7 and n from p to 20:
+(a) each level maps the corners left in place by the earlier levels to themselves and keeps layers;
+(b) every corner a level moves lies in an orbit of exactly p under that level;
+(c) the corners no level moves number, in layer k, exactly the product of C(n_i, k_i) over the base-p digits;
+(d) so p divides C(n, k) exactly when no corner of layer k is left unmoved by the whole tower.
+Holds if (a) to (d) hold in every case.
