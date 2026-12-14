@@ -6,6 +6,8 @@
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
+\raggedbottom
+
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -15,6 +17,8 @@
 \newtheorem*{corollaryA}{Corollary A$'$}
 \newtheorem*{theoremB}{Theorem B}
 \newtheorem*{propositionC}{Proposition C}
+\newtheorem*{theoremD}{Theorem D}
+\newtheorem*{propositionE}{Proposition E}
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
 \newtheorem{remark}[theorem]{Remark}
@@ -52,12 +56,15 @@ $\theta_2$-spectral exactly when its Izmestiev matrix is constant on edges.
 
 We also give a Perron--Frobenius argument for convex cones. It places the slowest equivariant eigenvector of the Cayley graph of
 the rotation subgroup $W^+$ on a generic orbit inside the fundamental chamber, for all positive edge weights. For $d=3$ this yields
-the snub polyhedra, under a combinatorial hypothesis that held at every point we tested. Finally, the $\theta_2$-realization of the
-grand antiprism is a $\theta_2$-spectral polytope, combinatorially equivalent to the grand antiprism, whose Izmestiev matrix has
-two different edge entries; we certify this with exact arithmetic in a quartic number field. Since the Izmestiev matrix only
-rescales under linear maps, this answers Winter's Question~3.19 in the negative. For orbit polytopes of rotation groups in rank $4$
-we give Izmestiev's matrix in closed form on edge types; it explains an exact factor $2$ in the examples. Three further examples, from the rotation groups
-of $A_4$, $B_4$ and $F_4$, are certified in the same way. Theorem~A and its lemmas were also checked
+the snub polyhedra, under a combinatorial hypothesis that held at every point we tested. The $\theta_2$-realization of the grand
+antiprism is a $\theta_2$-spectral polytope, combinatorially equivalent to the grand antiprism, whose Izmestiev matrix has two
+different edge entries; we certify this with exact arithmetic in a quartic number field, and three further examples from the
+rotation groups of $A_4$, $B_4$ and $F_4$ in the same way. Since the Izmestiev matrix only rescales under linear maps, this
+answers Winter's Question~3.19 in the negative. For orbit polytopes of rotation groups in rank $4$ we give Izmestiev's matrix in
+closed form on edge types; it explains an exact factor $2$ in the examples. Finally, exact certificates for the snub cube, the
+snub dodecahedron and the snub 24-cell complete the uniform case: by the classification of convex uniform polytopes, every
+irreducible convex uniform polytope of dimension at most $4$ is combinatorially equivalent to a $\theta_2$-spectral polytope,
+which answers Question~3.20 in these dimensions. Theorem~A and its lemmas were also checked
 numerically on the 373 Wythoffian polytopes of dimensions $3$ to $8$ in our tables.
 \end{abstract}
 
@@ -113,7 +120,7 @@ reflection groups.
 
 \noindent Winter's qualifier ``irreducible'' refers to the symmetry group of the polytope. A Wythoffian polytope of a reducible
 group can have an irreducible symmetry group, for example the $\{p\}\times\{p\}$ duoprism with the swap of its factors; such
-polytopes are not covered here.
+polytopes are not covered by Theorem~A, and Lemma~\ref{lem:duoprism} treats them.
 
 The all-rings case ($R$ everything, $G$ the Cayley graph of $W$ with its simple reflections) was known. There, Ivrissimtzis and
 Peyerimhoff \cite{IP} showed that the second eigenvalue of every weighting is the geometric one, with multiplicity at least $d$.
@@ -129,6 +136,14 @@ $W^+$-equivariant eigenvector of every positive weighting lies in the open funda
 for cones, resting on a regression lemma for $M$-matrices (Lemma~\ref{lem:regression}). Proposition~C (Section~\ref{sec:q319})
 answers \cite[Question~3.19]{Winter-thesis} in the negative, by exact computer-checked certificates for the grand antiprism
 and for three orbit polytopes of rotation groups.
+
+\begin{theoremD}[computer-assisted]
+Every irreducible convex uniform polytope of dimension at most $4$ is combinatorially equivalent to a $\theta_2$-spectral polytope.
+\end{theoremD}
+
+\noindent This answers \cite[Question~3.20]{Winter-thesis} in dimensions up to $4$. The proof (Section~\ref{sec:uniform}) combines
+Corollary~A$'$, a lemma on duoprisms, Proposition~C(a) for the grand antiprism, exact certificates for the snub cube, the snub
+dodecahedron and the snub 24-cell (Proposition~E), and the classification of convex uniform polytopes.
 
 \section{Preliminaries}\label{sec:prelim}
 
@@ -194,7 +209,7 @@ $(d-2)$-face exactly when the corresponding vertices span an edge.
 
 \begin{fact}[{Izmestiev \cite[Thm.~2.4 and Thm.~A.10]{Izmestiev}; for $d=3$, Lov\'asz \cite{Lovasz}}]\label{fact:izmestiev}
 \begin{enumerate}[\upshape(i)]
-\item If $q_kq_l$ is an edge of $Q$ and $F_{kl}$ is the corresponding $(d-2)$-face of the polar, then
+\item If $q_kq_l$ is an edge and $F_{kl}$ the corresponding $(d-2)$-face of the polar, then
 \[H(Q)_{kl}=\frac{\vol_{d-2}(F_{kl})}{|q_k\wedge q_l|}>0.\]
 For $k\ne l$ not adjacent, $H(Q)_{kl}=0$.
 \item $\sum_l H(Q)_{kl}q_l=0$ for every $k$.
@@ -597,6 +612,55 @@ differ.
 $H(\widehat Q)$ and $A-\theta_2I=\lambda_2I-L$ are then two invariant matrices that both kill $\widehat\Phi$ and both have the
 inertia of Fact~\ref{fact:izmestiev}(iii). They are independent because the edge entries of $H(\widehat Q)$ are not constant.
 
+\section{Uniform polytopes of dimension at most four}\label{sec:uniform}
+
+\begin{lemma}\label{lem:duoprism}
+For $p\ge3$ the $\{p\}\times\{p\}$ duoprism with vertices $(\cos\alpha,\sin\alpha,\cos\beta,\sin\beta)$, $\alpha,\beta\in\frac{2\pi}p\mathbb Z$,
+is $\theta_2$-spectral, and its symmetry group acts irreducibly on $\R^4$.
+\end{lemma}
+
+\begin{proof}
+Its edge graph is the product $C_p\,\square\,C_p$ of two $p$-cycles. Its Laplacian has the eigenvalues
+$(2-2\cos\frac{2\pi a}p)+(2-2\cos\frac{2\pi b}p)$, $a,b\in\mathbb Z/p$, with eigenvectors $e^{i(a\alpha+b\beta)}$. The second smallest,
+$2-2\cos\frac{2\pi}p$, comes exactly from $(a,b)\in\{(\pm1,0),(0,\pm1)\}$; its real eigenspace is spanned by
+$\cos\alpha,\sin\alpha,\cos\beta,\sin\beta$, the coordinate functions. The symmetry group contains the dihedral group of each factor,
+which acts irreducibly on its plane, and the swap of the two planes, so no proper subspace is invariant.
+\end{proof}
+
+\begin{propositionE}[computer-assisted, exact arithmetic]
+Let $Q_0$ be the snub cube, the snub dodecahedron or the snub 24-cell, of dimension $d=3,3,4$, with edge graph $G$. Then the
+$\theta_2$-eigenspace of $G$ has dimension exactly $d$, with $\theta_2=1+\sqrt7$, $\varphi+\sqrt{6+\sqrt5}$ and $2+2\sqrt7$
+respectively, and the realization of $G$ by this eigenspace is a convex polytope with the same faces as $Q_0$ under the natural
+labelling. So $Q_0$ is combinatorially equivalent to a $\theta_2$-spectral polytope. $Q_0$ itself is not $\theta_2$-spectral.
+\end{propositionE}
+
+\begin{proof}[Certificate]
+$Q_0$ is the orbit of a point $p_u$ of the open chamber under $W^+$, for $W=B_3$, $H_3$ and $D_4$:
+\begin{itemize}
+\item $p_u=(t,1,1/t)$ with $t$ the tribonacci constant, $t^3=t^2+t+1$;
+\item the standard point of the snub dodecahedron, with coordinates in $\mathbb Q(\xi)$, $\xi^3+2\xi^2=\varphi^2$, a field of degree $6$;
+\item $p_u=\frac12(\varphi,1,\varphi^{-1},0)$, whose orbit is the 600-cell minus an inscribed 24-cell.
+\end{itemize}
+In the field of $p_u$ the edges of $W^+p_u$ are all equal, and its hull is certified exactly as in Proposition~C: it has edge graph
+$G^+$ and the f-vectors $(24,60,38)$, $(60,150,92)$ and $(96,432,480,144)$. So $G=G^+$. As in Proposition~C(b)--(d), the
+$\theta_2$-realization is $w\mapsto\rho(w)p$ with $p$ the top eigenvector of $T=\sum_g\rho(g)$ over the neighbours of the identity.
+$\theta_2$ has the minimal polynomials $t^2-2t-6$, $t^4-2t^3-13t^2+4t+19$ and $t^2-4t-24$. Sylvester's law of inertia on $A$
+gives multiplicity exactly $d$. The hull of the realization is certified exactly and has the same facets as $W^+p_u$. Finally, by
+Schur's lemma $Q_0$ is $\theta_2$-spectral only if $p_u$ is an eigenvector of $T$, and $Tp_u$ is not parallel to $p_u$. The script
+\texttt{scripts/certify\_snubs.py} runs in about a second.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~D]
+Here ``irreducible'' means that the symmetry group acts irreducibly. In dimension $2$ the uniform polytopes are the regular
+polygons, Wythoffian for $I_2(p)$. In dimension $3$ they are the Platonic and Archimedean solids, the prisms and the antiprisms.
+The prisms and antiprisms other than the cube and the octahedron have reducible symmetry groups. All the others are Wythoffian for
+$A_3$, $B_3$ or $H_3$, except the snub cube and the snub dodecahedron. In dimension $4$ the convex uniform polytopes were listed by
+Conway and Guy \cite{CG}, and M\"oller \cite{Moller} proved the list complete. It consists of $45$ Wythoffian polytopes of
+irreducible groups, the snub 24-cell, the grand antiprism, and prismatic polytopes: prisms over uniform polyhedra, antiprismatic
+prisms, and duoprisms $\{p\}\times\{q\}$. Of the prismatic ones, only the $\{p\}\times\{p\}$ have an irreducible symmetry group.
+Corollary~A$'$, Lemma~\ref{lem:duoprism}, Proposition~C(a) and Proposition~E cover all the cases.
+\end{proof}
+
 \section{Computational evidence}\label{sec:evidence}
 
 All statements above were checked numerically on the 373 Wythoffian polytopes of irreducible groups with stored coordinates in
@@ -617,6 +681,8 @@ Remark~\ref{rem:consequences}(b): uniform $P$, $Sm\in\R\mathbf 1_R$ iff one diag
 Proposition~\ref{prop:closed}: closed form of $H(P)$ against the polar, uniform and random $a$ (dims 3--4) & 224 & error $\le2.5\cdot10^{-13}$\\
 Proposition~\ref{prop:closed}(ii): $\lambda_2=2$ with multiplicity $d$ for $c_i=\beta_i/(m_ia_i)$ (dims 3--4) & 224 & all\\
 Proposition~C: four examples, eigenspace, multiplicity, facets and edge entries in exact arithmetic & 4 & certified\\
+Proposition~E: snub cube, snub dodecahedron, snub 24-cell, exact arithmetic & 3 & certified\\
+Lemma~\ref{lem:duoprism}: $\{p\}\times\{p\}$, numerically, $p=3,\dots,20$ & 18 & all\\
 Proposition~\ref{prop:product}: formula against all-facet Izmestiev matrices, $A_4,B_4,D_4,F_4$, random points & 80 & error $\le6\cdot10^{-15}$\\
 Proposition~\ref{prop:product} at the $\theta_2$-drawings of $A_4^+,B_4^+,F_4^+$, exact arithmetic & 3 & exact\\
 Theorem~A for random weightings (three polytopes, 200 each) & 600 & all\\
@@ -649,17 +715,17 @@ The scripts are in \texttt{scripts/}:
 \item \texttt{izmestiev\_high.py}: Izmestiev matrices in dimensions 5--8;
 \item \texttt{review\_checks.py}: Proposition~\ref{prop:closed} and Remark~\ref{rem:consequences}(b);
 \item \texttt{certify\_ga.py} and \texttt{certify\_orbits.py}: the exact certificates of Proposition~C;
-\item \texttt{factor2\_checks.py}: Proposition~\ref{prop:product} and Corollary~\ref{cor:factor2}.
+\item \texttt{factor2\_checks.py}: Proposition~\ref{prop:product} and Corollary~\ref{cor:factor2};
+\item \texttt{certify\_snubs.py}: Proposition~E and Lemma~\ref{lem:duoprism}.
 \end{itemize}
 The reports are in \texttt{docs/symmetry/}. Every check was registered in writing before its code was run. Failures of
 registered checks are recorded there; none affects the statements above.
 
 \section{Open questions}
 \begin{enumerate}
-\item Irreducible uniform non-Wythoffian polytopes. For the grand antiprism the $\theta_2$-realization is combinatorially
-equivalent to it (Proposition~C, exact), so the other half of Question~3.20 has the answer yes there, by a realization not covered
-by Fact~\ref{fact:winter}. The snub 24-cell has a $\theta_2$-spectral realization with the same edge graph (numerically); its face
-lattice we have not compared.
+\item Dimension $5$ and up. Theorem~D rests on the classification of convex uniform polytopes, which is open from dimension $5$ on.
+The known irreducible ones there are Wythoffian, so Theorem~A covers them; a new non-Wythoffian one would need its own certificate,
+as in Propositions~C and~E.
 \item Why is $\lambda_2$ equivariant when $\dim\cA_0\ge2$? The examples suggest a quantitative bottleneck criterion.
 \item Prove (E) and (H) for generic $W^+$-orbits. We spot-checked (E) at 16 points and (H) at 53 slowest drawings in ranks 3--5;
 Proposition~C certifies (E) at one rational point each for $A_4$, $B_4$, $F_4$, and (H) between that point and $p^*$. For $d=3$, (E) at every point of $\operatorname{int}\Ch$ implies (H), by Whitney's theorem that a
@@ -672,6 +738,8 @@ each vertex orbit by a positive factor at every weighting we tried. Does acutene
 \begin{thebibliography}{99}
 \bibitem{BP} A.~Berman and R.~J.~Plemmons, \emph{Nonnegative Matrices in the Mathematical Sciences}, SIAM Classics in Applied
 Mathematics~9, 1994.
+\bibitem{CG} J.~H.~Conway and M.~J.~T.~Guy, Four-dimensional Archimedean polytopes, in \emph{Proceedings of the Colloquium on
+Convexity}, Copenhagen, 1965, 38--39.
 \bibitem{Coxeter35} H.~S.~M.~Coxeter, Wythoff's construction for uniform polytopes, \emph{Proc.\ London Math.\ Soc.\ (2)} 38
 (1935), 327--339.
 \bibitem{Humphreys} J.~E.~Humphreys, \emph{Reflection Groups and Coxeter Groups}, Cambridge University Press, 1990.
@@ -683,6 +751,7 @@ matrices and spectral gaps, arXiv:2410.02494, 2024.
 427--444; arXiv:0704.0349.
 \bibitem{LP} C.~Licata and D.~L.~Powers, A surprising property of some regular polytopes, technical report, Clarkson University,
 1986.
+\bibitem{Moller} M.~M\"oller, \emph{Vierdimensionale Archimedische Polytope}, doctoral thesis, Universit\"at Hamburg, 2004.
 \bibitem{Lovasz} L.~Lov\'asz, Steinitz representations of polyhedra and the Colin de Verdi\`ere number, \emph{J.\ Combin.\ Theory
 Ser.\ B} 82 (2001), 223--236.
 \bibitem{Winter-eig} M.~Winter, Eigenpolytopes, spectral polytopes and edge-transitivity, arXiv:2009.02179, 2020.

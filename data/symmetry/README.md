@@ -101,3 +101,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - factor2_checks.json: F1 (formula against all-facet Izmestiev matrices, 20 random points each of A4, B4, F4, D4: worst error, cells around
   each edge type, the reciprocal rule's error), F2 (the formula exactly at the theta_2-drawings of A4+, B4+, F4+, with x_i/x_1), F3 (flip
   equalities exactly), F4 (the reciprocal rule fails).
+
+## Question 3.20 in dimensions 3 and 4 (scripts/certify_snubs.py; docs/symmetry/snubs-predictions.md, snubs-report.md)
+
+- snubs_checks.json: U2 (duoprisms) and, for the snub cube, snub dodecahedron and snub 24-cell: (a) the uniform polytope (equal edges,
+  certified hull, f-vector, facet sizes), (b) the characteristic polynomial of T, theta_2's minimal polynomial and value, (c) exact
+  inertia counts, (d) the theta_2-realization's hull and the face comparison; read: whether the uniform snub is itself theta_2-spectral.

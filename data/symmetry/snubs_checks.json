@@ -1,0 +1,178 @@
+{
+ "U2": {
+  "p_range": [
+   3,
+   20
+  ],
+  "worst_residual": 9.897152636319544e-16,
+  "held": true
+ },
+ "snub cube": {
+  "order": 24,
+  "edges_Gplus": 60,
+  "a": {
+   "equal_edges": true,
+   "closed": true,
+   "edges_equal_Gplus": true,
+   "f_vector": [
+    24,
+    60,
+    38
+   ],
+   "facet_sizes": {
+    "3": 32,
+    "4": 6
+   }
+  },
+  "b": {
+   "char_poly_of_T": [
+    "-6",
+    "-8",
+    "-1",
+    "1"
+   ],
+   "theta2_min_poly": [
+    -6,
+    -2,
+    1
+   ],
+   "theta2": "3.645751311064590590",
+   "eigen_exact": true,
+   "rank": true
+  },
+  "c": {
+   "t1_below": true,
+   "t2_above": true,
+   "above_t1": 4,
+   "above_t2": 1,
+   "multiplicity": 3
+  },
+  "d": {
+   "closed": true,
+   "edges_equal_Gplus": true,
+   "same_faces_as_uniform": true,
+   "f_vector": [
+    24,
+    60,
+    38
+   ]
+  },
+  "read_uniform_not_theta2_spectral_exact": true,
+  "read_cos_angle_uniform_vs_theta2_point": 0.9967461931976732,
+  "held": true
+ },
+ "snub dodecahedron": {
+  "order": 60,
+  "edges_Gplus": 150,
+  "a": {
+   "equal_edges": true,
+   "closed": true,
+   "edges_equal_Gplus": true,
+   "f_vector": [
+    60,
+    150,
+    92
+   ],
+   "facet_sizes": {
+    "3": 80,
+    "5": 12
+   }
+  },
+  "b": {
+   "char_poly_of_T": [
+    "-9/2 + -1/2*sqrt5",
+    "-11/2 + -3/2*sqrt5",
+    "0 + -1*sqrt5",
+    "1 + 0*sqrt5"
+   ],
+   "theta2_min_poly": [
+    19,
+    4,
+    -13,
+    -2,
+    1
+   ],
+   "theta2": "4.487889033434171179",
+   "eigen_exact": true,
+   "rank": true
+  },
+  "c": {
+   "t1_below": true,
+   "t2_above": true,
+   "above_t1": 4,
+   "above_t2": 1,
+   "multiplicity": 3
+  },
+  "d": {
+   "closed": true,
+   "edges_equal_Gplus": true,
+   "same_faces_as_uniform": true,
+   "f_vector": [
+    60,
+    150,
+    92
+   ]
+  },
+  "read_uniform_not_theta2_spectral_exact": true,
+  "read_cos_angle_uniform_vs_theta2_point": 0.9976509424502144,
+  "held": true
+ },
+ "snub 24-cell": {
+  "order": 96,
+  "edges_Gplus": 432,
+  "a": {
+   "equal_edges": true,
+   "closed": true,
+   "edges_equal_Gplus": true,
+   "f_vector": [
+    96,
+    432,
+    480,
+    144
+   ],
+   "facet_sizes": {
+    "4": 120,
+    "12": 24
+   }
+  },
+  "b": {
+   "char_poly_of_T": [
+    "-24",
+    "44",
+    "-15",
+    "-6",
+    "1"
+   ],
+   "theta2_min_poly": [
+    -24,
+    -4,
+    1
+   ],
+   "theta2": "7.291502622129181181",
+   "eigen_exact": true,
+   "rank": true
+  },
+  "c": {
+   "t1_below": true,
+   "t2_above": true,
+   "above_t1": 5,
+   "above_t2": 1,
+   "multiplicity": 4
+  },
+  "d": {
+   "closed": true,
+   "edges_equal_Gplus": true,
+   "same_faces_as_uniform": true,
+   "f_vector": [
+    96,
+    432,
+    480,
+    144
+   ]
+  },
+  "read_uniform_not_theta2_spectral_exact": true,
+  "read_cos_angle_uniform_vs_theta2_point": 0.9995109043166399,
+  "held": true
+ },
+ "seconds": 1.3
+}
