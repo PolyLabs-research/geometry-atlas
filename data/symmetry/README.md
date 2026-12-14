@@ -135,3 +135,10 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   stored minimal and characteristic polynomials), C (the actual snub graphs: theta_2 and multiplicity, eigen-field residuals, the
   triality plane, the -1 drawings), D1 (antiprisms n = 3-12), D2 (folding A5 -> B3, E6 -> F4), D3 (20 random real stars), and the
   path diagrams' T eigenvalues (read).
+
+## Galois twins (scripts/galois_checks.py; docs/symmetry/galois-predictions.md, galois-report.md)
+
+- galois_checks.json: per graph (7) and per conjugate of theta_2: multiplicity, convexity by LP (extreme vertices, graph edges on the
+  hull), distinct vertices, squared edge lengths by type; for the 3D snubs, face and vertex-figure windings; G5's exact ratios in
+  Q(theta_2) (coefficients), predicted against measured, and the two controls; the verdicts G1-G6.
+- galois_drawings.json: the 3D snubs' drawings from every conjugate (coordinates), edges with types, and faces.
