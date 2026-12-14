@@ -380,5 +380,66 @@ def m2() -> None:
                 "seconds": round(time.time() - t0)})
 
 
+# ---------------------------------------------------------------- part 4 (docs/symmetry/exotic-proof-4-predictions.md)
+def ck() -> None:
+    """CK1: one nonzero block, Frob R_X = sum_k q^k H~_{sort(m-k, z)}[X; q^2] h_k(Y), against the exotic rows xi((m), z), n <= 8.
+    CK2: the extreme pieces of every shape against the exotic rows xi(nu, z), n <= 8: (alpha; empty) has K~_{alpha, nu u (z)}(q^2);
+    |beta| = n - z has q^{n-z} delta_{alpha,(z)} K~_{beta nu}(q^2); |beta| > n - z vanishes."""
+    from exotic_compare import trim
+    from exotic_proof import kf2
+    t0 = time.time()
+    ex = json.loads((OUT / "exotic_springer.json").read_text())
+
+    def name(a, b):
+        return "".join(map(str, a)) + "." + "".join(map(str, b))
+
+    def parse(nm):
+        a, b = nm.split(".")
+        return tuple(int(c) for c in a), tuple(int(c) for c in b)
+
+    k1, k2, bad = [], [], []
+    for n in range(3, 9):
+        g = ex[f"B{n}"]
+        names = g["charnames"]
+        for z in range(1, n):
+            for nu in partitions(n - z):
+                xi = rule_t(nu, z)
+                row = g["graded"][names.index(name(*xi))]
+                one_block = len(nu) == 1
+                ok1, ok2 = True, True
+                for j, nm in enumerate(names):
+                    alpha, beta = parse(nm)
+                    k = sum(beta)
+                    got = trim(row[j])
+                    if one_block:
+                        m = nu[0]
+                        theta = tuple(sorted([x for x in (m - k, z) if x > 0], reverse=True))
+                        pred = trim([0] * k + list(kf2(alpha, theta))) if (k <= m and beta in ((), (k,)) and
+                                                                            (k == 0 or beta == (k,))) else []
+                        if got != pred:
+                            ok1 = False
+                            bad.append(("CK1", n, nu, z, nm, got, pred)) if len(bad) < 10 else None
+                    if k == 0:
+                        pred = trim(list(kf2(alpha, tuple(sorted(nu + (z,), reverse=True)))))
+                    elif k == n - z:
+                        pred = trim([0] * k + list(kf2(beta, nu))) if alpha == (z,) else []
+                    elif k > n - z:
+                        pred = []
+                    else:
+                        continue
+                    if got != pred:
+                        ok2 = False
+                        bad.append(("CK2", n, nu, z, nm, got, pred)) if len(bad) < 10 else None
+                if one_block:
+                    k1.append({"n": n, "m": nu[0], "z": z, "xi": xi, "agree": ok1})
+                k2.append({"n": n, "nu": nu, "z": z, "xi": xi, "agree": ok2})
+    h1 = len(k1) == 27 and all(r["agree"] for r in k1)
+    h2 = len(k2) == 111 and all(r["agree"] for r in k2)
+    print(f"CK1 {'HELD' if h1 else 'FAILED'}: {sum(r['agree'] for r in k1)}/{len(k1)}; "
+          f"CK2 {'HELD' if h2 else 'FAILED'}: {sum(r['agree'] for r in k2)}/{len(k2)} [{time.time() - t0:.0f}s]", flush=True)
+    save("CK", {"CK1": {"held": h1, "shapes": len(k1), "rows": k1}, "CK2": {"held": h2, "block_structures": len(k2), "rows": k2},
+                "failures": bad})
+
+
 if __name__ == "__main__":
-    {"m0": m0, "m1": m1, "m2": m2, "m3": m3}[sys.argv[1]]()
+    {"m0": m0, "m1": m1, "m2": m2, "m3": m3, "ck": ck}[sys.argv[1]]()

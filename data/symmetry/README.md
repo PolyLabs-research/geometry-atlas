@@ -271,5 +271,7 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   lowest coefficients (`fake_lowest`), besides the rows (∅; ν). exotic_at1_run.log: the run's output.
 - exotic_modules.json: M0 (Specht derivative closures against Garsia-Procesi dimensions, nu |- n <= 6), M1 (multiplicity one,
   n = 3..10), M2 (per ring set with n <= 6: the derivative closure of V^xi against the corners' ring, piece by piece), M3
-  (identity (I) for 408 block structures, n = 3..10). exotic_modules_m0_run.log to _m3_run.log: the runs' output.
+  (identity (I) for 408 block structures, n = 3..10). exotic_modules_m0_run.log to _m3_run.log: the runs' output. Section CK (part 4,
+  docs/symmetry/exotic-proof-4-*.md): CK1 (one nonzero block, 27 shapes) and CK2 (extreme pieces, 111 block structures) against the
+  exact rows, n <= 8; exotic_modules_ck_run.log.
 

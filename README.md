@@ -206,6 +206,10 @@ point to them with environment variables:
   Ind from S_nu x W(B_z), proved for every n from Achar-Henderson's Proposition 5.8 by a torus fixed-point count (checked to n =
   10, 408 of 408). With Kato's theorem (Shoji's conjecture for type B) R_X = R^xi for every shape and n; without it for no zero
   block (socle argument) and for all 116 ring sets with n <= 6 (exact derivative closures).
+- docs/symmetry/exotic-proof-4-report.md: part 4, what holds without Kato's theorem (CK1 27/27, CK2 111/111 held): every shape
+  with one nonzero block (each piece of T2 is one orbit; Achar-Henderson's count is 1 or 0), and in every shape the characters
+  with |beta| = 0 or |beta| >= n - z. The middle pieces with two or more blocks need a type-A identity for unions of orbits that
+  cannot be a direct sum of shifted orbit rings; left open.
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.
