@@ -229,3 +229,12 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - exponent_law_all_diag.log: the diagnostics of scripts/exponent_law_all_diag.py (E7 gradient ranks at random ring values, the
   types of J, exact S(2m) for every failure).
 
+## Two structural oddities (scripts/oddities_data.py, oddities_followup.py, oddities_pairs.py; docs/symmetry/oddities-*.md)
+- oddities.json: verdicts Q0-Q2; per shape (four controls, F4:1010, E6:110010): corners, edge kinds, the order of the stabilizer
+  of a corner in the edge-coloured graph's automorphism group (colour refinement and backtracking), |Aut|, W_J's order on the
+  corners, the joint eigenspaces of the kind Laplacians with their per-kind eigenvalues, and multiplicities at two random
+  weightings. oddities_run.log: the run's output.
+- oddities_followup.json: per representation (dimension, multiplicity), the dimensions d of every kind eigenspace inside its
+  multiplicity space, and for every choice of one eigenvalue per kind the counting bound and the actual joint dimension.
+- oddities_pairs.log: commutators of the kind Laplacians and pairwise intersections for the oddities' representations.
+

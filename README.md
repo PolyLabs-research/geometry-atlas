@@ -168,6 +168,11 @@ point to them with environment variables:
   and E8 but for three ring sets, and in 3,003 classical ones. Failures kept and explained: E7's 3A1 face (gradients at F4's
   degrees, slowest vibration of degree 11), an equal-ring-value accident in E7, and 14 shapes where S·(2m) ∝ 1 makes the
   coordinates the slowest vibration (type A: exactly when mu_{b-1} - mu_{b+1} is linear in b). Type A reduces to a weighted path.
+- docs/symmetry/oddities-report.md: the two structural oddities of stage 5 (1 of 3 held). No hidden symmetry: the
+  edge-coloured graphs of F4:1010 and E6:110010 have exactly W's automorphisms (controls right). Each edge kind is a copy of
+  one face with few eigenvalues (triangle, cuboctahedron; segment, 16-cell, 4-simplex), so the oddities are joint eigenspaces
+  of the kind Laplacians. Counting in multiplicity spaces forces 29 of F4's 46 degenerate dimensions. The other 17, and E6's
+  81-dimensional joint copy (where L1 and L5 commute but E1(0) and E2(6) still meet in a line), are open coincidences.
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.

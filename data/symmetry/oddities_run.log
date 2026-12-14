@@ -1,0 +1,30 @@
+4d-0007 F4:1000: n=24 |stab|=48 |W_J|=48 |Aut|=1152 nodes=81 [0s]
+4d-0020 H4:0001: n=120 |stab|=120 |W_J|=120 |Aut|=14400 nodes=193 [0s]
+3d-0014 H3:011: n=60 |stab|=2 |W_J|=2 |Aut|=120 nodes=3 [0s]
+4d-0033 F4:1111: n=1152 |stab|=1 |W_J|=1 |Aut|=1152 nodes=1 [0s]
+4d-0027 F4:1010: n=288 |stab|=4 |W_J|=4 |Aut|=1152 nodes=7 [0s]
+   joint eigenspaces: [{'dim': 1, 'residual': 1.0736578102314408e-14, 'eigenvalues_per_kind': [-4.906538933348478e-18, -1.2266347333449959e-17]}, {'dim': 2, 'residual': 3.465337697479685e-14, 'eigenvalues_per_kind': [2.9999999999999987, 1.3569877854360918e-18]}, {'dim': 15, 'residual': 5.4463630662293605e-14, 'eigenvalues_per_kind': [3.000000000000001, 2.0000000000000004]}, {'dim': 21, 'residual': 2.356243194680103e-13, 'eigenvalues_per_kind': [3.000000000000001, 4.0]}, {'dim': 23, 'residual': 2.2109885532780533e-13, 'eigenvalues_per_kind': [-3.6999137737201184e-19, 6.0]}, {'dim': 46, 'residual': 4.2074376465241724e-13, 'eigenvalues_per_kind': [3.0, 6.000000000000001]}]
+   multiplicities at two random weightings: [46, 23, 21, 16, 16, 16, 15, 12, 12, 12, 9, 9] [46, 23, 21, 16, 16, 16, 15, 12, 12, 12, 9, 9]
+6d-0079 E6:110010: n=2160 |stab|=24 |W_J|=24 |Aut|=51840 nodes=41 [1s]
+   joint eigenspaces: [{'dim': 1, 'residual': 1.1243882912165855e-14, 'eigenvalues_per_kind': [2.651928496223448e-29, 9.85388086136076e-18, 5.972049006982979e-19]}, {'dim': 81, 'residual': 1.8083845051481931e-13, 'eigenvalues_per_kind': [2.0186249050567678e-28, 6.0, 5.0]}, {'dim': 110, 'residual': 3.2942392677057083e-13, 'eigenvalues_per_kind': [2.0, 6.0, 5.0]}, {'dim': 60, 'residual': 2.296416271728029e-13, 'eigenvalues_per_kind': [4.394654707738004e-28, 8.0, 5.0]}, {'dim': 81, 'residual': 1.5352078600297817e-13, 'eigenvalues_per_kind': [2.0, 8.0, 5.0]}]
+   multiplicities at two random weightings: [170, 170, 110, 81, 81, 81, 81, 81, 81, 64, 64, 64] [170, 170, 110, 81, 81, 81, 81, 81, 81, 64, 64, 64]
+{
+ "Q0": {
+  "held": true,
+  "orders": {
+   "4d-0007": 1152,
+   "4d-0020": 14400,
+   "3d-0014": 120,
+   "4d-0033": 1152
+  }
+ },
+ "Q1": {
+  "extra_automorphisms": false,
+  "aut_order": 1152
+ },
+ "Q2": {
+  "extra_automorphisms": false,
+  "aut_order": 51840
+ },
+ "seconds": 3
+}
