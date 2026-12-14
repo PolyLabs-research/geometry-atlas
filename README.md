@@ -23,6 +23,10 @@ A plain-language account, with every study's outcome, is on the website:
   invariant the ring symmetries fix, with its energy in exactly those degree layers. The proof is on paper from Theorem A,
   Solomon's theorem, averaging and Schur orthogonality. General position comes from Vandermonde lemmas in Lean (types A,
   B, D, every corner) and from exact certificates over Q, Q(√2) and Q(√5) (E6 to E8, F4, H3, H4).
+  Without the corner limit (all 482 exceptional ring sets, and A, B, D to rank 9; exponent-law-all-report.md) it holds at
+  equal ring values and unit weights in E6, F4, H3, H4 and all but three E7/E8 ring sets. On E7's 3A1 face the gradients
+  follow F4's degrees (2, 6, 8, 12), so the right exponents are the jump points of the gradient flag. 14 multi-orbit shapes,
+  among them an E8 polytope with 181,440 corners, turn out to be θ₂-spectral themselves (S·(2m) ∝ 1).
 - **The ladder above λ₂** (stages 1 to 7, docs/symmetry/ladder-report.md to ladder7-report.md).
   - In type A the graded functions on the corners are the cohomology of a Springer fibre (Garsia–Procesi). This predicts
     every representation in every degree, in all 155 shapes.
@@ -159,6 +163,11 @@ The Lean proofs are in `lean/`: with [elan](https://github.com/leanprover/elan) 
 
 Three scripts read large files that are not in the repository. Put them (or links to them) under `data/external/`, or
 point to them with environment variables:
+- docs/symmetry/exponent-law-all-report.md: the exponent law for every Wythoffian polytope (2 of 5 held). All 482 exceptional
+  ring sets and 3,020 classical ones (rank <= 9) decided exactly without building any polytope. Holds in E6, F4, H3, H4, in E7
+  and E8 but for three ring sets, and in 3,003 classical ones. Failures kept and explained: E7's 3A1 face (gradients at F4's
+  degrees, slowest vibration of degree 11), an equal-ring-value accident in E7, and 14 shapes where S·(2m) ∝ 1 makes the
+  coordinates the slowest vibration (type A: exactly when mu_{b-1} - mu_{b+1} is linear in b). Type A reduces to a weighted path.
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.

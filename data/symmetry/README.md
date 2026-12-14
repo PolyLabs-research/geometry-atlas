@@ -216,3 +216,16 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   frequencies, whether the degree bands F +- 2 sigma are separated, and whether the pair is inverted.
 - ladder7_checks.json: verdicts V0-V6 and the read items. ladder7_run.log: the run's output.
 
+## The exponent law for every Wythoffian polytope (scripts/exponent_law_all.py; docs/symmetry/exponent-law-all-*.md)
+- exponent_law_all.json:
+  - one record per ring set: 482 exceptional, and 3,020 of A3-A9, B3-B9 and D4-D9;
+  - per record: r', the even exponents used, the witness dimensions against the largest possible (Z1), the per-layer exact
+    tests with a floating-point margin, the verdict (Z2/Z4), the edge counts m_i and, for catalogue shapes, the comparison with
+    exponent_law_certificates.json (Z3);
+  - for type A: the block sizes, the agreement of p* with the weighted path (Z5) and phi's coefficients on the discrete
+    orthogonal polynomials;
+  - a summary.
+- exponent_law_all_run.log: the run's output.
+- exponent_law_all_diag.log: the diagnostics of scripts/exponent_law_all_diag.py (E7 gradient ranks at random ring values, the
+  types of J, exact S(2m) for every failure).
+

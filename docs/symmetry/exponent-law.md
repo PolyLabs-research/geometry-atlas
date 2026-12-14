@@ -143,3 +143,17 @@ degree exactly e_{r′}, with energy in exactly the layers e₁, …, e_{r′}. 
 | the Vandermonde facts of Proposition A, the parity lemma | Lean 4 with mathlib, no sorry, checked by the kernel and nanoda (check.sh, 26 theorems) |
 | Proposition B, Proposition C, the F4 flip | exact arithmetic (scripts/exponent_law_certify.py; data/symmetry/exponent_law_certificates.json) |
 | the energy profiles themselves | stage 1's floating-point data, which agree |
+
+## Update, later on 2026-12-14: beyond the catalogue
+
+docs/symmetry/exponent-law-all-report.md checks every ring set of the exceptional groups (482) and of A, B and D up to rank 9
+(3,020), at equal ring values and unit weights, with no corner limit.
+- **Where it holds.** The law holds as stated in every ring set of E6, F4, H3 and H4, in all but three of E7 and E8, and in 3,003
+  of the 3,020 classical ring sets.
+- **(GP) can fail on a whole face.** E7 ringed at 1, 2, 3, 5 (J = 3A1): the gradients gain rank at degrees 2, 6, 8, 12 (F4's
+  degrees), not at E7's 2, 6, 8, 10. The slowest vibration then has degree 11. The theorem above is unaffected. In general e_k must
+  be read as the jump points of G_t, which equal the H-even exponents exactly when (GP) holds.
+- **Unit weights can empty layers.** In 14 multi-orbit shapes S·(2m) ∝ 1 holds exactly, so the coordinates themselves are the
+  slowest vibration. Four more shapes lose a single middle layer. Part (3), every layer for weights outside a thin set, is
+  unaffected.
+

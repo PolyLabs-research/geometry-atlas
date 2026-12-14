@@ -1,0 +1,28 @@
+E7 1110100 uniform: [1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4]
+   random ['20/39', '13/28', '35/9', '1/7'] [1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4]
+   random ['21/40', '19/17', '35/39', '8/7'] [1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4]
+E7 0001011 uniform: [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   random ['15/7', '19/14', '38/29'] [1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   random ['5/9', '15/7', '4'] [1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+E8:10000100 m = {0: 16, 5: 20}  S(2m) = [2, 2]  proportional to 1: True
+E7 table edges: [(1, 2, 3), (2, 3, 3), (3, 4, 3), (3, 7, 3), (4, 5, 3), (5, 6, 3)]
+1110100 J = [4, 6, 7] components: [([4], 'A1'), ([6], 'A1'), ([7], 'A1')]
+0001011 J = [1, 2, 3, 5] components: [([1, 2, 3], 'A3'), ([5], 'A1')]
+A7:1010101     m=[2, 4, 4, 2] S(2m)=['1', '1', '1', '1'] eigen-coordinates=True
+A9:010010010   m=[6, 9, 6] S(2m)=['2', '2', '2'] eigen-coordinates=True
+B7:0010100     m=[8, 6] S(2m)=['1', '1'] eigen-coordinates=True
+B8:00100010    m=[16, 8] S(2m)=['2', '2'] eigen-coordinates=True
+B9:001000001   m=[24, 6] S(2m)=['3', '3'] eigen-coordinates=True
+B9:001001001   m=[12, 9, 3] S(2m)=['1', '1', '1'] eigen-coordinates=True
+D7:0010100     m=[6, 8] S(2m)=['1', '1'] eigen-coordinates=True
+D8:01000100    m=[8, 16] S(2m)=['2', '2'] eigen-coordinates=True
+D9:100000100   m=[6, 24] S(2m)=['3', '3'] eigen-coordinates=True
+D9:100100100   m=[3, 9, 12] S(2m)=['1', '1', '1'] eigen-coordinates=True
+D9:001000010   m=[18, 15] S(2m)=['4', '4'] eigen-coordinates=True
+D9:001000001   m=[18, 15] S(2m)=['4', '4'] eigen-coordinates=True
+E8:10000100    m=[16, 20] S(2m)=['2', '2'] eigen-coordinates=True
+B4:0101        m=[4, 2] S(2m)=['1', '1'] eigen-coordinates=True
+A7:1110111     m=[1, 1, 2, 2, 1, 1] S(2m)=['1', '-1', '1', '1', '-1', '1'] eigen-coordinates=False
+B4:0111        m=[2, 1, 1] S(2m)=['1', '-1', '1'] eigen-coordinates=False
+B8:00101010    m=[8, 4, 4] S(2m)=['2', '-2', '2'] eigen-coordinates=False
+D8:01010100    m=[4, 4, 8] S(2m)=['2', '-2', '2'] eigen-coordinates=False
