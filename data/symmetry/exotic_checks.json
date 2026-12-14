@@ -1,0 +1,1545 @@
+{
+ "X1": {
+  "held": true,
+  "groups": {
+   "B3": {
+    "polynomial_nonneg": true,
+    "trivial_orbit": true,
+    "zero_orbit_is_coinvariants": true,
+    "zero_orbit_total": true
+   },
+   "B4": {
+    "polynomial_nonneg": true,
+    "trivial_orbit": true,
+    "zero_orbit_is_coinvariants": true,
+    "zero_orbit_total": true
+   },
+   "B5": {
+    "polynomial_nonneg": true,
+    "trivial_orbit": true,
+    "zero_orbit_is_coinvariants": true,
+    "zero_orbit_total": true
+   },
+   "B6": {
+    "polynomial_nonneg": true,
+    "trivial_orbit": true,
+    "zero_orbit_is_coinvariants": true,
+    "zero_orbit_total": true
+   },
+   "B7": {
+    "polynomial_nonneg": true,
+    "trivial_orbit": true,
+    "zero_orbit_is_coinvariants": true,
+    "zero_orbit_total": true
+   },
+   "B8": {
+    "polynomial_nonneg": true,
+    "trivial_orbit": true,
+    "zero_orbit_is_coinvariants": true,
+    "zero_orbit_total": true
+   }
+  }
+ },
+ "X2": {
+  "held": true,
+  "cubes": [
+   {
+    "shape": "3d-0003",
+    "name": "cube",
+    "orbit_hit": true,
+    "agree_full": true
+   },
+   {
+    "shape": "5d-0008",
+    "name": "5-cube",
+    "orbit_hit": true,
+    "agree_full": true
+   },
+   {
+    "shape": "6d-0010",
+    "name": "6-cube",
+    "orbit_hit": true,
+    "agree_full": true
+   },
+   {
+    "shape": "7d-0012",
+    "name": "7-cube",
+    "orbit_hit": true,
+    "agree_full": null
+   },
+   {
+    "shape": "8d-0015",
+    "name": "8-cube",
+    "orbit_hit": true,
+    "agree_full": null
+   }
+  ]
+ },
+ "X3": {
+  "held": true,
+  "shapes": 127,
+  "with_a_matching_orbit": 127,
+  "neither_SO_nor_Sp": 70,
+  "neither_with_matching_orbit": 70,
+  "no_match": [],
+  "orbits_per_shape": {
+   "1": 114,
+   "2": 13
+  }
+ },
+ "X4": {
+  "held": false,
+  "shapes": 87,
+  "single_top": 50,
+  "agree": 15,
+  "ambiguous": 67,
+  "failures": [
+   [
+    "3d-0008",
+    "B3:110",
+    "1.2",
+    true,
+    false
+   ],
+   [
+    "3d-0010",
+    "B3:101",
+    ".21",
+    true,
+    false
+   ],
+   [
+    "3d-0012",
+    "B3:111",
+    ".111",
+    true,
+    false
+   ],
+   [
+    "4d-0011",
+    "B4:0011",
+    "21.1",
+    true,
+    false
+   ],
+   [
+    "4d-0014",
+    "B4:1100",
+    "1.3",
+    true,
+    false
+   ],
+   [
+    "4d-0015",
+    "B4:1001",
+    "1.3",
+    true,
+    false
+   ],
+   [
+    "4d-0016",
+    "B4:0110",
+    null,
+    false,
+    null
+   ],
+   [
+    "4d-0018",
+    "B4:1010",
+    ".22",
+    true,
+    false
+   ],
+   [
+    "4d-0023",
+    "B4:1110",
+    "1.21",
+    true,
+    false
+   ],
+   [
+    "4d-0024",
+    "B4:1101",
+    "1.21",
+    true,
+    false
+   ],
+   [
+    "4d-0025",
+    "B4:1011",
+    ".211",
+    true,
+    false
+   ],
+   [
+    "4d-0028",
+    "B4:1111",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0013",
+    "B5:00011",
+    "311.",
+    true,
+    false
+   ],
+   [
+    "5d-0016",
+    "B5:00100",
+    "21.2",
+    true,
+    false
+   ],
+   [
+    "5d-0020",
+    "B5:11000",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0022",
+    "B5:10001",
+    ".41",
+    true,
+    false
+   ],
+   [
+    "5d-0028",
+    "B5:00110",
+    "21.2",
+    true,
+    false
+   ],
+   [
+    "5d-0029",
+    "B5:00101",
+    "221.",
+    true,
+    false
+   ],
+   [
+    "5d-0030",
+    "B5:01100",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0032",
+    "B5:10100",
+    "1.31",
+    true,
+    false
+   ],
+   [
+    "5d-0033",
+    "B5:01001",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0034",
+    "B5:10010",
+    ".32",
+    true,
+    false
+   ],
+   [
+    "5d-0039",
+    "B5:00111",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0041",
+    "B5:01010",
+    "11.21",
+    true,
+    false
+   ],
+   [
+    "5d-0042",
+    "B5:11100",
+    "1.31",
+    true,
+    false
+   ],
+   [
+    "5d-0043",
+    "B5:10011",
+    "1.31",
+    true,
+    false
+   ],
+   [
+    "5d-0044",
+    "B5:11001",
+    "1.31",
+    true,
+    false
+   ],
+   [
+    "5d-0047",
+    "B5:01110",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0048",
+    "B5:01101",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0049",
+    "B5:10110",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0050",
+    "B5:01011",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0051",
+    "B5:11010",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0052",
+    "B5:10101",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0053",
+    "B5:01111",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0054",
+    "B5:11110",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0055",
+    "B5:11011",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0056",
+    "B5:10111",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0057",
+    "B5:11101",
+    null,
+    false,
+    null
+   ],
+   [
+    "5d-0058",
+    "B5:11111",
+    null,
+    false,
+    null
+   ],
+   [
+    "6d-0015",
+    "B6:000011",
+    "411.",
+    true,
+    false
+   ]
+  ]
+ },
+ "read_rules": [
+  {
+   "shape": "3d-0002",
+   "construction": "B3:001",
+   "blocks": [
+    1
+   ],
+   "zero_block": 2,
+   "orbit": "21.",
+   "hilbert_orbits": [
+    "21."
+   ]
+  },
+  {
+   "shape": "3d-0003",
+   "construction": "B3:100",
+   "blocks": [
+    3
+   ],
+   "zero_block": 0,
+   "orbit": ".3",
+   "hilbert_orbits": [
+    ".3"
+   ]
+  },
+  {
+   "shape": "3d-0005",
+   "construction": "B3:010",
+   "blocks": [
+    2
+   ],
+   "zero_block": 1,
+   "orbit": "1.2",
+   "hilbert_orbits": [
+    "11.1"
+   ]
+  },
+  {
+   "shape": "3d-0008",
+   "construction": "B3:110",
+   "blocks": [
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": "1.2",
+   "hilbert_orbits": [
+    ".21"
+   ]
+  },
+  {
+   "shape": "3d-0009",
+   "construction": "B3:011",
+   "blocks": [
+    1,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": "111.",
+   "hilbert_orbits": [
+    "111."
+   ]
+  },
+  {
+   "shape": "3d-0010",
+   "construction": "B3:101",
+   "blocks": [
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": ".21",
+   "hilbert_orbits": [
+    ".21"
+   ]
+  },
+  {
+   "shape": "3d-0012",
+   "construction": "B3:111",
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": ".111",
+   "hilbert_orbits": [
+    ".111"
+   ]
+  },
+  {
+   "shape": "4d-0002",
+   "construction": "B4:0001",
+   "blocks": [
+    1
+   ],
+   "zero_block": 3,
+   "orbit": "31.",
+   "hilbert_orbits": [
+    "31."
+   ]
+  },
+  {
+   "shape": "4d-0004",
+   "construction": "B4:1000",
+   "blocks": [
+    4
+   ],
+   "zero_block": 0,
+   "orbit": ".4",
+   "hilbert_orbits": [
+    ".4"
+   ]
+  },
+  {
+   "shape": "4d-0010",
+   "construction": "B4:0100",
+   "blocks": [
+    3
+   ],
+   "zero_block": 1,
+   "orbit": "1.3",
+   "hilbert_orbits": [
+    "11.2",
+    "2.11"
+   ]
+  },
+  {
+   "shape": "4d-0011",
+   "construction": "B4:0011",
+   "blocks": [
+    1,
+    1
+   ],
+   "zero_block": 2,
+   "orbit": "21.1",
+   "hilbert_orbits": [
+    "211."
+   ]
+  },
+  {
+   "shape": "4d-0014",
+   "construction": "B4:1100",
+   "blocks": [
+    3,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": "1.3",
+   "hilbert_orbits": [
+    ".31"
+   ]
+  },
+  {
+   "shape": "4d-0015",
+   "construction": "B4:1001",
+   "blocks": [
+    1,
+    3
+   ],
+   "zero_block": 0,
+   "orbit": "1.3",
+   "hilbert_orbits": [
+    ".31"
+   ]
+  },
+  {
+   "shape": "4d-0016",
+   "construction": "B4:0110",
+   "blocks": [
+    2,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "111.1"
+   ]
+  },
+  {
+   "shape": "4d-0018",
+   "construction": "B4:1010",
+   "blocks": [
+    2,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": ".22",
+   "hilbert_orbits": [
+    ".22"
+   ]
+  },
+  {
+   "shape": "4d-0023",
+   "construction": "B4:1110",
+   "blocks": [
+    2,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": "1.21",
+   "hilbert_orbits": [
+    ".211"
+   ]
+  },
+  {
+   "shape": "4d-0024",
+   "construction": "B4:1101",
+   "blocks": [
+    1,
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": "1.21",
+   "hilbert_orbits": [
+    ".211"
+   ]
+  },
+  {
+   "shape": "4d-0025",
+   "construction": "B4:1011",
+   "blocks": [
+    1,
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": ".211",
+   "hilbert_orbits": [
+    ".211"
+   ]
+  },
+  {
+   "shape": "4d-0028",
+   "construction": "B4:1111",
+   "blocks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".1111"
+   ]
+  },
+  {
+   "shape": "5d-0002",
+   "construction": "B5:00001",
+   "blocks": [
+    1
+   ],
+   "zero_block": 4,
+   "orbit": "41.",
+   "hilbert_orbits": [
+    "41."
+   ]
+  },
+  {
+   "shape": "5d-0008",
+   "construction": "B5:10000",
+   "blocks": [
+    5
+   ],
+   "zero_block": 0,
+   "orbit": ".5",
+   "hilbert_orbits": [
+    ".5"
+   ]
+  },
+  {
+   "shape": "5d-0009",
+   "construction": "B5:00010",
+   "blocks": [
+    2
+   ],
+   "zero_block": 3,
+   "orbit": "31.1",
+   "hilbert_orbits": [
+    "32."
+   ]
+  },
+  {
+   "shape": "5d-0013",
+   "construction": "B5:00011",
+   "blocks": [
+    1,
+    1
+   ],
+   "zero_block": 3,
+   "orbit": "311.",
+   "hilbert_orbits": [
+    "311."
+   ]
+  },
+  {
+   "shape": "5d-0014",
+   "construction": "B5:01000",
+   "blocks": [
+    4
+   ],
+   "zero_block": 1,
+   "orbit": "2.3",
+   "hilbert_orbits": [
+    "22.1",
+    "11.3"
+   ]
+  },
+  {
+   "shape": "5d-0016",
+   "construction": "B5:00100",
+   "blocks": [
+    3
+   ],
+   "zero_block": 2,
+   "orbit": "21.2",
+   "hilbert_orbits": [
+    "22.1",
+    "11.3"
+   ]
+  },
+  {
+   "shape": "5d-0020",
+   "construction": "B5:11000",
+   "blocks": [
+    4,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".41"
+   ]
+  },
+  {
+   "shape": "5d-0022",
+   "construction": "B5:10001",
+   "blocks": [
+    1,
+    4
+   ],
+   "zero_block": 0,
+   "orbit": ".41",
+   "hilbert_orbits": [
+    ".41"
+   ]
+  },
+  {
+   "shape": "5d-0028",
+   "construction": "B5:00110",
+   "blocks": [
+    2,
+    1
+   ],
+   "zero_block": 2,
+   "orbit": "21.2",
+   "hilbert_orbits": [
+    "221."
+   ]
+  },
+  {
+   "shape": "5d-0029",
+   "construction": "B5:00101",
+   "blocks": [
+    1,
+    2
+   ],
+   "zero_block": 2,
+   "orbit": "221.",
+   "hilbert_orbits": [
+    "221."
+   ]
+  },
+  {
+   "shape": "5d-0030",
+   "construction": "B5:01100",
+   "blocks": [
+    3,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "111.2"
+   ]
+  },
+  {
+   "shape": "5d-0032",
+   "construction": "B5:10100",
+   "blocks": [
+    3,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": "1.31",
+   "hilbert_orbits": [
+    ".32"
+   ]
+  },
+  {
+   "shape": "5d-0033",
+   "construction": "B5:01001",
+   "blocks": [
+    1,
+    3
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "111.2"
+   ]
+  },
+  {
+   "shape": "5d-0034",
+   "construction": "B5:10010",
+   "blocks": [
+    2,
+    3
+   ],
+   "zero_block": 0,
+   "orbit": ".32",
+   "hilbert_orbits": [
+    ".32"
+   ]
+  },
+  {
+   "shape": "5d-0039",
+   "construction": "B5:00111",
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "zero_block": 2,
+   "orbit": null,
+   "hilbert_orbits": [
+    "2111."
+   ]
+  },
+  {
+   "shape": "5d-0041",
+   "construction": "B5:01010",
+   "blocks": [
+    2,
+    2
+   ],
+   "zero_block": 1,
+   "orbit": "11.21",
+   "hilbert_orbits": [
+    "111.11"
+   ]
+  },
+  {
+   "shape": "5d-0042",
+   "construction": "B5:11100",
+   "blocks": [
+    3,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": "1.31",
+   "hilbert_orbits": [
+    ".311"
+   ]
+  },
+  {
+   "shape": "5d-0043",
+   "construction": "B5:10011",
+   "blocks": [
+    1,
+    1,
+    3
+   ],
+   "zero_block": 0,
+   "orbit": "1.31",
+   "hilbert_orbits": [
+    ".311"
+   ]
+  },
+  {
+   "shape": "5d-0044",
+   "construction": "B5:11001",
+   "blocks": [
+    1,
+    3,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": "1.31",
+   "hilbert_orbits": [
+    ".311"
+   ]
+  },
+  {
+   "shape": "5d-0047",
+   "construction": "B5:01110",
+   "blocks": [
+    2,
+    1,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "1111.1"
+   ]
+  },
+  {
+   "shape": "5d-0048",
+   "construction": "B5:01101",
+   "blocks": [
+    1,
+    2,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "1111.1"
+   ]
+  },
+  {
+   "shape": "5d-0049",
+   "construction": "B5:10110",
+   "blocks": [
+    2,
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".221"
+   ]
+  },
+  {
+   "shape": "5d-0050",
+   "construction": "B5:01011",
+   "blocks": [
+    1,
+    1,
+    2
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "1111.1"
+   ]
+  },
+  {
+   "shape": "5d-0051",
+   "construction": "B5:11010",
+   "blocks": [
+    2,
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".221"
+   ]
+  },
+  {
+   "shape": "5d-0052",
+   "construction": "B5:10101",
+   "blocks": [
+    1,
+    2,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".221"
+   ]
+  },
+  {
+   "shape": "5d-0053",
+   "construction": "B5:01111",
+   "blocks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "11111."
+   ]
+  },
+  {
+   "shape": "5d-0054",
+   "construction": "B5:11110",
+   "blocks": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".2111"
+   ]
+  },
+  {
+   "shape": "5d-0055",
+   "construction": "B5:11011",
+   "blocks": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".2111"
+   ]
+  },
+  {
+   "shape": "5d-0056",
+   "construction": "B5:10111",
+   "blocks": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".2111"
+   ]
+  },
+  {
+   "shape": "5d-0057",
+   "construction": "B5:11101",
+   "blocks": [
+    1,
+    2,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".2111"
+   ]
+  },
+  {
+   "shape": "5d-0058",
+   "construction": "B5:11111",
+   "blocks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".11111"
+   ]
+  },
+  {
+   "shape": "6d-0002",
+   "construction": "B6:000001",
+   "blocks": [
+    1
+   ],
+   "zero_block": 5,
+   "orbit": "51.",
+   "hilbert_orbits": [
+    "51."
+   ]
+  },
+  {
+   "shape": "6d-0009",
+   "construction": "B6:000010",
+   "blocks": [
+    2
+   ],
+   "zero_block": 4,
+   "orbit": "42.",
+   "hilbert_orbits": [
+    "42."
+   ]
+  },
+  {
+   "shape": "6d-0010",
+   "construction": "B6:100000",
+   "blocks": [
+    6
+   ],
+   "zero_block": 0,
+   "orbit": ".6",
+   "hilbert_orbits": [
+    ".6"
+   ]
+  },
+  {
+   "shape": "6d-0015",
+   "construction": "B6:000011",
+   "blocks": [
+    1,
+    1
+   ],
+   "zero_block": 4,
+   "orbit": "411.",
+   "hilbert_orbits": [
+    "411."
+   ]
+  },
+  {
+   "shape": "6d-0018",
+   "construction": "B6:000100",
+   "blocks": [
+    3
+   ],
+   "zero_block": 3,
+   "orbit": "33.",
+   "hilbert_orbits": [
+    "33."
+   ]
+  },
+  {
+   "shape": "6d-0019",
+   "construction": "B6:010000",
+   "blocks": [
+    5
+   ],
+   "zero_block": 1,
+   "orbit": "1.5",
+   "hilbert_orbits": [
+    "11.4"
+   ]
+  },
+  {
+   "shape": "6d-0026",
+   "construction": "B6:001000",
+   "blocks": [
+    4
+   ],
+   "zero_block": 2,
+   "orbit": "41.1",
+   "hilbert_orbits": [
+    "22.2"
+   ]
+  },
+  {
+   "shape": "6d-0028",
+   "construction": "B6:110000",
+   "blocks": [
+    5,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": "1.5",
+   "hilbert_orbits": [
+    ".51"
+   ]
+  },
+  {
+   "shape": "6d-0029",
+   "construction": "B6:100001",
+   "blocks": [
+    1,
+    5
+   ],
+   "zero_block": 0,
+   "orbit": ".51",
+   "hilbert_orbits": [
+    ".51"
+   ]
+  },
+  {
+   "shape": "6d-0038",
+   "construction": "B6:000110",
+   "blocks": [
+    2,
+    1
+   ],
+   "zero_block": 3,
+   "orbit": "32.1",
+   "hilbert_orbits": [
+    "321."
+   ]
+  },
+  {
+   "shape": "6d-0040",
+   "construction": "B6:000101",
+   "blocks": [
+    1,
+    2
+   ],
+   "zero_block": 3,
+   "orbit": "321.",
+   "hilbert_orbits": [
+    "321."
+   ]
+  },
+  {
+   "shape": "6d-0049",
+   "construction": "B6:011000",
+   "blocks": [
+    4,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": "11.4",
+   "hilbert_orbits": [
+    "111.3"
+   ]
+  },
+  {
+   "shape": "6d-0050",
+   "construction": "B6:001100",
+   "blocks": [
+    3,
+    1
+   ],
+   "zero_block": 2,
+   "orbit": "22.2",
+   "hilbert_orbits": [
+    "221.1"
+   ]
+  },
+  {
+   "shape": "6d-0051",
+   "construction": "B6:000111",
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "zero_block": 3,
+   "orbit": null,
+   "hilbert_orbits": [
+    "3111."
+   ]
+  },
+  {
+   "shape": "6d-0052",
+   "construction": "B6:101000",
+   "blocks": [
+    4,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": "1.41",
+   "hilbert_orbits": [
+    ".42"
+   ]
+  },
+  {
+   "shape": "6d-0054",
+   "construction": "B6:100010",
+   "blocks": [
+    2,
+    4
+   ],
+   "zero_block": 0,
+   "orbit": "1.41",
+   "hilbert_orbits": [
+    ".42"
+   ]
+  },
+  {
+   "shape": "6d-0055",
+   "construction": "B6:010001",
+   "blocks": [
+    1,
+    4
+   ],
+   "zero_block": 1,
+   "orbit": "11.4",
+   "hilbert_orbits": [
+    "111.3"
+   ]
+  },
+  {
+   "shape": "6d-0056",
+   "construction": "B6:001001",
+   "blocks": [
+    1,
+    3
+   ],
+   "zero_block": 2,
+   "orbit": "22.2",
+   "hilbert_orbits": [
+    "221.1"
+   ]
+  },
+  {
+   "shape": "6d-0065",
+   "construction": "B6:100100",
+   "blocks": [
+    3,
+    3
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".33"
+   ]
+  },
+  {
+   "shape": "6d-0067",
+   "construction": "B6:001010",
+   "blocks": [
+    2,
+    2
+   ],
+   "zero_block": 2,
+   "orbit": "32.1",
+   "hilbert_orbits": [
+    "222."
+   ]
+  },
+  {
+   "shape": "6d-0069",
+   "construction": "B6:111000",
+   "blocks": [
+    4,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".411"
+   ]
+  },
+  {
+   "shape": "6d-0071",
+   "construction": "B6:100011",
+   "blocks": [
+    1,
+    1,
+    4
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".411"
+   ]
+  },
+  {
+   "shape": "6d-0072",
+   "construction": "B6:110001",
+   "blocks": [
+    1,
+    4,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".411"
+   ]
+  },
+  {
+   "shape": "6d-0073",
+   "construction": "B6:010100",
+   "blocks": [
+    3,
+    2
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "111.21",
+    "21.111"
+   ]
+  },
+  {
+   "shape": "6d-0076",
+   "construction": "B6:010010",
+   "blocks": [
+    2,
+    3
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "111.21",
+    "21.111"
+   ]
+  },
+  {
+   "shape": "6d-0086",
+   "construction": "B6:001110",
+   "blocks": [
+    2,
+    1,
+    1
+   ],
+   "zero_block": 2,
+   "orbit": null,
+   "hilbert_orbits": [
+    "2211."
+   ]
+  },
+  {
+   "shape": "6d-0087",
+   "construction": "B6:001101",
+   "blocks": [
+    1,
+    2,
+    1
+   ],
+   "zero_block": 2,
+   "orbit": null,
+   "hilbert_orbits": [
+    "2211."
+   ]
+  },
+  {
+   "shape": "6d-0089",
+   "construction": "B6:001011",
+   "blocks": [
+    1,
+    1,
+    2
+   ],
+   "zero_block": 2,
+   "orbit": null,
+   "hilbert_orbits": [
+    "2211."
+   ]
+  },
+  {
+   "shape": "6d-0090",
+   "construction": "B6:011100",
+   "blocks": [
+    3,
+    1,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "1111.2"
+   ]
+  },
+  {
+   "shape": "6d-0091",
+   "construction": "B6:101100",
+   "blocks": [
+    3,
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".321"
+   ]
+  },
+  {
+   "shape": "6d-0093",
+   "construction": "B6:100110",
+   "blocks": [
+    2,
+    1,
+    3
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".321"
+   ]
+  },
+  {
+   "shape": "6d-0094",
+   "construction": "B6:011001",
+   "blocks": [
+    1,
+    3,
+    1
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "1111.2"
+   ]
+  },
+  {
+   "shape": "6d-0095",
+   "construction": "B6:110100",
+   "blocks": [
+    3,
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".321"
+   ]
+  },
+  {
+   "shape": "6d-0096",
+   "construction": "B6:010011",
+   "blocks": [
+    1,
+    1,
+    3
+   ],
+   "zero_block": 1,
+   "orbit": null,
+   "hilbert_orbits": [
+    "1111.2"
+   ]
+  },
+  {
+   "shape": "6d-0097",
+   "construction": "B6:110010",
+   "blocks": [
+    2,
+    3,
+    1
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".321"
+   ]
+  },
+  {
+   "shape": "6d-0098",
+   "construction": "B6:100101",
+   "blocks": [
+    1,
+    2,
+    3
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".321"
+   ]
+  },
+  {
+   "shape": "6d-0099",
+   "construction": "B6:101001",
+   "blocks": [
+    1,
+    3,
+    2
+   ],
+   "zero_block": 0,
+   "orbit": null,
+   "hilbert_orbits": [
+    ".321"
+   ]
+  }
+ ]
+}
