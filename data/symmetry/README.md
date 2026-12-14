@@ -188,3 +188,11 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   weights) and seed (1-3): frequency, multiplicity, copy layers at the uniform corner and after the change, supported layers,
   beyond-cap flag, blend, pure, irreducible (b), smallest copy-layer share, ring values or edge weights used. 1,056 rows.
 - ladder5_checks.json: verdicts P1, P2 and the read-only summaries. ladder5_run.log: the run's progress lines.
+
+## The ladder, stage 6 (scripts/ladder6_data.py; docs/symmetry/ladder6-predictions.md, ladder6-report.md)
+- ladder6_reps.parquet: per shape (266) and pooled irreducible representation present on the corners: dimension, copies, lowest
+  frequency, mean frequency (eigenvalues) and trace-formula mean (deg - <chi, N>/m), lowest copy layer, full and edge reflection
+  Casimirs, trivial and coordinate flags.
+- ladder6_shapes.parquet: per shape: number of representations, multiplicity-free flag, Kendall tau of the frequency order against
+  each yardstick (edge Casimir, Casimir, lowest copy layer, trace mean), pool completeness.
+- ladder6_checks.json: verdicts O1-O3 and the read-only summaries. ladder6_run.log: the run's progress lines.

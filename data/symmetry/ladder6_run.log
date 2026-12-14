@@ -1,0 +1,547 @@
+[1/266] 3d-0001 A3 n=4 pool=2 total 0s
+[2/266] 3d-0002 B3 n=6 pool=3 total 0s
+[3/266] 3d-0003 B3 n=8 pool=5 total 0s
+[4/266] 3d-0004 A3 n=12 pool=4 total 0s
+[5/266] 3d-0005 B3 n=12 pool=5 total 0s
+[6/266] 3d-0006 H3 n=12 pool=4 total 0s
+[7/266] 3d-0007 H3 n=20 pool=6 total 0s
+[8/266] 3d-0008 B3 n=24 pool=5 total 0s
+[9/266] 3d-0009 B3 n=24 pool=8 total 0s
+[10/266] 3d-0010 B3 n=24 pool=9 total 0s
+[11/266] 3d-0011 H3 n=30 pool=6 total 0s
+[12/266] 3d-0012 B3 n=48 pool=10 total 0s
+[13/266] 3d-0013 H3 n=60 pool=6 total 0s
+[14/266] 3d-0014 H3 n=60 pool=9 total 0s
+[15/266] 3d-0015 H3 n=60 pool=9 total 0s
+[16/266] 3d-0016 H3 n=120 pool=10 total 0s
+[17/266] 4d-0001 A4 n=5 pool=2 total 0s
+[18/266] 4d-0002 B4 n=8 pool=3 total 0s
+[19/266] 4d-0003 A4 n=10 pool=3 total 0s
+[20/266] 4d-0004 B4 n=16 pool=6 total 0s
+[21/266] 4d-0005 A4 n=20 pool=4 total 0s
+[22/266] 4d-0006 A4 n=20 pool=4 total 0s
+[23/266] 4d-0007 F4 n=24 pool=5 total 0s
+[24/266] 4d-0008 A4 n=30 pool=4 total 0s
+[25/266] 4d-0009 A4 n=30 pool=5 total 0s
+[26/266] 4d-0010 B4 n=32 pool=6 total 0s
+[27/266] 4d-0011 B4 n=48 pool=8 total 0s
+[28/266] 4d-0012 A4 n=60 pool=6 total 0s
+[29/266] 4d-0013 A4 n=60 pool=6 total 0s
+[30/266] 4d-0014 B4 n=64 pool=8 total 0s
+[31/266] 4d-0015 B4 n=64 pool=9 total 0s
+[32/266] 4d-0016 B4 n=96 pool=11 total 0s
+[33/266] 4d-0017 F4 n=96 pool=8 total 0s
+[34/266] 4d-0018 B4 n=96 pool=13 total 0s
+[35/266] 4d-0019 A4 n=120 pool=7 total 0s
+[36/266] 4d-0020 H4 n=120 pool=9 total 1s
+[37/266] 4d-0021 F4 n=144 pool=9 total 1s
+[38/266] 4d-0022 F4 n=192 pool=14 total 1s
+[39/266] 4d-0023 B4 n=192 pool=15 total 1s
+[40/266] 4d-0024 B4 n=192 pool=15 total 2s
+[41/266] 4d-0025 B4 n=192 pool=16 total 2s
+[42/266] 4d-0026 F4 n=288 pool=14 total 2s
+[43/266] 4d-0027 F4 n=288 pool=14 total 2s
+[44/266] 4d-0028 B4 n=384 pool=19 total 2s
+[45/266] 4d-0029 F4 n=576 pool=15 total 2s
+[46/266] 4d-0030 F4 n=576 pool=19 total 2s
+[47/266] 4d-0031 H4 n=600 pool=20 total 3s
+[48/266] 4d-0032 H4 n=720 pool=22 total 3s
+[49/266] 4d-0033 F4 n=1152 pool=21 total 3s
+[50/266] 4d-0034 H4 n=1200 pool=22 total 4s
+[51/266] 4d-0035 H4 n=1440 pool=24 total 5s
+[52/266] 4d-0036 H4 n=2400 pool=24 total 7s
+[53/266] 4d-0037 H4 n=2400 pool=24 total 9s
+[54/266] 4d-0038 H4 n=3600 pool=25 total 16s
+[55/266] 4d-0039 H4 n=3600 pool=28 total 21s
+[56/266] 4d-0040 H4 n=3600 pool=31 total 26s
+[57/266] 5d-0001 A5 n=6 pool=2 total 26s
+[58/266] 5d-0002 B5 n=10 pool=3 total 27s
+[59/266] 5d-0003 A5 n=15 pool=3 total 27s
+[60/266] 5d-0004 D5 n=16 pool=3 total 27s
+[61/266] 5d-0005 A5 n=20 pool=4 total 27s
+[62/266] 5d-0006 A5 n=30 pool=5 total 27s
+[63/266] 5d-0007 A5 n=30 pool=5 total 27s
+[64/266] 5d-0008 B5 n=32 pool=7 total 27s
+[65/266] 5d-0009 B5 n=40 pool=9 total 27s
+[66/266] 5d-0010 A5 n=60 pool=5 total 27s
+[67/266] 5d-0011 A5 n=60 pool=6 total 27s
+[68/266] 5d-0012 A5 n=60 pool=6 total 27s
+[69/266] 5d-0013 B5 n=80 pool=10 total 27s
+[70/266] 5d-0014 B5 n=80 pool=10 total 27s
+[71/266] 5d-0015 D5 n=80 pool=5 total 27s
+[72/266] 5d-0016 B5 n=80 pool=11 total 27s
+[73/266] 5d-0017 A5 n=90 pool=7 total 27s
+[74/266] 5d-0018 A5 n=120 pool=8 total 27s
+[75/266] 5d-0019 A5 n=120 pool=8 total 27s
+[76/266] 5d-0020 B5 n=160 pool=11 total 27s
+[77/266] 5d-0021 D5 n=160 pool=8 total 27s
+[78/266] 5d-0022 B5 n=160 pool=12 total 27s
+[79/266] 5d-0023 D5 n=160 pool=9 total 27s
+[80/266] 5d-0024 A5 n=180 pool=8 total 27s
+[81/266] 5d-0025 A5 n=180 pool=8 total 27s
+[82/266] 5d-0026 A5 n=180 pool=9 total 27s
+[83/266] 5d-0027 A5 n=180 pool=9 total 27s
+[84/266] 5d-0028 B5 n=240 pool=13 total 27s
+[85/266] 5d-0029 B5 n=240 pool=15 total 27s
+[86/266] 5d-0030 B5 n=320 pool=16 total 27s
+[87/266] 5d-0031 D5 n=320 pool=10 total 28s
+[88/266] 5d-0032 B5 n=320 pool=18 total 28s
+[89/266] 5d-0033 B5 n=320 pool=18 total 28s
+[90/266] 5d-0034 B5 n=320 pool=19 total 28s
+[91/266] 5d-0035 A5 n=360 pool=10 total 28s
+[92/266] 5d-0036 A5 n=360 pool=10 total 28s
+[93/266] 5d-0037 A5 n=360 pool=10 total 28s
+[94/266] 5d-0038 D5 n=480 pool=11 total 29s
+[95/266] 5d-0039 B5 n=480 pool=22 total 29s
+[96/266] 5d-0040 D5 n=480 pool=13 total 29s
+[97/266] 5d-0041 B5 n=480 pool=23 total 29s
+[98/266] 5d-0042 B5 n=640 pool=23 total 30s
+[99/266] 5d-0043 B5 n=640 pool=24 total 30s
+[100/266] 5d-0044 B5 n=640 pool=24 total 30s
+[101/266] 5d-0045 A5 n=720 pool=11 total 31s
+[102/266] 5d-0046 D5 n=960 pool=16 total 32s
+[103/266] 5d-0047 B5 n=960 pool=25 total 32s
+[104/266] 5d-0048 B5 n=960 pool=25 total 33s
+[105/266] 5d-0049 B5 n=960 pool=26 total 33s
+[106/266] 5d-0050 B5 n=960 pool=26 total 34s
+[107/266] 5d-0051 B5 n=960 pool=26 total 34s
+[108/266] 5d-0052 B5 n=960 pool=28 total 35s
+[109/266] 5d-0053 B5 n=1920 pool=34 total 37s
+[110/266] 5d-0054 B5 n=1920 pool=34 total 39s
+[111/266] 5d-0055 B5 n=1920 pool=34 total 41s
+[112/266] 5d-0056 B5 n=1920 pool=35 total 42s
+[113/266] 5d-0057 B5 n=1920 pool=35 total 44s
+[114/266] 5d-0058 B5 n=3840 pool=36 total 54s
+[115/266] 6d-0001 A6 n=7 pool=2 total 54s
+[116/266] 6d-0002 B6 n=12 pool=3 total 57s
+[117/266] 6d-0003 A6 n=21 pool=3 total 57s
+[118/266] 6d-0004 E6 n=27 pool=3 total 60s
+[119/266] 6d-0005 D6 n=32 pool=4 total 62s
+[120/266] 6d-0006 A6 n=35 pool=4 total 62s
+[121/266] 6d-0007 A6 n=42 pool=5 total 62s
+[122/266] 6d-0008 A6 n=42 pool=5 total 62s
+[123/266] 6d-0009 B6 n=60 pool=6 total 62s
+[124/266] 6d-0010 B6 n=64 pool=10 total 62s
+[125/266] 6d-0011 E6 n=72 pool=5 total 62s
+[126/266] 6d-0012 A6 n=105 pool=5 total 62s
+[127/266] 6d-0013 A6 n=105 pool=6 total 62s
+[128/266] 6d-0014 A6 n=105 pool=6 total 62s
+[129/266] 6d-0015 B6 n=120 pool=11 total 62s
+[130/266] 6d-0016 A6 n=140 pool=6 total 62s
+[131/266] 6d-0017 A6 n=140 pool=7 total 62s
+[132/266] 6d-0018 B6 n=160 pool=13 total 62s
+[133/266] 6d-0019 B6 n=192 pool=13 total 62s
+[134/266] 6d-0020 D6 n=192 pool=5 total 62s
+[135/266] 6d-0021 A6 n=210 pool=8 total 62s
+[136/266] 6d-0022 A6 n=210 pool=8 total 62s
+[137/266] 6d-0023 A6 n=210 pool=9 total 62s
+[138/266] 6d-0024 A6 n=210 pool=9 total 62s
+[139/266] 6d-0025 E6 n=216 pool=6 total 63s
+[140/266] 6d-0026 B6 n=240 pool=14 total 63s
+[141/266] 6d-0027 E6 n=270 pool=7 total 63s
+[142/266] 6d-0028 B6 n=384 pool=14 total 63s
+[143/266] 6d-0029 B6 n=384 pool=15 total 63s
+[144/266] 6d-0030 A6 n=420 pool=9 total 70s
+[145/266] 6d-0031 A6 n=420 pool=9 total 70s
+[146/266] 6d-0032 A6 n=420 pool=9 total 70s
+[147/266] 6d-0033 A6 n=420 pool=10 total 71s
+[148/266] 6d-0034 A6 n=420 pool=10 total 71s
+[149/266] 6d-0035 A6 n=420 pool=10 total 71s
+[150/266] 6d-0036 E6 n=432 pool=9 total 71s
+[151/266] 6d-0037 E6 n=432 pool=9 total 71s
+[152/266] 6d-0038 B6 n=480 pool=16 total 71s
+[153/266] 6d-0039 D6 n=480 pool=9 total 72s
+[154/266] 6d-0040 B6 n=480 pool=19 total 72s
+[155/266] 6d-0041 D6 n=480 pool=10 total 72s
+[156/266] 6d-0042 A6 n=630 pool=10 total 72s
+[157/266] 6d-0043 A6 n=630 pool=11 total 73s
+[158/266] 6d-0044 D6 n=640 pool=12 total 73s
+[159/266] 6d-0045 E6 n=720 pool=13 total 74s
+[160/266] 6d-0046 A6 n=840 pool=12 total 74s
+[161/266] 6d-0047 A6 n=840 pool=12 total 75s
+[162/266] 6d-0048 A6 n=840 pool=12 total 76s
+[163/266] 6d-0049 B6 n=960 pool=20 total 77s
+[164/266] 6d-0050 B6 n=960 pool=21 total 78s
+[165/266] 6d-0051 B6 n=960 pool=24 total 78s
+[166/266] 6d-0052 B6 n=960 pool=26 total 79s
+[167/266] 6d-0053 D6 n=960 pool=12 total 80s
+[168/266] 6d-0054 B6 n=960 pool=27 total 81s
+[169/266] 6d-0055 B6 n=960 pool=27 total 82s
+[170/266] 6d-0056 B6 n=960 pool=27 total 83s
+[171/266] 6d-0057 E6 n=1080 pool=13 total 84s
+[172/266] 6d-0058 E6 n=1080 pool=13 total 84s
+[173/266] 6d-0059 A6 n=1260 pool=12 total 86s
+[174/266] 6d-0060 A6 n=1260 pool=12 total 87s
+[175/266] 6d-0061 A6 n=1260 pool=12 total 88s
+[176/266] 6d-0062 A6 n=1260 pool=13 total 89s
+[177/266] 6d-0063 A6 n=1260 pool=13 total 91s
+[178/266] 6d-0064 A6 n=1260 pool=13 total 92s
+[179/266] 6d-0065 B6 n=1280 pool=30 total 94s
+[180/266] 6d-0066 E6 n=1440 pool=14 total 100s
+[181/266] 6d-0067 B6 n=1440 pool=33 total 102s
+[182/266] 6d-0068 D6 n=1920 pool=14 total 105s
+[183/266] 6d-0069 B6 n=1920 pool=33 total 108s
+[184/266] 6d-0070 D6 n=1920 pool=15 total 111s
+[185/266] 6d-0071 B6 n=1920 pool=34 total 115s
+[186/266] 6d-0072 B6 n=1920 pool=34 total 123s
+[187/266] 6d-0073 B6 n=1920 pool=36 total 126s
+[188/266] 6d-0074 D6 n=1920 pool=18 total 129s
+[189/266] 6d-0075 D6 n=1920 pool=19 total 132s
+[190/266] 6d-0076 B6 n=1920 pool=36 total 136s
+[191/266] 6d-0077 E6 n=2160 pool=14 total 139s
+[192/266] 6d-0078 E6 n=2160 pool=14 total 142s
+[193/266] 6d-0079 E6 n=2160 pool=15 total 150s
+[194/266] 6d-0080 E6 n=2160 pool=16 total 153s
+[195/266] 6d-0081 E6 n=2160 pool=16 total 156s
+[196/266] 6d-0082 E6 n=2160 pool=16 total 159s
+[197/266] 6d-0083 A6 n=2520 pool=14 total 163s
+[198/266] 6d-0084 A6 n=2520 pool=14 total 167s
+[199/266] 6d-0085 A6 n=2520 pool=14 total 175s
+[200/266] 6d-0086 B6 n=2880 pool=38 total 182s
+[201/266] 6d-0087 B6 n=2880 pool=38 total 196s
+[202/266] 6d-0088 D6 n=2880 pool=23 total 202s
+[203/266] 6d-0089 B6 n=2880 pool=39 total 209s
+[204/266] 6d-0090 B6 n=3840 pool=40 total 231s
+[205/266] 6d-0091 B6 n=3840 pool=41 total 254s
+[206/266] 6d-0092 D6 n=3840 pool=24 total 271s
+[207/266] 6d-0093 B6 n=3840 pool=41 total 288s
+[208/266] 6d-0094 B6 n=3840 pool=41 total 304s
+[209/266] 6d-0095 B6 n=3840 pool=41 total 319s
+[210/266] 6d-0096 B6 n=3840 pool=41 total 335s
+[211/266] 6d-0097 B6 n=3840 pool=41 total 350s
+[212/266] 6d-0098 B6 n=3840 pool=43 total 370s
+[213/266] 6d-0099 B6 n=3840 pool=44 total 391s
+[214/266] 6d-0100 E6 n=4320 pool=16 total 414s
+[215/266] 6d-0101 E6 n=4320 pool=16 total 425s
+[216/266] 6d-0102 E6 n=4320 pool=16 total 441s
+[217/266] 6d-0103 E6 n=4320 pool=16 total 458s
+[218/266] 6d-0104 E6 n=4320 pool=16 total 469s
+[219/266] 7d-0001 A7 n=8 pool=2 total 473s
+[220/266] 7d-0003 A7 n=28 pool=3 total 473s
+[221/266] 7d-0004 A7 n=56 pool=4 total 473s
+[222/266] 7d-0005 A7 n=56 pool=4 total 473s
+[223/266] 7d-0006 A7 n=56 pool=5 total 473s
+[224/266] 7d-0009 A7 n=70 pool=6 total 473s
+[225/266] 7d-0013 A7 n=168 pool=6 total 473s
+[226/266] 7d-0015 A7 n=168 pool=7 total 473s
+[227/266] 7d-0016 A7 n=168 pool=7 total 473s
+[228/266] 7d-0017 A7 n=280 pool=7 total 473s
+[229/266] 7d-0018 A7 n=280 pool=8 total 473s
+[230/266] 7d-0019 A7 n=280 pool=8 total 473s
+[231/266] 7d-0021 A7 n=336 pool=9 total 473s
+[232/266] 7d-0022 A7 n=336 pool=9 total 474s
+[233/266] 7d-0023 A7 n=420 pool=10 total 474s
+[234/266] 7d-0024 A7 n=420 pool=10 total 474s
+[235/266] 7d-0027 A7 n=560 pool=10 total 474s
+[236/266] 7d-0028 A7 n=560 pool=11 total 475s
+[237/266] 7d-0033 A7 n=840 pool=11 total 475s
+[238/266] 7d-0034 A7 n=840 pool=11 total 476s
+[239/266] 7d-0035 A7 n=840 pool=11 total 476s
+[240/266] 7d-0037 A7 n=840 pool=12 total 477s
+[241/266] 7d-0038 A7 n=840 pool=12 total 477s
+[242/266] 7d-0039 A7 n=840 pool=12 total 478s
+[243/266] 7d-0043 A7 n=1120 pool=12 total 479s
+[244/266] 7d-0044 A7 n=1120 pool=12 total 486s
+[245/266] 7d-0045 A7 n=1120 pool=13 total 487s
+[246/266] 7d-0046 A7 n=1120 pool=13 total 488s
+[247/266] 7d-0051 A7 n=1680 pool=14 total 496s
+[248/266] 7d-0052 A7 n=1680 pool=14 total 498s
+[249/266] 7d-0053 A7 n=1680 pool=14 total 506s
+[250/266] 7d-0054 A7 n=1680 pool=14 total 514s
+[251/266] 7d-0055 A7 n=1680 pool=14 total 522s
+[252/266] 7d-0057 A7 n=1680 pool=14 total 525s
+[253/266] 7d-0058 A7 n=1680 pool=15 total 527s
+[254/266] 7d-0059 A7 n=1680 pool=15 total 530s
+[255/266] 7d-0060 A7 n=1680 pool=15 total 538s
+[256/266] 7d-0066 A7 n=2520 pool=16 total 544s
+[257/266] 7d-0072 A7 n=3360 pool=16 total 559s
+[258/266] 7d-0074 A7 n=3360 pool=16 total 575s
+[259/266] 7d-0075 A7 n=3360 pool=16 total 585s
+[260/266] 7d-0076 A7 n=3360 pool=16 total 600s
+[261/266] 7d-0077 A7 n=3360 pool=16 total 610s
+[262/266] 7d-0078 A7 n=3360 pool=17 total 625s
+[263/266] 7d-0079 A7 n=3360 pool=17 total 641s
+[264/266] 7d-0080 A7 n=3360 pool=17 total 656s
+[265/266] 7d-0081 A7 n=3360 pool=17 total 665s
+[266/266] 7d-0082 A7 n=3360 pool=17 total 680s
+{
+ "O1": {
+  "groups": {
+   "A3": {
+    "h": 4,
+    "pool": 4,
+    "classes": 5,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 4.0,
+    "held": 1.0
+   },
+   "B3": {
+    "h": 6,
+    "pool": 10,
+    "classes": 10,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 5.999999999999999,
+    "held": 1.0
+   },
+   "H3": {
+    "h": 10,
+    "pool": 10,
+    "classes": 10,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 10.0,
+    "held": 1.0
+   },
+   "A4": {
+    "h": 5,
+    "pool": 7,
+    "classes": 7,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 5.0,
+    "held": 1.0
+   },
+   "B4": {
+    "h": 8,
+    "pool": 19,
+    "classes": 20,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 7.999999999999999,
+    "held": 1.0
+   },
+   "F4": {
+    "h": 12,
+    "pool": 21,
+    "classes": 25,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 11.999999999999952,
+    "held": 1.0
+   },
+   "H4": {
+    "h": 30,
+    "pool": 31,
+    "classes": 34,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 30.0,
+    "held": 1.0
+   },
+   "A5": {
+    "h": 6,
+    "pool": 11,
+    "classes": 11,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 5.999999999999998,
+    "held": 1.0
+   },
+   "B5": {
+    "h": 10,
+    "pool": 36,
+    "classes": 36,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 9.999999999999998,
+    "held": 1.0
+   },
+   "D5": {
+    "h": 8,
+    "pool": 16,
+    "classes": 18,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 8.0,
+    "held": 1.0
+   },
+   "A6": {
+    "h": 7,
+    "pool": 14,
+    "classes": 15,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 7.000000000000001,
+    "held": 1.0
+   },
+   "B6": {
+    "h": 12,
+    "pool": 44,
+    "classes": 65,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 11.999999999999988,
+    "held": 1.0
+   },
+   "E6": {
+    "h": 12,
+    "pool": 16,
+    "classes": 25,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 11.999999999999996,
+    "held": 1.0
+   },
+   "D6": {
+    "h": 10,
+    "pool": 24,
+    "classes": 37,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 9.999999999999991,
+    "held": 1.0
+   },
+   "A7": {
+    "h": 8,
+    "pool": 17,
+    "classes": 22,
+    "coordinate_casimir_is_h": true,
+    "min_nontrivial_casimir": 7.9999999999999964,
+    "held": 1.0
+   }
+  },
+  "held": true
+ },
+ "O2": {
+  "failures": [],
+  "count": 0,
+  "held": true
+ },
+ "read_not_predicted": {
+  "median_tau": {
+   "tau_edge_casimir": 0.8604651162790697,
+   "tau_casimir": 0.8387096774193549,
+   "tau_lowest_layer": 0.9770114942528736,
+   "tau_trace_mean": 0.8787878787878788
+  },
+  "mean_tau": {
+   "tau_edge_casimir": 0.8258150278412991,
+   "tau_casimir": 0.7904188065739893,
+   "tau_lowest_layer": 0.9540692093273416,
+   "tau_trace_mean": 0.875505215304402
+  },
+  "best_yardstick_count (ties shared)": {
+   "tau_edge_casimir": 51,
+   "tau_lowest_layer": 220,
+   "tau_trace_mean": 92,
+   "tau_casimir": 44
+  },
+  "multiplicity_free_shapes": 38,
+  "pool_complete_groups": {
+   "A3": false,
+   "B3": true,
+   "H3": true,
+   "A4": true,
+   "B4": false,
+   "F4": false,
+   "H4": false,
+   "A5": true,
+   "B5": true,
+   "D5": false,
+   "A6": false,
+   "B6": false,
+   "E6": false,
+   "D6": false,
+   "A7": false
+  }
+ },
+ "O3": {
+  "tested": 261,
+  "failures": [
+   [
+    "3d-0006",
+    "H3:001",
+    5,
+    12.000000000000002,
+    10.000000000000004
+   ],
+   [
+    "3d-0007",
+    "H3:100",
+    5,
+    12.000000000000002,
+    10.000000000000004
+   ],
+   [
+    "3d-0008",
+    "B3:110",
+    3,
+    8.0,
+    5.999999999999999
+   ],
+   [
+    "3d-0009",
+    "B3:011",
+    2,
+    5.999999999999999,
+    4.0
+   ],
+   [
+    "3d-0010",
+    "B3:101",
+    3,
+    8.0,
+    5.999999999999999
+   ],
+   [
+    "3d-0011",
+    "H3:010",
+    5,
+    12.000000000000002,
+    10.000000000000004
+   ],
+   [
+    "3d-0012",
+    "B3:111",
+    3,
+    8.0,
+    5.999999999999999
+   ],
+   [
+    "3d-0013",
+    "H3:110",
+    5,
+    12.000000000000002,
+    10.000000000000004
+   ],
+   [
+    "3d-0014",
+    "H3:011",
+    5,
+    12.000000000000002,
+    10.000000000000004
+   ],
+   [
+    "3d-0015",
+    "H3:101",
+    5,
+    12.000000000000002,
+    10.000000000000004
+   ],
+   [
+    "3d-0016",
+    "H3:111",
+    5,
+    12.000000000000002,
+    10.000000000000004
+   ],
+   [
+    "4d-0010",
+    "B4:0100",
+    6,
+    8.0,
+    6.0
+   ],
+   [
+    "4d-0014",
+    "B4:1100",
+    6,
+    12.0,
+    7.999999999999999
+   ],
+   [
+    "4d-0015",
+    "B4:1001",
+    6,
+    12.0,
+    7.999999999999999
+   ],
+   [
+    "4d-0016",
+    "B4:0110",
+    6,
+    8.0,
+    6.0
+   ]
+  ],
+  "held": false
+ }
+}
