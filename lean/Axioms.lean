@@ -22,3 +22,7 @@ import AtlasProofs
 #print axioms AtlasProofs.star_closed_form
 #print axioms AtlasProofs.snub_factor_two
 #print axioms AtlasProofs.fold_cosine
+#print axioms AtlasProofs.powers_nonsingular
+#print axioms AtlasProofs.odd_powers_nonsingular
+#print axioms AtlasProofs.pfaffian_powers_nonsingular
+#print axioms AtlasProofs.parity_orthogonal

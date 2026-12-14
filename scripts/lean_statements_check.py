@@ -37,8 +37,15 @@ GROUPS = [
         "statements": ["StarLeaf", "StarCenter", "StarEigenspace", "StarMinusOne", "StarPlane", "StarShift",
                        "StarClosedForm", "SnubFactorTwo", "FoldCosine"],
     },
+    {
+        "name": "exponent law (X4)",
+        "commit": "09d2a00",
+        "files": ["ExponentLaw"],
+        "theorems": [],
+        "defs": ["PowersNonsingular", "OddPowersNonsingular", "PfaffianPowersNonsingular", "ParityOrthogonal"],
+        "statements": ["PowersNonsingular", "OddPowersNonsingular", "PfaffianPowersNonsingular", "ParityOrthogonal"],
+    },
 ]
-
 
 def texts(src: str, theorems: list[str], defs: list[str]) -> dict[str, str]:
     out = {}

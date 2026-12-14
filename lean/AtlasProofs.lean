@@ -4,3 +4,4 @@ import AtlasProofs.KeyInequality
 import AtlasProofs.Uniqueness
 import AtlasProofs.ProductForm
 import AtlasProofs.StarSnub
+import AtlasProofs.ExponentLaw

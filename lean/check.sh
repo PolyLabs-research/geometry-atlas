@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Build the Lean proofs and run every check of docs/symmetry/lean-predictions.md (L1-L4, and amendment 1's
-# axiom scan and tamper controls T1, T2) and of docs/symmetry/lean-star-predictions.md (LS1-LS4).
+# axiom scan and tamper controls T1, T2), of docs/symmetry/lean-star-predictions.md (LS1-LS4) and of
+# docs/symmetry/exponent-law-predictions.md (X4).
 #   lean/check.sh              (from anywhere; about 3 minutes once mathlib's cache is in place)
 # Needs elan. The toolchain in lean-toolchain bundles leanchecker, leanexport and nanoda_bin. Mathlib's prebuilt
 # cache: `lake exe cache get` (otherwise the imported part of mathlib builds from source first).
@@ -12,7 +13,8 @@ BIN="$(dirname "$(elan which lean)")"
 OUT="${OUT:-$(mktemp -d)}"
 THMS="cone_coordinates two_le_card_supp extreme_point_support control_sign_needed example_A3 sub_act_eq
   key_inequality row_eq_zero_iff equal_edge_entries_iff T_eq T_products flip_symmetry factor_two
-  star_leaf star_center star_eigenspace star_minus_one star_plane star_shift star_closed_form snub_factor_two fold_cosine"
+  star_leaf star_center star_eigenspace star_minus_one star_plane star_shift star_closed_form snub_factor_two fold_cosine
+  powers_nonsingular odd_powers_nonsingular pfaffian_powers_nonsingular parity_orthogonal"
 NAMES=""
 for t in $THMS; do NAMES="$NAMES AtlasProofs.$t"; done
 
@@ -32,19 +34,19 @@ JSON
 echo "== L1: build (no sorry may remain)"
 lake build
 if grep -rn 'sorry' --include='*.lean' . --exclude-dir=.lake; then echo "L1 FAILED: sorry in a Lean file"; exit 1; fi
-echo "== L3/LS3: axioms of the 22 theorems (only propext, Classical.choice, Quot.sound allowed)"
+echo "== L3/LS3: axioms of the 26 theorems (only propext, Classical.choice, Quot.sound allowed)"
 lake env lean Axioms.lean > "$OUT/axioms.txt" 2>&1
 grep 'depends on axioms' "$OUT/axioms.txt"
 n=$(grep -c 'depends on axioms' "$OUT/axioms.txt" || true)
 bad=$(grep 'depends on axioms' "$OUT/axioms.txt" | sed -E 's/.*\[(.*)\]/\1/' | tr ',' '\n' | tr -d ' ' \
   | grep -v -x -E 'propext|Classical.choice|Quot.sound' | wc -l || true)
-if [ "$n" -ne 22 ] || [ "$bad" -ne 0 ]; then echo "L3 FAILED: $n theorems listed, $bad other axioms"; exit 1; fi
+if [ "$n" -ne 26 ] || [ "$bad" -ne 0 ]; then echo "L3 FAILED: $n theorems listed, $bad other axioms"; exit 1; fi
 echo "L3 held"
 echo "== L2/LS2: statements and definitions unchanged since their registration commits"
 python3 -I ../scripts/lean_statements_check.py
 echo "== L4a: leanchecker replays the project's modules through the Lean kernel"
 lake env leanchecker --verbose AtlasProofs
-echo "== L4b: export of the 22 theorems and their dependencies, checked by nanoda (which prints the 22 statements)"
+echo "== L4b: export of the 26 theorems and their dependencies, checked by nanoda (which prints the 26 statements)"
 lake env leanexport AtlasProofs -- $NAMES > "$OUT/export.ndjson"
 echo "export: $(stat -c %s "$OUT/export.ndjson") bytes"
 nanoda_config "$OUT/export.ndjson" "$NAMES" > "$OUT/nanoda.json"
