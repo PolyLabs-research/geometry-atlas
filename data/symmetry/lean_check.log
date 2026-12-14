@@ -300,11 +300,48 @@ axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
 Checked 32213 declarations with no errors
 == L4c: the same export, checked by the Lean kernel from scratch
 Lean default kernel accepts the solution
-== N1: control, a false statement proved by sorry
-'N1.bad' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
-Error: export file declares unpermitted axiom "sorryAx"
+== L4d: axiom scan of the export (exactly propext, Classical.choice, Quot.sound)
+axioms in export.ndjson: Classical.choice, Quot.sound, propext
+axiom scan: only propext, Classical.choice, Quot.sound
+== Controls T1 and T2: tampered copies of the export (no Lean file is changed)
+T1: factor_two given the proof of T_products (term 3899072) -> /tmp/ga-lean/final2/tamper/t1.ndjson
+T2: axiom AtlasProofs.tamperedAxiom (name 192461, term 3904065) as factor_two's proof -> /tmp/ga-lean/final2/tamper/t2.ndjson
+
+thread 'main' (169374) panicked at src/tc.rs:955:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+T1 nanoda: rejected, as predicted
+Lean default kernel rejects the solution: while replaying declaration 'AtlasProofs.factor_two':
+(kernel) declaration type mismatch, 'AtlasProofs.factor_two' has type
+  ∀ (K : Real) (a b : Fin 4 → Real),
+    And
+      (Eq (HMul.hMul (AtlasProofs.T K a b 0 1) (AtlasProofs.T K a b 2 3))
+        (HMul.hMul (AtlasProofs.T K a b 0 2) (AtlasProofs.T K a b 1 3)))
+      (Eq (HMul.hMul (AtlasProofs.T K a b 0 2) (AtlasProofs.T K a b 1 3))
+        (HMul.hMul (AtlasProofs.T K a b 0 3) (AtlasProofs.T K a b 1 2)))
+but it is expected to have type
+  ∀ (M : Fin 4 → Fin 4 → Nat),
+    Or (Eq M AtlasProofs.coxA4) (Eq M AtlasProofs.coxF4) →
+      ∀ (K : Real) (a b : Fin 4 → Real),
+        (∀ (i : Fin 4), Eq (a i.rev) (a i)) →
+          (∀ (i : Fin 4), Eq (b i.rev) (b i)) →
+            And
+              (Eq (HDiv.hDiv (AtlasProofs.T K a b 0 2) (AtlasProofs.nu (M 0 2)))
+                (HDiv.hDiv (AtlasProofs.T K a b 1 3) (AtlasProofs.nu (M 1 3))))
+              (And
+                (Eq (HDiv.hDiv (AtlasProofs.T K a b 1 3) (AtlasProofs.nu (M 1 3)))
+                  (HMul.hMul 2 (HDiv.hDiv (AtlasProofs.T K a b 0 1) (AtlasProofs.nu (M 0 1)))))
+                (Eq (HDiv.hDiv (AtlasProofs.T K a b 0 1) (AtlasProofs.nu (M 0 1)))
+                  (HDiv.hDiv (AtlasProofs.T K a b 2 3) (AtlasProofs.nu (M 2 3)))))
+T1 leanchecker --from-export: rejected, as predicted
+Error: export file declares unpermitted axiom "AtlasProofs.tamperedAxiom"
 
 run with `-h` or `--help` for help
-N1 held: nanoda rejected the proof by sorry
-== all checks done (outputs in /tmp/ga-lean/final)
+T2 nanoda: rejected, as predicted
+Lean default kernel accepts the solution
+T2 leanchecker --from-export (no axiom list): accepted, as predicted
+axioms in t2.ndjson: AtlasProofs.tamperedAxiom, Classical.choice, Quot.sound, propext
+axiom scan: FLAGGED (not allowed: AtlasProofs.tamperedAxiom; missing: none)
+T2 axiom scan: rejected, as predicted
+== all checks done (outputs in /tmp/ga-lean/final2)
 check.sh exit 0

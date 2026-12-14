@@ -124,4 +124,5 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 
 - lean_check.log: the final run of lean/check.sh: L1 build, L3 axioms of the 13 theorems, L2 statement comparison with commit 311141d,
   L4 leanchecker replay, nanoda's check of the export (with its printout of the 13 statements and the three axioms), the Lean kernel on
-  the same export, and the control N1 (sorryAx listed, nanoda refuses).
+  the same export, the axiom scan L4(d), and amendment 1's controls T1 (wrong proof: both reject) and T2 (stray axiom: nanoda and the
+  scan reject, leanchecker --from-export accepts).

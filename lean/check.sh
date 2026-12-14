@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Build the Lean proofs and run every check of docs/symmetry/lean-predictions.md (L1-L4 and the control N1).
+# Build the Lean proofs and run every check of docs/symmetry/lean-predictions.md (L1-L4, and amendment 1's
+# axiom scan and tamper controls T1, T2).
 #   lean/check.sh              (from anywhere; about 3 minutes once mathlib's cache is in place)
 # Needs elan. The toolchain in lean-toolchain bundles leanchecker, leanexport and nanoda_bin. Mathlib's prebuilt
 # cache: `lake exe cache get` (otherwise the imported part of mathlib builds from source first).
@@ -29,7 +30,7 @@ JSON
 
 echo "== L1: build (no sorry may remain)"
 lake build
-if grep -n 'sorry' AtlasProofs/*.lean; then echo "L1 FAILED: sorry in the library"; exit 1; fi
+if grep -rn 'sorry' --include='*.lean' . --exclude-dir=.lake; then echo "L1 FAILED: sorry in a Lean file"; exit 1; fi
 echo "== L3: axioms of the 13 theorems (only propext, Classical.choice, Quot.sound allowed)"
 lake env lean Axioms.lean > "$OUT/axioms.txt" 2>&1
 grep 'depends on axioms' "$OUT/axioms.txt"
@@ -49,15 +50,23 @@ nanoda_config "$OUT/export.ndjson" "$NAMES" > "$OUT/nanoda.json"
 "$BIN/nanoda_bin" "$OUT/nanoda.json"
 echo "== L4c: the same export, checked by the Lean kernel from scratch"
 lake env leanchecker --from-export "$OUT/export.ndjson"
-echo "== N1: control, a false statement proved by sorry"
-mkdir -p "$OUT/n1"
-lake env lean --root=controls -o "$OUT/n1/N1.olean" controls/N1.lean > "$OUT/n1/axioms.txt" 2>&1
-grep 'depends on axioms' "$OUT/n1/axioms.txt"
-if ! grep -q 'sorryAx' "$OUT/n1/axioms.txt"; then echo "N1 FAILED: #print axioms did not show sorryAx"; exit 1; fi
-lake env bash -c "LEAN_PATH=\"\$LEAN_PATH:$OUT/n1\" leanexport N1 -- N1.bad" > "$OUT/n1/export.ndjson"
-nanoda_config "$OUT/n1/export.ndjson" "" > "$OUT/n1/nanoda.json"
-if "$BIN/nanoda_bin" "$OUT/n1/nanoda.json"; then
-  echo "N1 FAILED: nanoda accepted a proof by sorry"; exit 1
-fi
-echo "N1 held: nanoda rejected the proof by sorry"
+echo "== L4d: axiom scan of the export (exactly propext, Classical.choice, Quot.sound)"
+python3 -I ../scripts/lean_export_tamper.py axioms "$OUT/export.ndjson"
+echo "== Controls T1 and T2: tampered copies of the export (no Lean file is changed)"
+python3 -I ../scripts/lean_export_tamper.py tamper "$OUT/export.ndjson" "$OUT/tamper"
+nanoda_config "$OUT/tamper/t1.ndjson" "" > "$OUT/tamper/t1.json"
+nanoda_config "$OUT/tamper/t2.ndjson" "" > "$OUT/tamper/t2.json"
+expect_reject() {  # label, command...: the control holds only if the command fails
+  local label="$1"; shift
+  if "$@"; then echo "$label: ACCEPTED -- control FAILED"; exit 1; else echo "$label: rejected, as predicted"; fi
+}
+expect_accept() {
+  local label="$1"; shift
+  if "$@"; then echo "$label: accepted, as predicted"; else echo "$label: REJECTED -- not as predicted"; exit 1; fi
+}
+expect_reject "T1 nanoda" "$BIN/nanoda_bin" "$OUT/tamper/t1.json"
+expect_reject "T1 leanchecker --from-export" lake env leanchecker --from-export "$OUT/tamper/t1.ndjson"
+expect_reject "T2 nanoda" "$BIN/nanoda_bin" "$OUT/tamper/t2.json"
+expect_accept "T2 leanchecker --from-export (no axiom list)" lake env leanchecker --from-export "$OUT/tamper/t2.ndjson"
+expect_reject "T2 axiom scan" python3 -I ../scripts/lean_export_tamper.py axioms "$OUT/tamper/t2.ndjson"
 echo "== all checks done (outputs in $OUT)"

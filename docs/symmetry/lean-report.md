@@ -4,9 +4,11 @@
 - Predictions and the 13 statements: docs/symmetry/lean-predictions.md and lean/AtlasProofs/*.lean, commit 311141d, before any proof.
 - Proofs: lean/AtlasProofs/ (Lean 4 v4.35.0, mathlib v4.35.0).
 - Every check: lean/check.sh, about 80 seconds once mathlib's prebuilt cache is in place.
+- Amendment 1 (commit 0a3beca, before its code): Michael's rule, no `sorry` in any Lean file. The control N1 is retired and replaced
+  by T1, T2 and an axiom scan of the export (scripts/lean_export_tamper.py).
 - Log of the final run: data/symmetry/lean_check.log.
 
-## Result: all five predictions and the control held
+## Result: all five predictions and the controls held
 
 | | Check | Result |
 |---|---|---|
@@ -15,7 +17,10 @@
 | L3 | axioms | held: `propext`, `Classical.choice` and `Quot.sound` for 12 theorems; `flip_symmetry` needs only `propext` |
 | L4 | three independent checks | held: (a) leanchecker replayed all six modules; (b) nanoda checked 32,213 declarations with no errors; (c) the Lean kernel accepted the same export from scratch |
 | L5 | no gap in the note | held: no error and no missing hypothesis; two divisions are now justified in the note's text (below) |
-| N1 | control: a false statement proved by `sorry` is flagged | held: `#print axioms` lists `sorryAx`, and nanoda refuses the export |
+| N1 | control: a false statement proved by `sorry` is flagged | held: `#print axioms` lists `sorryAx`, and nanoda refuses the export. Retired by amendment 1 (no `sorry` anywhere) |
+| L4(d) | amendment 1: axiom names in the export | held: exactly `propext`, `Classical.choice`, `Quot.sound` |
+| T1 | amendment 1 control: `factor_two` given `T_products`' proof | held: rejected by both checkers |
+| T2 | amendment 1 control: `factor_two` proved by a stray axiom | held: nanoda rejects it, the axiom scan flags it, `leanchecker --from-export` accepts it (no axiom list), all as predicted |
 
 Details:
 - **L2, a stronger look** (not registered): a separate build of commit 311141d and the final build print the 13 fully elaborated
@@ -24,6 +29,24 @@ Details:
   declarations, of mathlib and Lean's core library as well as ours. nanoda is a type checker written separately, in Rust. It
   permitted only the three standard axioms and needed 14 seconds and 0.3 GB. It also prints back each statement it checked;
   those printouts are in the log.
+
+## Amendment 1: no `sorry` anywhere
+
+Michael's rule, after the pilot closed: "lets never use 'sorry' in lean proofs". Two things had used it: the 13 placeholders
+of the registration commit (311141d, kept in history), and the control N1. N1 held, but its file is removed. No Lean file in
+the repository now contains `sorry` or a stand-in axiom, and check.sh fails if one appears. From now on, statements are
+registered as Prop definitions (`def Statement : Prop := ...`) and proved later as `theorem name : Statement`.
+
+The new controls tamper with copies of the export of the real proofs:
+- **T1 (wrong proof).** `factor_two` is given the proof of `T_products`, a valid proof of a different statement.
+  - The Lean kernel rejects it with "declaration type mismatch" and prints both statements.
+  - nanoda rejects it too, but by stopping on an internal assertion (`assertion failed: self.def_eq(u, v)`), not with an
+    error message.
+- **T2 (stray axiom).** A new axiom states exactly `factor_two`'s statement and serves as its proof.
+  - nanoda refuses the export ("unpermitted axiom AtlasProofs.tamperedAxiom").
+  - The axiom scan flags it.
+  - `leanchecker --from-export` accepts it, as predicted: it checks that proofs are well typed, not which axioms they use.
+- **L4(d).** The axiom scan of the real export finds exactly `propext`, `Classical.choice` and `Quot.sound`.
 
 ## What is now machine-checked
 
@@ -82,8 +105,8 @@ Not in the pilot:
 - **Running time.** leanchecker took 17 seconds but up to about 20 GB resident, as it loads mathlib once per module. nanoda took
   14 seconds and 0.3 GB. The kernel check from the export took 35 seconds.
 - **The kernel replays do not catch `sorry`.** `leanchecker --from-export` also accepted N1's export, because it has no list of
-  permitted axioms. The replays show that the proofs are well typed. It is the axiom checks (L3, and nanoda's list of permitted
-  axioms) that rule out `sorry`. check.sh runs both.
+  permitted axioms. The replays show that the proofs are well typed. It is the axiom checks (L3, nanoda's list of permitted
+  axioms and, since amendment 1, the scan of the export) that rule out `sorry` and stray axioms. check.sh runs them all.
 - **lean4lean**, also bundled, could not read this toolchain's .olean files ("incompatible header").
 - **One linter warning.** `two_le_card_supp` carries an unused `[DecidableEq ι]` from the section variables. It is part of the
   registered statement and harmless, so it stays.
