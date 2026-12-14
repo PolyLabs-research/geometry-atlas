@@ -1,0 +1,176 @@
+K1(a) n=4: 5 representations, mismatches []
+K1(a) n=5: 7 representations, mismatches []
+K1(a) n=6: 11 representations, mismatches []
+K1(a) n=7: 15 representations, mismatches []
+K1(a) n=8: 22 representations, mismatches []
+K1(a) n=9: 30 representations, mismatches []
+[1/155] 3d-0001 A3:100 mu=[3, 1] n=4 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[2/155] 3d-0004 A3:110 mu=[2, 1, 1] n=12 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[3/155] 4d-0001 A4:1000 mu=[4, 1] n=5 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[4/155] 4d-0003 A4:0100 mu=[3, 2] n=10 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[5/155] 4d-0005 A4:1100 mu=[3, 1, 1] n=20 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[6/155] 4d-0006 A4:1001 mu=[3, 1, 1] n=20 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[7/155] 4d-0008 A4:0110 mu=[2, 2, 1] n=30 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[8/155] 4d-0009 A4:1010 mu=[2, 2, 1] n=30 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[9/155] 4d-0012 A4:1110 mu=[2, 1, 1, 1] n=60 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[10/155] 4d-0013 A4:1101 mu=[2, 1, 1, 1] n=60 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[11/155] 4d-0019 A4:1111 mu=[1, 1, 1, 1, 1] n=120 layers_ok=True kostka_ok=True mismatches=0 0.01s total 0s
+[12/155] 5d-0001 A5:10000 mu=[5, 1] n=6 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[13/155] 5d-0003 A5:01000 mu=[4, 2] n=15 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[14/155] 5d-0005 A5:00100 mu=[3, 3] n=20 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[15/155] 5d-0006 A5:11000 mu=[4, 1, 1] n=30 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[16/155] 5d-0007 A5:10001 mu=[4, 1, 1] n=30 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[17/155] 5d-0010 A5:01100 mu=[3, 2, 1] n=60 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[18/155] 5d-0011 A5:10100 mu=[3, 2, 1] n=60 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[19/155] 5d-0012 A5:10010 mu=[3, 2, 1] n=60 layers_ok=True kostka_ok=True mismatches=0 0.0s total 0s
+[20/155] 5d-0017 A5:01010 mu=[2, 2, 2] n=90 layers_ok=True kostka_ok=True mismatches=0 0.01s total 0s
+[21/155] 5d-0018 A5:11100 mu=[3, 1, 1, 1] n=120 layers_ok=True kostka_ok=True mismatches=0 0.01s total 0s
+[22/155] 5d-0019 A5:11001 mu=[3, 1, 1, 1] n=120 layers_ok=True kostka_ok=True mismatches=0 0.01s total 0s
+[23/155] 5d-0024 A5:01110 mu=[2, 2, 1, 1] n=180 layers_ok=True kostka_ok=True mismatches=0 0.01s total 0s
+[24/155] 5d-0025 A5:10110 mu=[2, 2, 1, 1] n=180 layers_ok=True kostka_ok=True mismatches=0 0.01s total 0s
+[25/155] 5d-0026 A5:11010 mu=[2, 2, 1, 1] n=180 layers_ok=True kostka_ok=True mismatches=0 0.01s total 0s
+[26/155] 5d-0027 A5:10101 mu=[2, 2, 1, 1] n=180 layers_ok=True kostka_ok=True mismatches=0 0.01s total 0s
+[27/155] 5d-0035 A5:11110 mu=[2, 1, 1, 1, 1] n=360 layers_ok=True kostka_ok=True mismatches=0 0.09s total 0s
+[28/155] 5d-0036 A5:11011 mu=[2, 1, 1, 1, 1] n=360 layers_ok=True kostka_ok=True mismatches=0 0.08s total 0s
+[29/155] 5d-0037 A5:11101 mu=[2, 1, 1, 1, 1] n=360 layers_ok=True kostka_ok=True mismatches=0 0.08s total 0s
+[30/155] 5d-0045 A5:11111 mu=[1, 1, 1, 1, 1, 1] n=720 layers_ok=True kostka_ok=True mismatches=0 0.22s total 1s
+[31/155] 6d-0001 A6:100000 mu=[6, 1] n=7 layers_ok=True kostka_ok=True mismatches=0 0.0s total 1s
+[32/155] 6d-0003 A6:010000 mu=[5, 2] n=21 layers_ok=True kostka_ok=True mismatches=0 0.0s total 1s
+[33/155] 6d-0006 A6:001000 mu=[4, 3] n=35 layers_ok=True kostka_ok=True mismatches=0 0.0s total 1s
+[34/155] 6d-0007 A6:110000 mu=[5, 1, 1] n=42 layers_ok=True kostka_ok=True mismatches=0 0.0s total 1s
+[35/155] 6d-0008 A6:100001 mu=[5, 1, 1] n=42 layers_ok=True kostka_ok=True mismatches=0 0.0s total 1s
+[36/155] 6d-0012 A6:011000 mu=[4, 2, 1] n=105 layers_ok=True kostka_ok=True mismatches=0 0.0s total 1s
+[37/155] 6d-0013 A6:101000 mu=[4, 2, 1] n=105 layers_ok=True kostka_ok=True mismatches=0 0.0s total 1s
+[38/155] 6d-0014 A6:100010 mu=[4, 2, 1] n=105 layers_ok=True kostka_ok=True mismatches=0 0.0s total 1s
+[39/155] 6d-0016 A6:001100 mu=[3, 3, 1] n=140 layers_ok=True kostka_ok=True mismatches=0 0.01s total 1s
+[40/155] 6d-0017 A6:100100 mu=[3, 3, 1] n=140 layers_ok=True kostka_ok=True mismatches=0 0.01s total 1s
+[41/155] 6d-0021 A6:111000 mu=[4, 1, 1, 1] n=210 layers_ok=True kostka_ok=True mismatches=0 0.02s total 1s
+[42/155] 6d-0022 A6:110001 mu=[4, 1, 1, 1] n=210 layers_ok=True kostka_ok=True mismatches=0 0.02s total 1s
+[43/155] 6d-0023 A6:010100 mu=[3, 2, 2] n=210 layers_ok=True kostka_ok=True mismatches=0 0.02s total 1s
+[44/155] 6d-0024 A6:010010 mu=[3, 2, 2] n=210 layers_ok=True kostka_ok=True mismatches=0 0.02s total 1s
+[45/155] 6d-0030 A6:011100 mu=[3, 2, 1, 1] n=420 layers_ok=True kostka_ok=True mismatches=0 0.06s total 1s
+[46/155] 6d-0031 A6:101100 mu=[3, 2, 1, 1] n=420 layers_ok=True kostka_ok=True mismatches=0 0.06s total 1s
+[47/155] 6d-0032 A6:100110 mu=[3, 2, 1, 1] n=420 layers_ok=True kostka_ok=True mismatches=0 0.06s total 1s
+[48/155] 6d-0033 A6:110100 mu=[3, 2, 1, 1] n=420 layers_ok=True kostka_ok=True mismatches=0 0.06s total 1s
+[49/155] 6d-0034 A6:110010 mu=[3, 2, 1, 1] n=420 layers_ok=True kostka_ok=True mismatches=0 0.06s total 1s
+[50/155] 6d-0035 A6:101001 mu=[3, 2, 1, 1] n=420 layers_ok=True kostka_ok=True mismatches=0 0.06s total 1s
+[51/155] 6d-0042 A6:011010 mu=[2, 2, 2, 1] n=630 layers_ok=True kostka_ok=True mismatches=0 0.32s total 1s
+[52/155] 6d-0043 A6:101010 mu=[2, 2, 2, 1] n=630 layers_ok=True kostka_ok=True mismatches=0 0.31s total 2s
+[53/155] 6d-0046 A6:111100 mu=[3, 1, 1, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.49s total 2s
+[54/155] 6d-0047 A6:110011 mu=[3, 1, 1, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.48s total 3s
+[55/155] 6d-0048 A6:111001 mu=[3, 1, 1, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.48s total 3s
+[56/155] 6d-0059 A6:011110 mu=[2, 2, 1, 1, 1] n=1260 layers_ok=True kostka_ok=True mismatches=0 0.9s total 4s
+[57/155] 6d-0060 A6:110110 mu=[2, 2, 1, 1, 1] n=1260 layers_ok=True kostka_ok=True mismatches=0 5.91s total 10s
+[58/155] 6d-0061 A6:101110 mu=[2, 2, 1, 1, 1] n=1260 layers_ok=True kostka_ok=True mismatches=0 0.9s total 11s
+[59/155] 6d-0062 A6:111010 mu=[2, 2, 1, 1, 1] n=1260 layers_ok=True kostka_ok=True mismatches=0 0.91s total 12s
+[60/155] 6d-0063 A6:101101 mu=[2, 2, 1, 1, 1] n=1260 layers_ok=True kostka_ok=True mismatches=0 0.91s total 13s
+[61/155] 6d-0064 A6:110101 mu=[2, 2, 1, 1, 1] n=1260 layers_ok=True kostka_ok=True mismatches=0 0.91s total 14s
+[62/155] 6d-0083 A6:111110 mu=[2, 1, 1, 1, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 7.29s total 21s
+[63/155] 6d-0084 A6:111011 mu=[2, 1, 1, 1, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 2.28s total 23s
+[64/155] 6d-0085 A6:111101 mu=[2, 1, 1, 1, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 7.31s total 30s
+[65/155] 7d-0001 A7:1000000 mu=[7, 1] n=8 layers_ok=True kostka_ok=True mismatches=0 0.0s total 30s
+[66/155] 7d-0003 A7:0100000 mu=[6, 2] n=28 layers_ok=True kostka_ok=True mismatches=0 0.0s total 30s
+[67/155] 7d-0004 A7:1100000 mu=[6, 1, 1] n=56 layers_ok=True kostka_ok=True mismatches=0 0.0s total 30s
+[68/155] 7d-0005 A7:1000001 mu=[6, 1, 1] n=56 layers_ok=True kostka_ok=True mismatches=0 0.0s total 30s
+[69/155] 7d-0006 A7:0010000 mu=[5, 3] n=56 layers_ok=True kostka_ok=True mismatches=0 0.0s total 30s
+[70/155] 7d-0009 A7:0001000 mu=[4, 4] n=70 layers_ok=True kostka_ok=True mismatches=0 0.01s total 30s
+[71/155] 7d-0013 A7:0110000 mu=[5, 2, 1] n=168 layers_ok=True kostka_ok=True mismatches=0 0.01s total 30s
+[72/155] 7d-0015 A7:1010000 mu=[5, 2, 1] n=168 layers_ok=True kostka_ok=True mismatches=0 0.01s total 30s
+[73/155] 7d-0016 A7:1000010 mu=[5, 2, 1] n=168 layers_ok=True kostka_ok=True mismatches=0 0.01s total 31s
+[74/155] 7d-0017 A7:0011000 mu=[4, 3, 1] n=280 layers_ok=True kostka_ok=True mismatches=0 0.02s total 31s
+[75/155] 7d-0018 A7:1001000 mu=[4, 3, 1] n=280 layers_ok=True kostka_ok=True mismatches=0 0.02s total 31s
+[76/155] 7d-0019 A7:1000100 mu=[4, 3, 1] n=280 layers_ok=True kostka_ok=True mismatches=0 0.02s total 31s
+[77/155] 7d-0021 A7:1110000 mu=[5, 1, 1, 1] n=336 layers_ok=True kostka_ok=True mismatches=0 0.05s total 31s
+[78/155] 7d-0022 A7:1100001 mu=[5, 1, 1, 1] n=336 layers_ok=True kostka_ok=True mismatches=0 0.05s total 31s
+[79/155] 7d-0023 A7:0101000 mu=[4, 2, 2] n=420 layers_ok=True kostka_ok=True mismatches=0 0.07s total 31s
+[80/155] 7d-0024 A7:0100010 mu=[4, 2, 2] n=420 layers_ok=True kostka_ok=True mismatches=0 0.07s total 31s
+[81/155] 7d-0027 A7:0010100 mu=[3, 3, 2] n=560 layers_ok=True kostka_ok=True mismatches=0 0.19s total 31s
+[82/155] 7d-0028 A7:0100100 mu=[3, 3, 2] n=560 layers_ok=True kostka_ok=True mismatches=0 0.18s total 31s
+[83/155] 7d-0033 A7:0111000 mu=[4, 2, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.35s total 32s
+[84/155] 7d-0034 A7:1011000 mu=[4, 2, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.35s total 32s
+[85/155] 7d-0035 A7:1000110 mu=[4, 2, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.35s total 32s
+[86/155] 7d-0037 A7:1101000 mu=[4, 2, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.35s total 33s
+[87/155] 7d-0038 A7:1100010 mu=[4, 2, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.35s total 33s
+[88/155] 7d-0039 A7:1010001 mu=[4, 2, 1, 1] n=840 layers_ok=True kostka_ok=True mismatches=0 0.35s total 33s
+[89/155] 7d-0043 A7:0011100 mu=[3, 3, 1, 1] n=1120 layers_ok=True kostka_ok=True mismatches=0 1.0s total 34s
+[90/155] 7d-0044 A7:1001100 mu=[3, 3, 1, 1] n=1120 layers_ok=True kostka_ok=True mismatches=0 6.01s total 40s
+[91/155] 7d-0045 A7:1100100 mu=[3, 3, 1, 1] n=1120 layers_ok=True kostka_ok=True mismatches=0 1.0s total 41s
+[92/155] 7d-0046 A7:1001001 mu=[3, 3, 1, 1] n=1120 layers_ok=True kostka_ok=True mismatches=0 1.0s total 42s
+[93/155] 7d-0051 A7:1111000 mu=[4, 1, 1, 1, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 2.16s total 44s
+[94/155] 7d-0052 A7:0101100 mu=[3, 2, 2, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 7.18s total 52s
+[95/155] 7d-0053 A7:0110100 mu=[3, 2, 2, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 2.2s total 54s
+[96/155] 7d-0054 A7:1100011 mu=[4, 1, 1, 1, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 7.14s total 61s
+[97/155] 7d-0055 A7:1110001 mu=[4, 1, 1, 1, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 2.17s total 63s
+[98/155] 7d-0057 A7:0110010 mu=[3, 2, 2, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 7.22s total 70s
+[99/155] 7d-0058 A7:1010100 mu=[3, 2, 2, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 2.24s total 73s
+[100/155] 7d-0059 A7:1001010 mu=[3, 2, 2, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 2.21s total 75s
+[101/155] 7d-0060 A7:1010010 mu=[3, 2, 2, 1] n=1680 layers_ok=True kostka_ok=True mismatches=0 7.19s total 82s
+[102/155] 7d-0066 A7:0101010 mu=[2, 2, 2, 2] n=2520 layers_ok=True kostka_ok=True mismatches=0 4.15s total 86s
+[103/155] 7d-0072 A7:0111100 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 6.34s total 93s
+[104/155] 7d-0074 A7:1101100 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 11.87s total 104s
+[105/155] 7d-0075 A7:1011100 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 16.45s total 121s
+[106/155] 7d-0076 A7:1100110 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 6.37s total 127s
+[107/155] 7d-0077 A7:1001110 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 11.41s total 139s
+[108/155] 7d-0078 A7:1110100 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 11.4s total 150s
+[109/155] 7d-0079 A7:1011001 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 11.36s total 161s
+[110/155] 7d-0080 A7:1110010 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 6.34s total 168s
+[111/155] 7d-0081 A7:1100101 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 11.36s total 179s
+[112/155] 7d-0082 A7:1101001 mu=[3, 2, 1, 1, 1] n=3360 layers_ok=True kostka_ok=True mismatches=0 11.31s total 190s
+[113/155] 8d-0001 A8:10000000 mu=[8, 1] n=9 layers_ok=True kostka_ok=True mismatches=0 0.01s total 190s
+[114/155] 8d-0003 A8:01000000 mu=[7, 2] n=36 layers_ok=True kostka_ok=True mismatches=0 0.01s total 190s
+[115/155] 8d-0004 A8:11000000 mu=[7, 1, 1] n=72 layers_ok=True kostka_ok=True mismatches=0 0.01s total 190s
+[116/155] 8d-0005 A8:10000001 mu=[7, 1, 1] n=72 layers_ok=True kostka_ok=True mismatches=0 0.01s total 190s
+[117/155] 8d-0006 A8:00100000 mu=[6, 3] n=84 layers_ok=True kostka_ok=True mismatches=0 0.02s total 191s
+[118/155] 8d-0008 A8:00010000 mu=[5, 4] n=126 layers_ok=True kostka_ok=True mismatches=0 0.02s total 191s
+[119/155] 8d-0012 A8:01100000 mu=[6, 2, 1] n=252 layers_ok=True kostka_ok=True mismatches=0 0.03s total 191s
+[120/155] 8d-0013 A8:10100000 mu=[6, 2, 1] n=252 layers_ok=True kostka_ok=True mismatches=0 0.03s total 191s
+[121/155] 8d-0014 A8:10000010 mu=[6, 2, 1] n=252 layers_ok=True kostka_ok=True mismatches=0 0.03s total 191s
+[122/155] 8d-0017 A8:00110000 mu=[5, 3, 1] n=504 layers_ok=True kostka_ok=True mismatches=0 0.08s total 191s
+[123/155] 8d-0018 A8:11100000 mu=[6, 1, 1, 1] n=504 layers_ok=True kostka_ok=True mismatches=0 0.15s total 191s
+[124/155] 8d-0019 A8:11000001 mu=[6, 1, 1, 1] n=504 layers_ok=True kostka_ok=True mismatches=0 0.15s total 191s
+[125/155] 8d-0020 A8:10010000 mu=[5, 3, 1] n=504 layers_ok=True kostka_ok=True mismatches=0 0.08s total 191s
+[126/155] 8d-0021 A8:10000100 mu=[5, 3, 1] n=504 layers_ok=True kostka_ok=True mismatches=0 0.08s total 191s
+[127/155] 8d-0022 A8:00011000 mu=[4, 4, 1] n=630 layers_ok=True kostka_ok=True mismatches=0 0.21s total 191s
+[128/155] 8d-0023 A8:10001000 mu=[4, 4, 1] n=630 layers_ok=True kostka_ok=True mismatches=0 0.21s total 192s
+[129/155] 8d-0024 A8:01010000 mu=[5, 2, 2] n=756 layers_ok=True kostka_ok=True mismatches=0 0.27s total 192s
+[130/155] 8d-0025 A8:01000010 mu=[5, 2, 2] n=756 layers_ok=True kostka_ok=True mismatches=0 0.27s total 192s
+[131/155] 8d-0029 A8:00101000 mu=[4, 3, 2] n=1260 layers_ok=True kostka_ok=True mismatches=0 1.22s total 193s
+[132/155] 8d-0030 A8:01001000 mu=[4, 3, 2] n=1260 layers_ok=True kostka_ok=True mismatches=0 1.22s total 195s
+[133/155] 8d-0031 A8:01000100 mu=[4, 3, 2] n=1260 layers_ok=True kostka_ok=True mismatches=0 6.23s total 201s
+[134/155] 8d-0034 A8:01110000 mu=[5, 2, 1, 1] n=1512 layers_ok=True kostka_ok=True mismatches=0 1.69s total 202s
+[135/155] 8d-0035 A8:10110000 mu=[5, 2, 1, 1] n=1512 layers_ok=True kostka_ok=True mismatches=0 1.71s total 204s
+[136/155] 8d-0036 A8:10000110 mu=[5, 2, 1, 1] n=1512 layers_ok=True kostka_ok=True mismatches=0 6.69s total 211s
+[137/155] 8d-0037 A8:11010000 mu=[5, 2, 1, 1] n=1512 layers_ok=True kostka_ok=True mismatches=0 1.68s total 213s
+[138/155] 8d-0038 A8:11000010 mu=[5, 2, 1, 1] n=1512 layers_ok=True kostka_ok=True mismatches=0 1.69s total 214s
+[139/155] 8d-0039 A8:10100001 mu=[5, 2, 1, 1] n=1512 layers_ok=True kostka_ok=True mismatches=0 6.69s total 221s
+[140/155] 8d-0040 A8:00100100 mu=[3, 3, 3] n=1680 layers_ok=True kostka_ok=True mismatches=0 1.96s total 223s
+[141/155] 8d-0046 A8:00111000 mu=[4, 3, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 9.85s total 233s
+[142/155] 8d-0047 A8:10011000 mu=[4, 3, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 4.83s total 238s
+[143/155] 8d-0048 A8:10001100 mu=[4, 3, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 9.83s total 247s
+[144/155] 8d-0049 A8:11001000 mu=[4, 3, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 4.86s total 252s
+[145/155] 8d-0050 A8:11000100 mu=[4, 3, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 4.83s total 257s
+[146/155] 8d-0051 A8:10010001 mu=[4, 3, 1, 1] n=2520 layers_ok=True kostka_ok=True mismatches=0 4.82s total 262s
+[147/155] 8d-0053 A8:11110000 mu=[5, 1, 1, 1, 1] n=3024 layers_ok=True kostka_ok=True mismatches=0 6.43s total 268s
+[148/155] 8d-0054 A8:11000011 mu=[5, 1, 1, 1, 1] n=3024 layers_ok=True kostka_ok=True mismatches=0 11.32s total 280s
+[149/155] 8d-0055 A8:11100001 mu=[5, 1, 1, 1, 1] n=3024 layers_ok=True kostka_ok=True mismatches=0 11.29s total 291s
+[150/155] 8d-0058 A8:01011000 mu=[4, 2, 2, 1] n=3780 layers_ok=True kostka_ok=True mismatches=0 8.73s total 300s
+[151/155] 8d-0059 A8:01101000 mu=[4, 2, 2, 1] n=3780 layers_ok=True kostka_ok=True mismatches=0 8.75s total 308s
+[152/155] 8d-0060 A8:10101000 mu=[4, 2, 2, 1] n=3780 layers_ok=True kostka_ok=True mismatches=0 13.75s total 322s
+[153/155] 8d-0061 A8:01100010 mu=[4, 2, 2, 1] n=3780 layers_ok=True kostka_ok=True mismatches=0 18.73s total 341s
+[154/155] 8d-0062 A8:10001010 mu=[4, 2, 2, 1] n=3780 layers_ok=True kostka_ok=True mismatches=0 8.69s total 350s
+[155/155] 8d-0063 A8:10100010 mu=[4, 2, 2, 1] n=3780 layers_ok=True kostka_ok=True mismatches=0 8.69s total 358s
+{
+ "K1": {
+  "a_fake_degree_mismatches": {},
+  "b_kostka_failures": [],
+  "c_layer_or_corner_failures": [],
+  "worst_integer_error": 8.881784197001252e-16,
+  "held": true
+ },
+ "K2": {
+  "shapes": 155,
+  "shape_lambda_pairs": 1459,
+  "failures": [],
+  "held": true
+ }
+}

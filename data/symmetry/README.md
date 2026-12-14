@@ -165,3 +165,10 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - mckay_ladder.json: for Q8, 2T, 2O, 2I (16-cell, 24-cell, 288-cell, 600-cell): every irreducible representation's dimension,
   McKay distance, first Sym^k degree, block eigenvalue, frequency and multiplicity; the checks; for 2O the weight-ratio ranges
   where lambda_2 is the coordinates and where the whole ladder is in McKay order.
+
+## The ladder, stage 3 (scripts/ladder3_data.py; docs/symmetry/ladder3-predictions.md, ladder3-report.md)
+- ladder3_shapes.parquet: per type-A shape (155): construction, n, the corner's coordinate pattern mu, corners, saturation, top
+  layer, layer dimensions and their match with stage 1, Kostka totals check, worst rounding, mismatches (JSON; none).
+- ladder3_layers.parquet: per shape and representation lambda present (1,459): dimension, Kostka number, observed copies per
+  layer, predicted copies per layer (coefficients of the cocharge Kostka-Foulkes polynomial), copies beyond the top layer, match.
+- ladder3_checks.json: verdicts K1 (control) and K2. ladder3_run.log: the run's progress lines.

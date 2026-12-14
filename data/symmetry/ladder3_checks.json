@@ -1,0 +1,15 @@
+{
+ "K1": {
+  "a_fake_degree_mismatches": {},
+  "b_kostka_failures": [],
+  "c_layer_or_corner_failures": [],
+  "worst_integer_error": 8.881784197001252e-16,
+  "held": true
+ },
+ "K2": {
+  "shapes": 155,
+  "shape_lambda_pairs": 1459,
+  "failures": [],
+  "held": true
+ }
+}
