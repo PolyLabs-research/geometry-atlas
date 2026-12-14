@@ -1,0 +1,3459 @@
+{
+ "checks": {
+  "X4prime": {
+   "held": true,
+   "saturated": 48,
+   "single_top": 48,
+   "xi_agrees": 48,
+   "unsaturated": 39,
+   "unsaturated_with_agreeing_orbit": 39,
+   "failures": [],
+   "worst_rounding": 8.881784197001252e-16
+  },
+  "X5": {
+   "held": true,
+   "scope": 43,
+   "failures": []
+  },
+  "seconds": 102
+ },
+ "shapes": [
+  {
+   "shape": "3d-0002",
+   "construction": "B3:001",
+   "corners": 6,
+   "saturated": true,
+   "layers": 3,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 2,
+   "top_characters": [
+    [
+     "21.",
+     1
+    ]
+   ],
+   "xi": "21.",
+   "agreeing_orbits": [
+    "21."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "3d-0003",
+   "construction": "B3:100",
+   "corners": 8,
+   "saturated": true,
+   "layers": 4,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 3,
+   "top_characters": [
+    [
+     ".3",
+     1
+    ]
+   ],
+   "xi": ".3",
+   "agreeing_orbits": [
+    ".3"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    3
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".3",
+   "rule_holds": true
+  },
+  {
+   "shape": "3d-0005",
+   "construction": "B3:010",
+   "corners": 12,
+   "saturated": true,
+   "layers": 4,
+   "rounding": 2.6830389761774615e-16,
+   "top_layer": 3,
+   "top_characters": [
+    [
+     "11.1",
+     1
+    ]
+   ],
+   "xi": "11.1",
+   "agreeing_orbits": [
+    "11.1"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "3d-0008",
+   "construction": "B3:110",
+   "corners": 24,
+   "saturated": true,
+   "layers": 6,
+   "rounding": 2.4054832200211723e-16,
+   "top_layer": 5,
+   "top_characters": [
+    [
+     ".21",
+     1
+    ]
+   ],
+   "xi": ".21",
+   "agreeing_orbits": [
+    ".21"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".21",
+   "rule_holds": true
+  },
+  {
+   "shape": "3d-0009",
+   "construction": "B3:011",
+   "corners": 24,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 3.7990444123892075e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     "111.",
+     1
+    ]
+   ],
+   "xi": "111.",
+   "agreeing_orbits": [
+    "111."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "3d-0010",
+   "construction": "B3:101",
+   "corners": 24,
+   "saturated": true,
+   "layers": 6,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 5,
+   "top_characters": [
+    [
+     ".21",
+     1
+    ]
+   ],
+   "xi": ".21",
+   "agreeing_orbits": [
+    ".21"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".21",
+   "rule_holds": true
+  },
+  {
+   "shape": "3d-0012",
+   "construction": "B3:111",
+   "corners": 48,
+   "saturated": true,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     ".111",
+     1
+    ]
+   ],
+   "xi": ".111",
+   "agreeing_orbits": [
+    ".111"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".111",
+   "rule_holds": true
+  },
+  {
+   "shape": "4d-0002",
+   "construction": "B4:0001",
+   "corners": 8,
+   "saturated": true,
+   "layers": 3,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 2,
+   "top_characters": [
+    [
+     "31.",
+     1
+    ]
+   ],
+   "xi": "31.",
+   "agreeing_orbits": [
+    "31."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1
+   ],
+   "zero_block": 3,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "4d-0004",
+   "construction": "B4:1000",
+   "corners": 16,
+   "saturated": true,
+   "layers": 5,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 4,
+   "top_characters": [
+    [
+     ".4",
+     1
+    ]
+   ],
+   "xi": ".4",
+   "agreeing_orbits": [
+    ".4"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    4
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".4",
+   "rule_holds": true
+  },
+  {
+   "shape": "4d-0010",
+   "construction": "B4:0100",
+   "corners": 32,
+   "saturated": true,
+   "layers": 5,
+   "rounding": 2.6078676255518e-16,
+   "top_layer": 4,
+   "top_characters": [
+    [
+     "11.2",
+     1
+    ]
+   ],
+   "xi": "11.2",
+   "agreeing_orbits": [
+    "11.2"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    3
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "4d-0011",
+   "construction": "B4:0011",
+   "corners": 48,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     "211.",
+     1
+    ]
+   ],
+   "xi": "211.",
+   "agreeing_orbits": [
+    "211."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    1
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "4d-0014",
+   "construction": "B4:1100",
+   "corners": 64,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     ".31",
+     1
+    ]
+   ],
+   "xi": ".31",
+   "agreeing_orbits": [
+    ".31"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    3,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".31",
+   "rule_holds": true
+  },
+  {
+   "shape": "4d-0015",
+   "construction": "B4:1001",
+   "corners": 64,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 3.3306690738754696e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     ".31",
+     1
+    ]
+   ],
+   "xi": ".31",
+   "agreeing_orbits": [
+    ".31"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    3
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".31",
+   "rule_holds": true
+  },
+  {
+   "shape": "4d-0016",
+   "construction": "B4:0110",
+   "corners": 96,
+   "saturated": true,
+   "layers": 8,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 7,
+   "top_characters": [
+    [
+     "111.1",
+     1
+    ]
+   ],
+   "xi": "111.1",
+   "agreeing_orbits": [
+    "111.1"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "4d-0018",
+   "construction": "B4:1010",
+   "corners": 96,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 2.7755575615628914e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     ".22",
+     1
+    ]
+   ],
+   "xi": ".22",
+   "agreeing_orbits": [
+    ".22"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".22",
+   "rule_holds": true
+  },
+  {
+   "shape": "4d-0023",
+   "construction": "B4:1110",
+   "corners": 192,
+   "saturated": true,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     ".211",
+     1
+    ]
+   ],
+   "xi": ".211",
+   "agreeing_orbits": [
+    ".211"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".211",
+   "rule_holds": true
+  },
+  {
+   "shape": "4d-0024",
+   "construction": "B4:1101",
+   "corners": 192,
+   "saturated": true,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     ".211",
+     1
+    ]
+   ],
+   "xi": ".211",
+   "agreeing_orbits": [
+    ".211"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".211",
+   "rule_holds": true
+  },
+  {
+   "shape": "4d-0025",
+   "construction": "B4:1011",
+   "corners": 192,
+   "saturated": true,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     ".211",
+     1
+    ]
+   ],
+   "xi": ".211",
+   "agreeing_orbits": [
+    ".211"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".211",
+   "rule_holds": true
+  },
+  {
+   "shape": "4d-0028",
+   "construction": "B4:1111",
+   "corners": 384,
+   "saturated": false,
+   "layers": 14,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 13,
+   "top_characters": [
+    [
+     "111.1",
+     1
+    ],
+    [
+     "1.111",
+     1
+    ],
+    [
+     "1.21",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".1111"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".1111",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0002",
+   "construction": "B5:00001",
+   "corners": 10,
+   "saturated": true,
+   "layers": 3,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 2,
+   "top_characters": [
+    [
+     "41.",
+     1
+    ]
+   ],
+   "xi": "41.",
+   "agreeing_orbits": [
+    "41."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1
+   ],
+   "zero_block": 4,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0008",
+   "construction": "B5:10000",
+   "corners": 32,
+   "saturated": true,
+   "layers": 6,
+   "rounding": 3.3306690738754696e-16,
+   "top_layer": 5,
+   "top_characters": [
+    [
+     ".5",
+     1
+    ]
+   ],
+   "xi": ".5",
+   "agreeing_orbits": [
+    ".5"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    5
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".5",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0009",
+   "construction": "B5:00010",
+   "corners": 40,
+   "saturated": true,
+   "layers": 5,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 4,
+   "top_characters": [
+    [
+     "32.",
+     1
+    ]
+   ],
+   "xi": "32.",
+   "agreeing_orbits": [
+    "32."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2
+   ],
+   "zero_block": 3,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0013",
+   "construction": "B5:00011",
+   "corners": 80,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 2.914335439641036e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     "311.",
+     1
+    ]
+   ],
+   "xi": "311.",
+   "agreeing_orbits": [
+    "311."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    1
+   ],
+   "zero_block": 3,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0014",
+   "construction": "B5:01000",
+   "corners": 80,
+   "saturated": true,
+   "layers": 6,
+   "rounding": 3.469446951953614e-16,
+   "top_layer": 5,
+   "top_characters": [
+    [
+     "11.3",
+     1
+    ]
+   ],
+   "xi": "11.3",
+   "agreeing_orbits": [
+    "11.3"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    4
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0016",
+   "construction": "B5:00100",
+   "corners": 80,
+   "saturated": true,
+   "layers": 6,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 5,
+   "top_characters": [
+    [
+     "22.1",
+     1
+    ]
+   ],
+   "xi": "22.1",
+   "agreeing_orbits": [
+    "22.1"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    3
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0020",
+   "construction": "B5:11000",
+   "corners": 160,
+   "saturated": true,
+   "layers": 8,
+   "rounding": 2.498001805406602e-16,
+   "top_layer": 7,
+   "top_characters": [
+    [
+     ".41",
+     1
+    ]
+   ],
+   "xi": ".41",
+   "agreeing_orbits": [
+    ".41"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    4,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".41",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0022",
+   "construction": "B5:10001",
+   "corners": 160,
+   "saturated": true,
+   "layers": 8,
+   "rounding": 3.3306690738754696e-16,
+   "top_layer": 7,
+   "top_characters": [
+    [
+     ".41",
+     1
+    ]
+   ],
+   "xi": ".41",
+   "agreeing_orbits": [
+    ".41"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    4
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".41",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0028",
+   "construction": "B5:00110",
+   "corners": 240,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     "221.",
+     1
+    ]
+   ],
+   "xi": "221.",
+   "agreeing_orbits": [
+    "221."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2,
+    1
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0029",
+   "construction": "B5:00101",
+   "corners": 240,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 3.608224830031759e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     "221.",
+     1
+    ]
+   ],
+   "xi": "221.",
+   "agreeing_orbits": [
+    "221."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    2
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0030",
+   "construction": "B5:01100",
+   "corners": 320,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 3.608224830031759e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     "111.2",
+     1
+    ]
+   ],
+   "xi": "111.2",
+   "agreeing_orbits": [
+    "111.2"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    3,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0032",
+   "construction": "B5:10100",
+   "corners": 320,
+   "saturated": true,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     ".32",
+     1
+    ]
+   ],
+   "xi": ".32",
+   "agreeing_orbits": [
+    ".32"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    3,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".32",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0033",
+   "construction": "B5:01001",
+   "corners": 320,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     "111.2",
+     1
+    ]
+   ],
+   "xi": "111.2",
+   "agreeing_orbits": [
+    "111.2"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    3
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0034",
+   "construction": "B5:10010",
+   "corners": 320,
+   "saturated": true,
+   "layers": 10,
+   "rounding": 3.469446951953614e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     ".32",
+     1
+    ]
+   ],
+   "xi": ".32",
+   "agreeing_orbits": [
+    ".32"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2,
+    3
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".32",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0039",
+   "construction": "B5:00111",
+   "corners": 480,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "21.11",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "311.",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "2111."
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0041",
+   "construction": "B5:01010",
+   "corners": 480,
+   "saturated": true,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ]
+   ],
+   "xi": "111.11",
+   "agreeing_orbits": [
+    "111.11"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2,
+    2
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0042",
+   "construction": "B5:11100",
+   "corners": 640,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.510281037539698e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "1.211",
+     1
+    ],
+    [
+     "1.31",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".311"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    3,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".311",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0043",
+   "construction": "B5:10011",
+   "corners": 640,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 5.273559366969494e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "1.211",
+     1
+    ],
+    [
+     "1.31",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".311"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    3
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".311",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0044",
+   "construction": "B5:11001",
+   "corners": 640,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "1.211",
+     1
+    ],
+    [
+     "1.31",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".311"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    3,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".311",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0047",
+   "construction": "B5:01110",
+   "corners": 960,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     2
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     1
+    ],
+    [
+     "311.",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "1111.1"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    1,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0048",
+   "construction": "B5:01101",
+   "corners": 960,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     2
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     1
+    ],
+    [
+     "311.",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "1111.1"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    2,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0049",
+   "construction": "B5:10110",
+   "corners": 960,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 5.759281940243e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "21.11",
+     1
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "21.2",
+     1
+    ],
+    [
+     "1.22",
+     1
+    ],
+    [
+     "1.31",
+     2
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".221"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".221",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0050",
+   "construction": "B5:01011",
+   "corners": 960,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     2
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     1
+    ],
+    [
+     "311.",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "1111.1"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    2
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0051",
+   "construction": "B5:11010",
+   "corners": 960,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.996003610813204e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "21.11",
+     1
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "21.2",
+     1
+    ],
+    [
+     "1.22",
+     1
+    ],
+    [
+     "1.31",
+     2
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".221"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".221",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0052",
+   "construction": "B5:10101",
+   "corners": 960,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "21.11",
+     1
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "21.2",
+     1
+    ],
+    [
+     "1.22",
+     1
+    ],
+    [
+     "1.31",
+     2
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".221"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    2,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".221",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0053",
+   "construction": "B5:01111",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 8.881784197001252e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     3
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     3
+    ],
+    [
+     "311.",
+     2
+    ],
+    [
+     "1.31",
+     1
+    ],
+    [
+     "3.11",
+     1
+    ],
+    [
+     "32.",
+     1
+    ],
+    [
+     "3.2",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "11111."
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "5d-0054",
+   "construction": "B5:11110",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     3
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     3
+    ],
+    [
+     "1.22",
+     1
+    ],
+    [
+     "311.",
+     1
+    ],
+    [
+     "1.31",
+     3
+    ],
+    [
+     "3.11",
+     1
+    ],
+    [
+     "3.2",
+     1
+    ],
+    [
+     "1.4",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".2111"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".2111",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0055",
+   "construction": "B5:11011",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 6.661338147750939e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     3
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     3
+    ],
+    [
+     "1.22",
+     1
+    ],
+    [
+     "311.",
+     1
+    ],
+    [
+     "1.31",
+     3
+    ],
+    [
+     "3.11",
+     1
+    ],
+    [
+     "3.2",
+     1
+    ],
+    [
+     "1.4",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".2111"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".2111",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0056",
+   "construction": "B5:10111",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     3
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     3
+    ],
+    [
+     "1.22",
+     1
+    ],
+    [
+     "311.",
+     1
+    ],
+    [
+     "1.31",
+     3
+    ],
+    [
+     "3.11",
+     1
+    ],
+    [
+     "3.2",
+     1
+    ],
+    [
+     "1.4",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".2111"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".2111",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0057",
+   "construction": "B5:11101",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     3
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     3
+    ],
+    [
+     "1.22",
+     1
+    ],
+    [
+     "311.",
+     1
+    ],
+    [
+     "1.31",
+     3
+    ],
+    [
+     "3.11",
+     1
+    ],
+    [
+     "3.2",
+     1
+    ],
+    [
+     "1.4",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".2111"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    2,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".2111",
+   "rule_holds": true
+  },
+  {
+   "shape": "5d-0058",
+   "construction": "B5:11111",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 11,
+   "rounding": 6.661338147750939e-16,
+   "top_layer": 10,
+   "top_characters": [
+    [
+     "111.11",
+     1
+    ],
+    [
+     "111.2",
+     1
+    ],
+    [
+     "21.11",
+     3
+    ],
+    [
+     "1.211",
+     1
+    ],
+    [
+     "221.",
+     1
+    ],
+    [
+     "21.2",
+     4
+    ],
+    [
+     "1.22",
+     1
+    ],
+    [
+     "311.",
+     2
+    ],
+    [
+     "1.31",
+     3
+    ],
+    [
+     "3.11",
+     2
+    ],
+    [
+     "32.",
+     1
+    ],
+    [
+     "3.2",
+     2
+    ],
+    [
+     "1.4",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".11111"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".11111",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0002",
+   "construction": "B6:000001",
+   "corners": 12,
+   "saturated": true,
+   "layers": 3,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 2,
+   "top_characters": [
+    [
+     "51.",
+     1
+    ]
+   ],
+   "xi": "51.",
+   "agreeing_orbits": [
+    "51."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1
+   ],
+   "zero_block": 5,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0009",
+   "construction": "B6:000010",
+   "corners": 60,
+   "saturated": true,
+   "layers": 5,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 4,
+   "top_characters": [
+    [
+     "42.",
+     1
+    ]
+   ],
+   "xi": "42.",
+   "agreeing_orbits": [
+    "42."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2
+   ],
+   "zero_block": 4,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0010",
+   "construction": "B6:100000",
+   "corners": 64,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 3.3306690738754696e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     ".6",
+     1
+    ]
+   ],
+   "xi": ".6",
+   "agreeing_orbits": [
+    ".6"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    6
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".6",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0015",
+   "construction": "B6:000011",
+   "corners": 120,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 3.608224830031759e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     "411.",
+     1
+    ]
+   ],
+   "xi": "411.",
+   "agreeing_orbits": [
+    "411."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    1
+   ],
+   "zero_block": 4,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0018",
+   "construction": "B6:000100",
+   "corners": 160,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 3.608224830031759e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     "33.",
+     1
+    ]
+   ],
+   "xi": "33.",
+   "agreeing_orbits": [
+    "33."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    3
+   ],
+   "zero_block": 3,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0019",
+   "construction": "B6:010000",
+   "corners": 192,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 2.220446049250313e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     "11.4",
+     1
+    ]
+   ],
+   "xi": "11.4",
+   "agreeing_orbits": [
+    "11.4"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    5
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0026",
+   "construction": "B6:001000",
+   "corners": 240,
+   "saturated": true,
+   "layers": 7,
+   "rounding": 4.475586568020162e-16,
+   "top_layer": 6,
+   "top_characters": [
+    [
+     "22.2",
+     1
+    ]
+   ],
+   "xi": "22.2",
+   "agreeing_orbits": [
+    "22.2"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    4
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0028",
+   "construction": "B6:110000",
+   "corners": 384,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 3.677613769070831e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     ".51",
+     1
+    ]
+   ],
+   "xi": ".51",
+   "agreeing_orbits": [
+    ".51"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    5,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".51",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0029",
+   "construction": "B6:100001",
+   "corners": 384,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     ".51",
+     1
+    ]
+   ],
+   "xi": ".51",
+   "agreeing_orbits": [
+    ".51"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    5
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".51",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0038",
+   "construction": "B6:000110",
+   "corners": 480,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 3.0531133177191805e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     "321.",
+     1
+    ]
+   ],
+   "xi": "321.",
+   "agreeing_orbits": [
+    "321."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    2,
+    1
+   ],
+   "zero_block": 3,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0040",
+   "construction": "B6:000101",
+   "corners": 480,
+   "saturated": true,
+   "layers": 9,
+   "rounding": 4.85722573273506e-16,
+   "top_layer": 8,
+   "top_characters": [
+    [
+     "321.",
+     1
+    ]
+   ],
+   "xi": "321.",
+   "agreeing_orbits": [
+    "321."
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    2
+   ],
+   "zero_block": 3,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0049",
+   "construction": "B6:011000",
+   "corners": 960,
+   "saturated": true,
+   "layers": 10,
+   "rounding": 4.614364446098307e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "111.3",
+     1
+    ]
+   ],
+   "xi": "111.3",
+   "agreeing_orbits": [
+    "111.3"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    4,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0050",
+   "construction": "B6:001100",
+   "corners": 960,
+   "saturated": true,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ]
+   ],
+   "xi": "221.1",
+   "agreeing_orbits": [
+    "221.1"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    3,
+    1
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0051",
+   "construction": "B6:000111",
+   "corners": 960,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.961309141293668e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "311.1",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "32.1",
+     1
+    ],
+    [
+     "41.1",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "3111."
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "zero_block": 3,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0052",
+   "construction": "B6:101000",
+   "corners": 960,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "1.32",
+     1
+    ],
+    [
+     "1.41",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".42"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    4,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".42",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0054",
+   "construction": "B6:100010",
+   "corners": 960,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "1.32",
+     1
+    ],
+    [
+     "1.41",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".42"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    4
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".42",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0055",
+   "construction": "B6:010001",
+   "corners": 960,
+   "saturated": true,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "111.3",
+     1
+    ]
+   ],
+   "xi": "111.3",
+   "agreeing_orbits": [
+    "111.3"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    4
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0056",
+   "construction": "B6:001001",
+   "corners": 960,
+   "saturated": true,
+   "layers": 10,
+   "rounding": 3.191891195797325e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ]
+   ],
+   "xi": "221.1",
+   "agreeing_orbits": [
+    "221.1"
+   ],
+   "xi_agrees": true,
+   "blocks": [
+    1,
+    3
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0065",
+   "construction": "B6:100100",
+   "corners": 1280,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "21.21",
+     1
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "3.3",
+     1
+    ],
+    [
+     "1.41",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".33"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    3,
+    3
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".33",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0067",
+   "construction": "B6:001010",
+   "corners": 1440,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "32.1",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "222."
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    2
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0069",
+   "construction": "B6:111000",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "21.21",
+     1
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     1
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".411"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    4,
+    1,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".411",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0071",
+   "construction": "B6:100011",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 6.661338147750939e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "21.21",
+     1
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     1
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".411"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    4
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".411",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0072",
+   "construction": "B6:110001",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "21.21",
+     1
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     1
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".411"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    4,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".411",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0073",
+   "construction": "B6:010100",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 5.551115123125783e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     2
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "21.3",
+     1
+    ],
+    [
+     "1.32",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "111.21"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    3,
+    2
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0076",
+   "construction": "B6:010010",
+   "corners": 1920,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 3.8510861166685117e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     2
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "21.3",
+     1
+    ],
+    [
+     "1.32",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "111.21"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    3
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0086",
+   "construction": "B6:001110",
+   "corners": 2880,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     2
+    ],
+    [
+     "311.1",
+     2
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     1
+    ],
+    [
+     "32.1",
+     3
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "41.1",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "2211."
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    1,
+    1
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0087",
+   "construction": "B6:001101",
+   "corners": 2880,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     2
+    ],
+    [
+     "311.1",
+     2
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     1
+    ],
+    [
+     "32.1",
+     3
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "41.1",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "2211."
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    2,
+    1
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0089",
+   "construction": "B6:001011",
+   "corners": 2880,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     2
+    ],
+    [
+     "311.1",
+     2
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     1
+    ],
+    [
+     "32.1",
+     3
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "41.1",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "2211."
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    2
+   ],
+   "zero_block": 2,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0090",
+   "construction": "B6:011100",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 5.134781488891349e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     2
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     3
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     2
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "41.1",
+     1
+    ],
+    [
+     "1.41",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "1111.2"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    3,
+    1,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0091",
+   "construction": "B6:101100",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 6.106226635438361e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     2
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     1
+    ],
+    [
+     "3.21",
+     2
+    ],
+    [
+     "3.3",
+     2
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".321"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    3,
+    1,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".321",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0093",
+   "construction": "B6:100110",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 5.412337245047638e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     2
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     1
+    ],
+    [
+     "3.21",
+     2
+    ],
+    [
+     "3.3",
+     2
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".321"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    1,
+    3
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".321",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0094",
+   "construction": "B6:011001",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     2
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     3
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     2
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "41.1",
+     1
+    ],
+    [
+     "1.41",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "1111.2"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    3,
+    1
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0095",
+   "construction": "B6:110100",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 6.661338147750939e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     2
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     1
+    ],
+    [
+     "3.21",
+     2
+    ],
+    [
+     "3.3",
+     2
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".321"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    3,
+    2,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".321",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0096",
+   "construction": "B6:010011",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 6.38378239159465e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     2
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     3
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     2
+    ],
+    [
+     "3.21",
+     1
+    ],
+    [
+     "41.1",
+     1
+    ],
+    [
+     "1.41",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    "1111.2"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    1,
+    3
+   ],
+   "zero_block": 1,
+   "rule_orbit": null,
+   "rule_holds": null
+  },
+  {
+   "shape": "6d-0097",
+   "construction": "B6:110010",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 4.440892098500626e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     2
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     1
+    ],
+    [
+     "3.21",
+     2
+    ],
+    [
+     "3.3",
+     2
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".321"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    2,
+    3,
+    1
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".321",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0098",
+   "construction": "B6:100101",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 5.689893001203927e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     2
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     1
+    ],
+    [
+     "3.21",
+     2
+    ],
+    [
+     "3.3",
+     2
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".321"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    2,
+    3
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".321",
+   "rule_holds": true
+  },
+  {
+   "shape": "6d-0099",
+   "construction": "B6:101001",
+   "corners": 3840,
+   "saturated": false,
+   "layers": 10,
+   "rounding": 6.661338147750939e-16,
+   "top_layer": 9,
+   "top_characters": [
+    [
+     "221.1",
+     1
+    ],
+    [
+     "21.21",
+     3
+    ],
+    [
+     "111.3",
+     1
+    ],
+    [
+     "311.1",
+     1
+    ],
+    [
+     "3.111",
+     1
+    ],
+    [
+     "21.3",
+     2
+    ],
+    [
+     "1.32",
+     1
+    ],
+    [
+     "32.1",
+     1
+    ],
+    [
+     "3.21",
+     2
+    ],
+    [
+     "3.3",
+     2
+    ],
+    [
+     "1.41",
+     2
+    ],
+    [
+     "1.5",
+     1
+    ]
+   ],
+   "xi": null,
+   "agreeing_orbits": [
+    ".321"
+   ],
+   "xi_agrees": null,
+   "blocks": [
+    1,
+    3,
+    2
+   ],
+   "zero_block": 0,
+   "rule_orbit": ".321",
+   "rule_holds": true
+  }
+ ]
+}

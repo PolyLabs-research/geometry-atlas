@@ -41,3 +41,15 @@ for n in 3:8
     println("B$n: $N characters, P polynomial with nonnegative coefficients: $ok, $(round(time() - t0, digits=1))s"); flush(stdout)
 end
 open(ARGS[1], "w") do io; JSON.print(io, out); end
+
+# Class data for the direct character test (docs/symmetry/exotic-predictions-2.md): class names, sizes, character values.
+if length(ARGS) >= 2
+    cls = Dict{String,Any}()
+    for n in 3:6
+        W = coxgroup(:B, n); ct = CharTable(W)
+        cls["B$n"] = Dict("classnames" => ct.classnames, "centralizers" => [Int(x) for x in ct.centralizers],
+                          "order" => length(W), "irr" => [[Int(ct.irr[i, j]) for j in 1:size(ct.irr, 2)] for i in 1:size(ct.irr, 1)],
+                          "charnames" => ct.charnames)
+    end
+    open(ARGS[2], "w") do io; JSON.print(io, cls); end
+end
