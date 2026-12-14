@@ -11,3 +11,5 @@ data/sources/stop47/*.txt
 docs/symmetry/note/*.aux
 docs/symmetry/note/*.log
 docs/symmetry/note/*.out
+docs/symmetry/note/*.bbl
+docs/symmetry/note/*.blg
