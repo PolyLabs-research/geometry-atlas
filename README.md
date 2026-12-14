@@ -33,6 +33,10 @@ A plain-language account, with every study's outcome, is on the website:
   - Beyond type A, by Carrell's theorem, each mismatch proves that H\*(B) → H\*(B_u) is not onto. Such classes were
     found in E6, E7, E8 and type D.
   - Unexpected purity is mostly a coincidence of the uniform shape.
+  - Type B (exotic-report.md): every type-B shape's graded corners are the cohomology of one of Kato's exotic Springer
+    fibres (Shoji's Kostka functions for double partitions): full characters for all 87 shapes with n <= 6, Hilbert series for
+    all 127 with n <= 8, where ordinary SO/Sp fibres fail in 70. The orbit is ((z) u {min(nu_i, z)}, {nu_i - z > 0}) from the
+    block sizes nu and the zero block z; the n-cube is (empty, (n)).
   - Polynomial degree orders the rungs best (median Kendall τ 0.977). Stage 7 says why: on every uniform polytope the
     degree-k harmonics vibrate on average at exactly δ(1 − P_k(α)), the sphere's Funk–Hecke multiplier at the edge angle. The
     vertex figure's distance from a spherical design sets the spread (zero up to its design strength: exact rungs). Inversions
@@ -173,6 +177,10 @@ point to them with environment variables:
   one face with few eigenvalues (triangle, cuboctahedron; segment, 16-cell, 4-simplex), so the oddities are joint eigenspaces
   of the kind Laplacians. Counting in multiplicity spaces forces 29 of F4's 46 degenerate dimensions. The other 17, and E6's
   81-dimensional joint copy (where L1 and L5 commute but E1(0) and E2(6) still meet in a line), are open coincidences.
+- docs/symmetry/exotic-report.md: type B and Kato's exotic Springer theory (6 of 7 held; the failure was a faulty test,
+  replaced by a second registration). Exotic Green functions from Chevie's Lusztig-Shoji solver match every type-B shape's
+  graded corners: full characters for all 87 shapes with n <= 6 (each matches exactly one orbit), Hilbert series for all 127
+  with n <= 8, including the 70 where SO(2n+1) and Sp(2n) fail. The orbit rule, read at n <= 6, held on all 40 of B7 and B8.
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.

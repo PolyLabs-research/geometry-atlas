@@ -238,3 +238,14 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   multiplicity space, and for every choice of one eigenvalue per kind the counting bound and the actual joint dimension.
 - oddities_pairs.log: commutators of the kind Laplacians and pairwise intersections for the oddities' representations.
 
+## Type B and Kato's exotic Springer theory (scripts/exotic_springer.jl, exotic_compare.py, exotic_characters.py, exotic_rule.py; docs/symmetry/exotic-*.md)
+- exotic_springer.json: for W(B_n), n = 3..8, Chevie's character names, degrees, b-values and fake degrees, and for every orbit
+  (character) the graded multiplicity of every character in the exotic fibre's cohomology and its Hilbert series.
+  exotic_springer_run.log: the run's output.
+- exotic_classes.json: Chevie's class names (a.b = positive cycles a, negative cycles b), centralizer orders and character values
+  for B3-B6.
+- exotic_checks.json: verdicts X1-X4 (Hilbert-series matches for the 127 type-B shapes).
+- exotic_characters.json: X4' and X5. Per shape (87, n <= 6): the layers' decomposition into irreducible characters, the top
+  character, the orbits whose graded character agrees, and the block structure. exotic_characters_run.log: the run's output.
+- exotic_rule.json: X6, the block rule's orbit and its Hilbert-series check for the 40 shapes of B7 and B8.
+
