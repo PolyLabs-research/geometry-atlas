@@ -1,0 +1,46 @@
+B3: 10 characters, 3 rows (∅;ν), nonneg polynomial: true, 8.4s
+B4: 20 characters, 5 rows (∅;ν), nonneg polynomial: true, 0.0s
+B5: 36 characters, 7 rows (∅;ν), nonneg polynomial: true, 0.0s
+B6: 65 characters, 11 rows (∅;ν), nonneg polynomial: true, 0.2s
+B7: 110 characters, 15 rows (∅;ν), nonneg polynomial: true, 0.8s
+B8: 185 characters, 22 rows (∅;ν), nonneg polynomial: true, 5.6s
+B9: 300 characters, 30 rows (∅;ν), nonneg polynomial: true, 36.3s
+ERROR: LoadError: 18 does not divide exactly 167849526664750743872380743731377178170. Perhap integer overflow?
+Stacktrace:
+  [1] error(s::String)
+    @ Base ./error.jl:44
+  [2] #coeffexactdiv##0
+    @ ~/.local/opt/julia/depot/packages/LaurentPolynomials/hcd2z/src/LaurentPolynomials.jl:573 [inlined]
+  [3] iterate
+    @ ./generator.jl:48 [inlined]
+  [4] collect_to!(dest::Vector{Int128}, itr::Base.Generator{Vector{Int128}, LaurentPolynomials.var"#coeffexactdiv##0#coeffexactdiv##1"{Int64}}, offs::Int64, st::Int64)
+    @ Base ./array.jl:886
+  [5] collect_to_with_first!
+    @ ./array.jl:864 [inlined]
+  [6] _collect(c::Vector{Int128}, itr::Base.Generator{Vector{Int128}, LaurentPolynomials.var"#coeffexactdiv##0#coeffexactdiv##1"{Int64}}, ::Base.EltypeUnknown, isz::Base.HasShape{1})
+    @ Base ./array.jl:858
+  [7] collect_similar
+    @ ./array.jl:763 [inlined]
+  [8] map
+    @ ./abstractarray.jl:3396 [inlined]
+  [9] coeffexactdiv
+    @ ~/.local/opt/julia/depot/packages/LaurentPolynomials/hcd2z/src/LaurentPolynomials.jl:570 [inlined]
+ [10] exactdiv
+    @ ~/.local/opt/julia/depot/packages/LaurentPolynomials/hcd2z/src/LaurentPolynomials.jl:581 [inlined]
+ [11] charpolyandcomatrix(m::SubArray{Pol{Int128}, 2, Matrix{Pol{Int128}}, Tuple{Vector{Int64}, Vector{Int64}}, false})
+    @ GenLinearAlgebra ~/.local/opt/julia/depot/packages/GenLinearAlgebra/Lcqo5/src/GenLinearAlgebra.jl:258
+ [12] comatrix
+    @ ~/.local/opt/julia/depot/packages/GenLinearAlgebra/Lcqo5/src/GenLinearAlgebra.jl:270 [inlined]
+ [13] bigcell_decomposition(M::Matrix{Pol{Int128}}, b::Vector{Vector{Int64}}; sym::Bool)
+    @ GenLinearAlgebra ~/.local/opt/julia/depot/packages/GenLinearAlgebra/Lcqo5/src/GenLinearAlgebra.jl:369
+ [14] bigcell_decomposition(M::Matrix{Pol{Int128}}, b::Vector{Vector{Int64}})
+    @ GenLinearAlgebra ~/.local/opt/julia/depot/packages/GenLinearAlgebra/Lcqo5/src/GenLinearAlgebra.jl:359
+ [15] top-level scope
+    @ ~/Documents/dev/geometry-atlas/scripts/exotic_rows.jl:22
+ [16] include(mod::Module, _path::String)
+    @ Base ./Base.jl:309
+ [17] exec_options(opts::Base.JLOptions)
+    @ Base ./client.jl:344
+ [18] _start()
+    @ Base ./client.jl:577
+in expression starting at /home/michael/Documents/dev/geometry-atlas/scripts/exotic_rows.jl:11

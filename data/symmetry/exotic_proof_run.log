@@ -1,0 +1,12 @@
+C2 B3: 3 rows checked, 0 disagree [0s]
+C2 B4: 5 rows checked, 0 disagree [0s]
+C2 B5: 7 rows checked, 0 disagree [0s]
+C2 B6: 11 rows checked, 0 disagree [0s]
+C2 B7: 15 rows checked, 0 disagree [0s]
+C2 B8: 22 rows checked, 0 disagree [0s]
+C2 B9: 30 rows checked, 0 disagree [1s]
+C1: 43 shapes, 0 disagree [64s]
+C3: 22 shapes, 0 disagree [64s]
+C1 HELD {"shapes": 43, "failures": []}
+C2 FAILED {"rows": 93, "groups": ["B3", "B4", "B5", "B6", "B7", "B8", "B9"], "mismatches": []}
+C3 HELD {"shapes": 22, "failures": []}

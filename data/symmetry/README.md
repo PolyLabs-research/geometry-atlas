@@ -249,3 +249,10 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   character, the orbits whose graded character agrees, and the block structure. exotic_characters_run.log: the run's output.
 - exotic_rule.json: X6, the block rule's orbit and its Hilbert-series check for the 40 shapes of B7 and B8.
 
+## Type B exotic Springer, the proof attempt (scripts/exotic_rows.jl, exotic_proof.py; docs/symmetry/exotic-proof-*.md)
+- exotic_rows.json: for W(B_n), n = 3..9, Chevie's character parameters (pairs of partitions), b-values, and the exotic
+  Lusztig-Shoji rows (∅; ν) (graded multiplicity of every character) for every partition ν of n. exotic_rows_run.log: the Int128
+  run, ending with B10's overflow.
+- exotic_proof.json: C1 (T1's formula against the 43 z = 0 shapes with n <= 6), C2 (the 93 rows against T1's formula), C3 (T2's
+  layer dimensions against stage 1 for the 22 shapes with a zero block and n <= 5). exotic_proof_run.log: the run's output.
+

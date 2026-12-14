@@ -91,3 +91,13 @@ Carrell's theorem, for D and E). Type B now has its own answer:
     uv run python scripts/exotic_compare.py
     OMP_NUM_THREADS=2 uv run python scripts/exotic_characters.py      # about 2 minutes on two cores
     uv run python scripts/exotic_rule.py
+
+## Update: the proof attempt (docs/symmetry/exotic-proof-report.md)
+
+- **Proved for every shape whose base corner has no zero coordinate** (the short node ringed): the corners' graded ring is
+  H̃_ν[X + qY; q²]. The ring splits as squarefree sign monomials times type A's Garsia–Procesi ring in the squares.
+- **That equals the exotic row (∅; ν)** exactly for every ν with n ≤ 9 (93 rows). So for those shapes the statement here is proved
+  for n ≤ 9, whatever the number of corners.
+- **Shapes with a zero block** reduce to point sets of squares (Proposition T2). The extreme terms agree with Achar–Henderson's
+  formulas, but the middle terms are open.
+
