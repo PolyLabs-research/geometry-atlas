@@ -172,3 +172,13 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - ladder3_layers.parquet: per shape and representation lambda present (1,459): dimension, Kostka number, observed copies per
   layer, predicted copies per layer (coefficients of the cocharge Kostka-Foulkes polynomial), copies beyond the top layer, match.
 - ladder3_checks.json: verdicts K1 (control) and K2. ladder3_run.log: the run's progress lines.
+
+## The ladder, stage 4 (scripts/springer_needed.py, springer_export.jl, ladder4_compare.py; docs/symmetry/ladder4-*.md)
+- springer_predicted.json: registered with the predictions (commit ab1ec38), from Chevie.jl. Per Weyl-group variant (B as SO and
+  Sp, F4 in both orientations): character names and degrees, and per catalogue ring string the Levi (Chevie numbering), the class
+  of its regular unipotent, dim B_u, the component group, the graded multiplicity of every character in H*(B_u)^{A(u)}, and the
+  Hilbert series.
+- ladder4_shapes.parquet: per shape and variant (492): class, dim B_u, component group and whether it acts trivially, Springer
+  Hilbert series, measured layers, match, first degree of difference.
+- ladder4_checks.json: verdicts S1, S2 and the read-only summaries (matches by type and variant, B shapes matched by SO/Sp/both/
+  neither, F4 by orientation).

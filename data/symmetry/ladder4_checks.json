@@ -1,0 +1,725 @@
+{
+ "S1": {
+  "shapes": 155,
+  "failures": [],
+  "held": true
+ },
+ "S2": {
+  "simply_laced_shapes": 65,
+  "with_A(u)_trivial": 56,
+  "failures": [
+   {
+    "shape": "5d-0015",
+    "construction": "D5:10010",
+    "class": "4411",
+    "saturated": true,
+    "springer": [
+     1,
+     5,
+     19,
+     35,
+     20
+    ],
+    "measured": [
+     1,
+     5,
+     14,
+     30,
+     30
+    ]
+   },
+   {
+    "shape": "6d-0027",
+    "construction": "E6:100010",
+    "class": "D_4",
+    "saturated": true,
+    "springer": [
+     1,
+     6,
+     26,
+     65,
+     84,
+     64,
+     24
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     90,
+     79,
+     24
+    ]
+   },
+   {
+    "shape": "6d-0036",
+    "construction": "E6:110000",
+    "class": "A_4",
+    "saturated": true,
+    "springer": [
+     1,
+     6,
+     20,
+     56,
+     114,
+     154,
+     81
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     105,
+     169,
+     81
+    ]
+   },
+   {
+    "shape": "6d-0037",
+    "construction": "E6:100001",
+    "class": "A_4",
+    "saturated": true,
+    "springer": [
+     1,
+     6,
+     20,
+     56,
+     114,
+     154,
+     81
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     105,
+     169,
+     81
+    ]
+   },
+   {
+    "shape": "6d-0053",
+    "construction": "D6:110010",
+    "class": "441111",
+    "saturated": true,
+    "springer": [
+     1,
+     6,
+     20,
+     56,
+     134,
+     242,
+     280,
+     176,
+     45
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     104,
+     184,
+     250,
+     220,
+     105,
+     20
+    ]
+   },
+   {
+    "shape": "6d-0057",
+    "construction": "E6:010001",
+    "class": "A_3{+}A_1",
+    "saturated": true,
+    "springer": [
+     1,
+     6,
+     20,
+     56,
+     134,
+     248,
+     325,
+     230,
+     60
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     105,
+     189,
+     274,
+     285,
+     150
+    ]
+   },
+   {
+    "shape": "6d-0058",
+    "construction": "E6:100100",
+    "class": "A_3{+}A_1",
+    "saturated": true,
+    "springer": [
+     1,
+     6,
+     20,
+     56,
+     134,
+     248,
+     325,
+     230,
+     60
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     105,
+     189,
+     274,
+     285,
+     150
+    ]
+   },
+   {
+    "shape": "6d-0078",
+    "construction": "E6:110001",
+    "class": "A_3",
+    "saturated": false,
+    "springer": [
+     1,
+     6,
+     20,
+     56,
+     140,
+     283,
+     439,
+     484,
+     399,
+     251,
+     81
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     105,
+     195,
+     329,
+     473,
+     524,
+     356
+    ]
+   },
+   {
+    "shape": "6d-0079",
+    "construction": "E6:110010",
+    "class": "A_3",
+    "saturated": false,
+    "springer": [
+     1,
+     6,
+     20,
+     56,
+     140,
+     283,
+     439,
+     484,
+     399,
+     251,
+     81
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     105,
+     195,
+     329,
+     473,
+     524,
+     356
+    ]
+   },
+   {
+    "shape": "6d-0082",
+    "construction": "E6:100011",
+    "class": "A_3",
+    "saturated": false,
+    "springer": [
+     1,
+     6,
+     20,
+     56,
+     140,
+     283,
+     439,
+     484,
+     399,
+     251,
+     81
+    ],
+    "measured": [
+     1,
+     6,
+     20,
+     50,
+     105,
+     195,
+     329,
+     473,
+     524,
+     356
+    ]
+   },
+   {
+    "shape": "7d-0026",
+    "construction": "D7:1000010",
+    "class": "6611",
+    "saturated": true,
+    "springer": [
+     1,
+     7,
+     34,
+     112,
+     189,
+     105
+    ],
+    "measured": [
+     1,
+     7,
+     27,
+     77,
+     161,
+     175
+    ]
+   },
+   {
+    "shape": "7d-0030",
+    "construction": "E7:0000001",
+    "class": "A_6",
+    "saturated": true,
+    "springer": [
+     1,
+     7,
+     27,
+     77,
+     155,
+     204,
+     105
+    ],
+    "measured": [
+     1,
+     7,
+     27,
+     77,
+     155,
+     189,
+     105,
+     15
+    ]
+   },
+   {
+    "shape": "7d-0047",
+    "construction": "D7:0000110",
+    "class": "5522",
+    "saturated": true,
+    "springer": [
+     1,
+     7,
+     27,
+     77,
+     196,
+     378,
+     448,
+     210
+    ],
+    "measured": [
+     1,
+     7,
+     27,
+     77,
+     175,
+     329,
+     448,
+     280
+    ]
+   },
+   {
+    "shape": "7d-0048",
+    "construction": "D7:0100010",
+    "class": "5522",
+    "saturated": true,
+    "springer": [
+     1,
+     7,
+     27,
+     77,
+     196,
+     378,
+     448,
+     210
+    ],
+    "measured": [
+     1,
+     7,
+     27,
+     77,
+     175,
+     329,
+     448,
+     280
+    ]
+   },
+   {
+    "shape": "7d-0049",
+    "construction": "E7:0000110",
+    "class": "D_5",
+    "saturated": true,
+    "springer": [
+     1,
+     7,
+     27,
+     84,
+     230,
+     476,
+     498,
+     189
+    ],
+    "measured": [
+     1,
+     7,
+     27,
+     77,
+     182,
+     378,
+     546,
+     294
+    ]
+   },
+   {
+    "shape": "7d-0050",
+    "construction": "E7:1000010",
+    "class": "D_5",
+    "saturated": true,
+    "springer": [
+     1,
+     7,
+     27,
+     84,
+     230,
+     476,
+     498,
+     189
+    ],
+    "measured": [
+     1,
+     7,
+     27,
+     77,
+     182,
+     378,
+     546,
+     294
+    ]
+   },
+   {
+    "shape": "7d-0086",
+    "construction": "E7:1000001",
+    "class": "A_5'",
+    "saturated": false,
+    "springer": [
+     1,
+     7,
+     27,
+     84,
+     230,
+     532,
+     968,
+     1177,
+     790,
+     216
+    ],
+    "measured": [
+     1,
+     7,
+     27,
+     77,
+     182,
+     378,
+     686,
+     1058,
+     1120
+    ]
+   },
+   {
+    "shape": "7d-0087",
+    "construction": "E7:0000011",
+    "class": "A_5'",
+    "saturated": false,
+    "springer": [
+     1,
+     7,
+     27,
+     84,
+     230,
+     532,
+     968,
+     1177,
+     790,
+     216
+    ],
+    "measured": [
+     1,
+     7,
+     27,
+     77,
+     182,
+     378,
+     686,
+     1058,
+     1120
+    ]
+   },
+   {
+    "shape": "8d-0045",
+    "construction": "E8:10000000",
+    "class": "D_7",
+    "saturated": false,
+    "springer": [
+     1,
+     8,
+     35,
+     112,
+     294,
+     560,
+     750,
+     400
+    ],
+    "measured": [
+     1,
+     8,
+     35,
+     112,
+     294,
+     560,
+     700,
+     400
+    ]
+   },
+   {
+    "shape": "8d-0056",
+    "construction": "D8:00000110",
+    "class": "6622+",
+    "saturated": false,
+    "springer": [
+     1,
+     8,
+     35,
+     112,
+     314,
+     720,
+     1127,
+     952,
+     315
+    ],
+    "measured": [
+     1,
+     8,
+     35,
+     112,
+     286,
+     608,
+     1015,
+     1064
+    ]
+   },
+   {
+    "shape": "8d-0057",
+    "construction": "D8:01000010",
+    "class": "6622+",
+    "saturated": false,
+    "springer": [
+     1,
+     8,
+     35,
+     112,
+     314,
+     720,
+     1127,
+     952,
+     315
+    ],
+    "measured": [
+     1,
+     8,
+     35,
+     112,
+     286,
+     608,
+     1015,
+     1064
+    ]
+   }
+  ],
+  "held": false
+ },
+ "read_not_predicted": {
+  "by_type_and_variant": {
+   "A:A": {
+    "match, A(u) trivial": 155
+   },
+   "B:SO": {
+    "no match, A(u) nontrivial": 81,
+    "match, A(u) trivial": 25,
+    "no match, A(u) trivial": 21
+   },
+   "B:Sp": {
+    "match, A(u) trivial": 42,
+    "no match, A(u) trivial": 24,
+    "no match, A(u) nontrivial": 61
+   },
+   "D:D": {
+    "match, A(u) trivial": 15,
+    "no match, A(u) trivial": 7,
+    "no match, A(u) nontrivial": 9
+   },
+   "E:E": {
+    "match, A(u) trivial": 20,
+    "no match, A(u) trivial": 14
+   },
+   "F:F4": {
+    "no match, A(u) trivial": 3,
+    "no match, A(u) nontrivial": 3,
+    "match, A(u) trivial": 3
+   },
+   "F:F4flip": {
+    "no match, A(u) trivial": 1,
+    "match, A(u) trivial": 6,
+    "no match, A(u) nontrivial": 2
+   }
+  },
+  "B_shapes_matched_by": {
+   "Sp": 32,
+   "neither": 70,
+   "SO+Sp": 10,
+   "SO": 15
+  },
+  "B_matched_by_neither": [
+   "3d-0003",
+   "4d-0004",
+   "4d-0014",
+   "4d-0015",
+   "5d-0008",
+   "5d-0009",
+   "5d-0020",
+   "5d-0022",
+   "5d-0028",
+   "5d-0029",
+   "5d-0032",
+   "5d-0034",
+   "5d-0042",
+   "5d-0043",
+   "5d-0044",
+   "6d-0009",
+   "6d-0010",
+   "6d-0018",
+   "6d-0019",
+   "6d-0028",
+   "6d-0029",
+   "6d-0038",
+   "6d-0040",
+   "6d-0049",
+   "6d-0052",
+   "6d-0054",
+   "6d-0055",
+   "6d-0065",
+   "6d-0067",
+   "6d-0069",
+   "6d-0071",
+   "6d-0072",
+   "6d-0086",
+   "6d-0087",
+   "6d-0089",
+   "6d-0091",
+   "6d-0093",
+   "6d-0095",
+   "6d-0097",
+   "6d-0098",
+   "6d-0099",
+   "7d-0010",
+   "7d-0012",
+   "7d-0020",
+   "7d-0025",
+   "7d-0029",
+   "7d-0036",
+   "7d-0040",
+   "7d-0041",
+   "7d-0042",
+   "7d-0062",
+   "7d-0065",
+   "7d-0067",
+   "7d-0068",
+   "7d-0069",
+   "7d-0070",
+   "7d-0083",
+   "7d-0089",
+   "7d-0090",
+   "8d-0007",
+   "8d-0015",
+   "8d-0016",
+   "8d-0026",
+   "8d-0028",
+   "8d-0032",
+   "8d-0033",
+   "8d-0043",
+   "8d-0044",
+   "8d-0064",
+   "8d-0065"
+  ],
+  "F4_matched_by": {
+   "4d-0007": {
+    "F4": false,
+    "F4flip": false
+   },
+   "4d-0017": {
+    "F4": false,
+    "F4flip": true
+   },
+   "4d-0021": {
+    "F4": false,
+    "F4flip": false
+   },
+   "4d-0022": {
+    "F4": false,
+    "F4flip": false
+   },
+   "4d-0026": {
+    "F4": true,
+    "F4flip": true
+   },
+   "4d-0027": {
+    "F4": true,
+    "F4flip": true
+   },
+   "4d-0029": {
+    "F4": false,
+    "F4flip": true
+   },
+   "4d-0030": {
+    "F4": false,
+    "F4flip": true
+   },
+   "4d-0033": {
+    "F4": true,
+    "F4flip": true
+   }
+  }
+ }
+}
