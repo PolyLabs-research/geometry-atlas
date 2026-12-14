@@ -54,3 +54,21 @@ and part 1's C2 (n ≤ 10).
 
 ## Amendments
 Allowed only before the first full run, and recorded here with their reason.
+
+**A1 (2026-12-14, before any D1 or D3 run). How D1 computes over 𝔽_p.**
+- *Reason.* Chevie's routine divides polynomials by forming rational fractions and reducing them with integer-coefficient gcds
+  (content and subresultant steps). Those have no prime-field version, so a field type cannot simply be passed through it.
+- *Change.* The same decomposition is computed mod p = 2³¹ − 1 by evaluation and interpolation, in a new script
+  (scripts/exotic_rows_modp.jl). The pieces:
+  - Chevie's exact integer matrix M is evaluated at many values of q in 𝔽_p.
+  - At each value, the same block decomposition is computed: block-unitriangular P, block-diagonal L, the same blocks in the same
+    order. Any value where a block is singular is skipped.
+  - Each entry q^{b_j}P[i, j] is interpolated as a Laurent polynomial with exponents in [−20, n² + 20], then checked at 30 further
+    values.
+  - Each coefficient is lifted to the integer of least absolute value.
+- *Validation, wider than registered.*
+  - Every entry of P for B3 to B9 is compared with Chevie's exact result, not only B9's rows.
+  - An entry counts as computed only if it agrees at all 30 check values and lifts to integers.
+
+**A2 (same time). D3's control.** Exotic-proof C1 covered only shapes without a zero block. The control for D3 is therefore the
+z > 0 catalogue shapes' characters computed directly from their corners in X4′ (data/symmetry/exotic_characters.json).
