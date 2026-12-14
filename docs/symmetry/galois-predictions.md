@@ -56,3 +56,26 @@ rational, so all conjugates belong to the same representation.
 - The vertex figures of the two pentagram drawings, and whether their pentagrams turn with the triangles or against them (5/2 or
   5/3, as in the great snub and the great inverted snub icosidodecahedron).
 - Afterwards, a page with the drawings side by side.
+
+## Amendment 1 (written before the first run of scripts/galois_checks.py)
+
+**Why.** G5's test as registered had a flaw. It asked for fractions with denominator at most 10^5 within 1e-8. Below that
+tolerance, an irrational number has rational approximations with such denominators, so the test could call it rational. And a true
+rational with a large denominator, like the seven-digit ones of Proposition C, would be called irrational.
+
+**G5 now, exact.**
+- The θ₂-eigenvector p of T is computed exactly in the number field Q(θ₂) = Q[t]/(minimal polynomial):
+  - for the Weyl groups, in the basis of simple roots with rational root lengths;
+  - for H3, with unit normals, writing √5 as an element of Q(θ₂).
+- Each squared edge length (rp - p)^T B (rp - p) is computed exactly, and each ratio to the reference type gives an element g(θ₂)
+  of Q(θ₂) with rational coefficients.
+- G5 holds if, for every graph, every ratio and every conjugate θ_σ, the value measured in the drawing from θ_σ (built from the
+  graph's own eigenspace) equals g(θ_σ) to relative 1e-9.
+
+**The controls, which must fail.**
+- For every irrational ratio, the unconjugated value g(θ₂) misses the measured value in every other conjugate drawing by more than
+  1e-6.
+- For the snub dodecahedron, a pairing that is not a Galois symmetry fails: the value measured in the drawing from
+  φ̄ + √(6 - √5) differs from g(φ - √(6 + √5)) by more than 1e-6.
+
+G1 to G4 and G6 are unchanged.
