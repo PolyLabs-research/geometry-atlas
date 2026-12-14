@@ -256,3 +256,13 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - exotic_proof.json: C1 (T1's formula against the 43 z = 0 shapes with n <= 6), C2 (the 93 rows against T1's formula), C3 (T2's
   layer dimensions against stage 1 for the 22 shapes with a zero block and n <= 5). exotic_proof_run.log: the run's output.
 
+## Type B exotic Springer, the proof attempt, part 2 (scripts/exotic_rows_modp.jl, exotic_proof_2.py; docs/symmetry/exotic-proof-2-*.md)
+- exotic_rows_modp.json: the same rows as exotic_rows.json for n = 3..10, computed mod p = 2^31 - 1 by evaluation at many values
+  of q and interpolation; per group a record (values used, check failures, largest coefficient, for n <= 9 the comparison of
+  every entry with Chevie's exact result). exotic_rows_modp_run.log: the run's output.
+- exotic_proof_2.json: section D1 (the 42 rows of B10 against T1's formula), D2 ((a) Hall polynomials against subspace counts
+  over F_2, F_3, F_5; (b) Achar-Henderson's Proposition 5.8 at v = 0 against the rows, n = 3..10), D3 (the 56 zero-block ring
+  sets with n <= 6 against the block rule's exotic row, with per-k layer dimensions; the control on 44 catalogue shapes) and
+  D3_read (the generalised Hall polynomials solved from the rows, orbit counts, and Achar-Henderson's counts at q = 2, 3, 5).
+  exotic_proof_2_d1_run.log, _d2_run.log, _d3_run.log, _d3read_run.log: the runs' output.
+

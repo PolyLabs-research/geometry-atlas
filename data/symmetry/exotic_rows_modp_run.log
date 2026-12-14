@@ -1,0 +1,8 @@
+B3: 10 characters, 80 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 1, exact comparison 100/100 agree, 10.2s (matrix 6.7s, evaluation 7.5s)
+B4: 20 characters, 87 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 2, exact comparison 400/400 agree, 0.1s (matrix 0.0s, evaluation 0.1s)
+B5: 36 characters, 96 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 4, exact comparison 1296/1296 agree, 0.2s (matrix 0.0s, evaluation 0.2s)
+B6: 65 characters, 107 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 12, exact comparison 4225/4225 agree, 0.9s (matrix 0.1s, evaluation 0.8s)
+B7: 110 characters, 120 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 26, exact comparison 12100/12100 agree, 3.9s (matrix 0.6s, evaluation 3.2s)
+B8: 185 characters, 135 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 70, exact comparison 34225/34225 agree, 15.8s (matrix 3.4s, evaluation 12.9s)
+B9: 300 characters, 152 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 236, exact comparison 90000/90000 agree, 73.9s (matrix 20.4s, evaluation 49.6s)
+B10: 481 characters, 171 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 750, 229.7s (matrix 132.1s, evaluation 223.2s)

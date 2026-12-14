@@ -1,0 +1,12 @@
+(a) q = 2: done [0s]
+(a) q = 3: done [0s]
+(a) q = 5: done [0s]
+(b) B3: 30 entries so far, 0 disagree [0s]
+(b) B4: 130 entries so far, 0 disagree [0s]
+(b) B5: 382 entries so far, 0 disagree [0s]
+(b) B6: 1097 entries so far, 0 disagree [0s]
+(b) B7: 2747 entries so far, 0 disagree [1s]
+(b) B8: 6817 entries so far, 0 disagree [1s]
+(b) B9: 15817 entries so far, 0 disagree [2s]
+(b) B10: 36019 entries so far, 0 disagree [7s]
+D2 (a) HELD 930 | (b) HELD 36019

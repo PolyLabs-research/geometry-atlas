@@ -37,8 +37,11 @@ A plain-language account, with every study's outcome, is on the website:
     fibres (Shoji's Kostka functions for double partitions): full characters for all 87 shapes with n <= 6, Hilbert series for
     all 127 with n <= 8, where ordinary SO/Sp fibres fail in 70. The orbit is ((z) u {min(nu_i, z)}, {nu_i - z > 0}) from the
     block sizes nu and the zero block z; the n-cube is (empty, (n)).
-    Proved when no coordinate is zero: the ring is H~_nu[X + qY; q^2] (squarefree signs times Garsia-Procesi in the
-    squares), equal to the exotic row (empty; nu) exactly for every nu with n <= 9 (exotic-proof-report.md).
+    Proved for every n when no coordinate is zero: the ring is H~_nu[X + qY; q^2] (squarefree signs times Garsia-Procesi in
+    the squares), and that is the exotic row (empty; nu) by Liu-Shoji's Lemma 3.4, which rests on Achar-Henderson's
+    Proposition 5.8 (exotic-proof-report.md, exotic-proof-2-report.md; checked exactly to n = 10). With a zero coordinate:
+    computed exactly for all 56 shapes with n <= 6; one formula covers every shape, with Achar-Henderson's generalised Hall
+    polynomials in place of ordinary ones.
   - Polynomial degree orders the rungs best (median Kendall τ 0.977). Stage 7 says why: on every uniform polytope the
     degree-k harmonics vibrate on average at exactly δ(1 − P_k(α)), the sphere's Funk–Hecke multiplier at the edge angle. The
     vertex figure's distance from a spherical design sets the spread (zero up to its design strength: exact rungs). Inversions
@@ -188,6 +191,13 @@ point to them with environment variables:
   over type A's Garsia-Procesi ring in the squares). This equals the exotic Lusztig-Shoji row (empty; nu) for all 93
   partitions with n <= 9, so the type-B statement is proved there. Zero blocks reduce to point sets of squares (Proposition
   T2, dimensions checked); the middle terms are open.
+- docs/symmetry/exotic-proof-2-report.md: part 2 (D1, D3 and the control held; D2 found in the literature). n = 10 computed
+  mod p (42 of 42 rows agree; the modular route reproduces all 142,346 entries for n <= 9). The identity for every n is
+  Liu-Shoji's Lemma 3.4 (arXiv:1501.05996), resting on Achar-Henderson's Proposition 5.8 and Theorem 5.2 (with their
+  corrigendum) and Macdonald; the registered route via their Proposition 4.6 gives it with no degree shift. Zero blocks: all
+  56 ring sets with n <= 6 (12 beyond the catalogue, up to 23,040 corners) match the block rule's exotic row exactly, by T2 and
+  exact mod-p orbit harmonics. Read: Frob = sum g^xi(q^2) H~_theta[X; q^2] H~_psi[qY; q^2] with Achar-Henderson's
+  generalised Hall polynomials (counts agree at q = 2, 3, 5); positive in 47 of 56, a q - 1 term in 9.
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.

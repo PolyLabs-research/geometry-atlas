@@ -101,3 +101,15 @@ Carrell's theorem, for D and E). Type B now has its own answer:
 - **Shapes with a zero block** reduce to point sets of squares (Proposition T2). The extreme terms agree with Achar–Henderson's
   formulas, but the middle terms are open.
 
+## Update: part 2 of the proof attempt (docs/symmetry/exotic-proof-2-report.md)
+
+- **No zero coordinate: proved for every n.** T1 combined with Liu–Shoji's Lemma 3.4 (on Achar–Henderson's Proposition 5.8). Checked
+  exactly to n = 10.
+- **Zero blocks: computed exactly for all 56 ring sets with n ≤ 6,** 12 of them beyond the catalogue.
+  - One formula covers every shape: Frob = Σ g^ξ_{θ;ψ}(q²) H̃_θ[X; q²] H̃_ψ[qY; q²], with Achar–Henderson's generalised Hall
+    polynomials.
+  - For every n, the zero-block case is now a type-A statement about the orbit harmonics of unions of orbits.
+- **The geometry is now cited, not recalled.** The bridge to Kato's exotic Springer fibres was proved by Shoji–Sorlin and by Kato.
+  Shoji's conjectured type-B graded modules (Achar–Henderson's Conjecture 6.5, settled per the abstract of Kato's 2024 paper) have
+  these same characters. Whether the corners' rings
+  are those modules was not checked.

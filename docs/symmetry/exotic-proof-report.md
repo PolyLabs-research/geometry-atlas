@@ -103,3 +103,13 @@ Everything proved above is about the algebraic solution.
 
     JULIA_DEPOT_PATH=~/.local/opt/julia/depot julia scripts/exotic_rows.jl data/symmetry/exotic_rows.json 9     # about 45 s
     OMP_NUM_THREADS=2 uv run python scripts/exotic_proof.py                                                   # about 1 minute
+
+## Update: part 2 (docs/symmetry/exotic-proof-2-report.md)
+
+- **C2 is complete.** n = 10 was computed modulo p = 2³¹ − 1, and all 42 rows agree with T1's formula. The modular route reproduces
+  every entry of the exact result for n ≤ 9.
+- **The identity holds for every n.** It is Lemma 3.4 of Liu–Shoji (arXiv:1501.05996), resting on Achar–Henderson's Proposition 5.8
+  and Theorem 5.2 (with their corrigendum) and on Macdonald.
+- **Point 3 above no longer rests on memory.** Chevie's solution is Shoji's by Achar–Henderson's Theorem 5.4. The link to Kato's
+  exotic fibres was proved by Shoji–Sorlin and by Kato (per the abstract of arXiv:1212.5861).
+- **Zero blocks.** All 56 ring sets with n ≤ 6 match the block rule's exotic row exactly.
