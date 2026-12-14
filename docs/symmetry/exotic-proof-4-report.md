@@ -54,3 +54,13 @@ Y_[k], the type-A identity
 
 So a Kato-free proof of these middle pieces would amount to reproving Achar–Henderson-type geometry on the orbit-harmonics side. It
 is left open. With Kato's theorem the statement holds for every shape (part 3).
+
+## Update after the note's independent review
+
+**The open middle pieces, restated.** By the Hall reduction (part 3's update), the character part of the zero-block case is a type-A
+statement. Inserting z zero coordinates into the S_k × S_{n−z−k}-set Y′ (points with multiplicities ν) should act on its orbit
+harmonics by H̃_κ ↦ H̃_{κ∪(z)} in the alphabet X. For a single orbit this is Garsia–Procesi.
+
+**The obstruction is classical.** The negative coefficients that rule out a direct-sum proof are classical Hall polynomials, and they
+occur already for z = 0.
+

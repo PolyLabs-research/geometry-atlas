@@ -170,3 +170,26 @@ construction of Shoji's graded modules for the bipartitions ξ(ν, z), and of th
     OMP_NUM_THREADS=2 uv run python scripts/exotic_modules.py m1
     OMP_NUM_THREADS=2 uv run python scripts/exotic_modules.py m2     # about 15 s
     OMP_NUM_THREADS=2 uv run python scripts/exotic_modules.py m3     # seconds
+
+## Update after the note's independent review
+
+**The Hall reduction (the reviewer's observation, checked).** Take v generating the z-block U₀ and M the other blocks. An x-stable
+U ∋ v contains U₀, so U = U₀ ⊕ (U ∩ M). Hence Achar–Henderson's generalised Hall polynomials for ξ(ν, z) are ordinary Hall
+polynomials, g^ν_{κψ} with θ = κ ∪ (z). Three consequences:
+- Identity (I) follows from the coproduct at s = 1, with no torus or Katz argument.
+- Theorem A has the closed form Frob R_X = Σ g^ν_{κψ}(q²) H̃_{κ∪(z)}[X; q²] H̃_ψ[qY; q²], which is H̃_ν[X + qY; q²] with
+  H̃_κ ↦ H̃_{κ∪(z)} in X.
+- The negative coefficients of part 2's reading are classical Hall polynomials: g^{(3,1)}_{(2),(2)} = q − 1. The partitions of at
+  most 5 with a negative one are exactly (3,1), (4,1) and (3,1,1).
+
+**Priority.**
+- Identity (I) for z = 0 is Liu–Shoji's Proposition 3.15 and Corollary 3.16.
+- Their Proposition 2.14 identifies Shoji's Kostka functions with exotic Springer fibre cohomology, so "same graded character as the
+  exotic Springer fibre" is cited, not recalled.
+
+**Overclaims corrected.**
+- The block rule is not the only admissible double partition. It is the admissible one with the largest b (by Theorem A).
+- The non-splitting of the pieces happens already for z = 0 (restriction of Garsia–Procesi rings to Young subgroups).
+
+The revised note (docs/symmetry/note/typeb-shoji.tex) carries all of this.
+

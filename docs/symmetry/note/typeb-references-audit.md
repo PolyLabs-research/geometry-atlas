@@ -19,7 +19,7 @@ Crossref rate-limited the first pass (HTTP 429). Where it did, another source is
 | Michel | Michel, The development version of the CHEVIE package of GAP3, J. Algebra 435 (2015) 308-336 | Crossref (10.1016/j.jalgebra.2015.03.031), arXiv:1310.7905 | matches |
 | Sh2 | Shoji, Green functions associated to complex reflection groups, J. Algebra 245 (2001) 650-694 | Achar-Henderson's bibliography (PDF p. 32) | matches |
 | Sh | Shoji, Green functions attached to limit symbols, Adv. Stud. Pure Math. 40, Math. Soc. Japan, Tokyo, 2004, 443-467 | Achar-Henderson's bibliography (PDF p. 32); Crossref reference list of AH (vol 40, first page 443, 2004) | matches |
-| SS | Shoji and Sorlin, Exotic symmetric space over a finite field, II, arXiv:1212.5861 (2012) | arXiv | matches; no journal reference on arXiv |
+| SS | Shoji and Sorlin, Exotic symmetric space over a finite field, II, Transform. Groups 19 (2014) 887-926; arXiv:1212.5861 | Liu-Shoji's bibliography ([SS2]); arXiv | matches (arXiv shows no journal reference; the journal data are Liu-Shoji's) |
 
 **Dropped:**
 - Tanisaki (Tohoku Math. J. 1982): its data could not be checked in this pass, and the note does not need it.
@@ -36,3 +36,18 @@ Crossref rate-limited the first pass (HTTP 429). Where it did, another source is
   quoted verbatim in its reports.
 - **Shoji-Sorlin's result:** from the abstract only.
 - **Kato's proofs:** not read.
+
+## After the independent review (same day)
+
+**What the reviewer did.**
+- A referee-style review, read-only, by an agent that saw only the source. It found no error in the note's own proofs and recomputed
+  Theorem A's characters independently for n <= 5.
+- It raised attribution, framing and overclaim issues. All were checked against the sources and fixed in the revision.
+
+**Statements newly cited, read in the papers' text** (the reviewer's arXiv downloads, read directly):
+- Liu-Shoji: Theorem 2.10 (Kato [K2] = arXiv:1207.4640, and [SS2]); Proposition 2.14 (Kostka functions = exotic Springer fibre
+  cohomology); Propositions 3.15 and 3.19; Corollaries 3.16 and 3.21. Also their bibliography entry [SS2].
+- Kato 2024: Theorem 3.7 (labels up to componentwise conjugation) and Corollaries 3.11 and 3.12.
+
+**The Hall-polynomial reduction (Lemma 5.1)** replaces the torus and Katz argument. So Hausel-Rodriguez-Villegas (Katz's appendix)
+is no longer cited, though its entry above remains verified.
