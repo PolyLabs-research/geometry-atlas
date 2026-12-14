@@ -196,3 +196,10 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - ladder6_shapes.parquet: per shape: number of representations, multiplicity-free flag, Kendall tau of the frequency order against
   each yardstick (edge Casimir, Casimir, lowest copy layer, trace mean), pool completeness.
 - ladder6_checks.json: verdicts O1-O3 and the read-only summaries. ladder6_run.log: the run's progress lines.
+
+## The exponent law, proved (scripts/exponent_law_certify.py; docs/symmetry/exponent-law*.md)
+- exponent_law_certificates.json: per catalogue shape (373): corners, r', the even exponents used, the dimensions reached by the
+  orbit-power-sum witnesses against the largest possible (X1), the per-layer exact tests (gcd 1, or a Sturm count) and whether
+  every predicted layer carries energy (X2), whether the eigenvalue was isolated exactly, and m_i; summary with X1, X2 and the F4
+  flip check X3. exponent_law_run.log: the run's output.
+- lean_check.log: now the full check of 26 Lean theorems, including the four exponent-law lemmas.
