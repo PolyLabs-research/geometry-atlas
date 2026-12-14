@@ -1,0 +1,433 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\raggedbottom
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{fact}[theorem]{Fact}
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem*{theoremB}{Theorem B}
+\newtheorem*{propositionC}{Proposition C}
+\newtheorem*{lemmaD}{Lemma D}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Frob}{\operatorname{Frob}}
+\newcommand{\soc}{\operatorname{soc}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Kt}{\widetilde{K}}
+\newcommand{\Ht}{\widetilde{H}}
+
+\title[Orbit harmonics of type B and Shoji's modules]{Orbit harmonics for the hyperoctahedral group and Shoji's modules}
+\subjclass[2020]{05E10, 20F55, 20C30, 17B08}
+\keywords{orbit harmonics, hyperoctahedral group, Wythoffian polytope, Kostka polynomial, double partition, exotic Springer fibre, Garsia--Procesi module}
+\date{Draft of 14 December 2026}
+\author{Michael Kerr}
+\author{Claude}
+
+\begin{document}
+
+\begin{abstract}
+Let $W=W(B_n)$ act on $\R^n$ by signed permutations, and let $X=Wx_0$ be an orbit, that is, the vertex set of a Wythoffian
+polytope of type $B$. Let $\nu$ be the partition of multiplicities of the nonzero absolute values among the coordinates of $x_0$,
+and $z$ the number of zero coordinates. We show that the orbit harmonics ring $R_X=\C[x]/\gr I(X)$ is the graded $W$-module that
+Shoji attached to the double partition
+\[\xi(\nu,z)=\bigl((z)\cup\{\min(\nu_i,z)\}\,;\,\{\nu_i-z:\nu_i>z\}\bigr),\]
+namely the quotient of $\C[x]$ by the annihilator of the irreducible representation $\chi^{\xi}$ in its lowest degree. Hence the
+graded character of $R_X$ is given by Shoji's Kostka functions $\Kt_{\chi,\xi}(q)$, which are the intersection cohomology
+Poincar\'e polynomials of Kato's exotic nilpotent cone. For $z=0$ the proof uses only results of Achar--Henderson, Liu--Shoji and
+Garsia--Procesi, and for orbits with one nonzero absolute value the same holds for the character; in general it also uses Kato's
+proof of Shoji's conjecture. The new ingredients
+are an antisymmetrization lemma, which puts a product of roots into the harmonics of $X$ and explains the rule $\xi(\nu,z)$, and
+the identity $\sum_\chi\Kt_{\chi,\xi(\nu,z)}(1)\,\chi=\Ind_{S_\nu\times W(B_z)}^{W}1$, which we derive from Achar--Henderson's
+generalised Hall polynomials by counting torus-fixed subspaces. This is a type $B$ analogue of the theorem of Garsia and Procesi
+that orbit harmonics of symmetric group orbits are cohomology rings of Springer fibres. We also show that for orbits with zero
+coordinates the ring does not in general split into shifted rings of the orbits of a Young subgroup.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{Orbit harmonics}
+For a finite set $X\subset\C^n$ let $I(X)\subset\C[x]=\C[x_1,\dots,x_n]$ be its ideal and $\gr I(X)$ the homogeneous ideal spanned
+by the top-degree components of the elements of $I(X)$. The \emph{orbit harmonics ring} $R_X=\C[x]/\gr I(X)$ is graded and has
+dimension $|X|$. If a finite group $G\subset GL_n(\C)$ preserves $X$, then $R_X$ is a graded $G$-module, isomorphic as an ungraded
+module to the permutation module $\C[X]$. Under the apolar pairing $\langle f,g\rangle=f(\partial)g\,|_{x=0}$ the space of
+\emph{harmonics} $H_X=(\gr I(X))^\perp$ is closed under differentiation and $R_X\cong H_X$ as graded $G$-modules.
+
+For $G=S_n$ and $Y$ the orbit of a point whose coordinates take distinct values with multiplicities $\mu$, Garsia and Procesi
+\cite{GP} showed, building on De Concini--Procesi \cite{DP}, that $R_Y$ is the cohomology ring of the
+Springer fibre of a nilpotent matrix of Jordan type $\mu$. Its graded Frobenius characteristic is the modified Hall--Littlewood
+function $\Ht_\mu(X;q)=\sum_\lambda\Kt_{\lambda\mu}(q)s_\lambda$, where $\Kt_{\lambda\mu}(q)=q^{n(\mu)}K_{\lambda\mu}(q^{-1})$
+\cite[III]{Mac}.
+
+\subsection{Type B}
+Let $W=W_n=W(B_n)=\{\pm1\}^n\rtimes S_n$ act on $\R^n$ by signed permutations. Every orbit $X=Wx_0$ is the vertex set of a
+Wythoffian polytope. We say $X$ has \emph{type} $(\nu,z)$ if $x_0$ has $z$ zero coordinates and its nonzero absolute values occur
+with multiplicities $\nu_1\ge\nu_2\ge\cdots$; then $|X|=2^{n-z}n!/(z!\prod\nu_i!)$, and $x_0$ has stabiliser conjugate to
+$S_\nu\times W_z$.
+
+The irreducible characters of $W_n$ are indexed by double partitions $(\alpha;\beta)$ with $|\alpha|+|\beta|=n$. We use
+\[\chi^{(\alpha;\beta)}=\Ind_{W_a\times W_b}^{W_n}\bigl(\chi^\alpha\boxtimes\varepsilon'\chi^\beta\bigr),\qquad a=|\alpha|,\ b=|\beta|,\]
+where $\chi^\alpha$ is pulled back along $W_a\to S_a$ and $\varepsilon'$ is the character of $W_b$ that is trivial on $S_b$ and
+takes the value $-1$ on each sign change. The Frobenius map $\chi^{(\alpha;\beta)}\mapsto s_\alpha(X)s_\beta(Y)$ turns induction
+products into products \cite[I, App.~B]{Mac}. The character $\chi^{(\alpha;\beta)}$ first occurs in $\C[x]$ in degree
+$b(\alpha;\beta)=2n(\alpha)+2n(\beta)+|\beta|$ (Lemma~\ref{lem:mult1}).
+
+Shoji \cite{Sh} defined Kostka functions $\Kt_{\xi',\xi}(t)$ for pairs of double partitions; we recall the definition in
+\S\ref{sec:prelim}. Achar and Henderson \cite{AH} identified them with the intersection cohomology of orbit closures in the enhanced
+nilpotent cone, with degrees doubled, and conjectured the same for Kato's exotic nilpotent cone \cite{K-DL}. That was proved by
+Shoji and Sorlin \cite{SS}, and by Kato by a different method (see \cite{SS}).
+
+\subsection{Results}
+Shoji conjectured \cite[3.13]{Sh} (see \cite[Conj.~6.5]{AH}) that the graded $W$-module
+\[R^\xi=\C[x]/\Ann(V^\xi),\qquad V^\xi=\text{the copy of }\chi^\xi\text{ in }\C[x]_{b(\xi)},\]
+has graded character $\sum_{\xi'}\Kt_{\xi',\xi}(q)\chi^{\xi'}$; here $\Ann(V)=\{p:p(\partial)V=0\}$. This is the type $B$
+analogue of the Garsia--Procesi modules. Kato proved it \cite{K-ext,K-Gl1m}.
+
+\begin{theoremA}
+Let $X\subset\R^n$ be a $W(B_n)$-orbit of type $(\nu,z)$ and $\xi=\xi(\nu,z)$. Then $\gr I(X)=\Ann(V^\xi)$, so $R_X=R^\xi$, and
+the graded character of $R_X$ is $\sum_{(\alpha;\beta)}\Kt_{(\alpha;\beta),\xi}(q)\,\chi^{(\alpha;\beta)}$.
+\end{theoremA}
+
+For $z\ge1$ our proof uses Kato's theorem. Part of Theorem~A does not need it:
+
+\begin{theoremB}
+Let $X$ be as in Theorem~A.
+\begin{enumerate}[(i)]
+\item If $z=0$, then $R_X=R^{(\varnothing;\nu)}$ and $\Frob_q R_X=\Ht_\nu[X+qY;q^2]=\sum\Kt_{(\alpha;\beta),(\varnothing;\nu)}(q)\,s_\alpha(X)s_\beta(Y)$.
+\item If $\nu=(m)$ has one part, then $\Frob_q R_X=\sum_{k=0}^{m}q^k\,\Ht_{(m-k,z)^{\downarrow}}[X;q^2]\,h_k(Y)$, which is the
+right-hand side of Theorem~A; here $(a,b)^{\downarrow}$ is the partition with parts $a,b$.
+\item In general, the graded multiplicity in $R_X$ of $\chi^{(\alpha;\beta)}$ is $\Kt_{(\alpha;\beta),\xi}(q)$ whenever $|\beta|=0$
+or $|\beta|\ge n-z$.
+\end{enumerate}
+In particular, (i) gives a proof of Shoji's conjecture for the double partitions $(\varnothing;\nu)$ that is independent of Kato's.
+\end{theoremB}
+
+The two new ingredients are these.
+
+\begin{lemmaD}[Antisymmetrization]
+Let $X$ be a finite set preserved by a finite reflection group $W$ and $W'\subseteq W$ a reflection subgroup whose positive roots
+have product $\pi$. If $\pi(a)\ne0$ for some $a\in X$, then $\pi\in H_X$.
+\end{lemmaD}
+
+Applied to the reflection subgroup $W'_\xi=\prod_{\text{columns of }\lambda}W(D_c)\times\prod_{\text{columns of }\mu}W(B_c)$ for
+$\xi=(\lambda;\mu)$, whose product of positive roots spans $V^\xi$ under $W$, the condition $\pi(a)\ne0$ can be met exactly when
+the coordinates of $x_0$ can be placed in the columns of $\lambda$ and $\mu$ with distinct absolute values in each column and no
+zero in a column of $\mu$. The rule $\xi(\nu,z)$ is this placement (Proposition~\ref{prop:fit}). It gives a surjection
+$R_X\twoheadrightarrow R^\xi$, and Theorem~A follows by comparing dimensions:
+
+\begin{propositionC}
+For every $(\nu,z)$,
+\[\sum_\chi\Kt_{\chi,\xi(\nu,z)}(1)\,\chi=\Ind_{S_\nu\times W_z}^{W_n}1,\qquad\text{in Frobenius terms }h_z(X)\,h_\nu[X+Y].\]
+\end{propositionC}
+
+The proof (\S\ref{sec:valueone}) reads the orbit $\xi(\nu,z)$ of the enhanced nilpotent cone as a nilpotent of Jordan type
+$\nu\cup(z)$ with a vector generating the block of size $z$, and counts torus-fixed points in Achar--Henderson's varieties of
+invariant subspaces.
+
+Section~\ref{sec:signs} decomposes $R_X$ by sign patterns (Proposition~\ref{prop:T2}). With zero coordinates, the pieces are
+orbit harmonics of unions of orbits of $S_k\times S_{n-k}$. Theorem~A and Achar--Henderson's Proposition~5.8 give their characters
+in terms of generalised Hall polynomials, and these can have negative coefficients (Example~\ref{ex:negative}). So the pieces need
+not split into shifted orbit rings, in contrast with Griffin's theorem on two orbits \cite{Gri}.
+
+The statements were found, and are checked, by computer (\S\ref{sec:evidence}).
+
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Kostka functions for double partitions}
+Let $R(\chi)=\sum_i\langle C^i,\chi\rangle t^i$ be the fake degree of a character $\chi$ of $W_n$, where $C^i$ is the degree-$i$
+part of the coinvariant algebra, and $\varepsilon$ the sign character.
+
+\begin{fact}[{Shoji \cite[Thm.~5.4]{Sh2}, as stated in \cite[Thm.~5.4]{AH}}]\label{fact:shoji}
+Let $\Omega=(\omega_{\xi',\xi''})$ with $\omega_{\xi',\xi''}=t^{n^2}R(\chi^{\xi'}\otimes\chi^{\xi''}\otimes\varepsilon)$. There are
+unique matrices $P=(p_{\xi',\xi})$ and $\Lambda$ over $\mathbb{Q}(t)$ with $P\Lambda P^{\mathsf t}=\Omega$, $\Lambda$ diagonal,
+$p_{\xi',\xi}=0$ unless $\xi\le\xi'$ in the closure order of \cite{AH}, and $p_{\xi,\xi}=t^{b(\xi)}$. One sets
+$\Kt_{\xi',\xi}(t)=p_{\xi',\xi}$.
+\end{fact}
+
+\begin{fact}[Achar--Henderson]\label{fact:AH}
+Let $V=\F^n$, $\mathcal N$ the nilpotent cone of $\mathfrak{gl}(V)$, and $GL(V)$ act on $V\times\mathcal N$.
+\begin{enumerate}[(a)]
+\item \cite[Def.~2.7, Cor.~2.9]{AH} The orbits are $\mathcal O_{\mu;\nu}$, $(\mu;\nu)$ a double partition of $n$: $(v,x)\in\mathcal
+O_{\mu;\nu}$ if and only if $x$ restricted to $E^xv$ has Jordan type $\mu$ and $x$ on $V/E^xv$ has Jordan type $\nu$. Here $E^x$ is
+the centraliser of $x$ in $\operatorname{End}(V)$. Moreover $\dim\mathcal O_{\mu;\nu}=n^2-b(\mu;\nu)$ \cite[Prop.~2.8]{AH}.
+\item \cite[Prop.~5.8]{AH} For $(v,x)\in\mathcal O_\xi(\F_q)$ the number $g^\xi_{\theta;\psi}(q)$ of $x$-stable subspaces $U\ni v$
+with $x|_U$ of type $\theta$ and $x|_{V/U}$ of type $\psi$ is a polynomial in $q$ with integer coefficients.
+\item \cite[Thm.~5.2, Prop.~5.8(2)]{AH} With these polynomials,
+\[\Kt_{(\alpha;\beta),\xi}(t)=t^{|\beta|}\sum_{\theta,\psi}g^\xi_{\theta;\psi}(t^2)\,\Kt_{\alpha\theta}(t^2)\,\Kt_{\beta\psi}(t^2).\]
+\end{enumerate}
+\end{fact}
+
+Part (c) combines \cite[Thm.~5.2]{AH}, $\Kt_{(\alpha;\beta),\xi}(t)=t^{b(\alpha;\beta)}IC^{\xi}_{\alpha;\beta}(t^2)$, with
+\cite[Prop.~5.8(2)]{AH}, using $b(\alpha;\beta)-2n(\alpha+\beta)=|\beta|$. The proofs in \cite{AH} rely on a point count that was
+completed in the corrigendum \cite{AH-corr}. For $\xi=(\varnothing;\tau)$, $g^\xi_{\theta;\psi}$ is the Hall polynomial
+$g^\tau_{\theta\psi}$ \cite[II]{Mac}.
+
+\begin{fact}[{Liu--Shoji \cite[Lemma~3.4]{LS}}]\label{fact:LS}
+With $c^\eta_{\alpha\beta}$ the Littlewood--Richardson coefficients,
+\[\Kt_{(\alpha;\beta),(\varnothing;\tau)}(t)=t^{|\beta|}\sum_\eta c^\eta_{\alpha\beta}\Kt_{\eta\tau}(t^2);\]
+equivalently, $\sum_{(\alpha;\beta)}\Kt_{(\alpha;\beta),(\varnothing;\tau)}(q)\,s_\alpha(X)s_\beta(Y)=\Ht_\tau[X+qY;q^2]$.
+\end{fact}
+
+Liu and Shoji state this for $K_{\xi',\xi}(t)=t^{b(\xi)}\Kt_{\xi',\xi}(t^{-1})$; the form above follows with
+$b(\varnothing;\tau)=2n(\tau)+n$. It is Fact~\ref{fact:AH}(c) for $\xi=(\varnothing;\tau)$ combined with the coproduct
+$\Ht_\tau[X+Z;s]=\sum g^\tau_{\kappa\pi}(s)\Ht_\kappa[X;s]\Ht_\pi[Z;s]$, which follows from \cite[III~(3.6)]{Mac} by duality.
+
+\subsection{Shoji's modules}
+
+\begin{fact}[{Kato \cite{K-ext} for $W(B_n)$, \cite{K-Gl1m} for $G(\ell,1,m)$}]\label{fact:kato}
+For every double partition $\xi$ the graded module $R^\xi$ has graded character $\sum_{\xi'}\Kt_{\xi',\xi}(q)\chi^{\xi'}$.
+\end{fact}
+
+We use Fact~\ref{fact:kato} in the form of \cite[Conj.~6.5]{AH}, as settled in \cite[Cor.~3.11]{K-Gl1m} with the case $\ell=2$
+attributed to \cite{K-ext}. The realization of $V^\xi$ there is by Macdonald--Lusztig--Spaltenstein induction; by
+Lemma~\ref{lem:mult1} it is the only copy of $\chi^\xi$ in its degree, so the module is ours.
+
+\section{Sign patterns}\label{sec:signs}
+
+Write $y_i=x_i^2$, $x^S=\prod_{i\in S}x_i$ for $S\subseteq[n]$, $Y=\{(a_1^2,\dots,a_n^2):a\in X\}$, and
+$Y_S=\{y\in Y:y_i\ne0\text{ for }i\in S\}$.
+
+\begin{lemma}\label{lem:free}
+$\C[x]=\bigoplus_S x^S\C[y]$, and $\deg x^Sp(y)=|S|+2\deg p$.
+\end{lemma}
+
+\begin{lemma}\label{lem:ideal}
+If $X$ is closed under sign changes, then $I(X)=\bigoplus_S x^S\,I(Y_S)(y)$ and $\gr I(X)=\bigoplus_S x^S\,(\gr I(Y_S))(y)$.
+\end{lemma}
+
+\begin{proof}
+Write $f=\sum_Sx^Sa_S(y)$. Fix $y\in Y$ and $N=\{i:y_i\ne0\}$. The points of $X$ over $y$ are the $2^{|N|}$ sign changes of one of
+them, and there $x^S=0$ unless $S\subseteq N$. The functions $\epsilon\mapsto\epsilon^S$, $S\subseteq N$, are distinct characters of
+$\{\pm1\}^N$, so $f$ vanishes over $y$ exactly when $a_S(y)=0$ for all $S\subseteq N$; that is, $a_S$ vanishes on $Y_S$. For
+$\gr$: the top part of $f\in I(X)$ of degree $d$ is $\sum x^S\operatorname{top}(a_S)(y)$ over the $S$ with $|S|+2\deg a_S=d$, and
+these cannot cancel by Lemma~\ref{lem:free}; conversely $x^Sa(y)\in I(X)$ for $a\in I(Y_S)$.
+\end{proof}
+
+\begin{proposition}\label{prop:T2}
+As graded $W$-modules,
+\[R_X\cong\bigoplus_{k=0}^{n}\Ind_{W_k\times W_{n-k}}^{W_n}\bigl(q^k\varepsilon'_k\boxtimes R_{Y_{[k]}}(q^2)\bigr),\qquad
+\Frob_qR_X=\sum_kq^k\,\Frob_{q^2}\!\bigl(R_{Y_{[k]}}\bigr)(X,Y),\]
+where $R_{Y_{[k]}}$ is a graded $S_{n-k}\times S_k$-module, the first factor acting on the last $n-k$ coordinates (alphabet $X$)
+and the second on the first $k$ (alphabet $Y$).
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:ideal}, $R_X\cong\bigoplus_Sx^SR_{Y_S}(y)$. Sign changes act on $x^S$ by $\pm1$ and trivially on functions of $y$,
+and a permutation carries $x^SR_{Y_S}$ to $x^{\sigma S}R_{Y_{\sigma S}}$.
+\end{proof}
+
+If $z=0$ then $Y_S=Y$ is the $S_n$-orbit with multiplicities $\nu$, so $R_X=R_Y\otimes_{\C[y]}\C[x]$, and Garsia--Procesi give:
+
+\begin{theorem}\label{thm:T1}
+If $z=0$, then $\Frob_qR_X=\Ht_\nu[X+qY;q^2]=\sum_\lambda\Kt_{\lambda\nu}(q^2)\,s_\lambda[X+qY]$.
+\end{theorem}
+
+\begin{proof}
+Inflating $\chi^\lambda$ to $W_n$ and tensoring with the span of the squarefree monomials of degree $k$, which is
+$\Ind(1\boxtimes\varepsilon'_k)$, gives $\sum_{\alpha,\beta}c^\lambda_{\alpha\beta}\chi^{(\alpha;\beta)}$ with $|\beta|=k$, the degree-$k$
+part in $Y$ of $s_\lambda[X+Y]$.
+\end{proof}
+
+\section{Antisymmetrization}\label{sec:antisym}
+
+\begin{lemma}[Lemma D]\label{lem:antisym}
+Let $W$ be a finite reflection group on $\C^n$, $X$ a finite $W$-stable set, and $W'\subseteq W$ a reflection subgroup with positive
+roots $\Phi'^+$ and $\pi=\prod_{\alpha\in\Phi'^+}\alpha$, of degree $N=|\Phi'^+|$. If $\pi(a)\ne0$ for some $a\in X$, then
+$\pi\in H_X$.
+\end{lemma}
+
+\begin{proof}
+Let $m(p)=\sum_{w\in W'}\sgn(w)\,p(wa)$; it vanishes on $I(X)$. The polynomial $\sum_w\sgn(w)\,p\circ w$ is $W'$-anti-invariant, hence
+divisible by $\pi$: it is odd under each reflection $s_\alpha\in W'$, so it vanishes on the hyperplane $\alpha=0$, and the
+roots in $\Phi'^+$ are pairwise non-proportional. So $m(p)=0$ if $\deg p<N$. For $p$ homogeneous of degree $N$ it is the projection of $p$ to the
+line $\C\pi$ of anti-invariants of degree $N$, orthogonal for the $W'$-invariant apolar pairing:
+$\sum_w\sgn(w)\,p\circ w=|W'|\,\langle p,\pi\rangle\langle\pi,\pi\rangle^{-1}\pi$. Hence for $p\in I(X)$ of degree $N$,
+$0=m(p)=|W'|\,\langle\operatorname{top}p,\pi\rangle\langle\pi,\pi\rangle^{-1}\pi(a)$, so $\pi\perp\gr I(X)_N$, which is the
+statement $\pi\in H_X$.
+\end{proof}
+
+For a double partition $\xi=(\lambda;\mu)$ of $n$, split $[n]$ into blocks, one for each column of $\lambda$ and one for each column of
+$\mu$, of the column lengths. Let
+\[f_\xi=\prod_{c\in\mathrm{col}(\lambda)}\ \prod_{i<j\in c}(x_i^2-x_j^2)\ \cdot\prod_{c\in\mathrm{col}(\mu)}\Bigl(\prod_{i\in c}x_i\prod_{i<j\in c}(x_i^2-x_j^2)\Bigr),\]
+the product of the positive roots of $W'_\xi=\prod_{c\in\mathrm{col}(\lambda)}W(D_{|c|})\times\prod_{c\in\mathrm{col}(\mu)}W(B_{|c|})$.
+Its degree is $2n(\lambda)+2n(\mu)+|\mu|=b(\xi)$.
+
+\begin{lemma}\label{lem:mult1}
+$\chi^{(\lambda;\mu)}$ does not occur in $\C[x]_d$ for $d<b(\lambda;\mu)$, and occurs once in $\C[x]_{b(\lambda;\mu)}$, as the
+$W$-span $V^\xi$ of $f_\xi$.
+\end{lemma}
+
+\begin{proof}
+By Frobenius reciprocity the multiplicity of $\chi^{(\lambda;\mu)}$ in $\C[x]_d$ is $\sum_{d_1+d_2=d}$ of the multiplicity of
+$\chi^\lambda$ in the sign-invariant part $\C[y_A]_{d_1/2}$ of $\C[x_A]_{d_1}$ times that of $\chi^\mu$ in the
+$\varepsilon'$-part $x_B\C[y_B]$ of $\C[x_B]_{d_2}$, $|A|=|\lambda|$, $|B|=|\mu|$. In type $A$, $\chi^\lambda$ first occurs in degree
+$n(\lambda)$, once (by the hook formula for fake degrees). This gives the first two claims. The $W_A\times W_B$-span of $f_\xi$ is
+$\chi^\lambda\boxtimes\varepsilon'\chi^\mu$ (Specht's construction in $y_A$ and in $y_B$), so the $W$-span is a nonzero quotient of
+the irreducible $\chi^{(\lambda;\mu)}$.
+\end{proof}
+
+\begin{proposition}\label{prop:fit}
+Let $X$ have type $(\nu,z)$ and $\xi=\xi(\nu,z)=(\lambda;\mu)$. Then $f_\xi$ does not vanish on $X$. Hence $V^\xi\subseteq H_X$,
+$\gr I(X)\subseteq\Ann(V^\xi)$, and $R_X\twoheadrightarrow R^\xi$.
+\end{proposition}
+
+\begin{proof}
+Put the zero coordinates once into each of the $z$ columns of $\lambda$, and the coordinates with the $i$-th nonzero absolute
+value once into columns $1,\dots,\min(\nu_i,z)$ of $\lambda$ and once into columns $1,\dots,\nu_i-z$ of $\mu$. Column $j$ of
+$\lambda$ then receives $1+\#\{i:\nu_i\ge j\}=\lambda'_j$ coordinates and column $j$ of $\mu$ receives $\#\{i:\nu_i\ge z+j\}=\mu'_j$.
+Each column holds distinct absolute values, and the columns of $\mu$ hold no zero, so $f_\xi$ is nonzero at the resulting point
+of $X$. Lemma~\ref{lem:antisym} gives $f_\xi\in H_X$; since $H_X$ is $W$-stable and closed under differentiation, the derivatives of
+$V^\xi$ lie in $H_X$, which is the dual statement $\gr I(X)\subseteq\Ann(V^\xi)$.
+\end{proof}
+
+\section{The value at $q=1$}\label{sec:valueone}
+
+\begin{lemma}\label{lem:orbit}
+Let $x$ be nilpotent with Jordan blocks of sizes $\nu_1,\dots,\nu_r$ and one more block $U_0$ of size $z\ge1$, and let $v$ generate
+$U_0$ as an $\F[x]$-module. Then $(v,x)\in\mathcal O_{\xi(\nu,z)}$.
+\end{lemma}
+
+\begin{proof}
+$E^xv$ is the sum of the images of $v$ under $\operatorname{Hom}_{\F[x]}(U_0,U_i)$, namely $U_0$ and the kernels of $x^z$ on the
+other blocks, of dimensions $\min(\nu_i,z)$. So $x$ has type $(z)\cup\{\min(\nu_i,z)\}$ on $E^xv$ and type
+$\{\nu_i-\min(\nu_i,z)\}$ on the quotient; apply Fact~\ref{fact:AH}(a).
+\end{proof}
+
+\begin{proposition}\label{prop:valueone}
+Proposition~C holds.
+\end{proposition}
+
+\begin{proof}
+At $t=1$, Fact~\ref{fact:AH}(c) gives $\sum_{(\alpha;\beta)}\Kt_{(\alpha;\beta),\xi}(1)s_\alpha(X)s_\beta(Y)=\sum_{\theta,\psi}
+g^\xi_{\theta;\psi}(1)h_\theta(X)h_\psi(Y)$. Take $(v,x)$ as in Lemma~\ref{lem:orbit}, defined over $\mathbb Z$, and let $Z_{\theta;\psi}$
+be the variety of $x$-stable $U\ni v$ of types $(\theta,\psi)$. By Fact~\ref{fact:AH}(b) it has polynomial count $g^\xi_{\theta;\psi}$, so
+by Katz's theorem \cite[App.]{HRV} its compactly supported Euler characteristic over $\C$ is $g^\xi_{\theta;\psi}(1)$. The torus
+scaling each Jordan block separately commutes with $x$, fixes the line $\C v$ and acts on $Z_{\theta;\psi}$. A fixed $U$ is a sum of
+$x$-stable subspaces of the blocks, that is, of initial segments; since $v\in U$ it contains $U_0$. So the fixed points are
+$U_0\oplus\bigoplus_i(\text{the bottom }m_i\text{ vectors of block }i)$, $0\le m_i\le\nu_i$, isolated, with
+$\theta=(z,m_1,\dots,m_r)^{\downarrow}$ and $\psi=(\nu_1-m_1,\dots,\nu_r-m_r)^{\downarrow}$. Hence
+\[\sum_{\theta,\psi}g^\xi_{\theta;\psi}(1)\,h_\theta(X)h_\psi(Y)=h_z(X)\prod_i\sum_{m=0}^{\nu_i}h_m(X)h_{\nu_i-m}(Y)=h_z(X)\,h_\nu[X+Y],\]
+which is the Frobenius characteristic of $\Ind_{S_\nu\times W_z}^{W_n}1$.
+\end{proof}
+
+Thus the right-hand side of Theorem~A has total dimension $|X|$, and Proposition~C says that, at $q=1$, it is the permutation
+character of $X$.
+
+\section{Proofs of Theorems A and B}
+
+\begin{proof}[Proof of Theorem~A]
+By Proposition~\ref{prop:fit}, $R_X\twoheadrightarrow R^\xi$. By Fact~\ref{fact:kato} and Proposition~C,
+$\dim R^\xi=\sum_\chi\chi(1)\Kt_{\chi,\xi}(1)=|X|=\dim R_X$. So the surjection is an isomorphism, and the character is that of
+Fact~\ref{fact:kato}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~B]
+(i) Theorem~\ref{thm:T1} and Fact~\ref{fact:LS} give the character. For $R_X=R^{(\varnothing;\nu)}$ we show that the socle of $R_X$
+lies in degree $b(\varnothing;\nu)$. Write $r=\sum_Sx^Sa_S$ with $a_S\in R_Y$. Since $R_X=R_Y\otimes_{\C[y]}\C[x]$, the condition
+$x_ir=0$ for all $i$ says that $a_S=0$ for $S\ne[n]$ and $y_ia_{[n]}=0$ for all $i$. So $\soc R_X=x_1\cdots x_n\soc(R_Y)(y)$. By
+Lemma~\ref{lem:antisym} for $S_n$ and the column group of a tableau of shape $\nu$ (place one coordinate of each value in each
+column), the Specht polynomials lie in $H_Y$, so $R_Y\twoheadrightarrow\C[y]/\Ann(S^\nu)$ for the Specht module $S^\nu$ in degree
+$n(\nu)$, and both have dimension $n!/\prod\nu_i!$ by \cite[(I.8)]{GP} (see \cite[(6.10)]{AH}). So $R_Y$ has socle in its top degree, and so does
+$R_X$. Hence $H_X$ is spanned by the derivatives of its top-degree part, which is $V^{(\varnothing;\nu)}$ by
+Proposition~\ref{prop:fit} and Lemma~\ref{lem:mult1}.
+
+(ii) If $\nu=(m)$, each $Y_{[k]}$, $k\le m$, is a single $S_{n-k}\times S_k$-orbit: the first $k$ coordinates equal the nonzero
+value, the others have multiplicities $(m-k,z)$. By Proposition~\ref{prop:T2} and \cite{GP},
+$\Frob_qR_X=\sum_kq^k\Ht_{(m-k,z)^\downarrow}[X;q^2]h_k(Y)$. On the other side, take $(v,x)$ as in Lemma~\ref{lem:orbit} with blocks
+$m$ and $z$. An $x$-stable $U\ni v$ contains $U_0$, and $U/U_0$ is an $x$-stable subspace of a single Jordan block of size $m$, hence
+unique of each dimension. So $g^\xi_{\theta;\psi}=1$ if $(\theta;\psi)=((m-k,z)^\downarrow;(k))$ for some $0\le k\le m$, and $0$
+otherwise, and Fact~\ref{fact:AH}(c) gives the same expression.
+
+(iii) For $|\beta|=0$, the piece $Y_{[0]}=Y$ is the $S_n$-orbit with multiplicities $\nu\cup(z)$, so the multiplicity of
+$\chi^{(\alpha;\varnothing)}$ is $\Kt_{\alpha,\nu\cup(z)}(q^2)$. This equals $\Kt_{(\alpha;\varnothing),\xi}(q)$ by \cite[Cor.~5.3(2)]{AH},
+because the two parts of $\xi$ add up, part by part, to $\nu\cup(z)$. For $|\beta|=k\ge n-z$, $Y_{[k]}$ is empty unless $k=n-z$,
+when it is the orbit with multiplicities $\nu$ in the first $n-z$ coordinates and zeros elsewhere. On the other side, an $x$-stable
+$U\ni v$ of dimension $n-k\le z$ contains $U_0$, so $k=n-z$, $U=U_0$, $\theta=(z)$, $\psi=\nu$. Both sides give
+$q^{n-z}\delta_{\alpha,(z)}\Kt_{\beta\nu}(q^2)$.
+\end{proof}
+
+\section{Generalised Hall polynomials and unions of orbits}\label{sec:hall}
+
+By Theorem~A, Fact~\ref{fact:AH}(c) and Proposition~\ref{prop:T2}, the pieces of $R_X$ satisfy
+\begin{gather*}\Frob_q R_{Y_{[k]}}=\sum_{\theta\vdash n-k,\ \psi\vdash k}g^{\xi}_{\theta;\psi}(q)\,\Ht_\theta(X;q)\,\Ht_\psi(Y;q),\\
+\Frob_qR_X=\sum_{\theta,\psi}g^\xi_{\theta;\psi}(q^2)\,\Ht_\theta[X;q^2]\,\Ht_\psi[qY;q^2].\end{gather*}
+For $z=0$ these are ordinary Hall polynomials, and the second formula is $\Ht_\nu[X+qY;q^2]$ by the coproduct. The set $Y_{[k]}$ is
+the union of the $S_{n-k}\times S_k$-orbits $O_{\mathbf k}$, one for each $\mathbf k=(k_1,\dots,k_r)$ with $0\le k_i\le\nu_i$ and
+$\sum k_i=k$; $O_{\mathbf k}$ has types $\theta=(z,\nu_1-k_1,\dots)^\downarrow$ and $\psi=(k_1,\dots,k_r)^\downarrow$. At $q=1$,
+$g^\xi_{\theta;\psi}(1)$ is the number of these orbits of each type (proof of Proposition~C). If all $g^\xi_{\theta;\psi}$ have
+nonnegative coefficients, $R_{Y_{[k]}}$ has the character of a direct sum of the orbit rings $R_{O_{\mathbf k}}$ shifted in degree,
+as in Griffin's theorem for two $S_n$-orbits \cite{Gri}. This fails in general.
+
+\begin{example}\label{ex:negative}
+Let $n=5$, $x_0=(2,1,1,1,0)$, of type $\nu=(3,1)$, $z=1$, so $\xi=((1,1,1);(2))$. For $k=2$ there are two orbits, of types
+$((1,1,1);(2))$ and $((2,1);(1,1))$, and
+\[\Frob_qR_{Y_{[2]}}=\Ht_{111}(X)\Ht_2(Y)+\Ht_{21}(X)\Ht_{11}(Y)+(q-1)\,\Ht_{21}(X)\Ht_2(Y).\]
+The last coefficient is $g^\xi_{(2,1);(2)}(q)=q-1$, for a type with no orbit; its variety of subspaces has Euler characteristic $0$.
+Among the $38$ types $(\nu,z)$ with $z\ge1$ and $n\le6$, four have a generalised Hall polynomial with a negative coefficient:
+$((3,1),1)$, $((3,1),2)$, $((4,1),1)$ and $((3,1,1),1)$.
+\end{example}
+
+\section{Computational evidence}\label{sec:evidence}
+
+The statements above were first observed in computations and are checked by them. The Kostka functions were computed with Chevie
+\cite{Michel} (the Julia package \texttt{Chevie.jl}) from Fact~\ref{fact:shoji}: Lusztig--Shoji block decomposition with blocks
+given by $b$, which is valid because orbits with equal $b$ have equal dimension (Fact~\ref{fact:AH}(a)).
+\begin{itemize}
+\item The decomposition is exact over $\mathbb Z$ for $n\le9$. For $n=10$ (481 characters) it was computed modulo $2^{31}-1$ at $171$
+values of $q$ and interpolated, with $30$ further check values, and lifted to integers. The method reproduces every entry for $n\le9$.
+\item Theorem~\ref{thm:T1} against the rows $(\varnothing;\nu)$: all $135$ partitions with $3\le n\le10$. Fact~\ref{fact:AH}(c) at
+$\xi=(\varnothing;\tau)$ with Hall polynomials from Hall--Littlewood products: $36{,}019$ entries. Those Hall polynomials against direct
+counts of invariant subspaces over $\F_2,\F_3,\F_5$: $930$ values.
+\item The graded characters of $R_X$ for every type $B$ Wythoffian polytope with $n\le6$, from the vertices directly ($87$ shapes) and
+from Proposition~\ref{prop:T2} with exact orbit harmonics modulo two primes (all $56$ polytopes with $z\ge1$, of $38$ types, up to
+$23{,}040$ vertices),
+against the Kostka functions; and Hilbert series for all $127$ polytopes with $n\le8$.
+\item The derivative closure of $V^\xi$, computed exactly modulo two primes, against $R_X$ piece by piece, for all $116$ type $B$
+Wythoffian polytopes with $3\le n\le6$ (Theorem~A without Fact~\ref{fact:kato} for these).
+\item Proposition~C for all $408$ types with $3\le n\le10$; Lemma~\ref{lem:mult1} for every character with $n\le10$; Theorem~B(ii)
+and (iii) for all types with $n\le8$.
+\end{itemize}
+The code and data are in the repository
+\begin{center}\url{https://github.com/PolyLabs-research/geometry-atlas}\end{center}
+(scripts \texttt{exotic\_*.jl} and \texttt{exotic\_*.py}; reports \texttt{docs/symmetry/exotic-*.md}).
+
+\section{Questions}
+
+\begin{question}
+Is there a proof of Theorem~A for $z\ge1$ that does not use Fact~\ref{fact:kato}? By Proposition~\ref{prop:T2} it amounts to the
+first formula of Section~\ref{sec:hall}, a statement about orbit harmonics of unions of orbits of $S_{n-k}\times S_k$; by
+Example~\ref{ex:negative} it cannot come from a filtration with shifted orbit rings as subquotients.
+\end{question}
+
+\begin{question}
+For $W(D_n)$, orbit harmonics are not the cohomology of ordinary Springer fibres in general. Do the rings $R_X$ have a description
+of the same kind? Lemma~\ref{lem:antisym} applies to every reflection group and gives the surjections $R_X\twoheadrightarrow
+\C[x]/\Ann(W\pi)$ for every reflection subgroup whose root product does not vanish on $X$.
+\end{question}
+
+\bibliographystyle{amsplain}
+\bibliography{typeb-refs}
+
+\end{document}
