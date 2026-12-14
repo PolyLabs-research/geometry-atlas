@@ -13,3 +13,12 @@ import AtlasProofs
 #print axioms AtlasProofs.T_products
 #print axioms AtlasProofs.flip_symmetry
 #print axioms AtlasProofs.factor_two
+#print axioms AtlasProofs.star_leaf
+#print axioms AtlasProofs.star_center
+#print axioms AtlasProofs.star_eigenspace
+#print axioms AtlasProofs.star_minus_one
+#print axioms AtlasProofs.star_plane
+#print axioms AtlasProofs.star_shift
+#print axioms AtlasProofs.star_closed_form
+#print axioms AtlasProofs.snub_factor_two
+#print axioms AtlasProofs.fold_cosine

@@ -704,6 +704,38 @@ Schur's lemma $Q_0$ is $\theta_2$-spectral only if $p_u$ is an eigenvector of $T
 \texttt{scripts/certify\_snubs.py} runs in about a second.
 \end{proof}
 
+\noindent The values in Proposition~E have a closed form. Call the diagram of $W$ a \emph{star} if one node $c$ is joined to $k$
+leaves that commute with each other. Every irreducible group of rank $3$ is a star with $k=2$ (the middle node is $c$), and $D_4$
+is a star with $k=3$.
+
+\begin{proposition}\label{prop:star}
+Let $W$ have a star diagram with leaf cosines $A_l=\cos(\pi/m_{cl})$, let $D=\det C=1-\sum_lA_l^2$, and let $T$ be as in
+Proposition~E.
+\begin{enumerate}[(i)]
+\item The vectors $\sum_lx_ln_l$ with $\sum_lx_lA_l=0$ form an eigenspace of $T$ with eigenvalue $(k^2-k-4)/2$, whatever the
+$A_l$. For $k=2$ this eigenvalue is $-1$.
+\item The plane spanned by $n_c$ and $\omega_c$ is invariant under $T$. On it $T$ acts by a matrix $M(k,D)$ that depends only on $k$
+and $D$, and $M(k,D)=(k-1)M(2,D)+(k-2)\bigl(\tfrac{k-5}2+4D\bigr)I$.
+\item For $k=2$ the eigenvalues of $M(2,D)$ are $2-4D\pm\sqrt{9-8D}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Let $X$ be the sum of the leaf reflections and $w=\sum_lA_ln_l$. As the leaves commute, $T=s_cX+Xs_c+\frac12(X^2-kI)$. From
+$s_jx=x-2\langle x,n_j\rangle n_j$ one gets $Xn_l=(k-2)n_l$, $Xn_c=kn_c+2w$, $s_cn_l=n_l+2A_ln_c$ and $s_cw=w+2(1-D)n_c$. Hence
+$Tn_l=\frac{k^2-k-4}2\,n_l+4(k-1)A_ln_c+4A_lw$, which gives (i), and $Tn_c$ and $Tw$ are combinations of $n_c$ and $w$, which gives
+(ii) with $D\omega_c=n_c+w$. Then (iii) is a $2\times2$ computation. Statements (i) and (ii) for every $k$, and the eigenvalue $2-4D+\sqrt{9-8D}$ of (iii) with an
+explicit eigenvector, are proved in Lean (\texttt{lean/AtlasProofs/StarSnub.lean}).
+\end{proof}
+
+\noindent So $\theta_2=2-4D+\sqrt{9-8D}$ for the three snub polyhedra: $\sqrt5$ for the icosahedron (the snub tetrahedron,
+$D=\frac12$), $1+\sqrt7$ for the snub cube ($D=\frac14$) and $\varphi+\sqrt{6+\sqrt5}$ for the snub dodecahedron
+($D=1/(4\varphi^2)$). Folding $D_4$ by the symmetry that swaps two leaves gives $B_3$. It merges two leaves with equal cosines, so
+$\sum_lA_l^2$, and with it $D$, does not change: both have $D=\frac14$. For $k=3$ and $D=\frac14$ the shift in (ii) is $0$, so $T$ of
+the snub 24-cell on its plane is exactly twice $T$ of the snub cube. This is why its $\theta_2$ is $2+2\sqrt7=2(1+\sqrt7)$. The
+remaining eigenvalue of the three snub polyhedra is the $-1$ of (i), and placing each vertex $wx_0$ at $wv$ for an eigenvector $v$
+draws an octahedron, a cube and an icosahedron respectively (\texttt{scripts/leads\_checks.py}).
+
 \begin{proof}[Proof of Theorem~D]
 Here ``irreducible'' means that the symmetry group acts irreducibly. In dimension $2$ the uniform polytopes are the regular
 polygons, Wythoffian for $I_2(p)$. In dimension $3$ they are the Platonic and Archimedean solids, the prisms and the antiprisms.
@@ -747,6 +779,7 @@ Theorem~B, random weightings in $[10^{-3},10^3]$, ranks 3--8 & 46\,000 & all int
 Theorem~B with some weights $10^{-6}$ & 4\,600 & 8 within $10^{-12}$ of a wall\\
 Proposition~\ref{prop:structure}(i), exact, $B_3,A_4,B_4,D_4,F_4,B_5$ (all of $W$) & 18 & all\\
 Proposition~\ref{prop:structure}(iii): edges at $p$, $10$ groups of ranks $3$--$5$, incl.\ near the walls & 300 & all\\
+Proposition~\ref{prop:star}: exact identities ($k=1$--$5$), the four snub graphs, three controls & 11 & all\\
 Remark~\ref{rem:consequences}(c): prism and antiprism weight ratios at three heights & 126 & error $\le4\cdot10^{-15}$\\
 \bottomrule
 \end{tabular}
@@ -773,7 +806,8 @@ The scripts are in \texttt{scripts/}:
 \item \texttt{certify\_ga.py} and \texttt{certify\_orbits.py}: the exact certificates of Proposition~C;
 \item \texttt{factor2\_checks.py}: Proposition~\ref{prop:product} and Corollary~\ref{cor:factor2};
 \item \texttt{certify\_snubs.py}: Proposition~E and Lemma~\ref{lem:duoprism};
-\item \texttt{rankd\_checks.py}: Proposition~\ref{prop:product} in ranks $3$--$6$ and Corollary~\ref{cor:weights}.
+\item \texttt{rankd\_checks.py}: Proposition~\ref{prop:product} in ranks $3$--$6$ and Corollary~\ref{cor:weights};
+\item \texttt{leads\_checks.py}: Proposition~\ref{prop:star}.
 \end{itemize}
 The reports are in \texttt{docs/symmetry/}. Every check was registered in writing before its code was run. Failures of
 registered checks are recorded there; none affects the statements above.
@@ -781,7 +815,8 @@ registered checks are recorded there; none affects the statements above.
 \noindent Parts of the argument are also proved in Lean~4 with mathlib (\texttt{lean/}, run by \texttt{lean/check.sh}):
 Proposition~\ref{prop:structure}(i), given that the roots $\beta_t$ of a reduced word are positive; the change of coordinates and
 the vertices of $P_p$ in (ii); Lemma~\ref{lem:unique} and Proposition~\ref{prop:closed}(i), given the identity from
-Lemma~\ref{lem:reduce}; and the algebra from the formula of Proposition~\ref{prop:product} to Corollary~\ref{cor:factor2}. The
+Lemma~\ref{lem:reduce}; the algebra from the formula of Proposition~\ref{prop:product} to Corollary~\ref{cor:factor2}; and
+Proposition~\ref{prop:star}(i), (ii) and the larger eigenvalue in (iii). The
 proofs use only the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and both Lean's kernel and the
 independent checker nanoda accept them.
 
