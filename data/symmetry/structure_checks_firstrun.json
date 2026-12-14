@@ -1,0 +1,75 @@
+{
+ "note": "first run of scripts/structure_checks.py; it crashed in Qhull (facet_data) on B5 near the walls before writing output; P1 complete, P2 complete for A3-A5, P3 not reached. Kept as the record of the first run.",
+ "rows": [
+  {
+   "check": "P1",
+   "group": "B3",
+   "result": "48 True [{'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 3}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 3}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 3}]"
+  },
+  {
+   "check": "P1",
+   "group": "A4",
+   "result": "120 True [{'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}]"
+  },
+  {
+   "check": "P1",
+   "group": "B4",
+   "result": "384 True [{'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}]"
+  },
+  {
+   "check": "P1",
+   "group": "D4",
+   "result": "192 True [{'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}]"
+  },
+  {
+   "check": "P1",
+   "group": "F4",
+   "result": "1152 True [{'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 4}]"
+  },
+  {
+   "check": "P1",
+   "group": "B5",
+   "result": "3840 True [{'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 5}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 5}, {'ge_2_everywhere': True, 'equality_exactly_at_simple_reflections': True, 'equalities': 5}]"
+  },
+  {
+   "check": "P2",
+   "group": "A3",
+   "result": "{'inside': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'one_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'two_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}}"
+  },
+  {
+   "check": "P2",
+   "group": "B3",
+   "result": "{'inside': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'one_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'two_small': {'edges_ok': 8, 'facets_ok': 10, 'of': 10}}"
+  },
+  {
+   "check": "P2",
+   "group": "H3",
+   "result": "{'inside': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'one_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'two_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}}"
+  },
+  {
+   "check": "P2",
+   "group": "A4",
+   "result": "{'inside': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'one_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'two_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}}"
+  },
+  {
+   "check": "P2",
+   "group": "B4",
+   "result": "{'inside': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'one_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'two_small': {'edges_ok': 8, 'facets_ok': 10, 'of': 10}}"
+  },
+  {
+   "check": "P2",
+   "group": "D4",
+   "result": "{'inside': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'one_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'two_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}}"
+  },
+  {
+   "check": "P2",
+   "group": "F4",
+   "result": "{'inside': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'one_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'two_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}}"
+  },
+  {
+   "check": "P2",
+   "group": "A5",
+   "result": "{'inside': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'one_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}, 'two_small': {'edges_ok': 10, 'facets_ok': 10, 'of': 10}}"
+  }
+ ]
+}

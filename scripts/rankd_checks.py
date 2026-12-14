@@ -89,7 +89,7 @@ def setup(name, build_orbit=True):
                     els.append(x)
                     q.append(len(els) - 1)
         expected = {"A4": 60, "B4": 192, "D4": 96, "F4": 576, "A5": 360, "B5": 1920, "D5": 960, "A6": 2520, "B6": 23040,
-                    "D6": 11520, "E6": 25920, "B3": 24, "H3": 60}[name]
+                    "D6": 11520, "E6": 25920, "B3": 24, "H3": 60, "A3": 12}[name]
         assert len(els) == expected, (name, len(els), expected)
         out["els"] = np.array(els)
         out["keys"], out["kfun"] = keys, kfun

@@ -61,3 +61,17 @@ Hence:
 
 - How close to the walls floating point still resolves the structure.
 - Whether this is in the literature (part of item 4's search).
+
+## Amendment 1 (written after the first run, before the rerun)
+
+- What the first run gave: P1 held for all six groups. P2 held at all 30 points for A3, H3, A4, D4, F4 and A5. It FAILED at 2 of
+  the 10 two-small points for both B3 and B4, where the edge test found one extra extreme ray. It then crashed for B5, where Qhull
+  raised a precision error on the full 5D hull at a near-wall point. P3 was not reached.
+- The cause: the edge test took the hull of the cross-section points (x - p)/<x - p, -p>. That cross-section scales a short edge
+  of length eps by 1/eps^2. With two a_k at 1e-3, the points span six orders of magnitude, and Qhull reports a spurious vertex.
+  A look (unregistered) tested 40 two-small points each of B3 and B4 by linear programming on the unit directions
+  (x - p)/|x - p|. A direction is extreme iff it is not a nonnegative combination of the others. The LP agreed with the theorem
+  at all 80 points, while Qhull disagreed at 9 and 3.
+- The rerun of P2 uses that LP edge test. For the facets through p it uses the hull of {0} together with the extreme unit
+  directions only (at most 2 C(d,2) well-scaled vectors). The cone's facets are those through 0, and their normals are matched to
+  the omega_k and the s_m v. P1 and P3 are unchanged. The first run is kept in data/symmetry/structure_checks_firstrun.json.
