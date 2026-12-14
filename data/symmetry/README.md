@@ -107,3 +107,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - snubs_checks.json: U2 (duoprisms) and, for the snub cube, snub dodecahedron and snub 24-cell: (a) the uniform polytope (equal edges,
   certified hull, f-vector, facet sizes), (b) the characteristic polynomial of T, theta_2's minimal polynomial and value, (c) exact
   inertia counts, (d) the theta_2-realization's hull and the face comparison; read: whether the uniform snub is itself theta_2-spectral.
+
+## The closed form in every rank (scripts/rankd_checks.py; docs/symmetry/rankd-predictions.md, rankd-report.md)
+
+- rankd_checks.json: G1 (formula vs vertex-local Izmestiev totals, 11 groups of rank 4-6, worst error, facets at a corner, (E) by the
+  tangent cone), G2 (explicit weights: multiplicity, residual, gap), G3 (D4's theta_2-drawing: equal per-edge entries), G4 (rank-3
+  control, FAILED: the formula holds for every pair, errors listed).

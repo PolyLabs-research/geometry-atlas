@@ -60,8 +60,9 @@ the snub polyhedra, under a combinatorial hypothesis that held at every point we
 antiprism is a $\theta_2$-spectral polytope, combinatorially equivalent to the grand antiprism, whose Izmestiev matrix has two
 different edge entries; we certify this with exact arithmetic in a quartic number field, and three further examples from the
 rotation groups of $A_4$, $B_4$ and $F_4$ in the same way. Since the Izmestiev matrix only rescales under linear maps, this
-answers Winter's Question~3.19 in the negative. For orbit polytopes of rotation groups in rank $4$ we give Izmestiev's matrix in
-closed form on edge types; it explains an exact factor $2$ in the examples. Finally, exact certificates for the snub cube, the
+answers Winter's Question~3.19 in the negative. For orbit polytopes of rotation groups in every rank $d\ge3$ we give Izmestiev's
+matrix in closed form on edge types. It explains an exact factor $2$ in the examples, and it gives explicit edge weights for which
+each such polytope is the slowest drawing of its graph. Finally, exact certificates for the snub cube, the
 snub dodecahedron and the snub 24-cell complete the uniform case: by the classification of convex uniform polytopes, every
 irreducible convex uniform polytope of dimension at most $4$ is combinatorially equivalent to a $\theta_2$-spectral polytope,
 which answers Question~3.20 in these dimensions. Theorem~A and its lemmas were also checked
@@ -564,32 +565,56 @@ with the floating-point implementation to $3\cdot10^{-15}$.
 edges of $r_{12}$ and $r_{34}$. The reason is a closed form for Izmestiev's matrix on these orbit polytopes.
 
 \begin{proposition}\label{prop:product}
-Let $W$ have rank $4$, $p\in\operatorname{int}\Ch$ and $Q=\conv(W^+p)$. Assume the cells of $Q$ are the images of the tetrahedron
-$\Delta=\conv(s_1p,\dots,s_4p)$ under odd elements of $W$ and the images of $C_k=\conv(W^+_{[4]\setminus k}p)$, $k\in[4]$, and that the
-cells around an edge of type $ij$ are $C_k$, $C_l$, where $\{k,l\}=[4]\setminus\{i,j\}$, together with one tetrahedron if
-$m_{ij}\ge3$ and two if $m_{ij}=2$. Let $T_{ij}$ be the sum of the entries of $H(Q)$ over the edges of type $ij$ at a vertex, and let
-$a_i=\langle p,n_i\rangle$ and $b_i=\langle p,\omega_i\rangle$. Then
+Let $W$ have rank $d\ge3$, $p\in\operatorname{int}\Ch$ and $Q=\conv(W^+p)$, and let $\Delta=\conv(s_1p,\dots,s_dp)$. Assume that $G^+$ is the
+edge graph of $Q$, and that for each pair $i<j$ the polar face of the edge $s_ips_jp$ of $\conv(W^-p)$ is the simplex with
+vertices $y_\Delta$ (the polar point of $\Delta$) and $\omega_k/b_k$, $k\notin\{i,j\}$, if $m_{ij}\ge3$, and the union of this
+simplex with its image under $r_{ij}$ if $m_{ij}=2$. Let $T_{ij}$ be the sum of the entries of $H(Q)$ over the edges of type $ij$ at a
+vertex, and let $a_i=\langle p,n_i\rangle$ and $b_i=\langle p,\omega_i\rangle$. Then
 \[
-T_{ij}=\frac{4\,a_ka_l}{b_kb_l\,|\det(s_1p,s_2p,s_3p,s_4p)|}.
+T_{ij}=\frac{2^{d-1}}{(d-2)!}\,\frac{\prod_{k\notin\{i,j\}}a_k/b_k}{|\det(s_1p,\dots,s_dp)|}.
 \]
-In particular $T_{ij}$ is proportional to $\xi_i\xi_j$ with $\xi_i=b_i/a_i$, and $T_{12}T_{34}=T_{13}T_{24}=T_{14}T_{23}$.
+In particular $T_{ij}$ is proportional to $\xi_i\xi_j$ with $\xi_i=b_i/a_i$; for $d=4$, $T_{12}T_{34}=T_{13}T_{24}=T_{14}T_{23}$.
 \end{proposition}
+
+\noindent In rank $d\ge4$ the assumption says that the cells around an edge of type $ij$ are the images of $\Delta$ (one if
+$m_{ij}\ge3$, two if $m_{ij}=2$) and the cells $\conv(W^-_{[d]\setminus k}p)$, $k\notin\{i,j\}$. In rank $3$ with $m_{ij}=2$ the latter
+degenerates to the edge itself, but $\omega_k/b_k$ is still the midpoint of the polar segment, as $r_{ij}$ fixes it and swaps the
+segment's ends; so the assumption also holds there whenever the faces around the edge are two images of $\Delta$.
 
 \begin{proof}
 Work in the congruent copy $\conv(W^-p)$, where $\Delta$ itself is a cell. Let $e_m=s_mp$ and let $(\sigma_m)$ be the dual basis,
 $\langle e_m,\sigma_n\rangle=\delta_{mn}$. Since $\langle e_m,y\rangle=1$ for all $m$ at the polar point $y$ of $\Delta$,
-$y_\Delta=\sum_m\sigma_m$. The cell $\conv(W^-_{[4]\setminus k}p)$ is invariant under $W^+_{[4]\setminus k}$, which fixes only the line
-of $\omega_k$; and $\langle wp,\omega_k\rangle\le\langle p,\omega_k\rangle=b_k$ for all $w\in W$, with equality exactly on
-$W_{[4]\setminus k}p$. So its polar point is $\omega_k/b_k$. As $s_m$ fixes $\omega_k$ for $m\ne k$ and $\langle s_kp,\omega_k\rangle
-=b_k-2a_k$, this point is $y_\Delta-(2a_k/b_k)\sigma_k$. The edge $e_ie_j$ of $\Delta$ has type $ij$. Its polar polygon is the triangle
-with vertices $y_\Delta$, $\omega_k/b_k$, $\omega_l/b_l$ if $m_{ij}\ge3$; if $m_{ij}=2$ it consists of two copies of this triangle,
-exchanged by the involution $r_{ij}$. A vertex has two edges of type $ij$ in the first case and one in the second, so in both cases
+$y_\Delta=\sum_m\sigma_m$. The set $\conv(W^-_{[d]\setminus k}p)$ is invariant under $W^+_{[d]\setminus k}$, which fixes only the line of
+$\omega_k$; and $\langle wp,\omega_k\rangle\le\langle p,\omega_k\rangle=b_k$ for all $w\in W$, with equality exactly on
+$W_{[d]\setminus k}p$. So it lies in the supporting hyperplane $\langle x,\omega_k\rangle=b_k$, with polar point $\omega_k/b_k$. As $s_m$
+fixes $\omega_k$ for $m\ne k$ and $\langle s_kp,\omega_k\rangle=b_k-2a_k$, this point is $y_\Delta-(2a_k/b_k)\sigma_k$. The edge
+$e_ie_j$ of $\Delta$ has type $ij$. A vertex has two edges of type $ij$ if $m_{ij}\ge3$ and one if $m_{ij}=2$, so in both cases
 \[
-T_{ij}=\frac{|(2a_k/b_k)\sigma_k\wedge(2a_l/b_l)\sigma_l|}{|e_i\wedge e_j|}.
+T_{ij}=\frac{2\,\vol_{d-2}(\text{simplex})}{|e_i\wedge e_j|}
+=\frac{2}{(d-2)!}\,\frac{\bigl|\bigwedge_{k\notin\{i,j\}}(2a_k/b_k)\sigma_k\bigr|}{|e_i\wedge e_j|}.
 \]
-Finally, $|\sigma_k\wedge\sigma_l|=|e_i\wedge e_j|/|\det(e_1,\dots,e_4)|$, by Jacobi's identity for complementary minors applied to the
-Gram matrix of $(e_m)$ and its inverse.
+Finally, $|\bigwedge_{k\notin\{i,j\}}\sigma_k|=|e_i\wedge e_j|/|\det(e_1,\dots,e_d)|$, by Jacobi's identity for complementary minors
+applied to the Gram matrix of $(e_m)$ and its inverse.
 \end{proof}
+
+\begin{corollary}\label{cor:weights}
+Under the assumption of Proposition~\ref{prop:product}, let $c_{ij}=T_{ij}/\nu_{ij}$, where $\nu_{ij}\in\{1,2\}$ is the number of
+edges of type $ij$ at a vertex. Then $\lambda_2$ of the Laplacian of $G^+$ with the weights $c_{ij}$ has multiplicity exactly $d$, and
+its eigenspace is spanned by the coordinate functions of $Q$.
+\end{corollary}
+
+\begin{proof}
+$H(Q)$ has the entry $c_{ij}$ on every edge of type $ij$ and a constant diagonal, so $H(Q)=\mu I-L_c$ for some $\mu$. Then
+Fact~\ref{fact:izmestiev}(ii)--(iii) give the conclusion, as in Section~4.
+\end{proof}
+
+\noindent So these explicit weightings, a family with $d-1$ parameters $\xi$, are ones where $\lambda_2$ is provably the
+equivariant eigenvalue; the bottleneck failures of the $W^+$-orbits in Section~\ref{sec:evidence} lie off this family. The plain weights $c\equiv1$
+belong to it only if $\nu_{ij}=\xi_i\xi_j$ has a positive solution. That holds in rank $3$, in line with
+Corollary~\ref{cor:snub}. In rank $d\ge4$ it holds, among irreducible diagrams, only for $D_4$, whose diagram is a star; there
+$\xi$ is twice as large at the centre as at the leaves. This is why the plain $\theta_2$ of $A_4$, $B_4$, $F_4$ needed the
+certificates of Proposition~C. The formula agrees with Izmestiev's matrix to $1.4\cdot10^{-14}$ at random points of $11$ groups of
+ranks $4$--$6$, including $E_6$, and to $1.2\cdot10^{-15}$ in rank $3$ (\texttt{scripts/rankd\_checks.py}).
 
 \begin{corollary}\label{cor:factor2}
 For $W=A_4$ and $F_4$, the edge entries of $H(\widehat Q)$ in Proposition~C(b) and~(d) satisfy $w_{13}=w_{24}=2w_{12}=2w_{34}$.
@@ -682,6 +707,8 @@ Proposition~\ref{prop:closed}: closed form of $H(P)$ against the polar, uniform 
 Proposition~\ref{prop:closed}(ii): $\lambda_2=2$ with multiplicity $d$ for $c_i=\beta_i/(m_ia_i)$ (dims 3--4) & 224 & all\\
 Proposition~C: four examples, eigenspace, multiplicity, facets and edge entries in exact arithmetic & 4 & certified\\
 Proposition~E: snub cube, snub dodecahedron, snub 24-cell, exact arithmetic & 3 & certified\\
+Proposition~\ref{prop:product}, ranks $4$--$6$ ($11$ groups incl.\ $E_6$), random points & 44 & error $\le1.4\cdot10^{-14}$\\
+Corollary~\ref{cor:weights}: $\lambda_2$ of multiplicity $d$ for $c_{ij}=T_{ij}/\nu_{ij}$, $A_4,B_4,F_4,A_5,D_5$ & 10 & all\\
 Lemma~\ref{lem:duoprism}: $\{p\}\times\{p\}$, numerically, $p=3,\dots,20$ & 18 & all\\
 Proposition~\ref{prop:product}: formula against all-facet Izmestiev matrices, $A_4,B_4,D_4,F_4$, random points & 80 & error $\le6\cdot10^{-15}$\\
 Proposition~\ref{prop:product} at the $\theta_2$-drawings of $A_4^+,B_4^+,F_4^+$, exact arithmetic & 3 & exact\\
@@ -716,7 +743,8 @@ The scripts are in \texttt{scripts/}:
 \item \texttt{review\_checks.py}: Proposition~\ref{prop:closed} and Remark~\ref{rem:consequences}(b);
 \item \texttt{certify\_ga.py} and \texttt{certify\_orbits.py}: the exact certificates of Proposition~C;
 \item \texttt{factor2\_checks.py}: Proposition~\ref{prop:product} and Corollary~\ref{cor:factor2};
-\item \texttt{certify\_snubs.py}: Proposition~E and Lemma~\ref{lem:duoprism}.
+\item \texttt{certify\_snubs.py}: Proposition~E and Lemma~\ref{lem:duoprism};
+\item \texttt{rankd\_checks.py}: Proposition~\ref{prop:product} in ranks $3$--$6$ and Corollary~\ref{cor:weights}.
 \end{itemize}
 The reports are in \texttt{docs/symmetry/}. Every check was registered in writing before its code was run. Failures of
 registered checks are recorded there; none affects the statements above.
@@ -726,7 +754,8 @@ registered checks are recorded there; none affects the statements above.
 \item Dimension $5$ and up. Theorem~D rests on the classification of convex uniform polytopes, which is open from dimension $5$ on.
 The known irreducible ones there are Wythoffian, so Theorem~A covers them; a new non-Wythoffian one would need its own certificate,
 as in Propositions~C and~E.
-\item Why is $\lambda_2$ equivariant when $\dim\cA_0\ge2$? The examples suggest a quantitative bottleneck criterion.
+\item Why is $\lambda_2$ equivariant when $\dim\cA_0\ge2$? Corollary~\ref{cor:weights} settles it on a $(d-1)$-parameter family of
+weightings; off it, the examples suggest a quantitative bottleneck criterion.
 \item Prove (E) and (H) for generic $W^+$-orbits. We spot-checked (E) at 16 points and (H) at 53 slowest drawings in ranks 3--5;
 Proposition~C certifies (E) at one rational point each for $A_4$, $B_4$, $F_4$, and (H) between that point and $p^*$. For $d=3$, (E) at every point of $\operatorname{int}\Ch$ implies (H), by Whitney's theorem that a
 3-connected planar graph determines its faces; for $W=A_3$, (E) on the whole open chamber is stated in \cite[\S4.3]{ILLP}.
