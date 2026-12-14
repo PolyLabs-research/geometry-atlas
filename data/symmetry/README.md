@@ -275,3 +275,7 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   docs/symmetry/exotic-proof-4-*.md): CK1 (one nonzero block, 27 shapes) and CK2 (extreme pieces, 111 block structures) against the
   exact rows, n <= 8; exotic_modules_ck_run.log.
 
+## Type D, stage 1 (scripts/typeD_data.py; docs/symmetry/typeD-*.md)
+- typeD.json: PD1 (per catalogue type-D shape: the Hilbert series from the pair decomposition against the measured layer
+  dimensions) and PD2 (per D_n ring set with one fork node ringed, 4 <= n <= 6: per pair size k the dimensions of the pair piece
+  gr_F C[Y] by degree against x^S(R_Y/y_{S^c}) + x^{S^c}(R_Y/y_S), and the full Hilbert series). typeD_pd1_run.log, typeD_pd2_run.log.

@@ -213,6 +213,11 @@ point to them with environment variables:
   with one nonzero block (each piece of T2 is one orbit; Achar-Henderson's count is 1 or 0), and in every shape the characters
   with |beta| = 0 or |beta| >= n - z. The middle pieces with two or more blocks need a type-A identity for unions of orbits that
   cannot be a direct sum of shifted orbit rings; left open.
+- docs/symmetry/typeD-report.md: type D, stage 1 (PD1 31/31 held, PD2 0/28 FAILED). With a zero coordinate a D_n-orbit is a
+  B_n-orbit (type B covers it). Without one, X_D is half of X_B and its ring splits over complementary sign patterns {S, S^c}, each a
+  two-generator filtration on the squared points (checked against the catalogue's Hilbert series, now complete for the 12
+  unsaturated shapes). The guess R_XD = R_XB/(x1...xn) fails from n = 4 on; the pieces are often the lower half of type B (the
+  demicubes exactly) but not always. Characters are the next stage.
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.
