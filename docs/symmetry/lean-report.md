@@ -81,7 +81,7 @@ The formal statements carry as hypotheses every fact they divide by. Two of thes
   Gamma = C^(-1) is entrywise positive.
 
 Both follow at once from the definitions. They are facts of the setting, like a_k > 0, not missing hypotheses, so no statement
-changes. The note now says both, on pages 5 and 10. Section 8 of the note also gains a paragraph on the Lean check.
+changes. The note now says both, on pages 5 and 10. The note's section on computational evidence also gains a paragraph on the Lean check.
 
 ## What the Lean proofs take as given
 

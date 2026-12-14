@@ -35,7 +35,7 @@
 \title[Wythoffian polytopes and the second eigenvalue]{Wythoffian polytopes and the second eigenspace of their edge graphs}
 \subjclass[2020]{52B15, 05C50, 20F55}
 \keywords{Wythoffian polytope, reflection group, spectral polytope, eigenpolytope, Colin de Verdi\`ere matrix, Izmestiev matrix, Perron--Frobenius}
-\date{Draft of 13 December 2026, revised after an independent review}
+\date{Draft of 14 December 2026}
 \author{Michael Kerr}
 \author{Claude}
 
@@ -64,7 +64,9 @@ matrix in closed form on edge types. It explains an exact factor $2$ in the exam
 each such polytope is the slowest drawing of its graph. Finally, exact certificates for the snub cube, the
 snub dodecahedron and the snub 24-cell complete the uniform case: by the classification of convex uniform polytopes, every
 irreducible convex uniform polytope of dimension at most $4$ is combinatorially equivalent to a $\theta_2$-spectral polytope,
-which answers Question~3.20 in these dimensions. Theorem~A and its lemmas were also checked
+which answers Question~3.20 in these dimensions. For the snub polyhedra $\theta_2=2-4D+\sqrt{9-8D}$, where $D$ is the
+determinant of the Coxeter Gram matrix, and the other roots of the minimal polynomial of $\theta_2$ draw the same graphs as star
+polytopes; for the icosahedron this is the great icosahedron. Several steps are also proved in Lean. Theorem~A and its lemmas were also checked
 numerically on the 373 Wythoffian polytopes of dimensions $3$ to $8$ in our tables.
 \end{abstract}
 
@@ -144,6 +146,10 @@ Every irreducible convex uniform polytope of dimension at most $4$ is combinator
 \noindent This answers \cite[Question~3.20]{Winter-thesis} in dimensions up to $4$. The proof (Section~\ref{sec:uniform}) combines
 Corollary~A$'$, a lemma on duoprisms, Proposition~C(a) for the grand antiprism, exact certificates for the snub cube, the snub
 dodecahedron and the snub 24-cell (Proposition~E), and the classification of convex uniform polytopes.
+
+Proposition~\ref{prop:star} gives $\theta_2$ of every snub polyhedron in closed form, and explains why $\theta_2$ of the snub
+24-cell is exactly twice that of the snub cube. Section~\ref{sec:galois} shows that the Galois conjugates of $\theta_2$ draw
+star versions of the snubs. Parts of the argument are proved in Lean (Section~\ref{sec:evidence}).
 
 \section{Preliminaries}\label{sec:prelim}
 
@@ -747,6 +753,58 @@ prisms, and duoprisms $\{p\}\times\{q\}$. Of the prismatic ones, only the $\{p\}
 Corollary~A$'$, Lemma~\ref{lem:duoprism}, Proposition~C(a) and Proposition~E cover all the cases.
 \end{proof}
 
+\section{Galois twins}\label{sec:galois}
+
+The number $\theta_2$ is an algebraic integer, and its conjugates are eigenvalues of the same graph. Each of them draws the graph
+again.
+
+\begin{proposition}\label{prop:galois}
+Let $A$ be a symmetric integer matrix with eigenvalue $\theta$, let $E_\theta$ be the orthogonal projection onto its eigenspace,
+and let $\sigma$ be an embedding of $\mathbb Q(\theta)$ into $\R$. Then $\sigma(\theta)$ is an eigenvalue of $A$ with the same
+multiplicity, and $E_{\sigma(\theta)}$ is obtained from $E_\theta$ by applying $\sigma$ to every entry.
+\end{proposition}
+
+\begin{proof}
+Let $m$ be the minimal polynomial of $A$. It has integer coefficients and simple roots. The polynomial
+$q(t)=m(t)/\bigl((t-\theta)\,m'(\theta)\bigr)$ has coefficients in $\mathbb Q(\theta)$, vanishes at the other eigenvalues and equals
+$1$ at $\theta$, so $E_\theta=q(A)$. Applying $\sigma$ to its coefficients gives the same construction for $\sigma(\theta)$, which
+is again a root of $m$. The multiplicity is the trace of $E_\theta$, an integer, which $\sigma$ fixes.
+\end{proof}
+
+\noindent The rows of any orthonormal basis of the eigenspace draw the graph, and the Gram matrix of this drawing is $E_\theta$.
+So every quantity that is a rational function of the entries of $E_\theta$ (squared edge lengths and their ratios, cosines between
+vertex vectors) takes the conjugate value in the drawing from $\sigma(\theta)$. We call the drawings from the conjugates of
+$\theta_2$ the \emph{Galois twins} of the $\theta_2$-realization.
+
+\begin{remark}[computer-checked]\label{rem:twins}
+We computed the Galois twins for the snub polyhedra (the icosahedron as the snub tetrahedron, the snub cube and the snub
+dodecahedron), the snub 24-cell, and the orbit polytopes of $A_4^+$, $B_4^+$ and $F_4^+$ (Proposition~C), with
+\texttt{scripts/galois\_checks.py}.
+\begin{enumerate}[(i)]
+\item Every conjugate of $\theta_2$ is an eigenvalue of multiplicity $d$, and the drawing from $\theta_2$ is the only convex one. In
+every twin all vertices are extreme, but the drawn edges are not edges of the hull: none of them for the snubs and $A_4^+$, and two
+or none of the nine at a vertex for $B_4^+$ and $F_4^+$.
+\item The icosahedron's twin, from $-\sqrt5$, is the great icosahedron.
+\item The snub cube's twin, from $1-\sqrt7$, keeps its squares and triangles, but every vertex figure winds twice around its vertex.
+\item The snub dodecahedron has four twins, sorted by two independent switches.
+\begin{itemize}
+\item The conjugate $\varphi-\sqrt{6+\sqrt5}$ keeps $\sqrt5$ and acts through the same representation. It makes every vertex figure
+wind twice.
+\item The conjugates $\bar\varphi\pm\sqrt{6-\sqrt5}$ change $\sqrt5$ to $-\sqrt5$ and act through the other three-dimensional
+representation of the icosahedral group, in which a rotation by $72^\circ$ acts as one by $144^\circ$. There the twelve pentagons
+become pentagrams.
+\item The twin from $\bar\varphi-\sqrt{6-\sqrt5}$ does both.
+\end{itemize}
+\end{enumerate}
+The ratios of squared edge lengths were computed exactly in $\mathbb Q(\theta_2)$. After conjugation they agree with the values in
+every twin, as Proposition~\ref{prop:galois} requires. For $B_4^+$ their denominators reach $488\,839$.
+\end{remark}
+
+\noindent For the three snub polyhedra, the twin in the same representation comes from the other root $2-4D-\sqrt{9-8D}$ of
+Proposition~\ref{prop:star}(iii). The four twins of the snub dodecahedron are not the four uniform polyhedra with its faces, namely
+the snub dodecahedron and the great snub, great inverted snub and great retrosnub icosidodecahedra. Three of those have pentagrams,
+but only two of the twins do.
+
 \section{Computational evidence}\label{sec:evidence}
 
 All statements above were checked numerically on the 373 Wythoffian polytopes of irreducible groups with stored coordinates in
@@ -780,6 +838,7 @@ Theorem~B with some weights $10^{-6}$ & 4\,600 & 8 within $10^{-12}$ of a wall\\
 Proposition~\ref{prop:structure}(i), exact, $B_3,A_4,B_4,D_4,F_4,B_5$ (all of $W$) & 18 & all\\
 Proposition~\ref{prop:structure}(iii): edges at $p$, $10$ groups of ranks $3$--$5$, incl.\ near the walls & 300 & all\\
 Proposition~\ref{prop:star}: exact identities ($k=1$--$5$), the four snub graphs, three controls & 11 & all\\
+Section~\ref{sec:galois}: the conjugates of $\theta_2$ in seven graphs (multiplicity, convexity, windings, exact metric) & 7 & all\\
 Remark~\ref{rem:consequences}(c): prism and antiprism weight ratios at three heights & 126 & error $\le4\cdot10^{-15}$\\
 \bottomrule
 \end{tabular}
@@ -807,7 +866,8 @@ The scripts are in \texttt{scripts/}:
 \item \texttt{factor2\_checks.py}: Proposition~\ref{prop:product} and Corollary~\ref{cor:factor2};
 \item \texttt{certify\_snubs.py}: Proposition~E and Lemma~\ref{lem:duoprism};
 \item \texttt{rankd\_checks.py}: Proposition~\ref{prop:product} in ranks $3$--$6$ and Corollary~\ref{cor:weights};
-\item \texttt{leads\_checks.py}: Proposition~\ref{prop:star}.
+\item \texttt{leads\_checks.py}: Proposition~\ref{prop:star};
+\item \texttt{galois\_checks.py}: Section~\ref{sec:galois}.
 \end{itemize}
 The reports are in \texttt{docs/symmetry/}. Every check was registered in writing before its code was run. Failures of
 registered checks are recorded there; none affects the statements above.
@@ -827,6 +887,8 @@ The known irreducible ones there are Wythoffian, so Theorem~A covers them; a new
 as in Propositions~C and~E.
 \item Why is $\lambda_2$ equivariant when $\dim\cA_0\ge2$? Corollary~\ref{cor:weights} settles it on a $(d-1)$-parameter family of
 weightings; off it, the examples suggest a quantitative bottleneck criterion.
+\item Galois twins. In every twin we computed, all vertices are extreme but the drawn edges are not edges of the hull, as if the
+conjugate eigenvector lay in another chamber. Is that always so? And which conjugates turn faces into star polygons?
 \item Non-vertex-transitive polytopes (e.g.\ Catalan solids). Here the Laplacian and adjacency versions differ. In the Catalan solids
 we tested, the edges between different vertex orbits subtend acute angles at the center, and the slowest symmetric drawing rescales
 each vertex orbit by a positive factor at every weighting we tried. Does acuteness suffice in general?
