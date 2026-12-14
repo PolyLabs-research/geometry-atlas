@@ -113,3 +113,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - rankd_checks.json: G1 (formula vs vertex-local Izmestiev totals, 11 groups of rank 4-6, worst error, facets at a corner, (E) by the
   tangent cone), G2 (explicit weights: multiplicity, residual, gap), G3 (D4's theta_2-drawing: equal per-edge entries), G4 (rank-3
   control, FAILED: the formula holds for every pair, errors listed).
+
+## The face structure of generic rotation-orbit polytopes (scripts/structure_checks.py; docs/symmetry/structure-predictions.md, structure-report.md)
+
+- structure_checks.json (rerun after amendment 1): P1 (exact key inequality over all of W), P2 (edges and facets at 30 scan points per group;
+  facet count failed at 9 near-wall points), P3 (Proposition 6.3 near the walls). structure_checks_firstrun.json: the first run's log rows
+  (it crashed on B5 before writing output).

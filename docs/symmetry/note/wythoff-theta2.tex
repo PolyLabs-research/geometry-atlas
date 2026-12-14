@@ -22,7 +22,6 @@
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
 \newtheorem{remark}[theorem]{Remark}
-\newtheorem{hypothesis}[theorem]{Hypothesis}
 
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\Fix}{\operatorname{Fix}}
@@ -55,8 +54,8 @@ polytope in closed form: every Wythoffian polytope is the slowest drawing of its
 $\theta_2$-spectral exactly when its Izmestiev matrix is constant on edges.
 
 We also give a Perron--Frobenius argument for convex cones. It places the slowest equivariant eigenvector of the Cayley graph of
-the rotation subgroup $W^+$ on a generic orbit inside the fundamental chamber, for all positive edge weights. For $d=3$ this yields
-the snub polyhedra, under a combinatorial hypothesis that held at every point we tested. The $\theta_2$-realization of the grand
+the rotation subgroup $W^+$ on a generic orbit inside the fundamental chamber, for all positive edge weights. We determine the face
+structure of these orbit polytopes in every rank; for $d=3$ this yields the snub polyhedra. The $\theta_2$-realization of the grand
 antiprism is a $\theta_2$-spectral polytope, combinatorially equivalent to the grand antiprism, whose Izmestiev matrix has two
 different edge entries; we certify this with exact arithmetic in a quartic number field, and three further examples from the
 rotation groups of $A_4$, $B_4$ and $F_4$ in the same way. Since the Izmestiev matrix only rescales under linear maps, this
@@ -431,23 +430,53 @@ $10^{-6}$, in 8 of 4\,600 trials $\min_k\langle p^*,n_k\rangle/|p^*|$ was betwee
 the wall up to rounding (Section~\ref{sec:evidence}). If some $\kappa_{ij}$ vanish, $B$ can become reducible and $p^*$ can lie on
 the boundary of $\Ch$.
 
-\begin{hypothesis}\label{hyp:snub}
-\begin{enumerate}
-\item[(E)] $G^+$ is the edge graph of $\conv(W^+x_0)$.
-\item[(H)] For all $x,x'\in\operatorname{int}\Ch$, $wx\mapsto wx'$ is a combinatorial isomorphism
-$\conv(W^+x)\to\conv(W^+x')$.
+The face structure of $\conv(W^+x)$ does not depend on $x\in\operatorname{int}\Ch$. For $p\in\operatorname{int}\Ch$ write
+$a_k=\langle p,n_k\rangle$ and $v=\sum_k\omega_k/a_k$, so that $\langle n_k,v\rangle=1/a_k$.
+
+\begin{proposition}\label{prop:structure}
+Let $p\in\operatorname{int}\Ch$ and $Q=\conv(W^+p)$.
+\begin{enumerate}[(i)]
+\item $\langle p-wp,v\rangle\ge2$ for every $w\in W\setminus\{1\}$, with equality exactly when $w$ is a simple reflection.
+\item The tangent cone of $Q$ at $p$ is $K_p=\{x:\langle x,\omega_k\rangle\le0,\ \langle x,s_mv\rangle\le0\ \text{for all }k,m\}$,
+and its extreme rays are exactly the $r_{ij}^{\pm1}p-p$.
+\item The edges of $Q$ at $p$ are the segments $[p,r_{ij}^{\pm1}p]$, so $G^+$ is the edge graph of $Q$. The facets of $Q$ through
+$p$ are the $d$ simplices $\conv(s_ms_np:n\in[d])$, $m\in[d]$, and those of the sets $\conv(W^+_{[d]\setminus k}p)$ that are
+$(d-1)$-dimensional: all of them if $d\ge4$, and for $d=3$ those whose complementary pair $\{i,j\}$ has $m_{ij}\ge3$.
 \end{enumerate}
-\end{hypothesis}
+In particular, for $x,x'\in\operatorname{int}\Ch$ the map $wx\mapsto wx'$ is a combinatorial isomorphism
+$\conv(W^+x)\to\conv(W^+x')$.
+\end{proposition}
+
+\begin{proof}
+(i) Write $w=s_{i_1}\cdots s_{i_l}$ as a reduced word. Then $p-wp=\sum_t2a_{i_t}\beta_t$ with
+$\beta_t=s_{i_1}\cdots s_{i_{t-1}}n_{i_t}$ a positive root. The term $t=1$ contributes $2a_{i_1}\langle n_{i_1},v\rangle=2$, and every
+other term is positive, since positive roots are nonnegative combinations of the $n_k$.
+
+(ii) Every $wp-p$, $w\in W^+$, lies in $K_p$. Indeed $\langle wp,\omega_k\rangle\le\langle p,\omega_k\rangle$ because $p$ is
+dominant, and $\langle wp-p,s_mv\rangle=\langle s_mwp,v\rangle-\langle s_mp,v\rangle\le0$ by (i). So the tangent cone lies in
+$K_p$. In the coordinates $z_k=\langle x,\omega_k\rangle$, i.e.\ $x=\sum_kz_kn_k$, put $u=-z$. Then $K_p$ becomes
+$\{u\ge0:(Cu)_m\le\frac{a_m}2\sum_ku_k/a_k\ \forall m\}$, whose section $\sum_ku_k/a_k=2$ is $P_p=\{u\ge0:\sum_ku_k/a_k=2,\ Cu\le a\}$.
+At a vertex of $P_p$ with support $S$, the constraint $(Cu)_m\le a_m$ can be tight only for $m\in S$, as $(Cu)_m\le0$ off $S$. A tight
+$m$ has $u_m=a_m+\sum_k|C_{mk}|u_k\ge a_m$. A vertex needs $|S|-1$ tight constraints, so $|S|\ge3$ would force $\sum u_k/a_k>2$.
+$|S|=1$ violates its own constraint. So every vertex has support $\{i,j\}$, with $(Cu)_i=a_i$ or $(Cu)_j=a_j$; these two vertices
+are, up to scale, the coordinates of $p-r_{ij}p$ and $p-r_{ij}^{-1}p$. They coincide when $m_{ij}=2$. As these rays lie in the tangent cone,
+it equals $K_p$.
+
+(iii) The edges at $p$ are the extreme rays of the tangent cone. Its facets are those of $K_p$. The hyperplane
+$\langle x,s_mv\rangle=\langle s_mp,v\rangle$ touches $Q$ exactly in $\{s_ms_np\}$ by (i). The hyperplane
+$\langle x,\omega_k\rangle=\langle p,\omega_k\rangle$ touches $Q$ exactly in $W^+_{[d]\setminus k}p$. Whether the latter is a facet is
+decided by the dimension of this set. The facets' vertex sets do not depend on $p$, which gives the last statement.
+\end{proof}
 
 \begin{corollary}\label{cor:snub}
-Assume (E) and (H). Then the slowest equivariant drawing $\conv(W^+p^*)$ is combinatorially equivalent to $\conv(W^+x_0)$, for
+The slowest equivariant drawing $\conv(W^+p^*)$ is combinatorially equivalent to $\conv(W^+x_0)$, for
 every positive weighting. If $d=3$, then moreover $\lambda_2$ of every positive weighting of $G^+$ has multiplicity exactly $3$ with
 eigenspace given by $p^*$. In particular the snub polyhedra (the icosahedron as the snub tetrahedron, the snub cube and the snub
 dodecahedron) are combinatorially equivalent to $\theta_2$-spectral polytopes.
 \end{corollary}
 
 \begin{proof}
-The first statement is Theorem~B with (H). For $d=3$ we repeat Section~4 with $W^+$ in place of $W$. Two facts used there carry over:
+The first statement is Theorem~B with Proposition~\ref{prop:structure}. For $d=3$ we repeat Section~4 with $W^+$ in place of $W$. Two facts used there carry over:
 $W^+$ acts irreducibly on $\R^d$ for $d\ge3$ (otherwise its reflection character $\chi$ would satisfy $\chi=\chi\cdot\operatorname{sgn}$,
 but $\chi(s)=d-2\ne0$ on a reflection $s$), and $G^+$ is connected, since the $r_{ij}$ generate $W^+$.
 
@@ -463,7 +492,8 @@ $K=c_0+\sum_{i<j}c'_{ij}\nu_{ij}\cos\theta_{ij}$. In the basis $(\hat\omega_k)$ 
 $K\gamma_k+c'_{\{i,j\}_k}\nu_{\{i,j\}_k}(1-\cos\theta_{\{i,j\}_k})\langle p^*,\hat\omega_k\rangle=0$ for $k=1,2,3$. So every
 solution is determined by $K$, and the solutions form a line: Lemma~\ref{lem:unique} holds.
 
-$H(\conv(W^+p^*))$ lies on that line by (E), (H) and Fact~\ref{fact:izmestiev}, and the argument of Section~4 applies.
+$H(\conv(W^+p^*))$ lies on that line by Proposition~\ref{prop:structure} and Fact~\ref{fact:izmestiev}, and the argument of
+Section~4 applies.
 \end{proof}
 
 \noindent For $d=4$ the same count gives a solution space of dimension $6+1-4=3$, and the argument does not apply. Numerically,
@@ -518,7 +548,7 @@ $1.569170\dots$, exactly $2$, $2.108207\dots$ and exactly $2$.
 Consequently no affine image of $\widehat Q$ satisfies the hypothesis of Fact~\ref{fact:winter}: Theorem~3.14 of
 \cite{Winter-thesis} does not characterize $\theta_2$-spectral polytopes, even up to affine maps, and the answer to Question~3.19 is
 negative. By Remark~\ref{rem:consequences}(b), no such example can be a Wythoffian polytope of an irreducible group. In
-(b)--(d) the edge graph is $G^+$, so (E) holds at these points, and (H) holds between $x$ and the slowest drawing $p^*$.
+(b)--(d) the edge graph is $G^+$, as Proposition~\ref{prop:structure} predicts.
 \end{propositionC}
 
 \begin{proof}[Certificate]
@@ -565,10 +595,9 @@ with the floating-point implementation to $3\cdot10^{-15}$.
 edges of $r_{12}$ and $r_{34}$. The reason is a closed form for Izmestiev's matrix on these orbit polytopes.
 
 \begin{proposition}\label{prop:product}
-Let $W$ have rank $d\ge3$, $p\in\operatorname{int}\Ch$ and $Q=\conv(W^+p)$, and let $\Delta=\conv(s_1p,\dots,s_dp)$. Assume that $G^+$ is the
-edge graph of $Q$, and that for each pair $i<j$ the polar face of the edge $s_ips_jp$ of $\conv(W^-p)$ is the simplex with
-vertices $y_\Delta$ (the polar point of $\Delta$) and $\omega_k/b_k$, $k\notin\{i,j\}$, if $m_{ij}\ge3$, and the union of this
-simplex with its image under $r_{ij}$ if $m_{ij}=2$. Let $T_{ij}$ be the sum of the entries of $H(Q)$ over the edges of type $ij$ at a
+Let $W$ have rank $d\ge3$, $p\in\operatorname{int}\Ch$ and $Q=\conv(W^+p)$, and let $\Delta=\conv(s_1p,\dots,s_dp)$. Then for each pair
+$i<j$ the polar face of the edge $s_ips_jp$ of $\conv(W^-p)$ is the simplex with vertices $y_\Delta$ (the polar point of $\Delta$)
+and $\omega_k/b_k$, $k\notin\{i,j\}$, if $m_{ij}\ge3$, and the union of this simplex with its image under $r_{ij}$ if $m_{ij}=2$. Let $T_{ij}$ be the sum of the entries of $H(Q)$ over the edges of type $ij$ at a
 vertex, and let $a_i=\langle p,n_i\rangle$ and $b_i=\langle p,\omega_i\rangle$. Then
 \[
 T_{ij}=\frac{2^{d-1}}{(d-2)!}\,\frac{\prod_{k\notin\{i,j\}}a_k/b_k}{|\det(s_1p,\dots,s_dp)|}.
@@ -576,10 +605,10 @@ T_{ij}=\frac{2^{d-1}}{(d-2)!}\,\frac{\prod_{k\notin\{i,j\}}a_k/b_k}{|\det(s_1p,\
 In particular $T_{ij}$ is proportional to $\xi_i\xi_j$ with $\xi_i=b_i/a_i$; for $d=4$, $T_{12}T_{34}=T_{13}T_{24}=T_{14}T_{23}$.
 \end{proposition}
 
-\noindent In rank $d\ge4$ the assumption says that the cells around an edge of type $ij$ are the images of $\Delta$ (one if
-$m_{ij}\ge3$, two if $m_{ij}=2$) and the cells $\conv(W^-_{[d]\setminus k}p)$, $k\notin\{i,j\}$. In rank $3$ with $m_{ij}=2$ the latter
-degenerates to the edge itself, but $\omega_k/b_k$ is still the midpoint of the polar segment, as $r_{ij}$ fixes it and swaps the
-segment's ends; so the assumption also holds there whenever the faces around the edge are two images of $\Delta$.
+\noindent The statement about the polar faces follows from Proposition~\ref{prop:structure}: the cells around an edge of type $ij$
+are the images of $\Delta$ (one if $m_{ij}\ge3$, two if $m_{ij}=2$) and the cells $\conv(W^-_{[d]\setminus k}p)$, $k\notin\{i,j\}$. In
+rank $3$ with $m_{ij}=2$ the latter degenerates to the edge itself, but $\omega_k/b_k$ is still the midpoint of the polar segment,
+as $r_{ij}$ fixes it and swaps the segment's ends.
 
 \begin{proof}
 Work in the congruent copy $\conv(W^-p)$, where $\Delta$ itself is a cell. Let $e_m=s_mp$ and let $(\sigma_m)$ be the dual basis,
@@ -598,7 +627,7 @@ applied to the Gram matrix of $(e_m)$ and its inverse.
 \end{proof}
 
 \begin{corollary}\label{cor:weights}
-Under the assumption of Proposition~\ref{prop:product}, let $c_{ij}=T_{ij}/\nu_{ij}$, where $\nu_{ij}\in\{1,2\}$ is the number of
+For $p\in\operatorname{int}\Ch$ as in Proposition~\ref{prop:product}, let $c_{ij}=T_{ij}/\nu_{ij}$, where $\nu_{ij}\in\{1,2\}$ is the number of
 edges of type $ij$ at a vertex. Then $\lambda_2$ of the Laplacian of $G^+$ with the weights $c_{ij}$ has multiplicity exactly $d$, and
 its eigenspace is spanned by the coordinate functions of $Q$.
 \end{corollary}
@@ -628,8 +657,7 @@ $Op=p$. Hence $a_1=a_4$, $a_2=a_3$, $b_1=b_4$ and $b_2=b_3$, and Proposition~\re
 $T_{12}=T_{13}=T_{24}=T_{34}$. A vertex has two edges each of types $12$ and $34$ and one each of types $13$ and $24$.
 \end{proof}
 
-\noindent The assumption of Proposition~\ref{prop:product} holds at the points of Proposition~C(b)--(d), where the identity was
-also verified exactly, and the formula agrees with Izmestiev's matrix computed from all facets to $6\cdot10^{-15}$ at $80$ random
+\noindent At the points of Proposition~C(b)--(d) the identity was also verified exactly, and the formula agrees with Izmestiev's matrix computed from all facets to $6\cdot10^{-15}$ at $80$ random
 points of $A_4$, $B_4$, $D_4$, $F_4$ (\texttt{scripts/factor2\_checks.py}). For $B_4$, whose diagram has no flip, all six entries
 differ.
 
@@ -716,8 +744,8 @@ Theorem~A for random weightings (three polytopes, 200 each) & 600 & all\\
 Lemma~\ref{lem:regression}, every subset $K$, all 23 groups of rank 3--8 & 23 & all\\
 Theorem~B, random weightings in $[10^{-3},10^3]$, ranks 3--8 & 46\,000 & all interior\\
 Theorem~B with some weights $10^{-6}$ & 4\,600 & 8 within $10^{-12}$ of a wall\\
-Hypothesis (E): hull neighbours are exactly $r_{ij}^{\pm1}x_0$, $W^+$ of $A_3,B_3,H_3,A_4,B_4,D_4,F_4,A_5$ & 16 & all\\
-Hypothesis (H) at the slowest drawing: hull checks, $W^+$ of $A_3,B_3,H_3,A_4,D_4,A_5$ & 53 & all\\
+Proposition~\ref{prop:structure}(i), exact, $B_3,A_4,B_4,D_4,F_4,B_5$ (all of $W$) & 18 & all\\
+Proposition~\ref{prop:structure}(iii): edges at $p$, $10$ groups of ranks $3$--$5$, incl.\ near the walls & 300 & all\\
 Remark~\ref{rem:consequences}(c): prism and antiprism weight ratios at three heights & 126 & error $\le4\cdot10^{-15}$\\
 \bottomrule
 \end{tabular}
@@ -756,9 +784,6 @@ The known irreducible ones there are Wythoffian, so Theorem~A covers them; a new
 as in Propositions~C and~E.
 \item Why is $\lambda_2$ equivariant when $\dim\cA_0\ge2$? Corollary~\ref{cor:weights} settles it on a $(d-1)$-parameter family of
 weightings; off it, the examples suggest a quantitative bottleneck criterion.
-\item Prove (E) and (H) for generic $W^+$-orbits. We spot-checked (E) at 16 points and (H) at 53 slowest drawings in ranks 3--5;
-Proposition~C certifies (E) at one rational point each for $A_4$, $B_4$, $F_4$, and (H) between that point and $p^*$. For $d=3$, (E) at every point of $\operatorname{int}\Ch$ implies (H), by Whitney's theorem that a
-3-connected planar graph determines its faces; for $W=A_3$, (E) on the whole open chamber is stated in \cite[\S4.3]{ILLP}.
 \item Non-vertex-transitive polytopes (e.g.\ Catalan solids). Here the Laplacian and adjacency versions differ. In the Catalan solids
 we tested, the edges between different vertex orbits subtend acute angles at the center, and the slowest symmetric drawing rescales
 each vertex orbit by a positive factor at every weighting we tried. Does acuteness suffice in general?
