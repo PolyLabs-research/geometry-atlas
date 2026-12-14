@@ -4,9 +4,7 @@
 - Predictions and the 9 statements: docs/symmetry/lean-star-predictions.md and lean/AtlasProofs/StarSnub.lean, commit ec2de9a,
   before any proof. The statements are Prop definitions, so no placeholder proof was ever written.
 - Proofs: the same file, below the registered statements (about 230 lines).
-- Every check: lean/check.sh. Its full run with all 22 theorems passed on 2026-12-14 (exit 0, results below), but that log was
-  not kept: I stopped the rerun meant to store it because another job was holding the CPU at 98 C. data/symmetry/lean_check.log
-  is still the earlier run (13 theorems), to be refreshed with lean/check.sh.
+- Every check: lean/check.sh. Log of the full run with all 22 theorems (exit 0): data/symmetry/lean_check.log.
 
 ## Result: LS1 to LS5 held
 

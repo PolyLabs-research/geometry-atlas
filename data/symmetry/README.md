@@ -125,9 +125,8 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - lean_check.log: the final run of lean/check.sh: L1 build, L3 axioms of the 13 theorems, L2 statement comparison with commit 311141d,
   L4 leanchecker replay, nanoda's check of the export (with its printout of the 13 statements and the three axioms), the Lean kernel on
   the same export, the axiom scan L4(d), and amendment 1's controls T1 (wrong proof: both reject) and T2 (stray axiom: nanoda and the
-  scan reject, leanchecker --from-export accepts). This stored log predates the star theorem (docs/symmetry/lean-star-report.md):
-  check.sh now covers 22 theorems and LS1-LS4; that run passed on 12-14 but its log was not kept (see the report). Refresh it with
-  lean/check.sh.
+  scan reject, leanchecker --from-export accepts). It covers all 22 theorems, including the star theorem
+  (docs/symmetry/lean-star-report.md): LS1-LS4, the 12 star definitions unchanged since ec2de9a, nanoda on the export of all 22.
 
 ## The two leads (scripts/leads_checks.py; docs/symmetry/leads-predictions.md, leads-report.md)
 

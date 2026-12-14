@@ -1,19 +1,19 @@
 == L1: build (no sorry may remain)
-⚠ [9047/9053] Replayed AtlasProofs.Basic
+⚠ [9047/9054] Replayed AtlasProofs.Basic
 warning: AtlasProofs/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [9048/9053] Replayed AtlasProofs.ConeVertices
+⚠ [9048/9054] Replayed AtlasProofs.ConeVertices
 warning: AtlasProofs/ConeVertices.lean:94:0: automatically included section variable(s) unused in theorem `AtlasProofs.two_le_card_supp`:
   [DecidableEq ι]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [DecidableEq ι] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [9050/9053] Replayed AtlasProofs.Uniqueness
+⚠ [9050/9054] Replayed AtlasProofs.Uniqueness
 warning: AtlasProofs/Uniqueness.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [9051/9053] Replayed AtlasProofs.ProductForm
+⚠ [9051/9054] Replayed AtlasProofs.ProductForm
 warning: AtlasProofs/ProductForm.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-Build completed successfully (9053 jobs).
-== L3: axioms of the 13 theorems (only propext, Classical.choice, Quot.sound allowed)
+Build completed successfully (9054 jobs).
+== L3/LS3: axioms of the 22 theorems (only propext, Classical.choice, Quot.sound allowed)
 'AtlasProofs.cone_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AtlasProofs.two_le_card_supp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AtlasProofs.extreme_point_support' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -27,8 +27,17 @@ Build completed successfully (9053 jobs).
 'AtlasProofs.T_products' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AtlasProofs.flip_symmetry' depends on axioms: [propext]
 'AtlasProofs.factor_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.star_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.star_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.star_eigenspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.star_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.star_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.star_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.star_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.snub_factor_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.fold_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
 L3 held
-== L2: statements and definitions unchanged since the registration commit
+== L2/LS2: statements and definitions unchanged since their registration commits
 same     cone_coordinates
 same     two_le_card_supp
 same     extreme_point_support
@@ -51,7 +60,29 @@ same     coxA4
 same     coxB4
 same     coxF4
 same     nu
-L2 HELD: 13 statements and 9 definitions compared with 311141d, 0 differ
+pilot (L2): HELD (22 items compared with 311141d; 0 problems)
+same     IsStar
+same     starT
+same     starPlane
+same     StarLeaf
+same     StarCenter
+same     StarEigenspace
+same     StarMinusOne
+same     StarPlane
+same     StarShift
+same     StarClosedForm
+same     SnubFactorTwo
+same     FoldCosine
+proved   StarLeaf
+proved   StarCenter
+proved   StarEigenspace
+proved   StarMinusOne
+proved   StarPlane
+proved   StarShift
+proved   StarClosedForm
+proved   SnubFactorTwo
+proved   FoldCosine
+star theorem (LS2): HELD (12 items compared with ec2de9a, 9 statements proved; 0 problems)
 == L4a: leanchecker replays the project's modules through the Lean kernel
 replaying AtlasProofs
 replaying AtlasProofs.KeyInequality
@@ -59,8 +90,9 @@ replaying AtlasProofs.Uniqueness
 replaying AtlasProofs.ProductForm
 replaying AtlasProofs.Basic
 replaying AtlasProofs.ConeVertices
-== L4b: export of the 13 theorems and their dependencies, checked by nanoda (which prints the 13 statements)
-export: 218869912 bytes
+replaying AtlasProofs.StarSnub
+== L4b: export of the 22 theorems and their dependencies, checked by nanoda (which prints the 22 statements)
+export: 222951899 bytes
 theorem AtlasProofs.cone_coordinates.{u_1 u_2} :
   forall {ι : Type u_1} [inst._@.AtlasProofs.ConeVertices.4085098471._hygCtx._hyg.3 : Fintype ι]
     [inst._@.AtlasProofs.ConeVertices.4085098471._hygCtx._hyg.6 : DecidableEq ι] {E : Type u_2}
@@ -290,6 +322,24 @@ theorem AtlasProofs.factor_two (M : Fin (OfNat.ofNat 4) → Fin (OfNat.ofNat 4) 
           (AtlasProofs.nu (M (OfNat.ofNat 2) (OfNat.ofNat 3)))))) :=
   _
 
+theorem AtlasProofs.star_leaf : AtlasProofs.StarLeaf := _
+
+theorem AtlasProofs.star_center : AtlasProofs.StarCenter := _
+
+theorem AtlasProofs.star_eigenspace : AtlasProofs.StarEigenspace := _
+
+theorem AtlasProofs.star_minus_one : AtlasProofs.StarMinusOne := _
+
+theorem AtlasProofs.star_plane : AtlasProofs.StarPlane := _
+
+theorem AtlasProofs.star_shift : AtlasProofs.StarShift := _
+
+theorem AtlasProofs.star_closed_form : AtlasProofs.StarClosedForm := _
+
+theorem AtlasProofs.snub_factor_two : AtlasProofs.SnubFactorTwo := _
+
+theorem AtlasProofs.fold_cosine : AtlasProofs.FoldCosine := _
+
 axiom propext {a b : Prop} : Iff a b → Eq a b
 
 axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} :
@@ -297,17 +347,17 @@ axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} :
 
 axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
 
-Checked 32213 declarations with no errors
+Checked 32483 declarations with no errors
 == L4c: the same export, checked by the Lean kernel from scratch
 Lean default kernel accepts the solution
 == L4d: axiom scan of the export (exactly propext, Classical.choice, Quot.sound)
 axioms in export.ndjson: Classical.choice, Quot.sound, propext
 axiom scan: only propext, Classical.choice, Quot.sound
 == Controls T1 and T2: tampered copies of the export (no Lean file is changed)
-T1: factor_two given the proof of T_products (term 3899072) -> /tmp/ga-lean/final2/tamper/t1.ndjson
-T2: axiom AtlasProofs.tamperedAxiom (name 192461, term 3904065) as factor_two's proof -> /tmp/ga-lean/final2/tamper/t2.ndjson
+T1: factor_two given the proof of T_products (term 3899072) -> /tmp/ga-lean/final5/tamper/t1.ndjson
+T2: axiom AtlasProofs.tamperedAxiom (name 195430, term 3979480) as factor_two's proof -> /tmp/ga-lean/final5/tamper/t2.ndjson
 
-thread 'main' (169374) panicked at src/tc.rs:955:71:
+thread 'main' (219950) panicked at src/tc.rs:955:71:
 assertion failed: self.def_eq(u, v)
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 T1 nanoda: rejected, as predicted
@@ -343,5 +393,5 @@ T2 leanchecker --from-export (no axiom list): accepted, as predicted
 axioms in t2.ndjson: AtlasProofs.tamperedAxiom, Classical.choice, Quot.sound, propext
 axiom scan: FLAGGED (not allowed: AtlasProofs.tamperedAxiom; missing: none)
 T2 axiom scan: rejected, as predicted
-== all checks done (outputs in /tmp/ga-lean/final2)
+== all checks done (outputs in /tmp/ga-lean/final5)
 check.sh exit 0
