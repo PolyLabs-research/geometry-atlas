@@ -218,6 +218,11 @@ point to them with environment variables:
   two-generator filtration on the squared points (checked against the catalogue's Hilbert series, now complete for the 12
   unsaturated shapes). The guess R_XD = R_XB/(x1...xn) fails from n = 4 on; the pieces are often the lower half of type B (the
   demicubes exactly) but not always. Characters are the next stage.
+- docs/symmetry/typeD-2-report.md: type D, stage 2 (E1, E2 held). For n odd the ideal of a half orbit is W(B_n)-stable (the two sign
+  patterns of a pair live in degrees of different parity), the odd demicubes are Shoji modules ((n+1)/2; (n-1)/2), and 18 of 27 odd
+  half orbits have exactly an exotic row's character (so, with Kato, are Shoji modules), always with lambda' + mu' = nu. For n even
+  (n = 4, 6), up to the swap (alpha; beta) <-> (beta; alpha), the half orbits match induced exotic rows exactly when nu is not very
+  even (14 of 20); the very even ones are where type D splits. The rule nu -> xi' is open.
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.

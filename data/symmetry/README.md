@@ -279,3 +279,7 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - typeD.json: PD1 (per catalogue type-D shape: the Hilbert series from the pair decomposition against the measured layer
   dimensions) and PD2 (per D_n ring set with one fork node ringed, 4 <= n <= 6: per pair size k the dimensions of the pair piece
   gr_F C[Y] by degree against x^S(R_Y/y_{S^c}) + x^{S^c}(R_Y/y_S), and the full Hilbert series). typeD_pd1_run.log, typeD_pd2_run.log.
+- typeD2.json: stage 2 (scripts/typeD_stage2.py; docs/symmetry/typeD-2-*.md). Section odd: per ring set with n = 3, 5, 7 (|Y| <= 210)
+  the graded W(B_n)-character of the half orbit's ring and the matching exotic rows; section even: per ring set with n = 4, 5, 6 the
+  multiplicities of the ring induced to W(B_n), the mixing events per pair, and the matching induced exotic rows.
+  typeD2_odd_run.log, typeD2_even_run.log.
