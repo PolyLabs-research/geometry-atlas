@@ -126,3 +126,11 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   L4 leanchecker replay, nanoda's check of the export (with its printout of the 13 statements and the three axioms), the Lean kernel on
   the same export, the axiom scan L4(d), and amendment 1's controls T1 (wrong proof: both reject) and T2 (stray axiom: nanoda and the
   scan reject, leanchecker --from-export accepts).
+
+## The two leads (scripts/leads_checks.py; docs/symmetry/leads-predictions.md, leads-report.md)
+
+- leads_checks.json: A1 (exact identities for stars with k = 1-5 leaves, symbolic cosines: T on leaves, centre and u, characteristic
+  polynomial, identity (iii)), A2 (k = 2: the -1 eigenvector and characteristic polynomial), B (exact D values; closed forms against the
+  stored minimal and characteristic polynomials), C (the actual snub graphs: theta_2 and multiplicity, eigen-field residuals, the
+  triality plane, the -1 drawings), D1 (antiprisms n = 3-12), D2 (folding A5 -> B3, E6 -> F4), D3 (20 random real stars), and the
+  path diagrams' T eigenvalues (read).
