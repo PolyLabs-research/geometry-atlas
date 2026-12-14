@@ -76,6 +76,14 @@ exact factor 2, conjugates included.
 - **Not machine-checked for every k.** Theorem (i) to (iii) for all k would be a clean Lean target, with no `sorry` and the
   statements registered as Prop definitions first. It is not done here.
 
+## Erratum (2026-12-14, found while writing the Lean statements)
+
+leads-predictions.md (v) says that merging two orthogonal leaves with cosines a and b gives the cosine √(a^2 + b^2). The merged
+leaf's cosine is (a + b)/√2, which equals √(a^2 + b^2) only when a = b.
+
+Foldings merge leaves exchanged by a diagram symmetry, so a = b there. The conclusions above, and every check, stand: B2 computed
+D directly. The correct statement is `FoldCosine` in lean/AtlasProofs/StarSnub.lean (docs/symmetry/lean-star-predictions.md).
+
 ## Read, not predicted
 
 - **Path diagrams, which are not stars, have no forced eigenvalue in general.** Eigenvalues of T:
