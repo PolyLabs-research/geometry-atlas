@@ -1,0 +1,338 @@
+{
+ "Q8": {
+  "order": 8,
+  "classes": 5,
+  "degree": 6,
+  "irreps": [
+   {
+    "dim": 1,
+    "mckay_distance": 0,
+    "first_sym_degree": 0,
+    "adjacency_eigenvalue": 6.0,
+    "laplacian_frequency": 0.0,
+    "multiplicity": 1
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 1,
+    "first_sym_degree": 1,
+    "adjacency_eigenvalue": 7.551636096324617e-16,
+    "laplacian_frequency": 5.999999999999999,
+    "multiplicity": 4
+   },
+   {
+    "dim": 1,
+    "mckay_distance": 2,
+    "first_sym_degree": 2,
+    "adjacency_eigenvalue": -1.9999999999999987,
+    "laplacian_frequency": 7.999999999999998,
+    "multiplicity": 1
+   },
+   {
+    "dim": 1,
+    "mckay_distance": 2,
+    "first_sym_degree": 2,
+    "adjacency_eigenvalue": -1.9999999999999996,
+    "laplacian_frequency": 8.0,
+    "multiplicity": 1
+   },
+   {
+    "dim": 1,
+    "mckay_distance": 2,
+    "first_sym_degree": 2,
+    "adjacency_eigenvalue": -2.0000000000000004,
+    "laplacian_frequency": 8.0,
+    "multiplicity": 1
+   }
+  ],
+  "formula_matches_spectrum": true,
+  "first_degree_equals_mckay_distance": true,
+  "frequency_rises_with_mckay_distance": true,
+  "stage1_shape": "4d-0002",
+  "stage1_degree_sequence": [
+   0,
+   1,
+   2
+  ],
+  "degree_per_frequency": [
+   0,
+   1,
+   2
+  ],
+  "matches_stage1_degrees": true
+ },
+ "2T": {
+  "order": 24,
+  "classes": 7,
+  "degree": 8,
+  "irreps": [
+   {
+    "dim": 1,
+    "mckay_distance": 0,
+    "first_sym_degree": 0,
+    "adjacency_eigenvalue": 8.0,
+    "laplacian_frequency": 0.0,
+    "multiplicity": 1
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 1,
+    "first_sym_degree": 1,
+    "adjacency_eigenvalue": 3.9999999999999964,
+    "laplacian_frequency": 4.0000000000000036,
+    "multiplicity": 4
+   },
+   {
+    "dim": 3,
+    "mckay_distance": 2,
+    "first_sym_degree": 2,
+    "adjacency_eigenvalue": 7.653442491484565e-15,
+    "laplacian_frequency": 7.999999999999992,
+    "multiplicity": 9
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 3,
+    "first_sym_degree": 3,
+    "adjacency_eigenvalue": -2.0000000000000004,
+    "laplacian_frequency": 10.0,
+    "multiplicity": 4
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 3,
+    "first_sym_degree": 3,
+    "adjacency_eigenvalue": -2.0000000000000004,
+    "laplacian_frequency": 10.0,
+    "multiplicity": 4
+   },
+   {
+    "dim": 1,
+    "mckay_distance": 4,
+    "first_sym_degree": 4,
+    "adjacency_eigenvalue": -4.0000000000000355,
+    "laplacian_frequency": 12.000000000000036,
+    "multiplicity": 1
+   },
+   {
+    "dim": 1,
+    "mckay_distance": 4,
+    "first_sym_degree": 4,
+    "adjacency_eigenvalue": -4.0000000000000355,
+    "laplacian_frequency": 12.000000000000036,
+    "multiplicity": 1
+   }
+  ],
+  "formula_matches_spectrum": true,
+  "first_degree_equals_mckay_distance": true,
+  "frequency_rises_with_mckay_distance": true,
+  "stage1_shape": "4d-0007",
+  "stage1_degree_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "degree_per_frequency": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "matches_stage1_degrees": true
+ },
+ "2O": {
+  "order": 48,
+  "classes": 8,
+  "degree": 14,
+  "irreps": [
+   {
+    "dim": 1,
+    "mckay_distance": 0,
+    "first_sym_degree": 0,
+    "adjacency_eigenvalue": 13.999999999999998,
+    "laplacian_frequency": 1.7763568394002505e-15,
+    "multiplicity": 1
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 1,
+    "first_sym_degree": 1,
+    "adjacency_eigenvalue": 8.24264068711928,
+    "laplacian_frequency": 5.75735931288072,
+    "multiplicity": 4
+   },
+   {
+    "dim": 1,
+    "mckay_distance": 6,
+    "first_sym_degree": 6,
+    "adjacency_eigenvalue": 2.000000000000006,
+    "laplacian_frequency": 11.999999999999993,
+    "multiplicity": 1
+   },
+   {
+    "dim": 3,
+    "mckay_distance": 2,
+    "first_sym_degree": 2,
+    "adjacency_eigenvalue": 1.9999999999999958,
+    "laplacian_frequency": 12.000000000000004,
+    "multiplicity": 9
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 5,
+    "first_sym_degree": 5,
+    "adjacency_eigenvalue": -0.2426406871191733,
+    "laplacian_frequency": 14.242640687119174,
+    "multiplicity": 4
+   },
+   {
+    "dim": 4,
+    "mckay_distance": 3,
+    "first_sym_degree": 3,
+    "adjacency_eigenvalue": -1.9999999999999976,
+    "laplacian_frequency": 15.999999999999998,
+    "multiplicity": 16
+   },
+   {
+    "dim": 3,
+    "mckay_distance": 4,
+    "first_sym_degree": 4,
+    "adjacency_eigenvalue": -2.0000000000000018,
+    "laplacian_frequency": 16.0,
+    "multiplicity": 9
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 4,
+    "first_sym_degree": 4,
+    "adjacency_eigenvalue": -3.9999999999999973,
+    "laplacian_frequency": 17.999999999999996,
+    "multiplicity": 4
+   }
+  ],
+  "formula_matches_spectrum": true,
+  "first_degree_equals_mckay_distance": true,
+  "frequency_rises_with_mckay_distance": false,
+  "weights": {
+   "lambda2_is_coordinates_for_ratio_in": [
+    0.39052429175127085,
+    Infinity
+   ],
+   "lambda2_threshold_closed_form": "(4 - 2 sqrt2)/3",
+   "lambda2_threshold_value": 0.3905242917512699,
+   "whole_ladder_in_mckay_order_for_ratio_in": [
+    2.2761423749152576,
+    Infinity
+   ]
+  }
+ },
+ "2I": {
+  "order": 120,
+  "classes": 9,
+  "degree": 12,
+  "irreps": [
+   {
+    "dim": 1,
+    "mckay_distance": 0,
+    "first_sym_degree": 0,
+    "adjacency_eigenvalue": 12.000000000000004,
+    "laplacian_frequency": -3.552713678800501e-15,
+    "multiplicity": 1
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 1,
+    "first_sym_degree": 1,
+    "adjacency_eigenvalue": 9.708203932499364,
+    "laplacian_frequency": 2.291796067500636,
+    "multiplicity": 4
+   },
+   {
+    "dim": 3,
+    "mckay_distance": 2,
+    "first_sym_degree": 2,
+    "adjacency_eigenvalue": 6.472135954999581,
+    "laplacian_frequency": 5.527864045000419,
+    "multiplicity": 9
+   },
+   {
+    "dim": 4,
+    "mckay_distance": 3,
+    "first_sym_degree": 3,
+    "adjacency_eigenvalue": 3.0000000000000053,
+    "laplacian_frequency": 8.999999999999995,
+    "multiplicity": 16
+   },
+   {
+    "dim": 5,
+    "mckay_distance": 4,
+    "first_sym_degree": 4,
+    "adjacency_eigenvalue": -2.032729174293108e-15,
+    "laplacian_frequency": 12.000000000000002,
+    "multiplicity": 25
+   },
+   {
+    "dim": 6,
+    "mckay_distance": 5,
+    "first_sym_degree": 5,
+    "adjacency_eigenvalue": -2.0000000000000027,
+    "laplacian_frequency": 14.000000000000004,
+    "multiplicity": 36
+   },
+   {
+    "dim": 3,
+    "mckay_distance": 6,
+    "first_sym_degree": 6,
+    "adjacency_eigenvalue": -2.472135954999578,
+    "laplacian_frequency": 14.472135954999578,
+    "multiplicity": 9
+   },
+   {
+    "dim": 4,
+    "mckay_distance": 6,
+    "first_sym_degree": 6,
+    "adjacency_eigenvalue": -2.9999999999999925,
+    "laplacian_frequency": 14.999999999999993,
+    "multiplicity": 16
+   },
+   {
+    "dim": 2,
+    "mckay_distance": 7,
+    "first_sym_degree": 7,
+    "adjacency_eigenvalue": -3.708203932499366,
+    "laplacian_frequency": 15.708203932499366,
+    "multiplicity": 4
+   }
+  ],
+  "formula_matches_spectrum": true,
+  "first_degree_equals_mckay_distance": true,
+  "frequency_rises_with_mckay_distance": true,
+  "stage1_shape": "4d-0020",
+  "stage1_degree_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   6,
+   7
+  ],
+  "degree_per_frequency": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   6,
+   7
+  ],
+  "matches_stage1_degrees": true
+ }
+}

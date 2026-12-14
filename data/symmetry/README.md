@@ -154,3 +154,14 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - ladder_eigenspaces.parquet: per shape and rung (every distinct frequency): frequency, multiplicity, lowest layer, degree, pure,
   beyond-cap flag, supported layers, energy in every layer, coverage.
 - ladder_checks.json: verdicts L1-L4 and the read-only summaries. ladder_run.log: the run's progress lines and summary.
+
+## The ladder, stage 2 (scripts/ladder2_data.py, scripts/mckay_ladder.py; docs/symmetry/ladder2-predictions.md, ladder2-report.md)
+- ladder2_shapes.parquet: per shape whose group has at most 51,840 elements (266): group, construction, corners, conjugacy
+  classes, ring symmetry, saturation and top layer, the N1 control flags, eigenspace counts (irreducible, reducible rungs),
+  representations found, N2 failures (JSON: dimension, copies on the corners, copy layers, fake degrees, rungs), N3 failures.
+- ladder2_eigenspaces.parquet: per shape and rung (9,129): frequency, multiplicity, <chi, chi>, supported layers, pure, and for
+  irreducible eigenspaces the copies on the corners, copy layers, fake degrees (Molien) and the N2/N3 verdicts.
+- ladder2_checks.json: verdicts N1-N3 and the read-only summaries. ladder2_run.log: the run's progress lines and summary.
+- mckay_ladder.json: for Q8, 2T, 2O, 2I (16-cell, 24-cell, 288-cell, 600-cell): every irreducible representation's dimension,
+  McKay distance, first Sym^k degree, block eigenvalue, frequency and multiplicity; the checks; for 2O the weight-ratio ranges
+  where lambda_2 is the coordinates and where the whole ladder is in McKay order.
