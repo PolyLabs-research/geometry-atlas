@@ -203,3 +203,16 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   every predicted layer carries energy (X2), whether the eigenvalue was isolated exactly, and m_i; summary with X1, X2 and the F4
   flip check X3. exponent_law_run.log: the run's output.
 - lean_check.log: now the full check of 26 Lean theorems, including the four exponent-law lemmas.
+
+## The ladder, stage 7: why degree orders the ladder (scripts/ladder7_data.py; docs/symmetry/ladder7-*.md)
+- ladder7_shapes.parquet: per catalogue shape (373):
+  - delta, alpha, the vertex figure's moments mu_1..mu_14 and its design strength t_v;
+  - F_k = delta(1 - P_k(alpha)) and the spread V_k, sigma_k from the vertex figure (k = 0..14);
+  - the graph-side first and second moments and the zonal-harmonic residuals (k = 1..8);
+  - for shapes with at most 1,000 corners, the degree-k spectral measure's weights, mean and variance;
+  - the stabilizer's structure (rings, components of J, H_R, transitivity, type and d2 of W_J);
+  - for one-orbit shapes with at most 2,000 corners, the number of stabilizer orbits and the orbital algebra's commutator.
+- ladder7_pairs.parquet: every pair of stage 6's representations with lowest copy layers b < b2 <= 14 (27,625): both lowest
+  frequencies, whether the degree bands F +- 2 sigma are separated, and whether the pair is inverted.
+- ladder7_checks.json: verdicts V0-V6 and the read items. ladder7_run.log: the run's output.
+

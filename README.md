@@ -23,13 +23,16 @@ A plain-language account, with every study's outcome, is on the website:
   invariant the ring symmetries fix, with its energy in exactly those degree layers. The proof is on paper from Theorem A,
   Solomon's theorem, averaging and Schur orthogonality. General position comes from Vandermonde lemmas in Lean (types A,
   B, D, every corner) and from exact certificates over Q, Q(√2) and Q(√5) (E6 to E8, F4, H3, H4).
-- **The ladder above λ₂** (stages 1 to 6, docs/symmetry/ladder-report.md to ladder6-report.md).
+- **The ladder above λ₂** (stages 1 to 7, docs/symmetry/ladder-report.md to ladder7-report.md).
   - In type A the graded functions on the corners are the cohomology of a Springer fibre (Garsia–Procesi). This predicts
     every representation in every degree, in all 155 shapes.
   - Beyond type A, by Carrell's theorem, each mismatch proves that H\*(B) → H\*(B_u) is not onto. Such classes were
     found in E6, E7, E8 and type D.
   - Unexpected purity is mostly a coincidence of the uniform shape.
-  - Polynomial degree orders the rungs best (median Kendall τ 0.977).
+  - Polynomial degree orders the rungs best (median Kendall τ 0.977). Stage 7 says why: on every uniform polytope the
+    degree-k harmonics vibrate on average at exactly δ(1 − P_k(α)), the sphere's Funk–Hecke multiplier at the edge angle. The
+    vertex figure's distance from a spherical design sets the spread (zero up to its design strength: exact rungs). Inversions
+    occur only between overlapping degree bands (0 of 4,747 separated pairs inverted).
 - **Galois twins** ([docs/symmetry/galois-report.md](docs/symmetry/galois-report.md); the page
   [docs/symmetry/galois-twins.html](docs/symmetry/galois-twins.html) also opens on the
   [website](https://polylabs-research.net/assets/geometry-atlas/galois-twins.html)).
@@ -138,6 +141,14 @@ A plain-language account, with every study's outcome, is on the website:
 - docs/symmetry/ladder5-report.md: the ladder, stage 5, the purity puzzle (both predictions failed narrowly). 86 of the 89 vibrations that were purer than expected blend as soon as the corners move or the edges are reweighted, so their purity is a coincidence of the uniform shape. The exceptions are structure: in E6 with rings 1, 2, 5 one vibration is a joint eigenvector of all edge operators; in F4 with rings 1, 3 a degeneracy between two representations survives every weighting.
 - docs/symmetry/ladder6-report.md: the ladder, stage 6, the order problem (2 of 3 held). The coordinate representation has the smallest reflection Casimir (h) in all 15 groups; a trace formula gives every representation's mean frequency exactly. Polynomial degree on the corners orders the rungs best (median Kendall tau 0.98, best in 220 of 266 shapes); group Casimirs order rung 2 exactly in types A and E6 (128 of 128 shapes) but fail where Galois twins or two reflection lengths exist (H3, H4, B, F4).
 - docs/symmetry/exponent-law.md and exponent-law-report.md: the exponent law PROVED (4 of 4 held). For every catalogue shape the slowest vibration, as polynomials in the corner coordinates, has degree exactly the r'-th even exponent of the group, with energy in exactly those layers. Proof: Theorem A + Solomon's theorem + averaging + Schur orthogonality; general position by Vandermonde for types A, B, D (Lean, no sorry) and by exact certificates over Q, Q(sqrt2), Q(sqrt5) for E6-E8, F4, H3, H4; no accidental zeros at unit weights by exact gcds and Sturm counts.
+- docs/symmetry/ladder7-report.md: the ladder, stage 7, why degree orders the ladder (5 of 7 held). Proved: the mean law
+  (degree-k harmonics have mean frequency delta(1 - P_k(alpha)) on every uniform polytope), the spread law (variance =
+  delta^2 sum a_{k,m}(alpha) mu_m from the vertex figure's moments, by Gegenbauer's addition formula), exactness iff zero spread
+  (so a vertex figure that is a t-design gives exact rungs up to degree t: the 600-cell's first six, the Gosset polytopes'),
+  and lambda_2 <= delta(1 - alpha) with equality exactly for the 92 one-orbit shapes. Failed and kept: 'no special angles'
+  (cross-polytopes, tetrahedron, cube and icosahedron are exact beyond their design strength because a Gegenbauer factor
+  vanishes at their edge angle) and 'no accidental 2-designs' (B6 and B8 ringed at the middle weight, a family: n = 2k).
+  All 46 complete ladders are Gelfand pairs; separated degree bands never invert.
 
 ## Running
 
