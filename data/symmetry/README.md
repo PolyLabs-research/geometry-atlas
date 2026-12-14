@@ -283,3 +283,10 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   the graded W(B_n)-character of the half orbit's ring and the matching exotic rows; section even: per ring set with n = 4, 5, 6 the
   multiplicities of the ring induced to W(B_n), the mixing events per pair, and the matching induced exotic rows.
   typeD2_odd_run.log, typeD2_even_run.log.
+- typeD3.json: stage 3 (scripts/typeD_stage3.py; docs/symmetry/typeD-3-*.md). Section odd: per ring set (T1 in-sample, T2 out of
+  sample) the rule's maximal set M(nu), the computed top degree and top piece, and the matching exotic rows; section even: per ring
+  set (T3, T4) M(nu), the matching induced rows, and for very even nu (T5) the top dimension and the tau-asymmetric classes; section
+  even_top_read: the refined top-degree statement for all 40 even ring sets. Run logs typeD3_odd_run.log, typeD3_even_run.log,
+  typeD3_even_top_read.log.
+- exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
+  exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).

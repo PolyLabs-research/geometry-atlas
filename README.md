@@ -223,6 +223,12 @@ point to them with environment variables:
   half orbits have exactly an exotic row's character (so, with Kato, are Shoji modules), always with lambda' + mu' = nu. For n even
   (n = 4, 6), up to the swap (alpha; beta) <-> (beta; alpha), the half orbits match induced exotic rows exactly when nu is not very
   even (14 of 20); the very even ones are where type D splits. The rule nu -> xi' is open.
+- docs/symmetry/typeD-3-report.md: type D, stage 3 (T1-T3 held, T4 15/20 and T5 11/13 FAILED, kept). The rule: among the orbits
+  xi' = (lambda'; mu') with lambda' + mu' = nu, take those with the largest b(xi') not exceeding 2n(nu) + floor(n/2) (the lower
+  half's top degree). For odd n it gives the top degree and top piece exactly and decides when the ring is a Shoji module (55 of
+  55 ring sets, 28 out of sample at n = 7 and 9, including predicted three-way ties). For even n it gives the top degree and top
+  dimension in 40 of 40 (swap classes identified, self-swaps halved), but below the top the ring is not always a restricted Shoji
+  module ((5,2,1), (6,1,1) at n = 8), and very even (6,2) has a mixed maximal set.
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.
