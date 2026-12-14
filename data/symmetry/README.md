@@ -182,3 +182,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   Hilbert series, measured layers, match, first degree of difference.
 - ladder4_checks.json: verdicts S1, S2 and the read-only summaries (matches by type and variant, B shapes matched by SO/Sp/both/
   neither, F4 by orientation).
+
+## The ladder, stage 5 (scripts/ladder5_data.py; docs/symmetry/ladder5-predictions.md, ladder5-report.md)
+- ladder5_results.parquet: per target vibration (the 89 pure ones of stage 2), test (a: unequal ring values; b: unequal edge
+  weights) and seed (1-3): frequency, multiplicity, copy layers at the uniform corner and after the change, supported layers,
+  beyond-cap flag, blend, pure, irreducible (b), smallest copy-layer share, ring values or edge weights used. 1,056 rows.
+- ladder5_checks.json: verdicts P1, P2 and the read-only summaries. ladder5_run.log: the run's progress lines.
