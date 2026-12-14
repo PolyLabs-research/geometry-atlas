@@ -119,3 +119,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - structure_checks.json (rerun after amendment 1): P1 (exact key inequality over all of W), P2 (edges and facets at 30 scan points per group;
   facet count failed at 9 near-wall points), P3 (Proposition 6.3 near the walls). structure_checks_firstrun.json: the first run's log rows
   (it crashed on B5 before writing output).
+
+## Lean as a second check (lean/check.sh; docs/symmetry/lean-predictions.md, lean-report.md)
+
+- lean_check.log: the final run of lean/check.sh: L1 build, L3 axioms of the 13 theorems, L2 statement comparison with commit 311141d,
+  L4 leanchecker replay, nanoda's check of the export (with its printout of the 13 statements and the three axioms), the Lean kernel on
+  the same export, and the control N1 (sorryAx listed, nanoda refuses).

@@ -86,10 +86,14 @@ builds its tables, checks them a second way, and is judged against the predictio
 - docs/symmetry/snubs-report.md: Winter's Question 3.20 answered in dimensions up to 4 (Theorem D of the note): every irreducible convex uniform polytope of dimension <= 4 is combinatorially equivalent to a theta2-spectral polytope. Exact certificates for the snub cube (theta2 = 1 + sqrt7), the snub dodecahedron (phi + sqrt(6 + sqrt5)) and the snub 24-cell (2 + 2 sqrt7), the {p}x{p} duoprisms, Theorem A and the grand antiprism, with the Conway-Guy/Moller classification (4 of 4 held); none of the uniform snubs is itself theta2-spectral.
 - docs/symmetry/rankd-report.md: the closed form of Izmestiev's matrix in every rank d >= 3 (note's Proposition 6.3): per-corner total T_ij = 2^(d-1)/(d-2)! * prod_{k not in {i,j}} a_k/b_k / |det(s_m p)|, checked to 1.4e-14 at 44 points of 11 groups of rank 4-6 (incl. E6) and in rank 3; explicit weights c = T/nu make every such orbit polytope the slowest drawing (Corollary 6.4); plain weights are in that family only in rank 3 and for D4. 3 of 4 held: the rank-3 control FAILED (the formula holds there too; kept).
 - docs/symmetry/structure-report.md: hypotheses (E) and (H) PROVED (note's Proposition 5.2): for every point p of the open chamber, <p - wp, v> >= 2 (v = sum omega_k/a_k) with equality exactly at simple reflections; the tangent cone of conv(W+ p) is cut out by 2d explicit half-spaces with extreme rays r_ij^(+-1)p - p; so the edges are G+ and the facets are the reflection simplices and the parabolic orbit cells, independent of p. Exact check of the key inequality over all of W (up to 3,840 elements); edges right at 300 scan points incl. near the walls; the registered floating-point facet count FAILED twice near the walls (Qhull), kept.
+- docs/symmetry/lean-report.md: Lean 4 (with mathlib) as a second check of the note's proofs (5 of 5 held, and the control): 13 statements registered before any proof and proved in lean/: the tangent cone and its vertices (Proposition 5.2(ii)), the key inequality given that reduced words give positive roots (5.2(i)), Lemma 3.3 and Proposition 4.1(i), and the algebra from Proposition 6.3 to the factor 2 (Corollary 6.5). Only the three standard axioms are used. Lean's kernel and the independent checker nanoda accept the proofs and everything they depend on (32,213 declarations), and a false statement proved by `sorry` is rejected. No error was found in the note; two divisions it left unjustified (m_i >= 1, b_k > 0) are now justified in its text.
 
 ## Running
 
 `uv sync`, then the commands in each report, one process at a time.
+
+The Lean proofs are in `lean/`: with [elan](https://github.com/leanprover/elan) installed, run `lake exe cache get` in
+`lean/` once, then `lean/check.sh` (about 80 seconds; leanchecker needs up to ~20 GB of memory).
 
 Three scripts read large files that are not in the repository. Put them (or links to them) under `data/external/`, or
 point to them with environment variables:
@@ -104,8 +108,8 @@ point to them with environment variables:
 
 Copyright 2026 PolyLabs Research.
 
-- **Code** is under the [Apache License 2.0](LICENSE): `atlas/`, `scripts/` (the page templates included) and the
-  JavaScript in the pages under `docs/`.
+- **Code** is under the [Apache License 2.0](LICENSE): `atlas/`, `scripts/` (the page templates included), `lean/`, and
+  the JavaScript in the pages under `docs/`.
 - **Everything else** is under [Creative Commons Attribution 4.0](LICENSE-CC-BY-4.0): the route, the predictions and
   reports, the pages, the note, and the data in `data/` and `out/`. Credit "PolyLabs Research, geometry-atlas" with a
   link to this repository.

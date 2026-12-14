@@ -303,7 +303,7 @@ $\sum_{q\in N_i}\phi^*(q)=m_ip^*-2m_ia_i\pi(n_i)$. Expanding $p^*$ in the basis 
 \[
 \kappa\,\beta_i=2c_i'm_ia_i\quad(i\in R),\qquad\text{where }\kappa=c_0+\sum_lc_l'm_l.
 \]
-As $a_i\ne0$, every solution has $c_i'=\kappa\beta_i/(2m_ia_i)$ and $c_0=\kappa\bigl(1-\sum_l\beta_l/(2a_l)\bigr)$. So the solutions
+As $a_i\ne0$ and $m_i\ge1$ ($s_ix_0\in N_i$), every solution has $c_i'=\kappa\beta_i/(2m_ia_i)$ and $c_0=\kappa\bigl(1-\sum_l\beta_l/(2a_l)\bigr)$. So the solutions
 form the line spanned by $\kappa=1$.
 \end{proof}
 
@@ -598,7 +598,8 @@ edges of $r_{12}$ and $r_{34}$. The reason is a closed form for Izmestiev's matr
 Let $W$ have rank $d\ge3$, $p\in\operatorname{int}\Ch$ and $Q=\conv(W^+p)$, and let $\Delta=\conv(s_1p,\dots,s_dp)$. Then for each pair
 $i<j$ the polar face of the edge $s_ips_jp$ of $\conv(W^-p)$ is the simplex with vertices $y_\Delta$ (the polar point of $\Delta$)
 and $\omega_k/b_k$, $k\notin\{i,j\}$, if $m_{ij}\ge3$, and the union of this simplex with its image under $r_{ij}$ if $m_{ij}=2$. Let $T_{ij}$ be the sum of the entries of $H(Q)$ over the edges of type $ij$ at a
-vertex, and let $a_i=\langle p,n_i\rangle$ and $b_i=\langle p,\omega_i\rangle$. Then
+vertex, and let $a_i=\langle p,n_i\rangle$ and $b_i=\langle p,\omega_i\rangle$ (both positive: $p=\sum_la_l\omega_l$, and
+$\Gamma=C^{-1}$ is entrywise positive). Then
 \[
 T_{ij}=\frac{2^{d-1}}{(d-2)!}\,\frac{\prod_{k\notin\{i,j\}}a_k/b_k}{|\det(s_1p,\dots,s_dp)|}.
 \]
@@ -776,6 +777,13 @@ The scripts are in \texttt{scripts/}:
 \end{itemize}
 The reports are in \texttt{docs/symmetry/}. Every check was registered in writing before its code was run. Failures of
 registered checks are recorded there; none affects the statements above.
+
+\noindent Parts of the argument are also proved in Lean~4 with mathlib (\texttt{lean/}, run by \texttt{lean/check.sh}):
+Proposition~\ref{prop:structure}(i), given that the roots $\beta_t$ of a reduced word are positive; the change of coordinates and
+the vertices of $P_p$ in (ii); Lemma~\ref{lem:unique} and Proposition~\ref{prop:closed}(i), given the identity from
+Lemma~\ref{lem:reduce}; and the algebra from the formula of Proposition~\ref{prop:product} to Corollary~\ref{cor:factor2}. The
+proofs use only the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and both Lean's kernel and the
+independent checker nanoda accept them.
 
 \section{Open questions}
 \begin{enumerate}

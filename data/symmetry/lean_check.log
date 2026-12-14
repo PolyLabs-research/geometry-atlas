@@ -1,0 +1,310 @@
+== L1: build (no sorry may remain)
+⚠ [9047/9053] Replayed AtlasProofs.Basic
+warning: AtlasProofs/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9048/9053] Replayed AtlasProofs.ConeVertices
+warning: AtlasProofs/ConeVertices.lean:94:0: automatically included section variable(s) unused in theorem `AtlasProofs.two_le_card_supp`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9050/9053] Replayed AtlasProofs.Uniqueness
+warning: AtlasProofs/Uniqueness.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9051/9053] Replayed AtlasProofs.ProductForm
+warning: AtlasProofs/ProductForm.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (9053 jobs).
+== L3: axioms of the 13 theorems (only propext, Classical.choice, Quot.sound allowed)
+'AtlasProofs.cone_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.two_le_card_supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.extreme_point_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.control_sign_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.example_A3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.sub_act_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.key_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.row_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.equal_edge_entries_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.T_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.T_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasProofs.flip_symmetry' depends on axioms: [propext]
+'AtlasProofs.factor_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+L3 held
+== L2: statements and definitions unchanged since the registration commit
+same     cone_coordinates
+same     two_le_card_supp
+same     extreme_point_support
+same     control_sign_needed
+same     example_A3
+same     sub_act_eq
+same     key_inequality
+same     row_eq_zero_iff
+same     equal_edge_entries_iff
+same     T_eq
+same     T_products
+same     flip_symmetry
+same     factor_two
+same     refl
+same     act
+same     supp
+same     coneSection
+same     T
+same     coxA4
+same     coxB4
+same     coxF4
+same     nu
+L2 HELD: 13 statements and 9 definitions compared with 311141d, 0 differ
+== L4a: leanchecker replays the project's modules through the Lean kernel
+replaying AtlasProofs
+replaying AtlasProofs.KeyInequality
+replaying AtlasProofs.Uniqueness
+replaying AtlasProofs.ProductForm
+replaying AtlasProofs.Basic
+replaying AtlasProofs.ConeVertices
+== L4b: export of the 13 theorems and their dependencies, checked by nanoda (which prints the 13 statements)
+export: 218869912 bytes
+theorem AtlasProofs.cone_coordinates.{u_1 u_2} :
+  forall {ι : Type u_1} [inst._@.AtlasProofs.ConeVertices.4085098471._hygCtx._hyg.3 : Fintype ι]
+    [inst._@.AtlasProofs.ConeVertices.4085098471._hygCtx._hyg.6 : DecidableEq ι] {E : Type u_2}
+    [inst._@.AtlasProofs.ConeVertices.4085098471._hygCtx._hyg.10 : NormedAddCommGroup E]
+    [inst._@.AtlasProofs.ConeVertices.4085098471._hygCtx._hyg.13 : InnerProductSpace Real E]
+    (n «ω» : ι → E) (a : ι → Real),
+  (forall (k : ι), LT.lt (OfNat.ofNat 0) (a k)) → (forall (v : E),
+  (forall (k : ι), Eq (Inner.inner Real (n k) v) (HDiv.hDiv (OfNat.ofNat 1) (a k))) → (forall (j k : ι),
+    Eq (Inner.inner Real (n j) («ω» k)) (ite (Eq j k) (OfNat.ofNat 1) (OfNat.ofNat 0))) →
+  (forall (z : ι → Real),
+  Iff
+    (And
+      (forall (k : ι),
+      LE.le (Inner.inner Real (Finset.sum Finset.univ (fun (j : ι) => HSMul.hSMul (z j) (n j))) («ω» k))
+        (OfNat.ofNat 0))
+      (forall (m : ι),
+      LE.le
+        (Inner.inner Real (Finset.sum Finset.univ (fun (j : ι) => HSMul.hSMul (z j) (n j)))
+          (AtlasProofs.refl (n m) v)) (OfNat.ofNat 0)))
+    (And (forall (k : ι), LE.le (OfNat.ofNat 0) (Neg.neg (z k)))
+      (forall (m : ι),
+      LE.le
+        (Matrix.mulVec (DFunLike.coe Matrix.of (fun (i j : ι) => Inner.inner Real (n i) (n j))) (Neg.neg z)
+          m)
+        (HMul.hMul (HDiv.hDiv (a m) (OfNat.ofNat 2))
+          (Finset.sum Finset.univ (fun (k : ι) => HDiv.hDiv (Neg.neg (z k)) (a k)))))))) :=
+  _
+
+theorem AtlasProofs.two_le_card_supp.{u_1} :
+  forall {ι : Type u_1} [inst._@.AtlasProofs.ConeVertices.3004749798._hygCtx._hyg.3 : Fintype ι]
+    [inst._@.AtlasProofs.ConeVertices.3004749798._hygCtx._hyg.6 : DecidableEq ι] (C : Matrix ι ι Real)
+    (a : ι → Real),
+  (forall (k : ι), LT.lt (OfNat.ofNat 0) (a k)) → (forall (i : ι), Eq (C i i) (OfNat.ofNat 1)) →
+  (forall {u : ι → Real},
+  Membership.mem (AtlasProofs.coneSection C a) u → LE.le (OfNat.ofNat 2)
+    (Finset.card (AtlasProofs.supp u))) :=
+  _
+
+theorem AtlasProofs.extreme_point_support.{u_1} :
+  forall {ι : Type u_1} [inst._@.AtlasProofs.ConeVertices.2489299026._hygCtx._hyg.3 : Fintype ι]
+    [inst._@.AtlasProofs.ConeVertices.2489299026._hygCtx._hyg.6 : DecidableEq ι] (C : Matrix ι ι Real)
+    (a : ι → Real),
+  (forall (k : ι), LT.lt (OfNat.ofNat 0) (a k)) → (forall (i : ι), Eq (C i i) (OfNat.ofNat 1)) →
+  (forall (i j : ι), Ne i j → LE.le (C i j) (OfNat.ofNat 0)) → (forall {u : ι → Real},
+  Membership.mem (Set.extremePoints Real (AtlasProofs.coneSection C a)) u → Exists
+    (fun (i : ι) =>
+    Exists
+      (fun (j : ι) =>
+      And (Ne i j)
+        (And (Eq (AtlasProofs.supp u) (Insert.insert i (Singleton.singleton j)))
+          (Or (Eq (Matrix.mulVec C u i) (a i)) (Eq (Matrix.mulVec C u j) (a j))))))) :=
+  _
+
+theorem AtlasProofs.control_sign_needed :
+  And
+    (Membership.mem
+      (Set.extremePoints Real
+        (AtlasProofs.coneSection
+          (fun (i j : Fin (OfNat.ofNat 3)) =>
+          ite (Eq i j) (OfNat.ofNat 1) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 4)))
+          (fun (x._@.AtlasProofs.ConeVertices.229445655._hygCtx._hyg.53 : Fin (OfNat.ofNat 3)) =>
+          OfNat.ofNat 1)))
+      (fun (x._@.AtlasProofs.ConeVertices.229445655._hygCtx._hyg.63 : Fin (OfNat.ofNat 3)) =>
+      HDiv.hDiv (OfNat.ofNat 2) (OfNat.ofNat 3)))
+    (Eq
+      (Finset.card
+        (AtlasProofs.supp
+          (fun (x._@.AtlasProofs.ConeVertices.229445655._hygCtx._hyg.63 : Fin (OfNat.ofNat 3)) =>
+          HDiv.hDiv (OfNat.ofNat 2) (OfNat.ofNat 3)))) (OfNat.ofNat 3)) :=
+  _
+
+theorem AtlasProofs.example_A3 :
+  Membership.mem
+    (Set.extremePoints Real
+      (AtlasProofs.coneSection
+        (DFunLike.coe Matrix.of
+          (Matrix.vecCons
+            (Matrix.vecCons (OfNat.ofNat 1)
+              (Matrix.vecCons (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 2))
+                (Matrix.vecCons (OfNat.ofNat 0) Matrix.vecEmpty)))
+            (Matrix.vecCons
+              (Matrix.vecCons (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 2))
+                (Matrix.vecCons (OfNat.ofNat 1)
+                  (Matrix.vecCons (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 2)) Matrix.vecEmpty)))
+              (Matrix.vecCons
+                (Matrix.vecCons (OfNat.ofNat 0)
+                  (Matrix.vecCons (HDiv.hDiv (Neg.neg (OfNat.ofNat 1)) (OfNat.ofNat 2))
+                    (Matrix.vecCons (OfNat.ofNat 1) Matrix.vecEmpty))) Matrix.vecEmpty))))
+        (fun (x._@.AtlasProofs.ConeVertices.229445655._hygCtx._hyg.53 : Fin (OfNat.ofNat 3)) =>
+        OfNat.ofNat 1)))
+    (Matrix.vecCons (HDiv.hDiv (OfNat.ofNat 4) (OfNat.ofNat 3))
+      (Matrix.vecCons (HDiv.hDiv (OfNat.ofNat 2) (OfNat.ofNat 3))
+        (Matrix.vecCons (OfNat.ofNat 0) Matrix.vecEmpty))) :=
+  _
+
+theorem AtlasProofs.sub_act_eq.{u_1 u_2} :
+  forall {E : Type u_1} [inst._@.AtlasProofs.KeyInequality.4197534841._hygCtx._hyg.3 : NormedAddCommGroup E]
+    [inst._@.AtlasProofs.KeyInequality.4197534841._hygCtx._hyg.6 : InnerProductSpace Real E] {ι : Type u_2}
+    (n : ι → E) (p : E) (w : List ι),
+  Eq (HSub.hSub p (AtlasProofs.act n w p))
+    (Finset.sum Finset.univ
+      (fun (t : Fin (List.length w)) =>
+      HSMul.hSMul (HMul.hMul (OfNat.ofNat 2) (Inner.inner Real p (n (GetElem.getElem w t _))))
+        (AtlasProofs.act n (List.take (Fin.val t) w) (n (GetElem.getElem w t _))))) :=
+  _
+
+theorem AtlasProofs.key_inequality.{u_1 u_2} :
+  forall {E : Type u_1} [inst._@.AtlasProofs.KeyInequality.1999917637._hygCtx._hyg.3 : NormedAddCommGroup E]
+    [inst._@.AtlasProofs.KeyInequality.1999917637._hygCtx._hyg.6 : InnerProductSpace Real E] {ι : Type u_2}
+    [inst._@.AtlasProofs.KeyInequality.1999917637._hygCtx._hyg.13 : Fintype ι] (n : ι → E) (p v : E),
+  (forall (k : ι), LT.lt (OfNat.ofNat 0) (Inner.inner Real p (n k))) → (forall (k : ι),
+    Eq (Inner.inner Real (n k) v) (HDiv.hDiv (OfNat.ofNat 1) (Inner.inner Real p (n k)))) →
+  (forall (w : List ι),
+  Ne w List.nil → (forall (t : Fin (List.length w)),
+    Exists
+      (fun (c : ι → Real) =>
+      And (forall (k : ι), LE.le (OfNat.ofNat 0) (c k))
+        (And (Exists (fun (k : ι) => LT.lt (OfNat.ofNat 0) (c k)))
+          (Eq (AtlasProofs.act n (List.take (Fin.val t) w) (n (GetElem.getElem w t _)))
+            (Finset.sum Finset.univ (fun (k : ι) => HSMul.hSMul (c k) (n k))))))) →
+  And (LE.le (OfNat.ofNat 2) (Inner.inner Real (HSub.hSub p (AtlasProofs.act n w p)) v))
+    (Iff (Eq (Inner.inner Real (HSub.hSub p (AtlasProofs.act n w p)) v) (OfNat.ofNat 2))
+      (Eq (List.length w) (OfNat.ofNat 1)))) :=
+  _
+
+theorem AtlasProofs.row_eq_zero_iff.{u_1 u_2} :
+  forall {V : Type u_1} [inst._@.AtlasProofs.Uniqueness.1844381596._hygCtx._hyg.3 : AddCommGroup V]
+    [inst._@.AtlasProofs.Uniqueness.1844381596._hygCtx._hyg.6 : Module Real V] {R : Type u_2}
+    [inst._@.AtlasProofs.Uniqueness.1844381596._hygCtx._hyg.13 : Fintype R] (e : R → V),
+  LinearIndependent Real e → (forall (β a m : R → Real),
+  (forall (i : R), Ne (a i) (OfNat.ofNat 0)) → (forall (i : R), Ne (m i) (OfNat.ofNat 0)) → (forall (c0 :
+      Real) (c' : R → Real),
+  Iff
+    (Eq
+      (HAdd.hAdd (HSMul.hSMul c0 (Finset.sum Finset.univ (fun (j : R) => HSMul.hSMul (β j) (e j))))
+        (Finset.sum Finset.univ
+          (fun (i : R) =>
+          HSMul.hSMul (c' i)
+            (HSub.hSub (HSMul.hSMul (m i) (Finset.sum Finset.univ (fun (j : R) => HSMul.hSMul (β j) (e j))))
+              (HSMul.hSMul (HMul.hMul (HMul.hMul (OfNat.ofNat 2) (m i)) (a i)) (e i)))))) (OfNat.ofNat 0))
+    (Exists
+      (fun (κ : Real) =>
+      And
+        (forall (i : R),
+        Eq (c' i) (HDiv.hDiv (HMul.hMul κ (β i)) (HMul.hMul (HMul.hMul (OfNat.ofNat 2) (m i)) (a i))))
+        (Eq c0
+          (HMul.hMul κ
+            (HSub.hSub (OfNat.ofNat 1)
+              (Finset.sum Finset.univ
+                (fun (l : R) => HDiv.hDiv (β l) (HMul.hMul (OfNat.ofNat 2) (a l))))))))))) :=
+  _
+
+theorem AtlasProofs.equal_edge_entries_iff.{u_1} :
+  forall {R : Type u_1} [inst._@.AtlasProofs.Uniqueness.1162303145._hygCtx._hyg.3 : Fintype R]
+    [inst._@.AtlasProofs.Uniqueness.1162303145._hygCtx._hyg.6 : DecidableEq R]
+    [inst._@.AtlasProofs.Uniqueness.1162303145._hygCtx._hyg.9 : Nonempty R] (S : Matrix R R Real),
+  IsUnit (Matrix.det S) → (forall (a m β : R → Real),
+  (forall (i : R), LT.lt (OfNat.ofNat 0) (a i)) → (forall (i : R), LT.lt (OfNat.ofNat 0) (m i)) →
+  (forall (i : R), LT.lt (OfNat.ofNat 0) (β i)) → Eq (Matrix.mulVec S β) a → Iff
+    (Exists
+      (fun (c : Real) =>
+      forall (i : R),
+      Eq (HDiv.hDiv (β i) (HMul.hMul (HMul.hMul (OfNat.ofNat 2) (m i)) (a i))) c))
+    (Exists
+      (fun (μ : Real) => Eq (Matrix.mulVec (HMul.hMul S (Matrix.diagonal m)) a) (HSMul.hSMul μ a)))) :=
+  _
+
+theorem AtlasProofs.T_eq.{u_1} :
+  forall {ι : Type u_1} [inst._@.AtlasProofs.ProductForm.3922131576._hygCtx._hyg.3 : Fintype ι]
+    [inst._@.AtlasProofs.ProductForm.3922131576._hygCtx._hyg.6 : DecidableEq ι] (K : Real)
+    (a b : ι → Real),
+  (forall (k : ι), Ne (a k) (OfNat.ofNat 0)) → (forall (i : ι), Ne (b i) (OfNat.ofNat 0)) → (forall {i
+      j :
+      ι},
+  Ne i j → Eq (AtlasProofs.T K a b i j)
+    (HMul.hMul (HMul.hMul K (Finset.prod Finset.univ (fun (k : ι) => HDiv.hDiv (a k) (b k))))
+      (HMul.hMul (HDiv.hDiv (b i) (a i)) (HDiv.hDiv (b j) (a j))))) :=
+  _
+
+theorem AtlasProofs.T_products (K : Real) (a b : Fin (OfNat.ofNat 4) → Real) :
+  And
+    (Eq
+      (HMul.hMul (AtlasProofs.T K a b (OfNat.ofNat 0) (OfNat.ofNat 1))
+        (AtlasProofs.T K a b (OfNat.ofNat 2) (OfNat.ofNat 3)))
+      (HMul.hMul (AtlasProofs.T K a b (OfNat.ofNat 0) (OfNat.ofNat 2))
+        (AtlasProofs.T K a b (OfNat.ofNat 1) (OfNat.ofNat 3))))
+    (Eq
+      (HMul.hMul (AtlasProofs.T K a b (OfNat.ofNat 0) (OfNat.ofNat 2))
+        (AtlasProofs.T K a b (OfNat.ofNat 1) (OfNat.ofNat 3)))
+      (HMul.hMul (AtlasProofs.T K a b (OfNat.ofNat 0) (OfNat.ofNat 3))
+        (AtlasProofs.T K a b (OfNat.ofNat 1) (OfNat.ofNat 2)))) :=
+  _
+
+theorem AtlasProofs.flip_symmetry :
+  And
+    (forall (i j : Fin (OfNat.ofNat 4)),
+    Eq (AtlasProofs.coxA4 (Fin.rev i) (Fin.rev j)) (AtlasProofs.coxA4 i j))
+    (And
+      (forall (i j : Fin (OfNat.ofNat 4)),
+      Eq (AtlasProofs.coxF4 (Fin.rev i) (Fin.rev j)) (AtlasProofs.coxF4 i j))
+      (Not
+        (forall (i j : Fin (OfNat.ofNat 4)),
+        Eq (AtlasProofs.coxB4 (Fin.rev i) (Fin.rev j)) (AtlasProofs.coxB4 i j)))) :=
+  _
+
+theorem AtlasProofs.factor_two (M : Fin (OfNat.ofNat 4) → Fin (OfNat.ofNat 4) → Nat)
+  (hM : Or (Eq M AtlasProofs.coxA4) (Eq M AtlasProofs.coxF4)) (K : Real) (a b : Fin (OfNat.ofNat 4) → Real)
+  (ha : (forall (i : Fin (OfNat.ofNat 4)), Eq (a (Fin.rev i)) (a i)))
+  (hb : (forall (i : Fin (OfNat.ofNat 4)), Eq (b (Fin.rev i)) (b i))) :
+  And
+    (Eq
+      (HDiv.hDiv (AtlasProofs.T K a b (OfNat.ofNat 0) (OfNat.ofNat 2))
+        (AtlasProofs.nu (M (OfNat.ofNat 0) (OfNat.ofNat 2))))
+      (HDiv.hDiv (AtlasProofs.T K a b (OfNat.ofNat 1) (OfNat.ofNat 3))
+        (AtlasProofs.nu (M (OfNat.ofNat 1) (OfNat.ofNat 3)))))
+    (And
+      (Eq
+        (HDiv.hDiv (AtlasProofs.T K a b (OfNat.ofNat 1) (OfNat.ofNat 3))
+          (AtlasProofs.nu (M (OfNat.ofNat 1) (OfNat.ofNat 3))))
+        (HMul.hMul (OfNat.ofNat 2)
+          (HDiv.hDiv (AtlasProofs.T K a b (OfNat.ofNat 0) (OfNat.ofNat 1))
+            (AtlasProofs.nu (M (OfNat.ofNat 0) (OfNat.ofNat 1))))))
+      (Eq
+        (HDiv.hDiv (AtlasProofs.T K a b (OfNat.ofNat 0) (OfNat.ofNat 1))
+          (AtlasProofs.nu (M (OfNat.ofNat 0) (OfNat.ofNat 1))))
+        (HDiv.hDiv (AtlasProofs.T K a b (OfNat.ofNat 2) (OfNat.ofNat 3))
+          (AtlasProofs.nu (M (OfNat.ofNat 2) (OfNat.ofNat 3)))))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 32213 declarations with no errors
+== L4c: the same export, checked by the Lean kernel from scratch
+Lean default kernel accepts the solution
+== N1: control, a false statement proved by sorry
+'N1.bad' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Error: export file declares unpermitted axiom "sorryAx"
+
+run with `-h` or `--help` for help
+N1 held: nanoda rejected the proof by sorry
+== all checks done (outputs in /tmp/ga-lean/final)
+check.sh exit 0
