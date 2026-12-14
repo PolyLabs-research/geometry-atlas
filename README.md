@@ -3,6 +3,46 @@
 Datasets for the fields of mathematics, grounded in geometry. Each stop writes its predictions first,
 builds its tables, checks them a second way, and is judged against the predictions.
 
+## Results so far
+
+A plain-language account, with every study's outcome, is on the website:
+[polylabs-research.net/geometry-atlas](https://polylabs-research.net/geometry-atlas). To cite, see
+[CITATION.cff](CITATION.cff).
+
+- **Theorem A** (the note, [docs/symmetry/note/wythoff-theta2.pdf](docs/symmetry/note/wythoff-theta2.pdf), a preprint
+  released as [note-v1.0](https://github.com/PolyLabs-research/geometry-atlas/releases/tag/note-v1.0)). For every
+  Wythoffian polytope of a finite irreducible reflection group of rank d, and any positive weights on its edge orbits, the
+  second-smallest eigenvalue λ₂ of the weighted Laplacian of the edge graph has multiplicity exactly d. Its eigenspace is
+  spanned by the coordinates of a second Wythoffian polytope with the same ringed set, so every such polytope is
+  combinatorially equivalent to a θ₂-spectral one. This answers Winter's Question 3.20 (2021 thesis) for these polytopes.
+  Exact certificates for the snubs extend it to every irreducible convex uniform polytope of dimension at most 4
+  (Theorem D). Four certified examples, the grand antiprism among them, answer his Question 3.19 in the negative
+  (Proposition C).
+- **The exponent law, proved** ([docs/symmetry/exponent-law.md](docs/symmetry/exponent-law.md)). In all 373 catalogue
+  shapes the λ₂ eigenspace, written as polynomials in the corner coordinates, has degree exactly the r′-th exponent whose
+  invariant the ring symmetries fix, with its energy in exactly those degree layers. The proof is on paper from Theorem A,
+  Solomon's theorem, averaging and Schur orthogonality. General position comes from Vandermonde lemmas in Lean (types A,
+  B, D, every corner) and from exact certificates over Q, Q(√2) and Q(√5) (E6 to E8, F4, H3, H4).
+- **The ladder above λ₂** (stages 1 to 6, docs/symmetry/ladder-report.md to ladder6-report.md).
+  - In type A the graded functions on the corners are the cohomology of a Springer fibre (Garsia–Procesi). This predicts
+    every representation in every degree, in all 155 shapes.
+  - Beyond type A, by Carrell's theorem, each mismatch proves that H\*(B) → H\*(B_u) is not onto. Such classes were
+    found in E6, E7, E8 and type D.
+  - Unexpected purity is mostly a coincidence of the uniform shape.
+  - Polynomial degree orders the rungs best (median Kendall τ 0.977).
+- **Galois twins** ([docs/symmetry/galois-report.md](docs/symmetry/galois-report.md); the page
+  [docs/symmetry/galois-twins.html](docs/symmetry/galois-twins.html) also opens on the
+  [website](https://polylabs-research.net/assets/geometry-atlas/galois-twins.html)).
+  Every conjugate of θ₂ draws the same graph again, and only θ₂'s drawing is convex. The icosahedron's −√5 twin is the
+  great icosahedron.
+- **Lean** ([lean/](lean/)). 26 theorems, with no sorry and only the three standard axioms, accepted by Lean's kernel and
+  by nanoda (`lean/check.sh`).
+- **The atlas** ([docs/route.md](docs/route.md) and the stop reports below). 61 stops through the 63 MSC2020 areas,
+  walked from 10 to 12 December 2026. In stops 1 to 58, 382 of 407 predictions held and 25 failed, all kept
+  (data/collection/ledger.parquet), and all 58 judges were re-run byte for byte.
+
+## The route, the stops and the studies
+
 - docs/route.md: a route through the 63 MSC2020 areas, built from the classification's own cross-references.
 - Stop 1 (group theory, entered through reflection groups): docs/stop-01-report.md, data/coxeter/.
 - Stop 2 (Lie groups, entered through root systems): docs/stop-02-report.md, data/lie/.
