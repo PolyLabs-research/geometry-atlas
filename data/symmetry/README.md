@@ -142,3 +142,15 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   hull), distinct vertices, squared edge lengths by type; for the 3D snubs, face and vertex-figure windings; G5's exact ratios in
   Q(theta_2) (coefficients), predicted against measured, and the two controls; the verdicts G1-G6.
 - galois_drawings.json: the 3D snubs' drawings from every conjugate (coordinates), edges with types, and faces.
+
+## The ladder, stage 1 (scripts/ladder_predict.py, scripts/ladder_data.py; docs/symmetry/ladder-predictions.md, ladder-report.md)
+- ladder_predicted.json: registered before the run (commit 496dc52). Per catalogue shape (373): the construction by its largest
+  group, rings, diagram symmetries preserving them (aut_r), orbits r', exponents and the ones those symmetries fix, the predicted
+  degree and layers of rung 1 (null for the omnitruncated 24-cell), and the same for every other construction.
+- ladder_shapes.parquet: per shape (373): corners, edges (checked against the f-vector), layer dimensions against dim Harm_k,
+  saturation, worst rank gap, rung-1 multiplicity, degree, layers and energy profile, rung-2 lowest layer and degree, the degree
+  and lowest-layer sequences of all rungs, pure count, strict height, ordered pure prefix, complete flag, number of distances,
+  design strength, the Delsarte-Goethals-Seidel flag and its check (l4, JSON).
+- ladder_eigenspaces.parquet: per shape and rung (every distinct frequency): frequency, multiplicity, lowest layer, degree, pure,
+  beyond-cap flag, supported layers, energy in every layer, coverage.
+- ladder_checks.json: verdicts L1-L4 and the read-only summaries. ladder_run.log: the run's progress lines and summary.
