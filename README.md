@@ -41,7 +41,9 @@ A plain-language account, with every study's outcome, is on the website:
     the squares), and that is the exotic row (empty; nu) by Liu-Shoji's Lemma 3.4, which rests on Achar-Henderson's
     Proposition 5.8 (exotic-proof-report.md, exotic-proof-2-report.md; checked exactly to n = 10). With a zero coordinate:
     computed exactly for all 56 shapes with n <= 6; one formula covers every shape, with Achar-Henderson's generalised Hall
-    polynomials in place of ordinary ones.
+    polynomials in place of ordinary ones. Part 3 (exotic-proof-3-report.md): the corners' ring is Shoji's module
+    C[x]/Ann(V^xi) for every shape and every n (a root-product polynomial f_xi generates all the harmonics; given Kato's
+    theorem when there is a zero block), so the type-B statement is a theorem; the block rule has two explanations.
   - Polynomial degree orders the rungs best (median Kendall τ 0.977). Stage 7 says why: on every uniform polytope the
     degree-k harmonics vibrate on average at exactly δ(1 − P_k(α)), the sphere's Funk–Hecke multiplier at the edge angle. The
     vertex figure's distance from a spherical design sets the spread (zero up to its design strength: exact rungs). Inversions
@@ -198,6 +200,12 @@ point to them with environment variables:
   56 ring sets with n <= 6 (12 beyond the catalogue, up to 23,040 corners) match the block rule's exotic row exactly, by T2 and
   exact mod-p orbit harmonics. Read: Frob = sum g^xi(q^2) H~_theta[X; q^2] H~_psi[qY; q^2] with Achar-Henderson's
   generalised Hall polynomials (counts agree at q = 2, 3, 5); positive in 47 of 56, a q - 1 term in 9.
+- docs/symmetry/exotic-proof-3-report.md: part 3, the corners' rings are Shoji's modules (M0-M3 all held). Lemma L
+  (antisymmetrization over the reflection subgroup of f_xi) puts Shoji's Specht polynomial in the corners' harmonics for every
+  shape, so R_X maps onto Shoji's module R^xi; the needed placement is the block rule. Identity (I), the exotic row at q = 1 =
+  Ind from S_nu x W(B_z), proved for every n from Achar-Henderson's Proposition 5.8 by a torus fixed-point count (checked to n =
+  10, 408 of 408). With Kato's theorem (Shoji's conjecture for type B) R_X = R^xi for every shape and n; without it for no zero
+  block (socle argument) and for all 116 ring sets with n <= 6 (exact derivative closures).
 - `PRIMES_DATA`: a folder holding the table of primes below 10^10 as ten Parquet files, `primes-0000.parquet` to
   `primes-0009.parquet`, with the primes in increasing order in column `p` (stops 7 and 19). Default
   `data/external/primes`.

@@ -1,0 +1,9 @@
+M3 B3: 6 block structures, 0 disagree [0s]
+M3 B4: 11 block structures, 0 disagree [0s]
+M3 B5: 18 block structures, 0 disagree [0s]
+M3 B6: 29 block structures, 0 disagree [0s]
+M3 B7: 44 block structures, 0 disagree [0s]
+M3 B8: 66 block structures, 0 disagree [0s]
+M3 B9: 96 block structures, 0 disagree [1s]
+M3 B10: 138 block structures, 0 disagree [2s]
+M3 HELD: 408/408; at-1 rows equal the exact rows for n <= 8: {'B3': True, 'B4': True, 'B5': True, 'B6': True, 'B7': True, 'B8': True}

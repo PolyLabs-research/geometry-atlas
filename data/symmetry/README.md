@@ -266,3 +266,10 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   D3_read (the generalised Hall polynomials solved from the rows, orbit counts, and Achar-Henderson's counts at q = 2, 3, 5).
   exotic_proof_2_d1_run.log, _d2_run.log, _d3_run.log, _d3read_run.log: the runs' output.
 
+## Type B exotic Springer, part 3: Shoji's modules (scripts/exotic_modules.py, exotic_rows_modp.jl at1; docs/symmetry/exotic-proof-3-*.md)
+- exotic_at1.json: for W(B_n), n = 3..10, every exotic row at q = 1 (`at1`, row = orbit, column = character) and the fake degrees'
+  lowest coefficients (`fake_lowest`), besides the rows (∅; ν). exotic_at1_run.log: the run's output.
+- exotic_modules.json: M0 (Specht derivative closures against Garsia-Procesi dimensions, nu |- n <= 6), M1 (multiplicity one,
+  n = 3..10), M2 (per ring set with n <= 6: the derivative closure of V^xi against the corners' ring, piece by piece), M3
+  (identity (I) for 408 block structures, n = 3..10). exotic_modules_m0_run.log to _m3_run.log: the runs' output.
+

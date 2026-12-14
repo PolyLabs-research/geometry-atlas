@@ -113,3 +113,13 @@ Carrell's theorem, for D and E). Type B now has its own answer:
   Shoji's conjectured type-B graded modules (Achar–Henderson's Conjecture 6.5, settled per the abstract of Kato's 2024 paper) have
   these same characters. Whether the corners' rings
   are those modules was not checked.
+
+## Update: part 3 (docs/symmetry/exotic-proof-3-report.md)
+
+**The type-B statement is a theorem.** For every type-B Wythoffian polytope and every n, the corners' graded ring is Shoji's module
+ℂ[x]/Ann(V^ξ), with the exotic Springer row as its character.
+- When there is a zero block this rests on Kato's proof of Shoji's conjecture. Without it, the statement is proved when there is no
+  zero block, and computed for every shape with n ≤ 6.
+- The block rule is explained twice:
+  - where the root-product polynomial f_ξ fits into the corners (Lemma L);
+  - the zero coordinates are the Jordan block that the vector generates (identity (I)).

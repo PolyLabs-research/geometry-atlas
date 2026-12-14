@@ -1,0 +1,8 @@
+B3: 10 characters, 80 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 1, 8.1s (matrix 7.0s, evaluation 7.7s)
+B4: 20 characters, 87 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 2, 0.1s (matrix 0.0s, evaluation 0.0s)
+B5: 36 characters, 96 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 4, 0.2s (matrix 0.0s, evaluation 0.2s)
+B6: 65 characters, 107 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 12, 0.8s (matrix 0.1s, evaluation 0.7s)
+B7: 110 characters, 120 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 26, 2.7s (matrix 0.5s, evaluation 2.4s)
+B8: 185 characters, 135 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 70, 12.5s (matrix 3.2s, evaluation 11.6s)
+B9: 300 characters, 152 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 236, 51.1s (matrix 19.8s, evaluation 48.7s)
+B10: 481 characters, 171 points (0 skipped), check failures 0, nonneg polynomial: true, max |coeff| 750, 215.3s (matrix 120.8s, evaluation 208.8s)

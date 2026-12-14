@@ -8,7 +8,8 @@
 #   - coefficients are lifted to the integers of least absolute value.
 # Validation: for n <= NVAL every entry is compared with Chevie's exact (Int128) result.
 # Output: for every n, the rows (∅; ν) as in data/symmetry/exotic_rows.json, plus the checks.
-# Run: JULIA_DEPOT_PATH=~/.local/opt/julia/depot julia scripts/exotic_rows_modp.jl OUT.json NMAX NVAL
+# Run: JULIA_DEPOT_PATH=~/.local/opt/julia/depot julia scripts/exotic_rows_modp.jl OUT.json NMAX NVAL [at1]
+# (with at1: also every row at q = 1 and the fake degrees' lowest coefficients, for docs/symmetry/exotic-proof-3-predictions.md)
 using Chevie, JSON
 
 const PR = Int64(2147483647)
@@ -189,6 +190,10 @@ for n in 3:nmax
     end
     rec["seconds_total"] = round(time() - t0, digits=1)
     out["B$n"] = Dict("params" => bip, "b" => b, "rows" => rows, "polynomial_nonneg" => nonneg, "record" => rec)
+    if length(ARGS) >= 4 && ARGS[4] == "at1"          # part 3 (M1, M3): every row at q = 1, and the fake degrees' lowest coefficients
+        out["B$n"]["at1"] = [[sum(R[(i, j)]) for j in 1:N] for i in 1:N]      # row i = orbit, column j = character: K~_{j,i}(1)
+        out["B$n"]["fake_lowest"] = [iszero(x) ? 0 : Int(x.c[1]) for x in f]
+    end
     v = get(rec, "validation", nothing)
     println("B$n: $N characters, $(length(pts)) points ($(length(skipped)) skipped), check failures $bad_check, ",
             "nonneg polynomial: $nonneg, max |coeff| $maxc",
