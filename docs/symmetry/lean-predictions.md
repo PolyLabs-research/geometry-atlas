@@ -53,3 +53,26 @@ Propositions C and E (computer algebra), Theorem D (classification), and the pol
 - The size of the exported dependency closure, and nanoda's running time.
 - `lean4lean` is also bundled with the toolchain. On a first try it could not read this toolchain's .olean files
   ("incompatible header"), so it is not one of the checks.
+
+## Amendment 1 (2026-12-14, after the pilot closed): no `sorry` anywhere
+
+Michael's rule: "lets never use 'sorry' in lean proofs". Two things in this pilot used it: the placeholders in the
+registration commit (311141d, which stays in history) and the control N1 (lean/controls/N1.lean). N1 ran and held
+(see the report). Its file is now removed, and no Lean file in the repository contains `sorry` or a stand-in `axiom`.
+
+Future registrations write each statement as a Prop definition, with no proof: `def Statement : Prop := ...`. The proof
+comes later, as `theorem name : Statement := by ...`. The statement is then type-checked when registered, and no
+placeholder is needed.
+
+N1 is replaced by two controls that tamper with the export of the real proofs. No hole goes into any Lean file.
+- **T1 (wrong proof).** In a copy of the export, the proof of `factor_two` is replaced by the proof of `T_products`: a
+  valid proof of a different statement.
+  - Prediction: nanoda rejects it, and `leanchecker --from-export` rejects it.
+- **T2 (stray axiom).** In a copy of the export, a new axiom `AtlasProofs.tamperedAxiom` states exactly `factor_two`'s
+  statement, and `factor_two`'s proof becomes that axiom.
+  - Prediction: nanoda rejects it as an unpermitted axiom.
+  - Prediction: `leanchecker --from-export` accepts it, since it has no list of permitted axioms (as N1 showed).
+  - Prediction: a new scan of the axiom names in the export flags it.
+- **L4(d) (new).** The same axiom scan, on the real export, finds exactly `propext`, `Classical.choice` and `Quot.sound`.
+
+check.sh runs T1, T2 and L4(d) and fails if any of them comes out other than predicted.
