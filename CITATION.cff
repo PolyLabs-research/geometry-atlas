@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite the note below."
+title: "geometry-atlas: Wythoffian polytopes and the second eigenspace of their edge graphs"
+type: software
+authors:
+  - family-names: Kerr
+    given-names: Michael
+  - name: Claude
+repository-code: "https://github.com/PolyLabs-research/geometry-atlas"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+version: note-v1.0
+date-released: 2026-12-14
+keywords:
+  - Wythoffian polytope
+  - reflection group
+  - spectral polytope
+  - eigenpolytope
+  - Izmestiev matrix
+  - Lean
+preferred-citation:
+  type: article
+  title: "Wythoffian polytopes and the second eigenspace of their edge graphs"
+  authors:
+    - family-names: Kerr
+      given-names: Michael
+    - name: Claude
+  year: 2026
+  url: "https://github.com/PolyLabs-research/geometry-atlas/blob/main/docs/symmetry/note/wythoff-theta2.pdf"
+  notes: "Preprint (note-v1.0, 14 December 2026), published on GitHub."
