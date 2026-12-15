@@ -349,6 +349,11 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   (scripts/typeD_stage17_reads.py) in typeD17_reads.json: the failures at n = 5, shortfall sizes, by long D-columns, by m.
 - typeD18.json: stage 18 (scripts/typeD_stage18.py; docs/symmetry/typeD-18-*.md). K1 (the general model against the closures),
   K2 (min(m, R_real) with blocks), per-nu agreement, block details for the two smallest failures. Log typeD18_run.log.
+- typeD19.json: stage 19 (scripts/typeD_stage19.py; docs/symmetry/typeD-19-*.md). L1 (the level rule against the exotic rows,
+  n = 8..10, with the look's range n <= 7 kept apart), L2 (consistency of the level), L3 (ungraded one-part orbits), L1 by where
+  the vector sits, R1 (stage 17's remainder by kind of nu and by vector), R2 (levels decided by later blocks). Log typeD19_run.log.
+- typeD19_look.json: the look before registration (scripts/typeD_stage19_look.py, n <= 7 only): every rule tried, with its score.
+  Log typeD19_look_run.log.
 - exotic_rows_all10.json: every graded exotic row for W(B_n), n = 3..10 (mod p, scripts/exotic_rows_modp.jl ... 10 6 allrows,
   stage 14; rows for n <= 9 identical to exotic_rows_all9.json); exotic_rows_all10_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
