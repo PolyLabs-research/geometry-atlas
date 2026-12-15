@@ -77,7 +77,8 @@ A plain-language account, with every study's outcome, is on the website:
       [docs/symmetry/note/lattice-shoji.pdf](docs/symmetry/note/lattice-shoji.pdf). It has the order law for every nu, the
       two-row lattice, the computations beyond two rows, and the half orbits that led there.
     - An explainer page puts all of this in the corners' terms:
-      [docs/symmetry/shoji-modules.html](docs/symmetry/shoji-modules.html).
+      [docs/symmetry/shoji-modules.html](docs/symmetry/shoji-modules.html), which also opens on the
+      [website](https://polylabs-research.net/assets/geometry-atlas/shoji-modules.html).
     - For even n the same rule gives the top degree and top dimension (40 of 40), but below the top the ring is not always a
       restricted Shoji module.
   - Polynomial degree orders the rungs best (median Kendall τ 0.977). Stage 7 says why: on every uniform polytope the
