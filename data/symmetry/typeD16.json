@@ -1,0 +1,28 @@
+{
+ "Z1": {
+  "cases": 4368,
+  "ok": 4368,
+  "fail": [],
+  "held": true
+ },
+ "Z2": {
+  "cases": 31460,
+  "ok": 31460,
+  "fail": [],
+  "held": true
+ },
+ "Z3": {
+  "cases": 384,
+  "ok": 384,
+  "fail": [],
+  "held": true
+ },
+ "Z4": {
+  "labels": 1625,
+  "ok": 1625,
+  "fail": [],
+  "held": true
+ },
+ "amax": 14,
+ "seconds": 31.3
+}
