@@ -46,3 +46,7 @@ The closures (Kato-free) and the model are both computed here. The domain is eve
 ## Amendments
 
 Allowed only before the first full run, and recorded here with their reason.
+
+**A1 (before any run).** The domain is restricted to ν with |Y| = n!/Π ν_i! ≤ 840, stage 6's bound. Closures of the larger n = 7
+shapes are out of reach in this setting: (2,1⁵) has |Y| = 2,520 and (1⁷) has 5,040. Every ν with n ≤ 6 stays in, and so do (2,2,2,1),
+(3,2,1,1), (4,1,1,1), (3,1⁴) and the other n = 7 shapes within the bound.
