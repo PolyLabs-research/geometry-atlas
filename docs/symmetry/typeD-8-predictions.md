@@ -61,3 +61,7 @@ data/symmetry/exotic_springer.json.
 ## Amendments
 
 Allowed only before the first full run, and recorded here with their reason.
+
+**A1 (before the first full run).** P1 is checked for n ≥ 3 only, on 333 orbits. The stored exotic rows
+(data/symmetry/exotic_springer.json) start at B3. The five orbits of n = 2 still count for P2 and P3. Found when wiring the check
+to the stored rows, before any result was computed.
