@@ -1,0 +1,135 @@
+{
+ "P2_n3": {
+  "labels": 11,
+  "ok": 11,
+  "copies": 14,
+  "nu": 3,
+  "held": true,
+  "bad": [],
+  "seconds": 0.0
+ },
+ "P2_n4": {
+  "labels": 33,
+  "ok": 33,
+  "copies": 59,
+  "nu": 5,
+  "held": true,
+  "bad": [],
+  "seconds": 0.0
+ },
+ "P2_n5": {
+  "labels": 79,
+  "ok": 79,
+  "copies": 244,
+  "nu": 7,
+  "held": true,
+  "bad": [],
+  "seconds": 0.0
+ },
+ "P2_n6": {
+  "labels": 211,
+  "ok": 211,
+  "copies": 1135,
+  "nu": 11,
+  "held": true,
+  "bad": [],
+  "seconds": 0.0
+ },
+ "P2_n7": {
+  "labels": 469,
+  "ok": 469,
+  "copies": 5342,
+  "nu": 15,
+  "held": true,
+  "bad": [],
+  "seconds": 0.1
+ },
+ "P2_n8": {
+  "labels": 1119,
+  "ok": 1119,
+  "copies": 27091,
+  "nu": 22,
+  "held": true,
+  "bad": [],
+  "seconds": 0.5
+ },
+ "P2_n9": {
+  "labels": 2392,
+  "ok": 2392,
+  "copies": 141129,
+  "nu": 30,
+  "held": true,
+  "bad": [],
+  "seconds": 1.6
+ },
+ "P2_n10": {
+  "labels": 5257,
+  "ok": 5257,
+  "copies": 774818,
+  "nu": 42,
+  "held": true,
+  "bad": [],
+  "seconds": 270.0
+ },
+ "P2_n11": {
+  "labels": 10681,
+  "ok": 10681,
+  "copies": 4381835,
+  "nu": 56,
+  "held": true,
+  "bad": [],
+  "seconds": 665.5
+ },
+ "P2_n12": {
+  "labels": 22339,
+  "ok": 22339,
+  "copies": 25824035,
+  "nu": 77,
+  "held": true,
+  "bad": [],
+  "seconds": 1004.8
+ },
+ "P1": {
+  "rows_n_le_10_equal_all10": true,
+  "entries": 187432,
+  "ok": 187432,
+  "nu": 191,
+  "nu_ok": 191,
+  "held": true,
+  "bad": [],
+  "seconds": 4.1
+ },
+ "P3_P4": {
+  "rows_n_le_10_equal_all10": true,
+  "L2_checks": 58199574,
+  "L2_held": 58199574,
+  "entries": 1335030,
+  "ok": 1335030,
+  "orbits": 752,
+  "orbits_ok": 752,
+  "P4_orbits": 275,
+  "P4_held": 275,
+  "P3_held": true,
+  "P4_all": true,
+  "by_where": {
+   "bottom": {
+    "orbits": 56,
+    "ok": 56
+   },
+   "first block": {
+    "orbits": 275,
+    "ok": 275
+   },
+   "one later block": {
+    "orbits": 148,
+    "ok": 148
+   },
+   "several blocks": {
+    "orbits": 273,
+    "ok": 273
+   }
+  },
+  "fails": [],
+  "seconds": 663.1
+ }
+}

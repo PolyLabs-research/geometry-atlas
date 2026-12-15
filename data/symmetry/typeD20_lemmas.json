@@ -1,0 +1,11 @@
+{
+ "shuffle_n_le_8": {
+  "pairs": 17649,
+  "first_from_x": 17649,
+  "first_from_y": 17649
+ },
+ "pieri_k_plus_u_le_11": {
+  "cases": 55,
+  "held": 55
+ }
+}

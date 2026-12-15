@@ -1,0 +1,19 @@
+P1 n=3: 14/14 entries, 3/3 nu
+P1 n=4: 71/71 entries, 8/8 nu
+P1 n=5: 275/275 entries, 15/15 nu
+P1 n=6: 991/991 entries, 26/26 nu
+P1 n=7: 3181/3181 entries, 41/41 nu
+P1 n=8: 9728/9728 entries, 63/63 nu
+P1 n=9: 27319/27319 entries, 93/93 nu
+P1 n=10: 73910/73910 entries, 135/135 nu
+P1 n=11: 187432/187432 entries, 191/191 nu
+{
+ "rows_n_le_10_equal_all10": true,
+ "entries": 187432,
+ "ok": 187432,
+ "nu": 191,
+ "nu_ok": 191,
+ "held": true,
+ "bad": [],
+ "seconds": 4.1
+}

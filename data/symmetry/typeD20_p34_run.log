@@ -1,0 +1,88 @@
+P3 nu=(11,): 12/12 orbits so far [11 s]
+P3 nu=(10, 1): 32/32 orbits so far [11 s]
+P3 nu=(9, 2): 56/56 orbits so far [11 s]
+P3 nu=(9, 1, 1): 74/74 orbits so far [11 s]
+P3 nu=(8, 3): 98/98 orbits so far [11 s]
+P3 nu=(8, 2, 1): 126/126 orbits so far [11 s]
+P3 nu=(8, 1, 1, 1): 142/142 orbits so far [11 s]
+P3 nu=(7, 4): 162/162 orbits so far [11 s]
+P3 nu=(7, 3, 1): 192/192 orbits so far [11 s]
+P3 nu=(7, 2, 2): 210/210 orbits so far [11 s]
+P3 nu=(7, 2, 1, 1): 234/234 orbits so far [11 s]
+P3 nu=(7, 1, 1, 1, 1): 248/248 orbits so far [11 s]
+P3 nu=(6, 5): 260/260 orbits so far [11 s]
+P3 nu=(6, 4, 1): 284/284 orbits so far [12 s]
+P3 nu=(6, 3, 2): 308/308 orbits so far [12 s]
+P3 nu=(6, 3, 1, 1): 332/332 orbits so far [12 s]
+P3 nu=(6, 2, 2, 1): 352/352 orbits so far [12 s]
+P3 nu=(6, 2, 1, 1, 1): 372/372 orbits so far [12 s]
+P3 nu=(6, 1, 1, 1, 1, 1): 384/384 orbits so far [13 s]
+P3 nu=(5, 5, 1): 394/394 orbits so far [13 s]
+P3 nu=(5, 4, 2): 412/412 orbits so far [13 s]
+P3 nu=(5, 4, 1, 1): 428/428 orbits so far [13 s]
+P3 nu=(5, 3, 3): 440/440 orbits so far [13 s]
+P3 nu=(5, 3, 2, 1): 464/464 orbits so far [13 s]
+P3 nu=(5, 3, 1, 1, 1): 482/482 orbits so far [14 s]
+P3 nu=(5, 2, 2, 2): 494/494 orbits so far [14 s]
+P3 nu=(5, 2, 2, 1, 1): 510/510 orbits so far [15 s]
+P3 nu=(5, 2, 1, 1, 1, 1): 526/526 orbits so far [21 s]
+P3 nu=(5, 1, 1, 1, 1, 1, 1): 536/536 orbits so far [23 s]
+P3 nu=(4, 4, 3): 544/544 orbits so far [23 s]
+P3 nu=(4, 4, 2, 1): 556/556 orbits so far [23 s]
+P3 nu=(4, 4, 1, 1, 1): 564/564 orbits so far [24 s]
+P3 nu=(4, 3, 3, 1): 576/576 orbits so far [24 s]
+P3 nu=(4, 3, 2, 2): 588/588 orbits so far [25 s]
+P3 nu=(4, 3, 2, 1, 1): 604/604 orbits so far [31 s]
+P3 nu=(4, 3, 1, 1, 1, 1): 616/616 orbits so far [33 s]
+P3 nu=(4, 2, 2, 2, 1): 628/628 orbits so far [34 s]
+P3 nu=(4, 2, 2, 1, 1, 1): 640/640 orbits so far [41 s]
+P3 nu=(4, 2, 1, 1, 1, 1, 1): 652/652 orbits so far [51 s]
+P3 nu=(4, 1, 1, 1, 1, 1, 1, 1): 660/660 orbits so far [72 s]
+P3 nu=(3, 3, 3, 2): 666/666 orbits so far [73 s]
+P3 nu=(3, 3, 3, 1, 1): 672/672 orbits so far [73 s]
+P3 nu=(3, 3, 2, 2, 1): 680/680 orbits so far [75 s]
+P3 nu=(3, 3, 2, 1, 1, 1): 688/688 orbits so far [88 s]
+P3 nu=(3, 3, 1, 1, 1, 1, 1): 694/694 orbits so far [107 s]
+P3 nu=(3, 2, 2, 2, 2): 700/700 orbits so far [108 s]
+P3 nu=(3, 2, 2, 2, 1, 1): 708/708 orbits so far [117 s]
+P3 nu=(3, 2, 2, 1, 1, 1, 1): 716/716 orbits so far [130 s]
+P3 nu=(3, 2, 1, 1, 1, 1, 1, 1): 724/724 orbits so far [169 s]
+P3 nu=(3, 1, 1, 1, 1, 1, 1, 1, 1): 730/730 orbits so far [220 s]
+P3 nu=(2, 2, 2, 2, 2, 1): 734/734 orbits so far [229 s]
+P3 nu=(2, 2, 2, 2, 1, 1, 1): 738/738 orbits so far [253 s]
+P3 nu=(2, 2, 2, 1, 1, 1, 1, 1): 742/742 orbits so far [298 s]
+P3 nu=(2, 2, 1, 1, 1, 1, 1, 1, 1): 746/746 orbits so far [362 s]
+P3 nu=(2, 1, 1, 1, 1, 1, 1, 1, 1, 1): 750/750 orbits so far [487 s]
+P3 nu=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1): 752/752 orbits so far [663 s]
+{
+ "rows_n_le_10_equal_all10": true,
+ "L2_checks": 58199574,
+ "L2_held": 58199574,
+ "entries": 1335030,
+ "ok": 1335030,
+ "orbits": 752,
+ "orbits_ok": 752,
+ "P4_orbits": 275,
+ "P4_held": 275,
+ "P3_held": true,
+ "P4_all": true,
+ "by_where": {
+  "bottom": {
+   "orbits": 56,
+   "ok": 56
+  },
+  "first block": {
+   "orbits": 275,
+   "ok": 275
+  },
+  "one later block": {
+   "orbits": 148,
+   "ok": 148
+  },
+  "several blocks": {
+   "orbits": 273,
+   "ok": 273
+  }
+ },
+ "seconds": 663.1
+}
