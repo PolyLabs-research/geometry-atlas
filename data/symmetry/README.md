@@ -318,5 +318,10 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   - C3: the step on the real root products, n <= 6;
   - C4: the chain-shaped nu of stage 6's domain.
   Log: typeD7_run.log.
+- typeD8.json: stage 8 (scripts/typeD_stage8.py; docs/symmetry/typeD-8-*.md). Per nu (47, n = 2..8, |Y| <= 420) and orbit: the
+  graded character of G_xi (characters by traces on the closures), its dimension and Hilbert series, the covers, P1 (ch H^xi =
+  exotic row) and P2 (swap twist). Log typeD8_run.log.
+- typeD9.json: stage 9 (scripts/typeD_stage9.py; docs/symmetry/typeD-9-*.md). Per orbit of stage 8's domain: the sign-pattern sizes k
+  present at the top y-degree, the number of constituents there, and Q1 (lemma L). Log typeD9_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
   exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).

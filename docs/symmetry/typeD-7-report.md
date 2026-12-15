@@ -111,3 +111,8 @@ odd numbers, so it holds over every field of characteristic 0 or larger than 2n 
 These would all follow from one basis of H^{(∅;ν)} adapted to every H^ξ. For ν = (n) that basis is the squarefree monomials, by
 stage 6's reading, which this stage proves. The next ν to understand are those with two blocks a gap of two apart, such as (3,1) and
 (4,2), where the first incomparable pairs occur.
+
+## Update (stage 9, 2026-12-15)
+
+The other direction of K1 is proved too (typeD-9-report.md). At the top y-degree, H^ξ has only Specht constituents (α ⊆ μ′,
+γ ⊇ λ′), so f_η ∈ H^ξ forces ξ ≤ η. K1 now holds in full for every n.
