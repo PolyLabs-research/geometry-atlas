@@ -1,0 +1,39 @@
+{
+ "R1": {
+  "nu": 36,
+  "same": 36,
+  "diffs": []
+ },
+ "R2": {
+  "closed_level_without_u": {
+   "fail_ii": 20,
+   "held": false
+  },
+  "lemma1_without_beta_bound": {
+   "fail_i": 20,
+   "held": false
+  },
+  "twist_with_e_star_equal_e": {
+   "labels": 3563,
+   "failed": 2356
+  }
+ },
+ "R3": {
+  "nmax": 40,
+  "cases": {
+   "first (alpha1 <= b - beta2)": 407289,
+   "third (alpha1 > a - beta2)": 311696,
+   "second": 665076
+  },
+  "fixed_points_total": 485,
+  "fixed_points_odd_n": 0,
+  "fixed_points_by_n_first": {
+   "4": 2,
+   "6": 2,
+   "8": 5,
+   "10": 5,
+   "12": 9,
+   "14": 9
+  }
+ }
+}

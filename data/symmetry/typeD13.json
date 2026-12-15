@@ -1,0 +1,205 @@
+{
+ "Y1": {
+  "labels": 3563,
+  "agree": 3563,
+  "failures": [],
+  "held": true
+ },
+ "Y2": {
+  "labels": 3563,
+  "ok": 3563,
+  "failures": [],
+  "held": true
+ },
+ "Y3": {
+  "nmax": 40,
+  "nu": 400,
+  "labels": 1384061,
+  "lr_pairs": 37188,
+  "lr_values": 619847,
+  "fail_i": [],
+  "fail_ii": [],
+  "fail_iii": [],
+  "fail_iv": [],
+  "per_n": {
+   "2": {
+    "labels": 6,
+    "seconds": 0.0
+   },
+   "3": {
+    "labels": 10,
+    "seconds": 0.0
+   },
+   "4": {
+    "labels": 34,
+    "seconds": 0.0
+   },
+   "5": {
+    "labels": 48,
+    "seconds": 0.0
+   },
+   "6": {
+    "labels": 112,
+    "seconds": 0.0
+   },
+   "7": {
+    "labels": 146,
+    "seconds": 0.0
+   },
+   "8": {
+    "labels": 285,
+    "seconds": 0.0
+   },
+   "9": {
+    "labels": 354,
+    "seconds": 0.0
+   },
+   "10": {
+    "labels": 619,
+    "seconds": 0.0
+   },
+   "11": {
+    "labels": 744,
+    "seconds": 0.0
+   },
+   "12": {
+    "labels": 1205,
+    "seconds": 0.0
+   },
+   "13": {
+    "labels": 1414,
+    "seconds": 0.0
+   },
+   "14": {
+    "labels": 2163,
+    "seconds": 0.0
+   },
+   "15": {
+    "labels": 2492,
+    "seconds": 0.01
+   },
+   "16": {
+    "labels": 3646,
+    "seconds": 0.01
+   },
+   "17": {
+    "labels": 4140,
+    "seconds": 0.01
+   },
+   "18": {
+    "labels": 5844,
+    "seconds": 0.01
+   },
+   "19": {
+    "labels": 6558,
+    "seconds": 0.01
+   },
+   "20": {
+    "labels": 8988,
+    "seconds": 0.01
+   },
+   "21": {
+    "labels": 9988,
+    "seconds": 0.02
+   },
+   "22": {
+    "labels": 13354,
+    "seconds": 0.02
+   },
+   "23": {
+    "labels": 14718,
+    "seconds": 0.03
+   },
+   "24": {
+    "labels": 19267,
+    "seconds": 0.03
+   },
+   "25": {
+    "labels": 21086,
+    "seconds": 0.04
+   },
+   "26": {
+    "labels": 27105,
+    "seconds": 0.04
+   },
+   "27": {
+    "labels": 29484,
+    "seconds": 0.06
+   },
+   "28": {
+    "labels": 37303,
+    "seconds": 0.06
+   },
+   "29": {
+    "labels": 40362,
+    "seconds": 0.09
+   },
+   "30": {
+    "labels": 50357,
+    "seconds": 0.08
+   },
+   "31": {
+    "labels": 54232,
+    "seconds": 0.12
+   },
+   "32": {
+    "labels": 66828,
+    "seconds": 0.11
+   },
+   "33": {
+    "labels": 71672,
+    "seconds": 0.16
+   },
+   "34": {
+    "labels": 87346,
+    "seconds": 0.15
+   },
+   "35": {
+    "labels": 93330,
+    "seconds": 0.2
+   },
+   "36": {
+    "labels": 112614,
+    "seconds": 0.2
+   },
+   "37": {
+    "labels": 119928,
+    "seconds": 0.27
+   },
+   "38": {
+    "labels": 143412,
+    "seconds": 0.26
+   },
+   "39": {
+    "labels": 152266,
+    "seconds": 0.39
+   },
+   "40": {
+    "labels": 180601,
+    "seconds": 0.35
+   }
+  },
+  "held": true
+ },
+ "Y4": {
+  "nu": 36,
+  "a": 36,
+  "b": 36,
+  "c": 36,
+  "odd_nu": 15,
+  "d": 15,
+  "failures": [],
+  "held": true
+ },
+ "C1": {
+  "nu": 36,
+  "nu_failed": 36,
+  "labels_failed": 3150,
+  "held": true
+ },
+ "sanity": {
+  "degree_mismatch": 0,
+  "strip_mismatch": []
+ },
+ "seconds": 2.8
+}

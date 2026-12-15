@@ -330,5 +330,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   counts in and out of sample, per nu, and any failures (none). Log typeD11_run.log.
 - typeD12.json: stage 12 (scripts/typeD_stage12.py; docs/symmetry/typeD-12-*.md). Z1 (the construction, per case: nonzero, inside
   H^xi, exact span), Z2 (combinatorial facts on stage 10's labels), Z3 (bounds on type-product spans, n <= 6). Log typeD12_run.log.
+- typeD13.json: stage 13 (scripts/typeD_stage13.py; docs/symmetry/typeD-13-*.md). Y1, Y2, Y4 and the control C1 on stage 10's
+  labels; Y3 (labels from two-variable Schur products, levels by search, the twist and corollaries, every two-row nu with
+  n <= 40): counts per n and any failures (none). Log typeD13_run.log. Reads (scripts/typeD_stage13_reads.py) in
+  typeD13_reads.json: R1 label sets against stage 10, R2 planted errors, R3 case counts and fixed points.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
   exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).

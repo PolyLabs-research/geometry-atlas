@@ -1,0 +1,115 @@
+{
+ "Y1": {
+  "labels": 3563,
+  "agree": 3563,
+  "held": true
+ },
+ "Y2": {
+  "labels": 3563,
+  "ok": 3563,
+  "held": true
+ },
+ "Y4": {
+  "nu": 36,
+  "a": 36,
+  "b": 36,
+  "c": 36,
+  "odd_nu": 15,
+  "d": 15,
+  "held": true
+ },
+ "C1": {
+  "nu": 36,
+  "nu_failed": 36,
+  "labels_failed": 3150,
+  "held": true
+ },
+ "sanity": {
+  "degree_mismatch": 0,
+  "strip_mismatch": []
+ }
+}
+Y3 n=2: 6 labels, 0.0 s
+Y3 n=3: 10 labels, 0.0 s
+Y3 n=4: 34 labels, 0.0 s
+Y3 n=5: 48 labels, 0.0 s
+Y3 n=6: 112 labels, 0.0 s
+Y3 n=7: 146 labels, 0.0 s
+Y3 n=8: 285 labels, 0.0 s
+Y3 n=9: 354 labels, 0.0 s
+Y3 n=10: 619 labels, 0.0 s
+Y3 n=11: 744 labels, 0.0 s
+Y3 n=12: 1205 labels, 0.0 s
+Y3 n=13: 1414 labels, 0.0 s
+Y3 n=14: 2163 labels, 0.0 s
+Y3 n=15: 2492 labels, 0.0 s
+Y3 n=16: 3646 labels, 0.0 s
+Y3 n=17: 4140 labels, 0.0 s
+Y3 n=18: 5844 labels, 0.0 s
+Y3 n=19: 6558 labels, 0.0 s
+Y3 n=20: 8988 labels, 0.0 s
+Y3 n=21: 9988 labels, 0.0 s
+Y3 n=22: 13354 labels, 0.0 s
+Y3 n=23: 14718 labels, 0.0 s
+Y3 n=24: 19267 labels, 0.0 s
+Y3 n=25: 21086 labels, 0.0 s
+Y3 n=26: 27105 labels, 0.0 s
+Y3 n=27: 29484 labels, 0.1 s
+Y3 n=28: 37303 labels, 0.1 s
+Y3 n=29: 40362 labels, 0.1 s
+Y3 n=30: 50357 labels, 0.1 s
+Y3 n=31: 54232 labels, 0.1 s
+Y3 n=32: 66828 labels, 0.1 s
+Y3 n=33: 71672 labels, 0.2 s
+Y3 n=34: 87346 labels, 0.2 s
+Y3 n=35: 93330 labels, 0.2 s
+Y3 n=36: 112614 labels, 0.2 s
+Y3 n=37: 119928 labels, 0.3 s
+Y3 n=38: 143412 labels, 0.3 s
+Y3 n=39: 152266 labels, 0.4 s
+Y3 n=40: 180601 labels, 0.3 s
+{
+ "Y1": {
+  "labels": 3563,
+  "agree": 3563,
+  "held": true
+ },
+ "Y2": {
+  "labels": 3563,
+  "ok": 3563,
+  "held": true
+ },
+ "Y3": {
+  "nmax": 40,
+  "nu": 400,
+  "labels": 1384061,
+  "lr_pairs": 37188,
+  "lr_values": 619847,
+  "fail_i": [],
+  "fail_ii": [],
+  "fail_iii": [],
+  "fail_iv": [],
+  "held": true
+ },
+ "Y4": {
+  "nu": 36,
+  "a": 36,
+  "b": 36,
+  "c": 36,
+  "odd_nu": 15,
+  "d": 15,
+  "held": true
+ },
+ "C1": {
+  "nu": 36,
+  "nu_failed": 36,
+  "labels_failed": 3150,
+  "held": true
+ },
+ "sanity": {
+  "degree_mismatch": 0,
+  "strip_mismatch": []
+ },
+ "seconds": 2.8
+}
+exit=0
