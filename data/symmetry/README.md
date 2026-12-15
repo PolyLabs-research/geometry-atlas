@@ -344,6 +344,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   tables computed from nu = (1, 1, 1). Log typeD15_run.log.
 - typeD16.json: stage 16 (scripts/typeD_stage16.py; docs/symmetry/typeD-16-*.md). Z1 (the model against the closures), Z2 (the
   route rule in the model, n <= 16), Z3 (the degree-2 tables), Z4 (copy levels closed under joins). Log typeD16_run.log.
+- typeD17.json: stage 17 (scripts/typeD_stage17.py; docs/symmetry/typeD-17-*.md). The general route count against the exotic rows
+  for every nu with n <= 10: G0, G1, G2 by kind of nu, per-nu agreement, first failures. Log typeD17_run.log. Reads
+  (scripts/typeD_stage17_reads.py) in typeD17_reads.json: the failures at n = 5, shortfall sizes, by long D-columns, by m.
 - exotic_rows_all10.json: every graded exotic row for W(B_n), n = 3..10 (mod p, scripts/exotic_rows_modp.jl ... 10 6 allrows,
   stage 14; rows for n <= 9 identical to exotic_rows_all9.json); exotic_rows_all10_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);

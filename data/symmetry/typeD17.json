@@ -1,0 +1,2169 @@
+{
+ "checks": {
+  "G0": {
+   "cases": 26386,
+   "ok": 26386,
+   "nu": 40,
+   "nu_ok": 40,
+   "held": true
+  },
+  "G1": {
+   "cases": 1045954,
+   "ok": 866606,
+   "nu": 95,
+   "nu_ok": 7,
+   "held": false
+  },
+  "G2": {
+   "cases": 1072340,
+   "ok": 1072340,
+   "nu": 135,
+   "nu_ok": 135,
+   "held": true
+  }
+ },
+ "by_kind": {
+  "hook": {
+   "cases": 319758,
+   "ok": 272048,
+   "nu": 28,
+   "nu_ok": 7
+  },
+  "distinct": {
+   "cases": 495920,
+   "ok": 392202,
+   "nu": 37,
+   "nu_ok": 0
+  },
+  "repeated": {
+   "cases": 230276,
+   "ok": 202356,
+   "nu": 30,
+   "nu_ok": 0
+  }
+ },
+ "fails": [
+  {
+   "nu": [
+    2,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 8,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    2,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    2
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 7,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    2,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    3
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 6,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    1,
+    1,
+    1
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 10,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    1,
+    1,
+    1
+   ],
+   "beta": [
+    2
+   ],
+   "d": 8,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    1,
+    1
+   ],
+   "beta": [
+    1
+   ],
+   "d": 9,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    1,
+    1
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 7,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 8,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    2
+   ],
+   "d": 6,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ]
+   ],
+   "alpha": [
+    2
+   ],
+   "beta": [
+    3,
+    1
+   ],
+   "d": 10,
+   "m": 3,
+   "R": 3,
+   "true": 2
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    2
+   ],
+   "beta": [
+    2,
+    2
+   ],
+   "d": 10,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    3
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 9,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 9,
+   "m": 3,
+   "R": 4,
+   "true": 2
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "alpha": [
+    3,
+    1
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 8,
+   "m": 2,
+   "R": 3,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "alpha": [
+    2
+   ],
+   "beta": [
+    3,
+    1
+   ],
+   "d": 8,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "alpha": [
+    3
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 7,
+   "m": 2,
+   "R": 4,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "alpha": [
+    4
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 6,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 9,
+   "m": 3,
+   "R": 3,
+   "true": 2
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    1,
+    1
+   ],
+   "beta": [
+    3,
+    1
+   ],
+   "d": 8,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    3
+   ],
+   "d": 7,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    3,
+    1
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 8,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    3
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 7,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    4
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 6,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     2,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    2
+   ],
+   "beta": [
+    2
+   ],
+   "d": 6,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     1
+    ],
+    [
+     2,
+     1,
+     1,
+     1
+    ]
+   ],
+   "alpha": [
+    2
+   ],
+   "beta": [
+    3,
+    1
+   ],
+   "d": 10,
+   "m": 4,
+   "R": 4,
+   "true": 3
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "alpha": [
+    1,
+    1,
+    1
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 11,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "alpha": [
+    2,
+    1,
+    1
+   ],
+   "beta": [
+    2
+   ],
+   "d": 10,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 9,
+   "m": 3,
+   "R": 3,
+   "true": 2
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "alpha": [
+    1,
+    1,
+    1
+   ],
+   "beta": [
+    3
+   ],
+   "d": 9,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "alpha": [
+    1,
+    1
+   ],
+   "beta": [
+    3,
+    1
+   ],
+   "d": 8,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    3
+   ],
+   "d": 7,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    1,
+    1
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 10,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    1,
+    1
+   ],
+   "beta": [
+    2
+   ],
+   "d": 8,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    2,
+    1
+   ],
+   "beta": [
+    1
+   ],
+   "d": 9,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    1
+   ],
+   "beta": [
+    2,
+    1
+   ],
+   "d": 7,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    2
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 8,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    2,
+    2
+   ],
+   "beta": [
+    2
+   ],
+   "d": 6,
+   "m": 1,
+   "R": 1,
+   "true": 0
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    3,
+    1,
+    1
+   ],
+   "beta": [
+    1
+   ],
+   "d": 9,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    3,
+    1
+   ],
+   "beta": [
+    1,
+    1
+   ],
+   "d": 8,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  },
+  {
+   "nu": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "xi": [
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    []
+   ],
+   "alpha": [
+    3,
+    1
+   ],
+   "beta": [
+    2
+   ],
+   "d": 6,
+   "m": 2,
+   "R": 2,
+   "true": 1
+  }
+ ],
+ "per_nu": {
+  "3": {
+   "kind": "proved",
+   "orbits": 4,
+   "cases": 16,
+   "agree": 16,
+   "G2": true
+  },
+  "2,1": {
+   "kind": "proved",
+   "orbits": 4,
+   "cases": 40,
+   "agree": 40,
+   "G2": true
+  },
+  "1,1,1": {
+   "kind": "proved",
+   "orbits": 2,
+   "cases": 40,
+   "agree": 40,
+   "G2": true
+  },
+  "4": {
+   "kind": "proved",
+   "orbits": 5,
+   "cases": 25,
+   "agree": 25,
+   "G2": true
+  },
+  "3,1": {
+   "kind": "proved",
+   "orbits": 6,
+   "cases": 84,
+   "agree": 84,
+   "G2": true
+  },
+  "2,2": {
+   "kind": "proved",
+   "orbits": 3,
+   "cases": 60,
+   "agree": 60,
+   "G2": true
+  },
+  "2,1,1": {
+   "kind": "proved",
+   "orbits": 4,
+   "cases": 140,
+   "agree": 140,
+   "G2": true
+  },
+  "1,1,1,1": {
+   "kind": "hook",
+   "orbits": 2,
+   "cases": 132,
+   "agree": 132,
+   "G2": true
+  },
+  "5": {
+   "kind": "proved",
+   "orbits": 6,
+   "cases": 36,
+   "agree": 36,
+   "G2": true
+  },
+  "4,1": {
+   "kind": "proved",
+   "orbits": 8,
+   "cases": 144,
+   "agree": 144,
+   "G2": true
+  },
+  "3,2": {
+   "kind": "proved",
+   "orbits": 6,
+   "cases": 180,
+   "agree": 180,
+   "G2": true
+  },
+  "3,1,1": {
+   "kind": "proved",
+   "orbits": 6,
+   "cases": 300,
+   "agree": 300,
+   "G2": true
+  },
+  "2,2,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 272,
+   "agree": 269,
+   "G2": true
+  },
+  "2,1,1,1": {
+   "kind": "hook",
+   "orbits": 4,
+   "cases": 464,
+   "agree": 458,
+   "G2": true
+  },
+  "1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 2,
+   "cases": 400,
+   "agree": 400,
+   "G2": true
+  },
+  "6": {
+   "kind": "proved",
+   "orbits": 7,
+   "cases": 49,
+   "agree": 49,
+   "G2": true
+  },
+  "5,1": {
+   "kind": "proved",
+   "orbits": 10,
+   "cases": 220,
+   "agree": 220,
+   "G2": true
+  },
+  "4,2": {
+   "kind": "proved",
+   "orbits": 9,
+   "cases": 360,
+   "agree": 360,
+   "G2": true
+  },
+  "4,1,1": {
+   "kind": "proved",
+   "orbits": 8,
+   "cases": 520,
+   "agree": 520,
+   "G2": true
+  },
+  "3,3": {
+   "kind": "proved",
+   "orbits": 4,
+   "cases": 200,
+   "agree": 200,
+   "G2": true
+  },
+  "3,2,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 824,
+   "agree": 809,
+   "G2": true
+  },
+  "3,1,1,1": {
+   "kind": "hook",
+   "orbits": 6,
+   "cases": 1032,
+   "agree": 1015,
+   "G2": true
+  },
+  "2,2,2": {
+   "kind": "repeated",
+   "orbits": 3,
+   "cases": 435,
+   "agree": 433,
+   "G2": true
+  },
+  "2,2,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 840,
+   "agree": 816,
+   "G2": true
+  },
+  "2,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 4,
+   "cases": 1360,
+   "agree": 1305,
+   "G2": true
+  },
+  "1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 2,
+   "cases": 1072,
+   "agree": 1072,
+   "G2": true
+  },
+  "7": {
+   "kind": "proved",
+   "orbits": 8,
+   "cases": 64,
+   "agree": 64,
+   "G2": true
+  },
+  "6,1": {
+   "kind": "proved",
+   "orbits": 12,
+   "cases": 312,
+   "agree": 312,
+   "G2": true
+  },
+  "5,2": {
+   "kind": "proved",
+   "orbits": 12,
+   "cases": 600,
+   "agree": 600,
+   "G2": true
+  },
+  "5,1,1": {
+   "kind": "proved",
+   "orbits": 10,
+   "cases": 800,
+   "agree": 800,
+   "G2": true
+  },
+  "4,3": {
+   "kind": "proved",
+   "orbits": 8,
+   "cases": 560,
+   "agree": 560,
+   "G2": true
+  },
+  "4,2,1": {
+   "kind": "distinct",
+   "orbits": 12,
+   "cases": 1656,
+   "agree": 1620,
+   "G2": true
+  },
+  "4,1,1,1": {
+   "kind": "hook",
+   "orbits": 8,
+   "cases": 1824,
+   "agree": 1794,
+   "G2": true
+  },
+  "3,3,1": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 1008,
+   "agree": 975,
+   "G2": true
+  },
+  "3,2,2": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 1320,
+   "agree": 1292,
+   "G2": true
+  },
+  "3,2,1,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 2544,
+   "agree": 2371,
+   "G2": true
+  },
+  "3,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 6,
+   "cases": 3072,
+   "agree": 2879,
+   "G2": true
+  },
+  "2,2,2,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 1672,
+   "agree": 1504,
+   "G2": true
+  },
+  "2,2,1,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 2376,
+   "agree": 2160,
+   "G2": true
+  },
+  "2,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 4,
+   "cases": 3608,
+   "agree": 3250,
+   "G2": true
+  },
+  "1,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 2,
+   "cases": 2640,
+   "agree": 2640,
+   "G2": true
+  },
+  "8": {
+   "kind": "proved",
+   "orbits": 9,
+   "cases": 81,
+   "agree": 81,
+   "G2": true
+  },
+  "7,1": {
+   "kind": "proved",
+   "orbits": 14,
+   "cases": 420,
+   "agree": 420,
+   "G2": true
+  },
+  "6,2": {
+   "kind": "proved",
+   "orbits": 15,
+   "cases": 900,
+   "agree": 900,
+   "G2": true
+  },
+  "6,1,1": {
+   "kind": "proved",
+   "orbits": 12,
+   "cases": 1140,
+   "agree": 1140,
+   "G2": true
+  },
+  "5,3": {
+   "kind": "proved",
+   "orbits": 12,
+   "cases": 1080,
+   "agree": 1080,
+   "G2": true
+  },
+  "5,2,1": {
+   "kind": "distinct",
+   "orbits": 16,
+   "cases": 2768,
+   "agree": 2707,
+   "G2": true
+  },
+  "5,1,1,1": {
+   "kind": "hook",
+   "orbits": 10,
+   "cases": 2840,
+   "agree": 2797,
+   "G2": true
+  },
+  "4,4": {
+   "kind": "proved",
+   "orbits": 5,
+   "cases": 525,
+   "agree": 525,
+   "G2": true
+  },
+  "4,3,1": {
+   "kind": "repeated",
+   "orbits": 12,
+   "cases": 2820,
+   "agree": 2706,
+   "G2": true
+  },
+  "4,2,2": {
+   "kind": "repeated",
+   "orbits": 9,
+   "cases": 2718,
+   "agree": 2643,
+   "G2": true
+  },
+  "4,2,1,1": {
+   "kind": "distinct",
+   "orbits": 12,
+   "cases": 5220,
+   "agree": 4807,
+   "G2": true
+  },
+  "4,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 8,
+   "cases": 5576,
+   "agree": 5222,
+   "G2": true
+  },
+  "3,3,2": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 2166,
+   "agree": 2057,
+   "G2": true
+  },
+  "3,3,1,1": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 3024,
+   "agree": 2829,
+   "G2": true
+  },
+  "3,2,2,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 5024,
+   "agree": 4384,
+   "G2": true
+  },
+  "3,2,1,1,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 7200,
+   "agree": 6104,
+   "G2": true
+  },
+  "3,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 6,
+   "cases": 8256,
+   "agree": 7169,
+   "G2": true
+  },
+  "2,2,2,2": {
+   "kind": "repeated",
+   "orbits": 3,
+   "cases": 2565,
+   "agree": 2279,
+   "G2": true
+  },
+  "2,2,2,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 4360,
+   "agree": 3723,
+   "G2": true
+  },
+  "2,2,1,1,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 6060,
+   "agree": 5050,
+   "G2": true
+  },
+  "2,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 4,
+   "cases": 8708,
+   "agree": 7321,
+   "G2": true
+  },
+  "1,1,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 2,
+   "cases": 6034,
+   "agree": 6034,
+   "G2": true
+  },
+  "9": {
+   "kind": "proved",
+   "orbits": 10,
+   "cases": 100,
+   "agree": 100,
+   "G2": true
+  },
+  "8,1": {
+   "kind": "proved",
+   "orbits": 16,
+   "cases": 544,
+   "agree": 544,
+   "G2": true
+  },
+  "7,2": {
+   "kind": "proved",
+   "orbits": 18,
+   "cases": 1260,
+   "agree": 1260,
+   "G2": true
+  },
+  "7,1,1": {
+   "kind": "proved",
+   "orbits": 14,
+   "cases": 1540,
+   "agree": 1540,
+   "G2": true
+  },
+  "6,3": {
+   "kind": "proved",
+   "orbits": 16,
+   "cases": 1760,
+   "agree": 1760,
+   "G2": true
+  },
+  "6,2,1": {
+   "kind": "distinct",
+   "orbits": 20,
+   "cases": 4160,
+   "agree": 4070,
+   "G2": true
+  },
+  "6,1,1,1": {
+   "kind": "hook",
+   "orbits": 12,
+   "cases": 4080,
+   "agree": 4024,
+   "G2": true
+  },
+  "5,4": {
+   "kind": "proved",
+   "orbits": 10,
+   "cases": 1400,
+   "agree": 1400,
+   "G2": true
+  },
+  "5,3,1": {
+   "kind": "repeated",
+   "orbits": 18,
+   "cases": 5436,
+   "agree": 5200,
+   "G2": true
+  },
+  "5,2,2": {
+   "kind": "repeated",
+   "orbits": 12,
+   "cases": 4608,
+   "agree": 4478,
+   "G2": true
+  },
+  "5,2,1,1": {
+   "kind": "distinct",
+   "orbits": 16,
+   "cases": 8832,
+   "agree": 8123,
+   "G2": true
+  },
+  "5,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 10,
+   "cases": 8820,
+   "agree": 8295,
+   "G2": true
+  },
+  "4,4,1": {
+   "kind": "repeated",
+   "orbits": 8,
+   "cases": 2784,
+   "agree": 2632,
+   "G2": true
+  },
+  "4,3,2": {
+   "kind": "repeated",
+   "orbits": 12,
+   "cases": 6048,
+   "agree": 5663,
+   "G2": true
+  },
+  "4,3,1,1": {
+   "kind": "repeated",
+   "orbits": 12,
+   "cases": 8448,
+   "agree": 7672,
+   "G2": true
+  },
+  "4,2,2,1": {
+   "kind": "distinct",
+   "orbits": 12,
+   "cases": 10416,
+   "agree": 9060,
+   "G2": true
+  },
+  "4,2,1,1,1": {
+   "kind": "distinct",
+   "orbits": 12,
+   "cases": 14976,
+   "agree": 12493,
+   "G2": true
+  },
+  "4,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 8,
+   "cases": 15264,
+   "agree": 13260,
+   "G2": true
+  },
+  "3,3,3": {
+   "kind": "repeated",
+   "orbits": 4,
+   "cases": 2512,
+   "agree": 2386,
+   "G2": true
+  },
+  "3,3,2,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 7984,
+   "agree": 6794,
+   "G2": true
+  },
+  "3,3,1,1,1": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 8376,
+   "agree": 7193,
+   "G2": true
+  },
+  "3,2,2,2": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 7716,
+   "agree": 6563,
+   "G2": true
+  },
+  "3,2,2,1,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 13008,
+   "agree": 10551,
+   "G2": true
+  },
+  "3,2,1,1,1,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 18288,
+   "agree": 13914,
+   "G2": true
+  },
+  "3,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 6,
+   "cases": 19836,
+   "agree": 15905,
+   "G2": true
+  },
+  "2,2,2,2,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 8296,
+   "agree": 6447,
+   "G2": true
+  },
+  "2,2,2,1,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 10496,
+   "agree": 8318,
+   "G2": true
+  },
+  "2,2,1,1,1,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 14224,
+   "agree": 10877,
+   "G2": true
+  },
+  "2,1,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 4,
+   "cases": 19464,
+   "agree": 15275,
+   "G2": true
+  },
+  "1,1,1,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 2,
+   "cases": 12904,
+   "agree": 12904,
+   "G2": true
+  },
+  "10": {
+   "kind": "proved",
+   "orbits": 11,
+   "cases": 121,
+   "agree": 121,
+   "G2": true
+  },
+  "9,1": {
+   "kind": "proved",
+   "orbits": 18,
+   "cases": 684,
+   "agree": 684,
+   "G2": true
+  },
+  "8,2": {
+   "kind": "proved",
+   "orbits": 21,
+   "cases": 1680,
+   "agree": 1680,
+   "G2": true
+  },
+  "8,1,1": {
+   "kind": "proved",
+   "orbits": 16,
+   "cases": 2000,
+   "agree": 2000,
+   "G2": true
+  },
+  "7,3": {
+   "kind": "proved",
+   "orbits": 20,
+   "cases": 2600,
+   "agree": 2600,
+   "G2": true
+  },
+  "7,2,1": {
+   "kind": "distinct",
+   "orbits": 24,
+   "cases": 5832,
+   "agree": 5709,
+   "G2": true
+  },
+  "7,1,1,1": {
+   "kind": "hook",
+   "orbits": 14,
+   "cases": 5544,
+   "agree": 5475,
+   "G2": true
+  },
+  "6,4": {
+   "kind": "proved",
+   "orbits": 15,
+   "cases": 2625,
+   "agree": 2625,
+   "G2": true
+  },
+  "6,3,1": {
+   "kind": "repeated",
+   "orbits": 24,
+   "cases": 8856,
+   "agree": 8467,
+   "G2": true
+  },
+  "6,2,2": {
+   "kind": "repeated",
+   "orbits": 15,
+   "cases": 6990,
+   "agree": 6802,
+   "G2": true
+  },
+  "6,2,1,1": {
+   "kind": "distinct",
+   "orbits": 20,
+   "cases": 13380,
+   "agree": 12332,
+   "G2": true
+  },
+  "6,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 12,
+   "cases": 12804,
+   "agree": 12099,
+   "G2": true
+  },
+  "5,5": {
+   "kind": "proved",
+   "orbits": 6,
+   "cases": 1176,
+   "agree": 1176,
+   "G2": true
+  },
+  "5,4,1": {
+   "kind": "repeated",
+   "orbits": 16,
+   "cases": 7392,
+   "agree": 6952,
+   "G2": true
+  },
+  "5,3,2": {
+   "kind": "repeated",
+   "orbits": 18,
+   "cases": 11808,
+   "agree": 11003,
+   "G2": true
+  },
+  "5,3,1,1": {
+   "kind": "repeated",
+   "orbits": 18,
+   "cases": 16488,
+   "agree": 14835,
+   "G2": true
+  },
+  "5,2,2,1": {
+   "kind": "distinct",
+   "orbits": 16,
+   "cases": 17952,
+   "agree": 15719,
+   "G2": true
+  },
+  "5,2,1,1,1": {
+   "kind": "distinct",
+   "orbits": 16,
+   "cases": 25824,
+   "agree": 21564,
+   "G2": true
+  },
+  "5,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 10,
+   "cases": 24640,
+   "agree": 21597,
+   "G2": true
+  },
+  "4,4,2": {
+   "kind": "repeated",
+   "orbits": 9,
+   "cases": 6705,
+   "agree": 6140,
+   "G2": true
+  },
+  "4,4,1,1": {
+   "kind": "repeated",
+   "orbits": 8,
+   "cases": 8208,
+   "agree": 7493,
+   "G2": true
+  },
+  "4,3,3": {
+   "kind": "repeated",
+   "orbits": 8,
+   "cases": 7048,
+   "agree": 6572,
+   "G2": true
+  },
+  "4,3,2,1": {
+   "kind": "distinct",
+   "orbits": 16,
+   "cases": 22256,
+   "agree": 18666,
+   "G2": true
+  },
+  "4,3,1,1,1": {
+   "kind": "repeated",
+   "orbits": 12,
+   "cases": 23508,
+   "agree": 19316,
+   "G2": true
+  },
+  "4,2,2,2": {
+   "kind": "repeated",
+   "orbits": 9,
+   "cases": 16128,
+   "agree": 13641,
+   "G2": true
+  },
+  "4,2,2,1,1": {
+   "kind": "distinct",
+   "orbits": 12,
+   "cases": 27264,
+   "agree": 21947,
+   "G2": true
+  },
+  "4,2,1,1,1,1": {
+   "kind": "distinct",
+   "orbits": 12,
+   "cases": 38580,
+   "agree": 28808,
+   "G2": true
+  },
+  "4,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 8,
+   "cases": 37272,
+   "agree": 29950,
+   "G2": true
+  },
+  "3,3,3,1": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 10104,
+   "agree": 8244,
+   "G2": true
+  },
+  "3,3,2,2": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 11952,
+   "agree": 10045,
+   "G2": true
+  },
+  "3,3,2,1,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 20224,
+   "agree": 15983,
+   "G2": true
+  },
+  "3,3,1,1,1,1": {
+   "kind": "repeated",
+   "orbits": 6,
+   "cases": 21048,
+   "agree": 16344,
+   "G2": true
+  },
+  "3,2,2,2,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 24776,
+   "agree": 18321,
+   "G2": true
+  },
+  "3,2,2,1,1,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 31448,
+   "agree": 23231,
+   "G2": true
+  },
+  "3,2,1,1,1,1,1": {
+   "kind": "distinct",
+   "orbits": 8,
+   "cases": 43040,
+   "agree": 29517,
+   "G2": true
+  },
+  "3,1,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 6,
+   "cases": 44532,
+   "agree": 33086,
+   "G2": true
+  },
+  "2,2,2,2,2": {
+   "kind": "repeated",
+   "orbits": 3,
+   "cases": 12057,
+   "agree": 9501,
+   "G2": true
+  },
+  "2,2,2,2,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 18856,
+   "agree": 13974,
+   "G2": true
+  },
+  "2,2,2,1,1,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 23744,
+   "agree": 17414,
+   "G2": true
+  },
+  "2,2,1,1,1,1,1,1": {
+   "kind": "distinct",
+   "orbits": 4,
+   "cases": 31248,
+   "agree": 22046,
+   "G2": true
+  },
+  "2,1,1,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 4,
+   "cases": 41176,
+   "agree": 30286,
+   "G2": true
+  },
+  "1,1,1,1,1,1,1,1,1,1": {
+   "kind": "hook",
+   "orbits": 2,
+   "cases": 26404,
+   "agree": 26404,
+   "G2": true
+  }
+ },
+ "seconds": 5.6
+}
