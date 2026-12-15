@@ -323,5 +323,10 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   exotic row) and P2 (swap twist). Log typeD8_run.log.
 - typeD9.json: stage 9 (scripts/typeD_stage9.py; docs/symmetry/typeD-9-*.md). Per orbit of stage 8's domain: the sign-pattern sizes k
   present at the top y-degree, the number of constituents there, and Q1 (lemma L). Log typeD9_run.log.
+- typeD10.json: stage 10 (scripts/typeD_stage10.py; docs/symmetry/typeD-10-*.md). Per two-row nu (36, n <= 12): V1, V2, R2, and
+  every label of the bottom (alpha, beta, degree, y-degree k, number of orbits containing it, maximal orbits, level). Log
+  typeD10_run.log.
+- typeD11.json: stage 11 (scripts/typeD_stage11.py; docs/symmetry/typeD-11-*.md). The level formula against stage 10's levels:
+  counts in and out of sample, per nu, and any failures (none). Log typeD11_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
   exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).

@@ -1,0 +1,196 @@
+{
+ "W1": {
+  "labels": 3227,
+  "agree": 3227,
+  "failures": [],
+  "held": true
+ },
+ "W2": {
+  "labels": 336,
+  "agree": 336,
+  "failures": [],
+  "held": true
+ },
+ "per_nu": {
+  "1.1": {
+   "labels": 6,
+   "agree": 6,
+   "sample": "W2"
+  },
+  "2.1": {
+   "labels": 10,
+   "agree": 10,
+   "sample": "W2"
+  },
+  "3.1": {
+   "labels": 14,
+   "agree": 14,
+   "sample": "W2"
+  },
+  "2.2": {
+   "labels": 20,
+   "agree": 20,
+   "sample": "W2"
+  },
+  "4.1": {
+   "labels": 18,
+   "agree": 18,
+   "sample": "W2"
+  },
+  "3.2": {
+   "labels": 30,
+   "agree": 30,
+   "sample": "W2"
+  },
+  "5.1": {
+   "labels": 22,
+   "agree": 22,
+   "sample": "W2"
+  },
+  "4.2": {
+   "labels": 40,
+   "agree": 40,
+   "sample": "W1"
+  },
+  "3.3": {
+   "labels": 50,
+   "agree": 50,
+   "sample": "W1"
+  },
+  "6.1": {
+   "labels": 26,
+   "agree": 26,
+   "sample": "W2"
+  },
+  "5.2": {
+   "labels": 50,
+   "agree": 50,
+   "sample": "W1"
+  },
+  "4.3": {
+   "labels": 70,
+   "agree": 70,
+   "sample": "W1"
+  },
+  "7.1": {
+   "labels": 30,
+   "agree": 30,
+   "sample": "W2"
+  },
+  "6.2": {
+   "labels": 60,
+   "agree": 60,
+   "sample": "W1"
+  },
+  "5.3": {
+   "labels": 90,
+   "agree": 90,
+   "sample": "W1"
+  },
+  "4.4": {
+   "labels": 105,
+   "agree": 105,
+   "sample": "W1"
+  },
+  "8.1": {
+   "labels": 34,
+   "agree": 34,
+   "sample": "W2"
+  },
+  "7.2": {
+   "labels": 70,
+   "agree": 70,
+   "sample": "W1"
+  },
+  "6.3": {
+   "labels": 110,
+   "agree": 110,
+   "sample": "W1"
+  },
+  "5.4": {
+   "labels": 140,
+   "agree": 140,
+   "sample": "W1"
+  },
+  "9.1": {
+   "labels": 38,
+   "agree": 38,
+   "sample": "W2"
+  },
+  "8.2": {
+   "labels": 80,
+   "agree": 80,
+   "sample": "W1"
+  },
+  "7.3": {
+   "labels": 130,
+   "agree": 130,
+   "sample": "W1"
+  },
+  "6.4": {
+   "labels": 175,
+   "agree": 175,
+   "sample": "W1"
+  },
+  "5.5": {
+   "labels": 196,
+   "agree": 196,
+   "sample": "W1"
+  },
+  "10.1": {
+   "labels": 42,
+   "agree": 42,
+   "sample": "W2"
+  },
+  "9.2": {
+   "labels": 90,
+   "agree": 90,
+   "sample": "W1"
+  },
+  "8.3": {
+   "labels": 150,
+   "agree": 150,
+   "sample": "W1"
+  },
+  "7.4": {
+   "labels": 210,
+   "agree": 210,
+   "sample": "W1"
+  },
+  "6.5": {
+   "labels": 252,
+   "agree": 252,
+   "sample": "W1"
+  },
+  "11.1": {
+   "labels": 46,
+   "agree": 46,
+   "sample": "W2"
+  },
+  "10.2": {
+   "labels": 100,
+   "agree": 100,
+   "sample": "W1"
+  },
+  "9.3": {
+   "labels": 170,
+   "agree": 170,
+   "sample": "W1"
+  },
+  "8.4": {
+   "labels": 245,
+   "agree": 245,
+   "sample": "W1"
+  },
+  "7.5": {
+   "labels": 308,
+   "agree": 308,
+   "sample": "W1"
+  },
+  "6.6": {
+   "labels": 336,
+   "agree": 336,
+   "sample": "W1"
+  }
+ }
+}
