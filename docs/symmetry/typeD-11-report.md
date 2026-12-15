@@ -50,3 +50,8 @@ So the open part of the lattice law for two rows has become one concrete stateme
 
 **Beyond two rows** the bottom is not multiplicity-free in general (stage 8), so labels alone cannot carry the law. An adapted basis
 would have to split repeated labels.
+
+## Update (stage 12, 2026-12-15)
+
+The formula is proved for every n (typeD-12-report.md). Its fourth inequality, λ′₁ ≤ α₁, is implied by the other three. With stage
+10's reduction, this proves the whole lattice law for two-row Jordan types.

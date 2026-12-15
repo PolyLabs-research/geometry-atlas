@@ -1,0 +1,20 @@
+{
+ "Z2": {
+  "labels": 3563,
+  "failures": [],
+  "held": true
+ },
+ "Z3": {
+  "type_products": 930,
+  "failures": [],
+  "held": true,
+  "seconds": 0
+ },
+ "Z1": {
+  "cases": 2980,
+  "failures": [],
+  "infeasible": [],
+  "held": true,
+  "seconds": 2
+ }
+}
