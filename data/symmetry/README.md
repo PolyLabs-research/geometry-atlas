@@ -288,5 +288,12 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   set (T3, T4) M(nu), the matching induced rows, and for very even nu (T5) the top dimension and the tau-asymmetric classes; section
   even_top_read: the refined top-degree statement for all 40 even ring sets. Run logs typeD3_odd_run.log, typeD3_even_run.log,
   typeD3_even_top_read.log.
+- typeD4.json: stage 4 (scripts/typeD_stage4.py; docs/symmetry/typeD-4-*.md). Per odd ring set (n = 3, 5; n = 7 with |Y| <= 840;
+  n = 9 with |Y| <= 504):
+  - M(nu), and the closure's and the ring's dimensions (G1);
+  - for ties, the summed exotic rows minus the ring's character (R1);
+  - the lower orbits' presence in their own degree (R2).
+  Section read: the join rule per tie ring set, and the lower orbits against the rows of M(nu) and the order on lambda'. Logs
+  typeD4_run.log and typeD4_read.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
   exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).
