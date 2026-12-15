@@ -360,6 +360,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - exotic_rows_all11.json: every graded exotic row for W(B_n), n = 3..11 (mod p, scripts/exotic_rows_modp.jl ... 11 6 allrows, stage 20; B11 has 752 characters and no check failures; its rows for n <= 10 equal exotic_rows_all10.json); exotic_rows_all11_run.log.
 - typeD21.json: stage 21 (scripts/typeD_stage21.py; docs/symmetry/typeD-21-*.md). W1, W2 and the block-count read per n,
   8 <= n <= 11. Logs typeD21_run.log (n = 8 to 10) and typeD21_n11_run.log. typeD21_look.json: the look, n <= 7.
+- typeD22.json: stage 22 (scripts/typeD_stage22.py; docs/symmetry/typeD-22-*.md). H1 (the hook module formula against the
+  n = 11 table), H2 (N_2 for hooks), H3 (the smallest single letter), H4 (Theorem 5's steps), H5 (the exchange's charge
+  differences). Log typeD22_run.log. typeD22_look.json: the look (scripts/typeD_stage22_look.py).
 - exotic_rows_all10.json: every graded exotic row for W(B_n), n = 3..10 (mod p, scripts/exotic_rows_modp.jl ... 10 6 allrows,
   stage 14; rows for n <= 9 identical to exotic_rows_all9.json); exotic_rows_all10_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);

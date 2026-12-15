@@ -1,0 +1,37 @@
+H1 {'orbits': 54, 'held': 54} [1 s]
+H3 {'all': 55, 'cases': 55, 'row1': 55, 'row2': 55} [2 s]
+n=3: H2 0/0, H4 {'cases': 1, 'Psi_eq_AB': 1, 'Psi_eq_D': 1}, H5 10/10 [2 s]
+n=4: H2 0/0, H4 {'cases': 4, 'Psi_eq_AB': 4, 'Psi_eq_D': 4}, H5 62/62 [2 s]
+n=5: H2 0/0, H4 {'cases': 10, 'Psi_eq_AB': 10, 'Psi_eq_D': 10}, H5 292/292 [2 s]
+n=6: H2 0/0, H4 {'cases': 20, 'Psi_eq_AB': 20, 'Psi_eq_D': 20}, H5 1324/1324 [2 s]
+n=7: H2 0/0, H4 {'cases': 35, 'Psi_eq_AB': 35, 'Psi_eq_D': 35}, H5 6166/6166 [2 s]
+n=8: H2 0/0, H4 {'cases': 56, 'Psi_eq_AB': 56, 'Psi_eq_D': 56}, H5 30130/30130 [2 s]
+n=9: H2 0/0, H4 {'cases': 84, 'Psi_eq_AB': 84, 'Psi_eq_D': 84}, H5 154560/154560 [5 s]
+n=10: H2 675840/675840, H4 {'cases': 120, 'Psi_eq_AB': 120, 'Psi_eq_D': 120}, H5 830400/830400 [29 s]
+n=11: H2 4496562/4496562, H4 {'cases': 165, 'Psi_eq_AB': 165, 'Psi_eq_D': 165}, H5 4651122/4651122 [194 s]
+{
+ "H1": {
+  "orbits": 54,
+  "held": 54
+ },
+ "H3": {
+  "all": 55,
+  "cases": 55,
+  "row1": 55,
+  "row2": 55
+ },
+ "H2": {
+  "copies": 4496562,
+  "held": 4496562
+ },
+ "H4": {
+  "cases": 165,
+  "Psi_eq_AB": 165,
+  "Psi_eq_D": 165
+ },
+ "H5": {
+  "copies": 4651122,
+  "held": 4651122
+ },
+ "seconds": 193.9
+}
