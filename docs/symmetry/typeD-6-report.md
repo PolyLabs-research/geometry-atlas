@@ -71,7 +71,6 @@ is at or above ξ. Such a basis makes K1 to K3 automatic, and is what a distribu
 - **A proof of K1** by an explicit derivative identity for a cover of Ξ(ν).
 - **Even n below the top degree** (stage 3).
 
-
 ## Update (stage 7, 2026-12-15)
 
 The inclusions of K1 are proved for every n: ξ ≤ η implies f_η ∈ H^ξ, by a derivative identity along covers (typeD-7-report.md). So
