@@ -1,0 +1,95 @@
+{
+ "range": "3 <= n <= 7",
+ "scores": {
+  "columns-A-L-any": {
+   "right": 66,
+   "orbits": 241
+  },
+  "columns-A-L-one": {
+   "right": 168,
+   "orbits": 241
+  },
+  "columns-A-L-top": {
+   "right": 66,
+   "orbits": 241
+  },
+  "columns-A-R-any": {
+   "right": 113,
+   "orbits": 241
+  },
+  "columns-A-R-one": {
+   "right": 168,
+   "orbits": 241
+  },
+  "columns-A-R-top": {
+   "right": 66,
+   "orbits": 241
+  },
+  "columns-B-L-any": {
+   "right": 66,
+   "orbits": 241
+  },
+  "columns-B-L-one": {
+   "right": 66,
+   "orbits": 241
+  },
+  "columns-B-L-top": {
+   "right": 85,
+   "orbits": 241
+  },
+  "columns-B-R-any": {
+   "right": 66,
+   "orbits": 241
+  },
+  "columns-B-R-one": {
+   "right": 66,
+   "orbits": 241
+  },
+  "columns-B-R-top": {
+   "right": 85,
+   "orbits": 241
+  },
+  "first-rule-on-first": {
+   "right": 127,
+   "orbits": 127
+  },
+  "first-rule-on-others": {
+   "right": 0,
+   "orbits": 73
+  },
+  "later-letter-j-reading-A": {
+   "right": 0,
+   "orbits": 40
+  },
+  "later-letter-j-reading-B": {
+   "right": 14,
+   "orbits": 40
+  },
+  "later-moved-first-reflections": {
+   "right": 40,
+   "orbits": 40
+  },
+  "level-rule": {
+   "right": 241,
+   "orbits": 241
+  },
+  "ungraded-one-or-none": {
+   "right": 208,
+   "orbits": 208
+  },
+  "ungraded-several": {
+   "right": 0,
+   "orbits": 33
+  }
+ },
+ "columns_best": 168,
+ "L2_consistency": {
+  "held": 79088,
+  "copies_x_depths": 79088
+ },
+ "N_direct_equals_enumeration": {
+  "agree": 11592,
+  "cases": 11592
+ },
+ "seconds": 2.1
+}
