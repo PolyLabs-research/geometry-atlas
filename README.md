@@ -157,7 +157,8 @@ A plain-language account, with every study's outcome, is on the website:
       Bernstein terms adding up to s_{sh P}), and it reproves Jing's theorem. Splitting the first block by dim(W cap C), the low
       strata are h_k times smaller tops, so the first block is proved in every degree for every nu with nu_2 <= 2 (hooks and two
       long columns), and at d = 0 and d >= nu_2 - 1 for every nu. 102,955 of the 179,348 route-count failures are now explained
-      by theorem; 76,393 remain, at later blocks and joins.
+      by theorem; 76,393 remain: 71,966 at later blocks and joins, and 4,427 at first-block orbits 1 <= d <= nu_2 - 2 of shapes
+      with three or more long columns.
     - Written up as a third note, a draft:
       [docs/symmetry/note/lattice-shoji.pdf](docs/symmetry/note/lattice-shoji.pdf). It has the order law for every nu, the
       two-row lattice and its duality, the computations beyond two rows, and the half orbits that led there.

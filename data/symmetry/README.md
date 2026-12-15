@@ -366,7 +366,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
 - typeD23.json: stage 23 (scripts/typeD_stage23.py; docs/symmetry/typeD-23-*.md). S1-S11 (the charge moves, Jing on Schur
   functions, the strip sums, the zeros' shape rule and identity, (E) at n = 13 for two long columns, averaging over extensions
   over F_2, F_3, F_5, the strata on both sides, the first-block formula against the n <= 11 exotic rows) and the reads (stage
-  17's remainder split by what is proved). Logs typeD23_a_run.log (S1-S6, S8, S9, S11) and typeD23_b_run.log (S10, S7).
+  17's remainder split by what is proved), and reads_split3 (added after the report: the open failures at three or more long
+  columns, 4,427 at first-block orbits with 1 <= d <= nu_2 - 2 and 18,395 at later blocks and joins). Logs typeD23_a_run.log
+  (S1-S6, S8, S9, S11) and typeD23_b_run.log (S10, S7).
 - exotic_rows_all10.json: every graded exotic row for W(B_n), n = 3..10 (mod p, scripts/exotic_rows_modp.jl ... 10 6 allrows,
   stage 14; rows for n <= 9 identical to exotic_rows_all9.json); exotic_rows_all10_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);

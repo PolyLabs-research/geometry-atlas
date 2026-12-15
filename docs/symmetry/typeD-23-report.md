@@ -83,9 +83,16 @@ Of stage 17's 179,348 failures of min(m, R) with n ≤ 10 (reads, typeD23.json):
 | Two long columns, the first block | 48,031 | **proved (this stage)** |
 | Three or more long columns, ξ^{(1,d)} with d = 0 or d ≥ ν_2 − 1 | 7,214 | **proved (this stage)** |
 | Two long columns, the later blocks and the joins | 53,571 | open |
-| Three or more long columns, the rest | 22,822 | open |
+| Three or more long columns, the later blocks and the joins | 18,395 | open |
+| Three or more long columns, ξ^{(1,d)} with 1 ≤ d ≤ ν_2 − 2 | 4,427 | open |
 
 So 102,955 of the 179,348 failures (57.4%) are now explained by theorem. The rule held on all of them up to n = 11 (stages 19 and 20).
+
+*Correction, added after the report.* The report first gave one row, "three or more long columns, the rest, 22,822". The note and the
+README then called all 76,393 open failures "later blocks and joins". That is wrong for shapes with three or more long columns, whose
+first block is still open at 1 ≤ d ≤ ν_2 − 2. The independent review of the site update caught it. The split above is the
+`reads_split3` section of typeD23.json (`typeD_stage23.py split3`, 1 s). Of the 76,393, 71,966 are at the later blocks and the joins
+(28 first-block orbits carry the other 4,427).
 
 ## What it means
 

@@ -15,6 +15,8 @@ top orbit of every shape.
   S10 Lemmas 9 and 10, rule side, all bitableaux with n = 9 and 10.
   S11 Theorem 11's closed formula against the exotic rows: every xi^(1,d) with d = 0 or d >= nu_2 - 1, every nu with n <= 11.
   reads  stage 17's remainder, split by what is now proved.
+  split3  (added after the report) the open failures at three or more long columns, first block 1 <= d <= nu_2 - 2 vs
+          later blocks and joins.
 Writes data/symmetry/typeD23.json (one section per check).
 Run: .venv/bin/python scripts/typeD_stage23.py MODE [MODE ...]   (modes: s1 ... s11, reads, light = s1 s2 s3 s4 s6 s8 s9 s11)
 """
@@ -740,6 +742,52 @@ def reads():
         log("reads n", n, dict(split))
     split["total"] = sum(v for k, v in split.items())
     save("reads", dict(split))
+
+
+# ---------------------------------------------------------------- split3 (added after the report, 2026-12-15)
+
+def split3():
+    """Split stage 17's open failures at shapes with three or more long columns (nu_2 >= 3): the first-block orbits not covered
+    by Theorem 11 (1 <= d <= nu_2 - 2) against the later blocks and joins. Added after the report, on review of the site update."""
+    import typeD_stage17 as s17
+    from typeD_stage3 import candidates
+    tables, _ = load_tables()
+    COL = s17.column_chars(tables)
+    hcache = {}
+
+    def H(c, which, r):
+        key = (c, which, r)
+        if key not in hcache:
+            hcache[key] = s17.h(r, COL[c][which])
+        return hcache[key]
+
+    split, orbits = Counter(), Counter()
+    for n in range(3, 11):
+        for nu in partitions(n):
+            if len(nu) < 3 or nu[1] < 3 or s17.kind(nu) == "proved":
+                continue
+            m, nu2 = nu[0], nu[1]
+            fb = {}
+            for d in range(m + 1):
+                fb[(tuple(x for x in (max(p - d, 0) for p in nu) if x), tuple(x for x in (min(p, d) for p in nu) if x))] = d
+            bottom = tables[n].row(((), nu))
+            cols = Counter(s17.conj(nu))
+            for x in [(tuple(l), tuple(mm)) for l, mm in candidates(nu)]:
+                if x in fb and (fb[x] == 0 or fb[x] >= nu2 - 1):
+                    continue
+                cat = "first block, 1 <= d <= nu_2 - 2" if x in fb else "later blocks and joins"
+                rB = Counter(s17.conj(x[1]))
+                U = s17.ONE
+                for c, m_c in cols.items():
+                    phi = {}
+                    for i in range(rB.get(c, 0) + 1):
+                        phi = s17.add(phi, s17.mul(H(c, 0, i), H(c, 1, m_c - i)))
+                    U = s17.mul(U, phi)
+                R = s17.to_schur(U)
+                row = tables[n].row(x)
+                split[cat] += sum(1 for key, mult in bottom.items() if row.get(key, 0) != min(mult, R.get(key, 0)))
+                orbits[cat] += 1
+    save("reads_split3", {"failures": dict(split), "orbits": dict(orbits), "total": sum(split.values())})
 
 
 def main() -> None:

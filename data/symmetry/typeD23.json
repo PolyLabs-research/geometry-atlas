@@ -63,5 +63,16 @@
   "shapes": 30,
   "held": 30,
   "copies": 30194607
+ },
+ "reads_split3": {
+  "failures": {
+   "later blocks and joins": 18395,
+   "first block, 1 <= d <= nu_2 - 2": 4427
+  },
+  "orbits": {
+   "later blocks and joins": 137,
+   "first block, 1 <= d <= nu_2 - 2": 28
+  },
+  "total": 22822
  }
 }
