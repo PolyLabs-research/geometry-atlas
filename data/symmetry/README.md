@@ -306,5 +306,11 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
     and the 44 selected graded rows ("lambda|mu"), mod p, with the script's checks.
   - Logs: typeD5_selfcheck.log, exotic_rows_b11_run.log, typeD5_ring_run.log, typeD5_closures_run.log, typeD5_gate_run.log,
     typeD5_judge_run.log.
+- Type D, stage 6 (scripts/typeD_stage6.py; docs/symmetry/typeD-6-*.md):
+  - typeD6_p0.json, typeD6_p1.json: per nu (81, n = 2..11, |Y| <= 840) and prime, every orbit's closure dimensions by piece
+    "k,e", the failures of K1 (generator membership), K2 (incomparable pairs) and K3 (antichains), and R1 (graded pieces over the
+    covers).
+  - typeD6.json: the judgement, and per nu the modules' dimensions, the graded pieces and the covers.
+  - Logs: typeD6_p0_run.log, typeD6_p1_run.log, typeD6_judge_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
   exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).

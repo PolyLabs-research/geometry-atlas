@@ -113,3 +113,9 @@ orbits at one level of Ξ(ν), the maximizers M(ν):
   The second is about Shoji's modules alone, with no half orbit in it. It may hold on all of Ξ(ν), not only on the level M(ν), but
   that was not tested.
 - **Even n below the top degree** (stage 3's failures).
+
+## Update (stage 6, 2026-12-15)
+
+The second open statement, H^ξ ∩ H^η = H^{ξ∨η}, was tested on all of Ξ(ν), not only on the tied maximizers. It held for all 808
+incomparable pairs in 81 ν with n ≤ 11 and |Y| ≤ 840, together with K1 (inclusion follows λ′) and inclusion–exclusion on
+antichains (typeD-6-report.md).

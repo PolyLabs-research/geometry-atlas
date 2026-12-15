@@ -1,0 +1,17 @@
+{
+ "nu": 81,
+ "missing": [],
+ "primes_agree": true,
+ "orbits": 849,
+ "K1_tests": 11248,
+ "K2_tests": 808,
+ "K3_tests": 182,
+ "K1_bad": 0,
+ "K2_bad": 0,
+ "K3_bad": 0,
+ "all_in_bottom": true,
+ "K1": true,
+ "K2": true,
+ "K3": true,
+ "R1_negative": []
+}
