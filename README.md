@@ -3,6 +3,47 @@
 Datasets for the fields of mathematics, grounded in geometry. Each stop writes its predictions first,
 builds its tables, checks them a second way, and is judged against the predictions.
 
+## The structures, in pictures
+
+**The objects.** A polytope's corners and edges.
+- Top: the truncated icosahedron and its slowest vibration, which draws the same shape again (Theorem A below).
+- Bottom: the icosahedron and its −√5 Galois twin, the great icosahedron.
+
+Both pairs come from the explorers [slowest-drawing.html](docs/symmetry/slowest-drawing.html) and
+[galois-twins.html](docs/symmetry/galois-twins.html).
+
+<img alt="The truncated icosahedron beside its slowest drawing, and the icosahedron beside its Galois twin, the great icosahedron" src="docs/figures/objects.png" width="100%">
+
+**The lattice.** The rings of functions on the corners lead to Shoji's modules.
+- For one Jordan type ν they form a lattice.
+- An orbit chooses, for each column of ν, whether it is B-type (factor Δ_B, blue) or D-type (factor Δ_D, orange).
+- Going up the lattice the modules shrink, and they do so by quotients (the order law, proved).
+- The numbers are the modules' dimensions.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/lattice-dark.svg">
+  <img alt="The lattice of Shoji's modules for nu = (4,2) and nu = (3,2,1), each orbit drawn as the columns of nu coloured by type, with the module dimensions" src="docs/figures/lattice-light.svg" width="100%">
+</picture>
+
+**Copies and levels.** This is how the modules divide a representation that occurs twice. For ν = (3,1,1), every copy has its own
+level, and each module holds exactly the copies at or above it. This is proved for every (a,1,1) (stage 16).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/levels-dark.svg">
+  <img alt="For nu = (3,1,1), the number of copies of three representations held by each module of the lattice" src="docs/figures/levels-light.svg" width="100%">
+</picture>
+
+**The frontier.** The exact count, copies = min(multiplicity, routes), holds for two rows and for (a,1,1), and fails beyond them. The
+route count stays an upper bound throughout (stages 17 and 18).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/frontier-dark.svg">
+  <img alt="Share of cases where copies equal min(m, routes): 100% for two rows and (a,1,1), 79 to 88% beyond" src="docs/figures/frontier-light.svg" width="100%">
+</picture>
+
+[scripts/readme_figures.py](scripts/readme_figures.py) redraws the last three from data/symmetry, in light and dark versions. The first is
+cropped from screenshots of the two explorers.
+
 ## Results so far
 
 A plain-language account, with every study's outcome, is on the website:

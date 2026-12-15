@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="300" viewBox="0 0 980 300" role="img" aria-label="Share of cases where copies equal min(m, routes), by kind of shape" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Share of cases where copies equal min(m, routes), by kind of shape</title>
+<rect width="980" height="300" rx="10" fill="#191919"/>
+<text x="24.0" y="34.0" font-size="18" font-weight="700" text-anchor="start" fill="#efefef">Where the simple count stops</text>
+<text x="24.0" y="56.0" font-size="13" font-weight="400" text-anchor="start" fill="#9c9c9c">Share of (label, orbit) cases where copies = min(m, routes), for every ν with n ≤ 10 (stage 17).</text>
+<text x="24.0" y="74.0" font-size="13" font-weight="400" text-anchor="start" fill="#9c9c9c">The route count stays an upper bound in all 1,072,340 cases; beyond two rows and (a,1,1) it is no longer exact.</text>
+<line x1="280.0" y1="98" x2="280.0" y2="256" stroke="#4a4a4a" stroke-width="1" opacity="0.6"/>
+<text x="280.0" y="272.0" font-size="11" font-weight="400" text-anchor="middle" fill="#9c9c9c">0%</text>
+<line x1="390.0" y1="98" x2="390.0" y2="256" stroke="#4a4a4a" stroke-width="1" opacity="0.6"/>
+<text x="390.0" y="272.0" font-size="11" font-weight="400" text-anchor="middle" fill="#9c9c9c">25%</text>
+<line x1="500.0" y1="98" x2="500.0" y2="256" stroke="#4a4a4a" stroke-width="1" opacity="0.6"/>
+<text x="500.0" y="272.0" font-size="11" font-weight="400" text-anchor="middle" fill="#9c9c9c">50%</text>
+<line x1="610.0" y1="98" x2="610.0" y2="256" stroke="#4a4a4a" stroke-width="1" opacity="0.6"/>
+<text x="610.0" y="272.0" font-size="11" font-weight="400" text-anchor="middle" fill="#9c9c9c">75%</text>
+<line x1="720.0" y1="98" x2="720.0" y2="256" stroke="#4a4a4a" stroke-width="1" opacity="0.6"/>
+<text x="720.0" y="272.0" font-size="11" font-weight="400" text-anchor="middle" fill="#9c9c9c">100%</text>
+<text x="268.0" y="118.0" font-size="13" font-weight="400" text-anchor="end" fill="#efefef">Two rows and (a,1,1)</text>
+<rect x="280" y="108" width="440.0" height="14" rx="4" fill="#338ced"/>
+<text x="728.0" y="120.0" font-size="12" font-weight="400" text-anchor="start" fill="#efefef">100.0%  (26,386 of 26,386)  proved</text>
+<text x="268.0" y="158.0" font-size="13" font-weight="400" text-anchor="end" fill="#efefef">One long column (hooks)</text>
+<rect x="280" y="148" width="374.3" height="14" rx="4" fill="#338ced"/>
+<text x="662.3" y="160.0" font-size="12" font-weight="400" text-anchor="start" fill="#efefef">85.1%  (272,048 of 319,758)</text>
+<text x="268.0" y="198.0" font-size="13" font-weight="400" text-anchor="end" fill="#efefef">Long columns of distinct lengths</text>
+<rect x="280" y="188" width="348.0" height="14" rx="4" fill="#338ced"/>
+<text x="636.0" y="200.0" font-size="12" font-weight="400" text-anchor="start" fill="#efefef">79.1%  (392,202 of 495,920)</text>
+<text x="268.0" y="238.0" font-size="13" font-weight="400" text-anchor="end" fill="#efefef">Repeated long columns</text>
+<rect x="280" y="228" width="386.7" height="14" rx="4" fill="#338ced"/>
+<text x="674.7" y="240.0" font-size="12" font-weight="400" text-anchor="start" fill="#efefef">87.9%  (202,356 of 230,276)</text>
+</svg>
