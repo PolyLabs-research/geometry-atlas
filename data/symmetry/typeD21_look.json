@@ -1,0 +1,6 @@
+{
+ "range": "3 <= n <= 7",
+ "copies": 19286,
+ "level_complement": 19286,
+ "degree_shift": 19286
+}
