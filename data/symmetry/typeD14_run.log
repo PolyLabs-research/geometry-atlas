@@ -1,0 +1,51 @@
+all10 rows equal to all9 for n <= 9: {3: True, 4: True, 5: True, 6: True, 7: True, 8: True, 9: True}
+{
+ "nu": 45,
+ "orbits": 333,
+ "E1_ok": 45,
+ "E2_ok": 333,
+ "E1_fail": [],
+ "E2_fail": [],
+ "E1_held": true,
+ "E2_held": true
+}
+n=3: 3 nu, repeats in 0, 0.0 s
+n=4: 5 nu, repeats in 2, 0.0 s
+n=5: 7 nu, repeats in 4, 0.0 s
+n=6: 11 nu, repeats in 7, 0.0 s
+n=7: 15 nu, repeats in 11, 0.0 s
+n=8: 22 nu, repeats in 17, 0.1 s
+n=9: 30 nu, repeats in 25, 0.3 s
+n=10: 42 nu, repeats in 36, 0.7 s
+{
+ "D8": {
+  "nu": 45,
+  "orbits": 333,
+  "E1_ok": 45,
+  "E2_ok": 333,
+  "E1_fail": [],
+  "E2_fail": [],
+  "E1_held": true,
+  "E2_held": true
+ },
+ "D10": {
+  "nu": 135,
+  "orbits": 1207,
+  "E3_fail": [],
+  "E4_fail": [],
+  "E5_fail": [],
+  "E3_ok": 135,
+  "E4_ok": 135,
+  "E5_ok": 135,
+  "R3": {
+   "repeated": 121953,
+   "distinct": 11915,
+   "chain": 108941,
+   "copies": 2778519
+  },
+  "E3_held": true,
+  "E4_held": true,
+  "E5_held": true
+ },
+ "seconds": 1.3
+}

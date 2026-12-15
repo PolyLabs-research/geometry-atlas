@@ -334,5 +334,12 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   labels; Y3 (labels from two-variable Schur products, levels by search, the twist and corollaries, every two-row nu with
   n <= 40): counts per n and any failures (none). Log typeD13_run.log. Reads (scripts/typeD_stage13_reads.py) in
   typeD13_reads.json: R1 label sets against stage 10, R2 planted errors, R3 case counts and fixed points.
+- typeD14.json: stage 14 (scripts/typeD_stage14.py; docs/symmetry/typeD-14-*.md). D8: E1 and E2 on stage 8's computed pieces,
+  with the levels of every repeated label's copies; D10: E3-E5 on the Moebius sums of exotic rows for every nu with n <= 10, R1
+  per nu (labels, repeats, largest multiplicity) and examples of levels for n <= 7. Log typeD14_run.log. Reads
+  (scripts/typeD_stage14_reads.py) in typeD14_reads.json: repeats against rows, spread of the levels, first incomparable
+  levels, the (a, 1, 1) pairs.
+- exotic_rows_all10.json: every graded exotic row for W(B_n), n = 3..10 (mod p, scripts/exotic_rows_modp.jl ... 10 6 allrows,
+  stage 14; rows for n <= 9 identical to exotic_rows_all9.json); exotic_rows_all10_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
   exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).
