@@ -312,5 +312,11 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
     covers).
   - typeD6.json: the judgement, and per nu the modules' dimensions, the graded pieces and the covers.
   - Logs: typeD6_p0_run.log, typeD6_p1_run.log, typeD6_judge_run.log.
+- typeD7.json: stage 7 (scripts/typeD_stage7.py; docs/symmetry/typeD-7-*.md):
+  - C1: covers of Xi(nu), nu |- n <= 16;
+  - C2: the local identity with its constant c, for 1 <= i <= j <= 6;
+  - C3: the step on the real root products, n <= 6;
+  - C4: the chain-shaped nu of stage 6's domain.
+  Log: typeD7_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
   exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).
