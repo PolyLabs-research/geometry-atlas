@@ -1,0 +1,67 @@
+{
+ "reads": {
+  "left: two long columns, later blocks and joins": 53571,
+  "hooks (stages 20, 22)": 47710,
+  "first block, two long columns (stage 23)": 48031,
+  "first block, d = 0 or d >= nu_2 - 1, nu_2 >= 3 (stage 23)": 7214,
+  "left: three or more long columns": 22822,
+  "total": 179348
+ },
+ "S1": {
+  "cyclage_words": 73907,
+  "cyclage_held": 73907,
+  "prefix_cases": 34443,
+  "prefix_held": 34443
+ },
+ "S2": {
+  "ab_cases": 225,
+  "ab_held": 225,
+  "cor7_cases": 156,
+  "cor7_held": 156
+ },
+ "S3": {
+  "cases": 2379,
+  "held": 2379
+ },
+ "S4": {
+  "yamanouchi_cases": 8631,
+  "yamanouchi_held": 8631,
+  "independence_cases": 55760,
+  "independence_held": 55760,
+  "keys": 470
+ },
+ "S6": {
+  "cases": 36353,
+  "held": 36353
+ },
+ "S8": {
+  "cases": 205,
+  "held": 205
+ },
+ "S9": {
+  "lemma9_cases": 139,
+  "lemma9_held": 139,
+  "lemma10_cases": 56,
+  "lemma10_held": 56
+ },
+ "S11": {
+  "orbits": 921,
+  "held": 921
+ },
+ "S5": {
+  "contents": 37,
+  "classes": 34044,
+  "held": 34044
+ },
+ "S10": {
+  "lemma9_cases": 164,
+  "lemma9_held": 164,
+  "lemma10_cases": 72,
+  "lemma10_held": 72
+ },
+ "S7": {
+  "shapes": 30,
+  "held": 30,
+  "copies": 30194607
+ }
+}

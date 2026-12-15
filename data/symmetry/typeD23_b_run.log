@@ -1,0 +1,45 @@
+[      1 s] start s10
+[      1 s] S10 n 1 L9 {} L10 {}
+[      1 s] S10 n 2 L9 {} L10 {}
+[      1 s] S10 n 3 L9 {} L10 {}
+[      1 s] S10 n 4 L9 {} L10 {}
+[      1 s] S10 n 5 L9 {} L10 {}
+[      1 s] S10 n 6 L9 {} L10 {}
+[      1 s] S10 n 7 L9 {} L10 {}
+[      2 s] S10 n 8 L9 {} L10 {}
+[      5 s] S10 n 9 L9 {True: 67} L10 {True: 30}
+[     31 s] S10 n 10 L9 {True: 164} L10 {True: 72}
+[     31 s] S10 {"lemma9_cases": 164, "lemma9_held": 164, "lemma10_cases": 72, "lemma10_held": 72}
+[     31 s] start s7
+[    143 s] S7 (2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1) copies 12409392 held
+[    198 s] S7 (2, 2, 2, 1, 1, 1, 1, 1, 1, 1) copies 6269696 held
+[    227 s] S7 (2, 2, 2, 2, 1, 1, 1, 1, 1) copies 3179192 held
+[    241 s] S7 (2, 2, 2, 2, 2, 1, 1, 1) copies 1618056 held
+[    249 s] S7 (2, 2, 2, 2, 2, 2, 1) copies 826666 held
+[    273 s] S7 (3, 2, 1, 1, 1, 1, 1, 1, 1, 1) copies 2467520 held
+[    286 s] S7 (3, 2, 2, 1, 1, 1, 1, 1, 1) copies 1259680 held
+[    292 s] S7 (3, 2, 2, 2, 1, 1, 1, 1) copies 645432 held
+[    295 s] S7 (3, 2, 2, 2, 2, 1, 1) copies 331978 held
+[    297 s] S7 (3, 2, 2, 2, 2, 2) copies 171452 held
+[    302 s] S7 (4, 2, 1, 1, 1, 1, 1, 1, 1) copies 436672 held
+[    305 s] S7 (4, 2, 2, 1, 1, 1, 1, 1) copies 225064 held
+[    306 s] S7 (4, 2, 2, 2, 1, 1, 1) copies 116482 held
+[    307 s] S7 (4, 2, 2, 2, 2, 1) copies 60554 held
+[    307 s] S7 (5, 2, 1, 1, 1, 1, 1, 1) copies 75978 held
+[    308 s] S7 (5, 2, 2, 1, 1, 1, 1) copies 39428 held
+[    308 s] S7 (5, 2, 2, 2, 1, 1) copies 20570 held
+[    309 s] S7 (5, 2, 2, 2, 2) copies 10794 held
+[    309 s] S7 (6, 2, 1, 1, 1, 1, 1) copies 13607 held
+[    309 s] S7 (6, 2, 2, 1, 1, 1) copies 7100 held
+[    309 s] S7 (6, 2, 2, 2, 1) copies 3731 held
+[    309 s] S7 (7, 2, 1, 1, 1, 1) copies 2550 held
+[    309 s] S7 (7, 2, 2, 1, 1) copies 1339 held
+[    309 s] S7 (7, 2, 2, 2) copies 710 held
+[    309 s] S7 (8, 2, 1, 1, 1) copies 504 held
+[    309 s] S7 (8, 2, 2, 1) copies 267 held
+[    309 s] S7 (9, 2, 1, 1) copies 106 held
+[    309 s] S7 (9, 2, 2) copies 57 held
+[    309 s] S7 (10, 2, 1) copies 24 held
+[    309 s] S7 (11, 2) copies 6 held
+[    309 s] S7 {"shapes": 30, "held": 30, "copies": 30194607}
+[    309 s] done ['s10', 's7']
