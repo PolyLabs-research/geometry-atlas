@@ -1,0 +1,61 @@
+nu=(2,) orbits 3: P1 0/3, P2 3/3, P3 True, multiplicity-free 3/3 [0s]
+nu=(1, 1) orbits 2: P1 0/2, P2 2/2, P3 True, multiplicity-free 2/2 [0s]
+nu=(3,) orbits 4: P1 4/4, P2 4/4, P3 True, multiplicity-free 4/4 [0s]
+nu=(2, 1) orbits 4: P1 4/4, P2 4/4, P3 True, multiplicity-free 4/4 [0s]
+nu=(1, 1, 1) orbits 2: P1 2/2, P2 2/2, P3 True, multiplicity-free 2/2 [0s]
+nu=(4,) orbits 5: P1 5/5, P2 5/5, P3 True, multiplicity-free 5/5 [0s]
+nu=(3, 1) orbits 6: P1 6/6, P2 6/6, P3 True, multiplicity-free 6/6 [0s]
+nu=(2, 2) orbits 3: P1 3/3, P2 3/3, P3 True, multiplicity-free 3/3 [0s]
+nu=(2, 1, 1) orbits 4: P1 4/4, P2 4/4, P3 True, multiplicity-free 4/4 [0s]
+nu=(1, 1, 1, 1) orbits 2: P1 2/2, P2 2/2, P3 True, multiplicity-free 0/2 [0s]
+nu=(5,) orbits 6: P1 6/6, P2 6/6, P3 True, multiplicity-free 6/6 [0s]
+nu=(4, 1) orbits 8: P1 8/8, P2 8/8, P3 True, multiplicity-free 8/8 [0s]
+nu=(3, 2) orbits 6: P1 6/6, P2 6/6, P3 True, multiplicity-free 6/6 [0s]
+nu=(3, 1, 1) orbits 6: P1 6/6, P2 6/6, P3 True, multiplicity-free 6/6 [0s]
+nu=(2, 2, 1) orbits 4: P1 4/4, P2 4/4, P3 True, multiplicity-free 2/4 [0s]
+nu=(2, 1, 1, 1) orbits 4: P1 4/4, P2 4/4, P3 True, multiplicity-free 0/4 [0s]
+nu=(1, 1, 1, 1, 1) orbits 2: P1 2/2, P2 2/2, P3 True, multiplicity-free 0/2 [0s]
+nu=(6,) orbits 7: P1 7/7, P2 7/7, P3 True, multiplicity-free 7/7 [0s]
+nu=(5, 1) orbits 10: P1 10/10, P2 10/10, P3 True, multiplicity-free 10/10 [0s]
+nu=(4, 2) orbits 9: P1 9/9, P2 9/9, P3 True, multiplicity-free 9/9 [0s]
+nu=(4, 1, 1) orbits 8: P1 8/8, P2 8/8, P3 True, multiplicity-free 8/8 [0s]
+nu=(3, 3) orbits 4: P1 4/4, P2 4/4, P3 True, multiplicity-free 4/4 [0s]
+nu=(3, 2, 1) orbits 8: P1 8/8, P2 8/8, P3 True, multiplicity-free 6/8 [1s]
+nu=(3, 1, 1, 1) orbits 6: P1 6/6, P2 6/6, P3 True, multiplicity-free 0/6 [1s]
+nu=(2, 2, 2) orbits 3: P1 3/3, P2 3/3, P3 True, multiplicity-free 0/3 [1s]
+nu=(2, 2, 1, 1) orbits 4: P1 4/4, P2 4/4, P3 True, multiplicity-free 0/4 [1s]
+nu=(2, 1, 1, 1, 1) orbits 4: P1 4/4, P2 4/4, P3 True, multiplicity-free 0/4 [2s]
+nu=(7,) orbits 8: P1 8/8, P2 8/8, P3 True, multiplicity-free 8/8 [2s]
+nu=(6, 1) orbits 12: P1 12/12, P2 12/12, P3 True, multiplicity-free 12/12 [2s]
+nu=(5, 2) orbits 12: P1 12/12, P2 12/12, P3 True, multiplicity-free 12/12 [2s]
+nu=(5, 1, 1) orbits 10: P1 10/10, P2 10/10, P3 True, multiplicity-free 10/10 [2s]
+nu=(4, 3) orbits 8: P1 8/8, P2 8/8, P3 True, multiplicity-free 8/8 [2s]
+nu=(4, 2, 1) orbits 12: P1 12/12, P2 12/12, P3 True, multiplicity-free 10/12 [2s]
+nu=(4, 1, 1, 1) orbits 8: P1 8/8, P2 8/8, P3 True, multiplicity-free 0/8 [3s]
+nu=(3, 3, 1) orbits 6: P1 6/6, P2 6/6, P3 True, multiplicity-free 2/6 [3s]
+nu=(3, 2, 2) orbits 6: P1 6/6, P2 6/6, P3 True, multiplicity-free 2/6 [4s]
+nu=(3, 2, 1, 1) orbits 8: P1 8/8, P2 8/8, P3 True, multiplicity-free 0/8 [6s]
+nu=(8,) orbits 9: P1 9/9, P2 9/9, P3 True, multiplicity-free 9/9 [6s]
+nu=(7, 1) orbits 14: P1 14/14, P2 14/14, P3 True, multiplicity-free 14/14 [6s]
+nu=(6, 2) orbits 15: P1 15/15, P2 15/15, P3 True, multiplicity-free 15/15 [6s]
+nu=(6, 1, 1) orbits 12: P1 12/12, P2 12/12, P3 True, multiplicity-free 12/12 [7s]
+nu=(5, 3) orbits 12: P1 12/12, P2 12/12, P3 True, multiplicity-free 12/12 [7s]
+nu=(5, 2, 1) orbits 16: P1 16/16, P2 16/16, P3 True, multiplicity-free 14/16 [8s]
+nu=(5, 1, 1, 1) orbits 10: P1 10/10, P2 10/10, P3 True, multiplicity-free 0/10 [11s]
+nu=(4, 4) orbits 5: P1 5/5, P2 5/5, P3 True, multiplicity-free 5/5 [11s]
+nu=(4, 3, 1) orbits 12: P1 12/12, P2 12/12, P3 True, multiplicity-free 8/12 [13s]
+nu=(4, 2, 2) orbits 9: P1 9/9, P2 9/9, P3 True, multiplicity-free 4/9 [17s]
+{
+ "nu": 47,
+ "orbits": 338,
+ "P1_failures": [],
+ "P2_failures": [],
+ "P3_failures": [],
+ "P1_checked": 333,
+ "P1": true,
+ "P2": true,
+ "P3": true,
+ "G_negative_anywhere": false,
+ "multiplicity_free": 262,
+ "seconds": 17
+}
