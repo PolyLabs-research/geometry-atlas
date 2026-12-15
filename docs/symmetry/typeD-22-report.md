@@ -46,6 +46,10 @@ The proof has four steps.
 
 **Corollary.** For every hook, stage 14's duality of the graded pieces holds.
 
+*Clarification, added later (15 December 2026, on review of the site update).* Stage 14's duality is E4, the swap twist of the
+Möbius sums g(ξ). The corollary proves it for every hook. For the graded pieces G_ξ themselves, E4 gives the duality only where the
+lattice law holds. Among hooks, the law is proved only for r ≤ 2: two rows and (a, 1, 1).
+
 ## The remainder, after this stage
 
 Of stage 17's 179,348 failures of min(m, R) with n ≤ 10:
