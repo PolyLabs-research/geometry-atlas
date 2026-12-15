@@ -354,6 +354,12 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   the vector sits, R1 (stage 17's remainder by kind of nu and by vector), R2 (levels decided by later blocks). Log typeD19_run.log.
 - typeD19_look.json: the look before registration (scripts/typeD_stage19_look.py, n <= 7 only): every rule tried, with its score.
   Log typeD19_look_run.log.
+- typeD20.json: stage 20 (scripts/typeD_stage20.py; docs/symmetry/typeD-20-*.md). P1 (the top-orbit formula against the
+  exotic rows, n <= 11), P2 (identity (E), one section per n, n <= 12), P3-P4 (stage 19's rule and Theorem C on the complete
+  n = 11 table). Logs typeD20_p1_run.log, typeD20_p2_run.log, typeD20_p2b_run.log, typeD20_p34_run.log.
+- exotic_rows_all11.json: every graded exotic row for W(B_n), n = 3..11 (mod p, scripts/exotic_rows_modp.jl ... 11 6 allrows, stage 20; B11 has 752 characters and no check failures; its rows for n <= 10 equal exotic_rows_all10.json); exotic_rows_all11_run.log.
+- typeD21.json: stage 21 (scripts/typeD_stage21.py; docs/symmetry/typeD-21-*.md). W1, W2 and the block-count read per n,
+  8 <= n <= 11. Logs typeD21_run.log (n = 8 to 10) and typeD21_n11_run.log. typeD21_look.json: the look, n <= 7.
 - exotic_rows_all10.json: every graded exotic row for W(B_n), n = 3..10 (mod p, scripts/exotic_rows_modp.jl ... 10 6 allrows,
   stage 14; rows for n <= 9 identical to exotic_rows_all9.json); exotic_rows_all10_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
