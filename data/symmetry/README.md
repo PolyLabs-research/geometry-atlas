@@ -339,6 +339,9 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   per nu (labels, repeats, largest multiplicity) and examples of levels for n <= 7. Log typeD14_run.log. Reads
   (scripts/typeD_stage14_reads.py) in typeD14_reads.json: repeats against rows, spread of the levels, first incomparable
   levels, the (a, 1, 1) pairs.
+- typeD15.json: stage 15 (scripts/typeD_stage15.py; docs/symmetry/typeD-15-*.md). For nu = (a, 1, 1), a = 2..10: the route rule
+  against the closures' characters (F1, F1'), the true graded pieces (F2), the pairs (F3), the exotic rows (F4), and the triple
+  tables computed from nu = (1, 1, 1). Log typeD15_run.log.
 - exotic_rows_all10.json: every graded exotic row for W(B_n), n = 3..10 (mod p, scripts/exotic_rows_modp.jl ... 10 6 allrows,
   stage 14; rows for n <= 9 identical to exotic_rows_all9.json); exotic_rows_all10_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
