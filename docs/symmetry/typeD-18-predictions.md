@@ -50,3 +50,8 @@ Allowed only before the first full run, and recorded here with their reason.
 **A1 (before any run).** The domain is restricted to ν with |Y| = n!/Π ν_i! ≤ 840, stage 6's bound. Closures of the larger n = 7
 shapes are out of reach in this setting: (2,1⁵) has |Y| = 2,520 and (1⁷) has 5,040. Every ν with n ≤ 6 stays in, and so do (2,2,2,1),
 (3,2,1,1), (4,1,1,1), (3,1⁴) and the other n = 7 shapes within the bound.
+
+**A2 (before any run).** ν = (1⁶) is excluded.
+- **It is trivial for both checks.** It has no free coordinates and only two orbits, so its blocks are the local pieces themselves.
+  Then R_real = [H^ξ : χ], and K1 and K2 hold by construction.
+- **It is slow.** Splitting its length-6 column into isotypic parts runs over a 720-element group in pure Python.
