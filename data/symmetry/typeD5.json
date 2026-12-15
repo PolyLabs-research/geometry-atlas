@@ -1,0 +1,1771 @@
+{
+ "J1": [
+  {
+   "construction": "D9:000011110",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "M": [
+    "2111.31",
+    "41.1111"
+   ],
+   "terms": {
+    "2111.31": 1,
+    "41.1111": 1,
+    "4111.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:000111010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "M": [
+    "2111.22",
+    "32.1111"
+   ],
+   "terms": {
+    "2111.22": 1,
+    "32.1111": 1,
+    "3211.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:001110010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "M": [
+    "2111.22",
+    "32.1111"
+   ],
+   "terms": {
+    "2111.22": 1,
+    "32.1111": 1,
+    "3211.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:011100010",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "M": [
+    "2111.31",
+    "41.1111"
+   ],
+   "terms": {
+    "2111.31": 1,
+    "41.1111": 1,
+    "4111.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:100001110",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "M": [
+    "2111.31",
+    "41.1111"
+   ],
+   "terms": {
+    "2111.31": 1,
+    "41.1111": 1,
+    "4111.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:100011010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "M": [
+    "2111.22",
+    "32.1111"
+   ],
+   "terms": {
+    "2111.22": 1,
+    "32.1111": 1,
+    "3211.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:100110010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "M": [
+    "2111.22",
+    "32.1111"
+   ],
+   "terms": {
+    "2111.22": 1,
+    "32.1111": 1,
+    "3211.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:101100010",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "M": [
+    "2111.31",
+    "41.1111"
+   ],
+   "terms": {
+    "2111.31": 1,
+    "41.1111": 1,
+    "4111.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:110000110",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "M": [
+    "2111.31",
+    "41.1111"
+   ],
+   "terms": {
+    "2111.31": 1,
+    "41.1111": 1,
+    "4111.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:110001010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "M": [
+    "2111.22",
+    "32.1111"
+   ],
+   "terms": {
+    "2111.22": 1,
+    "32.1111": 1,
+    "3211.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:110010010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "M": [
+    "2111.22",
+    "32.1111"
+   ],
+   "terms": {
+    "2111.22": 1,
+    "32.1111": 1,
+    "3211.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D9:110100010",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "M": [
+    "2111.31",
+    "41.1111"
+   ],
+   "terms": {
+    "2111.31": 1,
+    "41.1111": 1,
+    "4111.11": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00000000010",
+   "nu": [
+    11
+   ],
+   "M": [
+    "6.5"
+   ],
+   "terms": {
+    "6.5": 1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00000000110",
+   "nu": [
+    9,
+    2
+   ],
+   "M": [
+    "42.5",
+    "51.41",
+    "6.32"
+   ],
+   "terms": {
+    "42.5": 1,
+    "51.41": 1,
+    "6.32": 1,
+    "52.4": -1,
+    "61.31": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00000001010",
+   "nu": [
+    8,
+    3
+   ],
+   "M": [
+    "33.5",
+    "42.41",
+    "51.32"
+   ],
+   "terms": {
+    "33.5": 1,
+    "42.41": 1,
+    "51.32": 1,
+    "43.4": -1,
+    "52.31": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00000001110",
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "M": [
+    "321.5",
+    "411.41",
+    "51.311",
+    "6.221"
+   ],
+   "terms": {
+    "321.5": 1,
+    "411.41": 1,
+    "51.311": 1,
+    "6.221": 1,
+    "421.4": -1,
+    "511.31": -1,
+    "61.211": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00000010010",
+   "nu": [
+    7,
+    4
+   ],
+   "M": [
+    "33.41",
+    "42.32"
+   ],
+   "terms": {
+    "33.41": 1,
+    "42.32": 1,
+    "43.31": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00000011010",
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "M": [
+    "321.41",
+    "411.32",
+    "42.311",
+    "51.221"
+   ],
+   "terms": {
+    "321.41": 1,
+    "411.32": 1,
+    "42.311": 1,
+    "51.221": 1,
+    "421.31": -2,
+    "521.21": 1,
+    "511.22": -1,
+    "52.211": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00000100010",
+   "nu": [
+    6,
+    5
+   ],
+   "M": [
+    "33.32"
+   ],
+   "terms": {
+    "33.32": 1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00001000010",
+   "nu": [
+    6,
+    5
+   ],
+   "M": [
+    "33.32"
+   ],
+   "terms": {
+    "33.32": 1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00010000010",
+   "nu": [
+    7,
+    4
+   ],
+   "M": [
+    "33.41",
+    "42.32"
+   ],
+   "terms": {
+    "33.41": 1,
+    "42.32": 1,
+    "43.31": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00100000010",
+   "nu": [
+    8,
+    3
+   ],
+   "M": [
+    "33.5",
+    "42.41",
+    "51.32"
+   ],
+   "terms": {
+    "33.5": 1,
+    "42.41": 1,
+    "51.32": 1,
+    "43.4": -1,
+    "52.31": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:00110000010",
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "M": [
+    "321.41",
+    "411.32",
+    "42.311",
+    "51.221"
+   ],
+   "terms": {
+    "321.41": 1,
+    "411.32": 1,
+    "42.311": 1,
+    "51.221": 1,
+    "421.31": -2,
+    "521.21": 1,
+    "511.22": -1,
+    "52.211": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:01000000010",
+   "nu": [
+    9,
+    2
+   ],
+   "M": [
+    "42.5",
+    "51.41",
+    "6.32"
+   ],
+   "terms": {
+    "42.5": 1,
+    "51.41": 1,
+    "6.32": 1,
+    "52.4": -1,
+    "61.31": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:01100000010",
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "M": [
+    "321.5",
+    "411.41",
+    "51.311",
+    "6.221"
+   ],
+   "terms": {
+    "321.5": 1,
+    "411.41": 1,
+    "51.311": 1,
+    "6.221": 1,
+    "421.4": -1,
+    "511.31": -1,
+    "61.211": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:10000000010",
+   "nu": [
+    10,
+    1
+   ],
+   "M": [
+    "51.5",
+    "6.41"
+   ],
+   "terms": {
+    "51.5": 1,
+    "6.41": 1,
+    "61.4": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:10000000110",
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "M": [
+    "321.5",
+    "411.41",
+    "51.311",
+    "6.221"
+   ],
+   "terms": {
+    "321.5": 1,
+    "411.41": 1,
+    "51.311": 1,
+    "6.221": 1,
+    "421.4": -1,
+    "511.31": -1,
+    "61.211": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:10000001010",
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "M": [
+    "321.41",
+    "411.32",
+    "42.311",
+    "51.221"
+   ],
+   "terms": {
+    "321.41": 1,
+    "411.32": 1,
+    "42.311": 1,
+    "51.221": 1,
+    "421.31": -2,
+    "521.21": 1,
+    "511.22": -1,
+    "52.211": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:10010000010",
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "M": [
+    "321.41",
+    "411.32",
+    "42.311",
+    "51.221"
+   ],
+   "terms": {
+    "321.41": 1,
+    "411.32": 1,
+    "42.311": 1,
+    "51.221": 1,
+    "421.31": -2,
+    "521.21": 1,
+    "511.22": -1,
+    "52.211": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:10100000010",
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "M": [
+    "321.5",
+    "411.41",
+    "51.311",
+    "6.221"
+   ],
+   "terms": {
+    "321.5": 1,
+    "411.41": 1,
+    "51.311": 1,
+    "6.221": 1,
+    "421.4": -1,
+    "511.31": -1,
+    "61.211": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:11000000010",
+   "nu": [
+    9,
+    1,
+    1
+   ],
+   "M": [
+    "411.5",
+    "6.311"
+   ],
+   "terms": {
+    "411.5": 1,
+    "6.311": 1,
+    "611.3": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  },
+  {
+   "construction": "D11:11100000010",
+   "nu": [
+    8,
+    1,
+    1,
+    1
+   ],
+   "M": [
+    "3111.5",
+    "6.2111"
+   ],
+   "terms": {
+    "3111.5": 1,
+    "6.2111": 1,
+    "6111.2": -1
+   },
+   "judged": true,
+   "J1": true,
+   "rows_of_M_top_is_q_b": true
+  }
+ ],
+ "J2": [
+  {
+   "nu": [
+    4,
+    1
+   ],
+   "pair": [
+    "21.2",
+    "3.11"
+   ],
+   "join": "31.1",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    5,
+    2
+   ],
+   "pair": [
+    "22.3",
+    "31.21"
+   ],
+   "join": "32.2",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    4,
+    2,
+    1
+   ],
+   "pair": [
+    "211.21",
+    "31.111"
+   ],
+   "join": "311.11",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    6,
+    1
+   ],
+   "pair": [
+    "31.3",
+    "4.21"
+   ],
+   "join": "41.2",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    5,
+    1,
+    1
+   ],
+   "pair": [
+    "211.3",
+    "4.111"
+   ],
+   "join": "411.1",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    6,
+    3
+   ],
+   "pair": [
+    "32.31",
+    "41.22"
+   ],
+   "join": "42.21",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    8,
+    1
+   ],
+   "pair": [
+    "41.4",
+    "5.31"
+   ],
+   "join": "51.3",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    7,
+    1,
+    1
+   ],
+   "pair": [
+    "311.4",
+    "5.211"
+   ],
+   "join": "511.2",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    6,
+    1,
+    1,
+    1
+   ],
+   "pair": [
+    "2111.4",
+    "5.1111"
+   ],
+   "join": "5111.1",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    7,
+    2
+   ],
+   "pair": [
+    "32.4",
+    "41.31"
+   ],
+   "join": "42.3",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    7,
+    2
+   ],
+   "pair": [
+    "32.4",
+    "5.22"
+   ],
+   "join": "52.2",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    7,
+    2
+   ],
+   "pair": [
+    "41.31",
+    "5.22"
+   ],
+   "join": "51.21",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    6,
+    2,
+    1
+   ],
+   "pair": [
+    "221.4",
+    "311.31"
+   ],
+   "join": "321.3",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    6,
+    2,
+    1
+   ],
+   "pair": [
+    "221.4",
+    "41.211"
+   ],
+   "join": "421.2",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    6,
+    2,
+    1
+   ],
+   "pair": [
+    "311.31",
+    "41.211"
+   ],
+   "join": "411.21",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    5,
+    3,
+    1
+   ],
+   "pair": [
+    "221.31",
+    "311.22"
+   ],
+   "join": "321.21",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    5,
+    3,
+    1
+   ],
+   "pair": [
+    "221.31",
+    "32.211"
+   ],
+   "join": "321.21",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    5,
+    3,
+    1
+   ],
+   "pair": [
+    "311.22",
+    "32.211"
+   ],
+   "join": "321.21",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": true
+  },
+  {
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "pair": [
+    "2111.31",
+    "41.1111"
+   ],
+   "join": "4111.11",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "pair": [
+    "2111.22",
+    "32.1111"
+   ],
+   "join": "3211.11",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    10,
+    1
+   ],
+   "pair": [
+    "51.5",
+    "6.41"
+   ],
+   "join": "61.4",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    9,
+    2
+   ],
+   "pair": [
+    "42.5",
+    "51.41"
+   ],
+   "join": "52.4",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    9,
+    2
+   ],
+   "pair": [
+    "42.5",
+    "6.32"
+   ],
+   "join": "62.3",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    9,
+    2
+   ],
+   "pair": [
+    "51.41",
+    "6.32"
+   ],
+   "join": "61.31",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    9,
+    1,
+    1
+   ],
+   "pair": [
+    "411.5",
+    "6.311"
+   ],
+   "join": "611.3",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    3
+   ],
+   "pair": [
+    "33.5",
+    "42.41"
+   ],
+   "join": "43.4",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    3
+   ],
+   "pair": [
+    "33.5",
+    "51.32"
+   ],
+   "join": "53.3",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    3
+   ],
+   "pair": [
+    "42.41",
+    "51.32"
+   ],
+   "join": "52.31",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    7,
+    4
+   ],
+   "pair": [
+    "33.41",
+    "42.32"
+   ],
+   "join": "43.31",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "pair": [
+    "321.5",
+    "411.41"
+   ],
+   "join": "421.4",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "pair": [
+    "321.5",
+    "51.311"
+   ],
+   "join": "521.3",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "pair": [
+    "321.5",
+    "6.221"
+   ],
+   "join": "621.2",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "pair": [
+    "411.41",
+    "51.311"
+   ],
+   "join": "511.31",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "pair": [
+    "411.41",
+    "6.221"
+   ],
+   "join": "611.21",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "pair": [
+    "51.311",
+    "6.221"
+   ],
+   "join": "61.211",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    8,
+    1,
+    1,
+    1
+   ],
+   "pair": [
+    "3111.5",
+    "6.2111"
+   ],
+   "join": "6111.2",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "pair": [
+    "321.41",
+    "411.32"
+   ],
+   "join": "421.31",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "pair": [
+    "321.41",
+    "42.311"
+   ],
+   "join": "421.31",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "pair": [
+    "321.41",
+    "51.221"
+   ],
+   "join": "521.21",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "pair": [
+    "411.32",
+    "42.311"
+   ],
+   "join": "421.31",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "pair": [
+    "411.32",
+    "51.221"
+   ],
+   "join": "511.22",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  },
+  {
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "pair": [
+    "42.311",
+    "51.221"
+   ],
+   "join": "52.211",
+   "J2": true,
+   "join_in_both": true,
+   "dimension_identity": true,
+   "primes_agree": true,
+   "old_nu": false
+  }
+ ],
+ "J3": [
+  {
+   "construction": "D9:000011110",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:000111010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:001110010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:011100010",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:100001110",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:100011010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:100110010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:101100010",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:110000110",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:110001010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:110010010",
+   "nu": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D9:110100010",
+   "nu": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00000000010",
+   "nu": [
+    11
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00000000110",
+   "nu": [
+    9,
+    2
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00000001010",
+   "nu": [
+    8,
+    3
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00000001110",
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00000010010",
+   "nu": [
+    7,
+    4
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00000011010",
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00000100010",
+   "nu": [
+    6,
+    5
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00001000010",
+   "nu": [
+    6,
+    5
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00010000010",
+   "nu": [
+    7,
+    4
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00100000010",
+   "nu": [
+    8,
+    3
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:00110000010",
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:01000000010",
+   "nu": [
+    9,
+    2
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:01100000010",
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:10000000010",
+   "nu": [
+    10,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:10000000110",
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:10000001010",
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:10010000010",
+   "nu": [
+    7,
+    3,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:10100000010",
+   "nu": [
+    8,
+    2,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:11000000010",
+   "nu": [
+    9,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  },
+  {
+   "construction": "D11:11100000010",
+   "nu": [
+    8,
+    1,
+    1,
+    1
+   ],
+   "J3": true,
+   "primes_agree": true
+  }
+ ],
+ "R1": {
+  "5.2.1.1": true,
+  "4.3.1.1": true,
+  "11": true,
+  "9.2": true,
+  "8.3": true,
+  "8.2.1": true,
+  "7.4": true,
+  "7.3.1": true,
+  "6.5": true,
+  "10.1": true,
+  "9.1.1": true,
+  "8.1.1.1": true
+ },
+ "R2": [],
+ "summary": {
+  "J1_judged": 32,
+  "J1_held": 32,
+  "J1_not_judged": 0,
+  "J1": true,
+  "J2_pairs": 42,
+  "J2_held": 42,
+  "J2": true,
+  "J3_ring_sets": 32,
+  "J3_held": 32,
+  "J3": true,
+  "R1_same_character_per_nu": {
+   "5.2.1.1": true,
+   "4.3.1.1": true,
+   "11": true,
+   "9.2": true,
+   "8.3": true,
+   "8.2.1": true,
+   "7.4": true,
+   "7.3.1": true,
+   "6.5": true,
+   "10.1": true,
+   "9.1.1": true,
+   "8.1.1.1": true
+  },
+  "gate": true
+ }
+}

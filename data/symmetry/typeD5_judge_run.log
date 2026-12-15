@@ -1,0 +1,27 @@
+{
+ "J1_judged": 32,
+ "J1_held": 32,
+ "J1_not_judged": 0,
+ "J1": true,
+ "J2_pairs": 42,
+ "J2_held": 42,
+ "J2": true,
+ "J3_ring_sets": 32,
+ "J3_held": 32,
+ "J3": true,
+ "R1_same_character_per_nu": {
+  "5.2.1.1": true,
+  "4.3.1.1": true,
+  "11": true,
+  "9.2": true,
+  "8.3": true,
+  "8.2.1": true,
+  "7.4": true,
+  "7.3.1": true,
+  "6.5": true,
+  "10.1": true,
+  "9.1.1": true,
+  "8.1.1.1": true
+ },
+ "gate": true
+}

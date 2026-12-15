@@ -8,7 +8,9 @@
 #   - coefficients are lifted to the integers of least absolute value.
 # Validation: for n <= NVAL every entry is compared with Chevie's exact (Int128) result.
 # Output: for every n, the rows (∅; ν) as in data/symmetry/exotic_rows.json, plus the checks.
-# Run: JULIA_DEPOT_PATH=~/.local/opt/julia/depot julia scripts/exotic_rows_modp.jl OUT.json NMAX NVAL [at1]
+# Run: JULIA_DEPOT_PATH=~/.local/opt/julia/depot julia scripts/exotic_rows_modp.jl OUT.json NMAX NVAL [at1 | allrows | selrows SEL.json NMIN]
+# (with selrows, for docs/symmetry/typeD-5-predictions.md: only n = NMIN..NMAX, and only the graded rows listed in SEL.json as
+#  {"B<n>": [[lambda, mu], ...]}, written under "selected" with keys "lambda|mu", parts comma-separated)
 # (with at1: also every row at q = 1 and the fake degrees' lowest coefficients, for docs/symmetry/exotic-proof-3-predictions.md)
 using Chevie, JSON
 
@@ -106,7 +108,10 @@ end
 out = Dict{String,Any}()
 q = Pol()
 nmax = parse(Int, ARGS[2]); nval = parse(Int, ARGS[3])
-for n in 3:nmax
+mode = length(ARGS) >= 4 ? ARGS[4] : ""
+sel = mode == "selrows" ? JSON.parsefile(ARGS[5]) : nothing
+nmin = mode == "selrows" && length(ARGS) >= 6 ? parse(Int, ARGS[6]) : 3
+for n in nmin:nmax
     t0 = time()
     W = coxgroup(:B, n)
     f = fakedegrees(W, q)
@@ -196,6 +201,16 @@ for n in 3:nmax
     if length(ARGS) >= 4 && ARGS[4] == "at1"          # part 3 (M1, M3): every row at q = 1, and the fake degrees' lowest coefficients
         out["B$n"]["at1"] = [[sum(R[(i, j)]) for j in 1:N] for i in 1:N]      # row i = orbit, column j = character: K~_{j,i}(1)
         out["B$n"]["fake_lowest"] = [iszero(x) ? 0 : Int(x.c[1]) for x in f]
+    end
+    if mode == "selrows" && haskey(sel, "B$n")       # type D stage 5: only the rows asked for
+        want = Set([(Int.(x[1]), Int.(x[2])) for x in sel["B$n"]])
+        selected = Dict{String,Any}()
+        for i in 1:N
+            (bip[i][1], bip[i][2]) in want || continue
+            selected[join(bip[i][1], ",") * "|" * join(bip[i][2], ",")] = [R[(i, j)] for j in 1:N]
+        end
+        out["B$n"]["selected"] = selected
+        out["B$n"]["selected_missing"] = length(want) - length(selected)
     end
     v = get(rec, "validation", nothing)
     println("B$n: $N characters, $(length(pts)) points ($(length(skipped)) skipped), check failures $bad_check, ",

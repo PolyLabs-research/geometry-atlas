@@ -1,0 +1,1 @@
+GATE PASSED {'check_failures': 0, 'polynomial_nonneg': True, 'skipped_points': [], 'rows_empty_nu': 56, 'closed_form_mismatches': 0, 'first_mismatches': [], 'selected': 44, 'selected_wanted': 44, 'selected_missing': 0, 'seconds_julia': 939.3, 'passed': True}

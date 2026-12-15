@@ -56,9 +56,26 @@ def rule_t(nu, z):
 
 
 # ---------------------------------------------------------------- polynomials (homogeneous, dense over monomials)
+def _compositions(n, e):
+    """weak compositions of e into n parts, in lexicographic order (the order of itertools.product, filtered)."""
+    if e < 0:
+        return
+    if n == 0:
+        if e == 0:
+            yield ()
+        return
+    if n == 1:
+        yield (e,)
+        return
+    for first in range(e + 1):
+        for rest in _compositions(n - 1, e - first):
+            yield (first,) + rest
+
+
 @lru_cache(maxsize=None)
 def monos(n, e):
-    ms = [m for m in itertools.product(range(e + 1), repeat=n) if sum(m) == e] if n else ([()] if e == 0 else [])
+    """exponent tuples of degree e in n variables and their index (cached: callers must not modify them)."""
+    ms = list(_compositions(n, e))
     return ms, {m: i for i, m in enumerate(ms)}
 
 
@@ -142,6 +159,18 @@ def columns_of(part, coords):
     return cols
 
 
+def matmul_modp(A, B, p, chunk=1024):
+    """A @ B mod p for entries in [0, p), p < 2^26: the inner sum is taken in chunks of at most 1,024 terms, so no partial sum
+    reaches 2^63 (a single int64 product of more than 2,047 terms could overflow)."""
+    k = A.shape[1]
+    if k <= chunk:
+        return (A @ B) % p
+    out = np.zeros((A.shape[0], B.shape[1]), dtype=np.int64)
+    for s in range(0, k, chunk):
+        out = (out + (A[:, s:s + chunk] @ B[s:s + chunk]) % p) % p
+    return out
+
+
 class Space:
     """Subspace of F_p^N in reduced row echelon form; add() returns the newly added rows (a complement)."""
 
@@ -156,7 +185,7 @@ class Space:
         if M.shape[0] == 0:
             return M
         if self.piv:
-            M = (M - (M[:, self.piv] @ self.E) % p) % p
+            M = (M - matmul_modp(M[:, self.piv], self.E, p)) % p
         M = M[np.any(M != 0, axis=1)]
         if M.shape[0] == 0:
             return M
@@ -164,7 +193,7 @@ class Space:
         if new.shape[0] == 0:
             return new
         if self.E.shape[0]:
-            self.E = (self.E - (self.E[:, newpiv] @ new) % p) % p
+            self.E = (self.E - matmul_modp(self.E[:, newpiv], new, p)) % p
         self.E = np.vstack([self.E, new])
         self.piv += newpiv
         return new

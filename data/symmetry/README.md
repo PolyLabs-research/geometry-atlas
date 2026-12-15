@@ -295,5 +295,16 @@ Predictions and two amendments: docs/symmetry/convexity-predictions.md. Report: 
   - the lower orbits' presence in their own degree (R2).
   Section read: the join rule per tie ring set, and the lower orbits against the rows of M(nu) and the order on lambda'. Logs
   typeD4_run.log and typeD4_read.log.
+- Type D, stage 5 (scripts/typeD_stage5.py; docs/symmetry/typeD-5-*.md):
+  - typeD5.json: the judgement (J1 per ring set with the surviving terms, J2 per pair, J3 per ring set, R1).
+  - typeD5_ring.json: per ring set (n = 9 ties with 504 < |Y| <= 2520; n = 11 with |Y| <= 1320), the pieces Q[(k, e)] and the graded
+    W(B_n)-character.
+  - typeD5_closures.json: per nu and prime, for the tied maximizers and their joins, the closure dimensions by piece, the pair
+    checks (join contained, dimension identity) and the dimensions of the sum over M(nu).
+  - typeD5_gate.json: the B11 rows' checks. typeD5_b11_selection.json: the rows J1 needs.
+  - exotic_rows_b11_sel.json: W(B_11) (scripts/exotic_rows_modp.jl ... 11 0 selrows typeD5_b11_selection.json 11): the rows (∅; ν)
+    and the 44 selected graded rows ("lambda|mu"), mod p, with the script's checks.
+  - Logs: typeD5_selfcheck.log, exotic_rows_b11_run.log, typeD5_ring_run.log, typeD5_closures_run.log, typeD5_gate_run.log,
+    typeD5_judge_run.log.
 - exotic_rows_all9.json: every graded exotic row for W(B_n), n = 3..9 (mod p, scripts/exotic_rows_modp.jl ... 9 2 allrows);
   exotic_rows_all9_run.log. exotic_classes_78.json: class data of W(B_7), W(B_8) (scripts/exotic_classes_78.jl).

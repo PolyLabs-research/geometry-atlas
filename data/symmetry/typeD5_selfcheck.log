@@ -1,0 +1,6 @@
+D5:10010: points True, Q True, character True (recorded stage 2: True), closure True (total 80 vs stage 4 80) [0s]
+D7:0001110: points True, Q True, character True (recorded stage 2: True), closure True (total 6720 vs stage 4 6720) [0s]
+D7:0011010: points True, Q True, character True (recorded stage 2: True), closure True (total 8960 vs stage 4 8960) [0s]
+D9:000001010: points True, Q True, character True (recorded stage 2: False), closure True (total 21504 vs stage 4 21504) [0s]
+D9:000011010: points True, Q True, character True (recorded stage 2: False), closure True (total 129024 vs stage 4 129024) [7s]
+SELFCHECK PASSED
